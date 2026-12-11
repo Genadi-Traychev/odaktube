@@ -1,43 +1,219 @@
-name: Update OdakTube Videos JSON
+import html
+import json
+import os
+import re
+import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timezone
+from pathlib import Path
+import requests
 
-on:
-  schedule:
-    - cron: "*/30 * * * *"
-  workflow_dispatch:
+ROOT_DIR = Path(__file__).resolve().parent.parent
+OUTPUT_FILE = ROOT_DIR / "videos.json"
+CHANNELS_FILE = ROOT_DIR / "scripts" / "channels.json"
 
-permissions:
-  contents: write
+DEFAULT_CATEGORIES = ["Akademik", "Siyaset", "Müzik", "Kişisel Gelişim"]
+DEFAULT_CHANNELS = [
+    {"id": "UCYO_jab_esuFRV4b17AJtAw", "name": "3Blue1Brown", "category": "Akademik"},
+    {"id": "UCHnyfMqiRRG1u-2MsSQLbXA", "name": "Veritasium", "category": "Kişisel Gelişim"},
+    {"id": "UC6107grRI4m0o2-emgoDnAA", "name": "SmarterEveryDay", "category": "Akademik"},
+    {"id": "UCSJ4gkVC6NrvII8umztf0Ow", "name": "Lofi Girl", "category": "Müzik"},
+]
 
-jobs:
-  build-videos-json:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+SESSION = requests.Session()
+SESSION.headers.update({
+    "User-Agent": "Mozilla/5.0 (compatible; OdakTubeBot/1.0)"
+})
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
 
-      - name: Install dependencies
-        run: pip install requests
+def clean_text(value: str) -> str:
+    if not value:
+        return ""
+    return html.unescape(str(value)).strip()
 
-      - name: Fetch YouTube RSS feeds and generate videos.json
-        env:
-          FIRESTORE_PROJECT_ID: ${{ secrets.FIRESTORE_PROJECT_ID }}
-          FIRESTORE_USER_UID: ${{ secrets.FIRESTORE_USER_UID }}
-          YT_API_KEY: ${{ secrets.YT_API_KEY }}
-        run: python scripts/fetch_videos.py
 
-      - name: Commit and push videos.json if changed
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add videos.json
-          if git diff --staged --quiet; then
-            echo "No changes in videos.json"
-          else
-            git commit -m "chore: update videos.json"
-            git push
-          fi
+def is_short(title: str, description: str, link: str) -> bool:
+    url_l = (link or "").lower()
+    title_l = (title or "").lower()
+    desc_l = (description or "").lower()
+    if "/shorts/" in url_l:
+        return True
+    if re.search(r"(?:^|\s)#shorts?\b", title_l) or re.search(r"(?:^|\s)#shorts?\b", desc_l):
+        return True
+    return False
+
+
+def parse_firestore_value(val: dict):
+    if "stringValue" in val:
+        return val["stringValue"]
+    if "booleanValue" in val:
+        return val["booleanValue"]
+    if "integerValue" in val:
+        return int(val["integerValue"])
+    if "arrayValue" in val:
+        return [parse_firestore_value(v) for v in val["arrayValue"].get("values", [])]
+    if "mapValue" in val:
+        return {k: parse_firestore_value(v) for k, v in val["mapValue"].get("fields", {}).items()}
+    return None
+
+
+def load_config_from_firestore():
+    project_id = os.environ.get("FIRESTORE_PROJECT_ID", "").strip()
+    uid = os.environ.get("FIRESTORE_USER_UID", "").strip()
+    if not project_id or not uid:
+        return None
+    try:
+        url = f"https://firestore.googleapis.com/v1/projects/{project_id}/databases/(default)/documents/users/{uid}"
+        resp = SESSION.get(url, timeout=15)
+        if resp.status_code != 200:
+            return None
+        fields = resp.json().get("fields", {})
+        categories = parse_firestore_value(fields["categories"]) if "categories" in fields else DEFAULT_CATEGORIES
+        channels = parse_firestore_value(fields["channels"]) if "channels" in fields else DEFAULT_CHANNELS
+        if isinstance(channels, list) and len(channels) > 0:
+            return {
+                "categories": categories if isinstance(categories, list) and categories else DEFAULT_CATEGORIES,
+                "channels": channels,
+            }
+    except Exception as exc:
+        print(f"Firestore okuma uyarısı: {exc}")
+    return None
+
+
+def load_channels_config():
+    fs_data = load_config_from_firestore()
+    if fs_data:
+        return fs_data["categories"], fs_data["channels"]
+
+    if CHANNELS_FILE.exists():
+        try:
+            data = json.loads(CHANNELS_FILE.read_text(encoding="utf-8"))
+            cats = data.get("categories") or DEFAULT_CATEGORIES
+            chs = data.get("channels") or DEFAULT_CHANNELS
+            if isinstance(chs, list) and chs:
+                return cats, chs
+        except Exception as exc:
+            print(f"channels.json okuma hatası: {exc}")
+
+    return DEFAULT_CATEGORIES, DEFAULT_CHANNELS
+
+
+def fetch_channel_items(channel: dict, api_key: str = "") -> list[dict]:
+    ch_id = (channel.get("id") or "").strip()
+    ch_name = clean_text(channel.get("name") or ch_id)
+    ch_cat = clean_text(channel.get("category") or "Genel")
+    if not ch_id:
+        return []
+
+    if api_key and ch_id.startswith("UC"):
+        try:
+            uploads_id = "UU" + ch_id[2:]
+            url = (
+                "https://www.googleapis.com/youtube/v3/playlistItems"
+                f"?part=snippet&playlistId={uploads_id}&maxResults=8&key={api_key}"
+            )
+            r = SESSION.get(url, timeout=12)
+            if r.status_code == 200:
+                items = r.json().get("items", [])
+                out = []
+                for it in items:
+                    sn = it.get("snippet", {})
+                    vid = (sn.get("resourceId") or {}).get("videoId", "")
+                    if not vid:
+                        continue
+                    title = clean_text(sn.get("title") or "Başlıksız Video")
+                    desc = clean_text(sn.get("description") or "")
+                    link = f"https://www.youtube.com/watch?v={vid}"
+                    pub = sn.get("publishedAt") or datetime.now(timezone.utc).isoformat()
+                    out.append({
+                        "id": vid,
+                        "title": title,
+                        "link": link,
+                        "pubDate": pub,
+                        "thumbnail": f"https://i.ytimg.com/vi/{vid}/mqdefault.jpg",
+                        "channelId": ch_id,
+                        "channelName": ch_name,
+                        "category": ch_cat,
+                        "isShort": is_short(title, desc, link),
+                    })
+                if out:
+                    return out
+        except Exception:
+            pass
+
+    rss_url = f"https://www.youtube.com/feeds/videos.xml?channel_id={ch_id}"
+    try:
+        r = SESSION.get(rss_url, timeout=12)
+        if r.status_code != 200 or not r.text:
+            return []
+        root = ET.fromstring(r.text)
+        ns = {
+            "atom": "http://www.w3.org/2005/Atom",
+            "yt": "http://www.youtube.com/xml/schemas/2015",
+            "media": "http://search.yahoo.com/mrss/",
+        }
+        out = []
+        for entry in root.findall("atom:entry", ns)[:8]:
+            vid = (entry.findtext("yt:videoId", default="", namespaces=ns) or "").strip()
+            title = clean_text(entry.findtext("atom:title", default="Başlıksız Video", namespaces=ns))
+            pub = (entry.findtext("atom:published", default="", namespaces=ns) or datetime.now(timezone.utc).isoformat()).strip()
+            link_el = entry.find("atom:link", ns)
+            link = (link_el.attrib.get("href") if link_el is not None else "") or f"https://www.youtube.com/watch?v={vid}"
+            desc = clean_text(entry.findtext("media:group/media:description", default="", namespaces=ns))
+            if not vid:
+                continue
+            out.append({
+                "id": vid,
+                "title": title,
+                "link": link,
+                "pubDate": pub,
+                "thumbnail": f"https://i.ytimg.com/vi/{vid}/mqdefault.jpg",
+                "channelId": ch_id,
+                "channelName": ch_name,
+                "category": ch_cat,
+                "isShort": is_short(title, desc, link),
+            })
+        return out
+    except Exception:
+        return []
+
+
+def main():
+    categories, channels = load_channels_config()
+    api_key = os.environ.get("YT_API_KEY", "").strip()
+
+    videos_map = {}
+    shorts_map = {}
+
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        futures = [pool.submit(fetch_channel_items, ch, api_key) for ch in channels]
+        for fut in as_completed(futures):
+            try:
+                items = fut.result()
+            except Exception:
+                continue
+            for v in items:
+                vid = v["id"]
+                if v["isShort"]:
+                    shorts_map[vid] = v
+                    videos_map.pop(vid, None)
+                else:
+                    videos_map[vid] = v
+                    shorts_map.pop(vid, None)
+
+    videos_sorted = sorted(videos_map.values(), key=lambda x: x.get("pubDate", ""), reverse=True)[:500]
+    shorts_sorted = sorted(shorts_map.values(), key=lambda x: x.get("pubDate", ""), reverse=True)[:250]
+
+    payload = {
+        "generatedAt": datetime.now(timezone.utc).isoformat(),
+        "categories": categories,
+        "videos": videos_sorted,
+        "shorts": shorts_sorted,
+    }
+
+    OUTPUT_FILE.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"Kaydedildi: {len(videos_sorted)} video, {len(shorts_sorted)} shorts")
+
+
+if __name__ == "__main__":
+    main()
