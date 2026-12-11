@@ -1,0 +1,365 @@
+{
+  "generatedAt": "2026-12-11T20:15:42.068257+00:00",
+  "categories": [
+    "Akademik",
+    "Siyaset",
+    "Müzik",
+    "Kişisel Gelişim"
+  ],
+  "videos": [
+    {
+      "id": "A_5xGnBny0k",
+      "title": "Stealth is so much weirder than I thought...",
+      "link": "https://www.youtube.com/watch?v=A_5xGnBny0k",
+      "pubDate": "2026-12-07T16:43:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/A_5xGnBny0k/mqdefault.jpg",
+      "channelId": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "channelName": "Veritasium",
+      "category": "Kişisel Gelişim",
+      "isShort": false
+    },
+    {
+      "id": "1rL3Fj80pCY",
+      "title": "TFT x Lofi Girl 🎮 DJ Sona goes lofi for your next game",
+      "link": "https://www.youtube.com/watch?v=1rL3Fj80pCY",
+      "pubDate": "2026-12-07T16:00:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1rL3Fj80pCY/mqdefault.jpg",
+      "channelId": "UCSJ4gkVC6NrvII8umztf0Ow",
+      "channelName": "Lofi Girl",
+      "category": "Müzik",
+      "isShort": false
+    },
+    {
+      "id": "suoo5_h3KWU",
+      "title": "christmas lofi 🎄 8 hours of cozy holiday music",
+      "link": "https://www.youtube.com/watch?v=suoo5_h3KWU",
+      "pubDate": "2026-12-01T17:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/suoo5_h3KWU/mqdefault.jpg",
+      "channelId": "UCSJ4gkVC6NrvII8umztf0Ow",
+      "channelName": "Lofi Girl",
+      "category": "Müzik",
+      "isShort": false
+    },
+    {
+      "id": "WbM7GP7QoEM",
+      "title": "Are Rogue Waves Real?",
+      "link": "https://www.youtube.com/watch?v=WbM7GP7QoEM",
+      "pubDate": "2026-11-25T14:00:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WbM7GP7QoEM/mqdefault.jpg",
+      "channelId": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "channelName": "Veritasium",
+      "category": "Kişisel Gelişim",
+      "isShort": false
+    },
+    {
+      "id": "J5xUnREwFhw",
+      "title": "New Weather Balloons Are MINDBLOWING - Smarter Every Day 318",
+      "link": "https://www.youtube.com/watch?v=J5xUnREwFhw",
+      "pubDate": "2026-11-23T15:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/J5xUnREwFhw/mqdefault.jpg",
+      "channelId": "UC6107grRI4m0o2-emgoDnAA",
+      "channelName": "SmarterEveryDay",
+      "category": "Akademik",
+      "isShort": false
+    },
+    {
+      "id": "zqzk43bSdDI",
+      "title": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
+      "link": "https://www.youtube.com/watch?v=zqzk43bSdDI",
+      "pubDate": "2026-11-22T02:02:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/zqzk43bSdDI/mqdefault.jpg",
+      "channelId": "UCYO_jab_esuFRV4b17AJtAw",
+      "channelName": "3Blue1Brown",
+      "category": "Akademik",
+      "isShort": false
+    },
+    {
+      "id": "uXuQF_PPg5U",
+      "title": "Randomness is a lie. Let me explain",
+      "link": "https://www.youtube.com/watch?v=uXuQF_PPg5U",
+      "pubDate": "2026-11-18T20:29:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uXuQF_PPg5U/mqdefault.jpg",
+      "channelId": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "channelName": "Veritasium",
+      "category": "Kişisel Gelişim",
+      "isShort": false
+    },
+    {
+      "id": "qbsb9DpdZ6s",
+      "title": "This algorithm changed how I think about compression | Compression is Intelligence, part 3",
+      "link": "https://www.youtube.com/watch?v=qbsb9DpdZ6s",
+      "pubDate": "2026-11-17T16:43:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qbsb9DpdZ6s/mqdefault.jpg",
+      "channelId": "UCYO_jab_esuFRV4b17AJtAw",
+      "channelName": "3Blue1Brown",
+      "category": "Akademik",
+      "isShort": false
+    },
+    {
+      "id": "pXypQ6d_iDg",
+      "title": "INSIDE a Nuclear Reactor Core - Smarter Every Day 317",
+      "link": "https://www.youtube.com/watch?v=pXypQ6d_iDg",
+      "pubDate": "2026-09-26T14:34:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pXypQ6d_iDg/mqdefault.jpg",
+      "channelId": "UC6107grRI4m0o2-emgoDnAA",
+      "channelName": "SmarterEveryDay",
+      "category": "Akademik",
+      "isShort": false
+    },
+    {
+      "id": "vS6HEes8daw",
+      "title": "The PROBLEM with Capitalism - Smarter Every Day 316",
+      "link": "https://www.youtube.com/watch?v=vS6HEes8daw",
+      "pubDate": "2026-07-26T14:00:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vS6HEes8daw/mqdefault.jpg",
+      "channelId": "UC6107grRI4m0o2-emgoDnAA",
+      "channelName": "SmarterEveryDay",
+      "category": "Akademik",
+      "isShort": false
+    },
+    {
+      "id": "5lCWqEFVzbY",
+      "title": "They Call it \"The Taco Turn\" and it's Genius - Smarter Every Day 315",
+      "link": "https://www.youtube.com/watch?v=5lCWqEFVzbY",
+      "pubDate": "2026-05-31T14:20:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5lCWqEFVzbY/mqdefault.jpg",
+      "channelId": "UC6107grRI4m0o2-emgoDnAA",
+      "channelName": "SmarterEveryDay",
+      "category": "Akademik",
+      "isShort": false
+    },
+    {
+      "id": "WtQ64nSbdY4",
+      "title": "What Everyone Sees... But I Don't (The Johari Window) - Smarter Every Day 314",
+      "link": "https://www.youtube.com/watch?v=WtQ64nSbdY4",
+      "pubDate": "2026-04-11T14:16:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WtQ64nSbdY4/mqdefault.jpg",
+      "channelId": "UC6107grRI4m0o2-emgoDnAA",
+      "channelName": "SmarterEveryDay",
+      "category": "Akademik",
+      "isShort": false
+    },
+    {
+      "id": "-0JKHuzJ67A",
+      "title": "Everything About Disc Golf Aerodynamics - Smarter Every Day 313",
+      "link": "https://www.youtube.com/watch?v=-0JKHuzJ67A",
+      "pubDate": "2026-03-06T20:30:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-0JKHuzJ67A/mqdefault.jpg",
+      "channelId": "UC6107grRI4m0o2-emgoDnAA",
+      "channelName": "SmarterEveryDay",
+      "category": "Akademik",
+      "isShort": false
+    },
+    {
+      "id": "XwBZx1cXEdM",
+      "title": "Why Do Spinning Things Do This? - Smarter Every Day 312",
+      "link": "https://www.youtube.com/watch?v=XwBZx1cXEdM",
+      "pubDate": "2026-01-11T15:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XwBZx1cXEdM/mqdefault.jpg",
+      "channelId": "UC6107grRI4m0o2-emgoDnAA",
+      "channelName": "SmarterEveryDay",
+      "category": "Akademik",
+      "isShort": false
+    },
+    {
+      "id": "v0afQ6w3Bjw",
+      "title": "Refueling a NUCLEAR REACTOR - Smarter Every Day 311",
+      "link": "https://www.youtube.com/watch?v=v0afQ6w3Bjw",
+      "pubDate": "2025-11-03T17:35:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/v0afQ6w3Bjw/mqdefault.jpg",
+      "channelId": "UC6107grRI4m0o2-emgoDnAA",
+      "channelName": "SmarterEveryDay",
+      "category": "Akademik",
+      "isShort": false
+    }
+  ],
+  "shorts": [
+    {
+      "id": "yyNKXvOTKFI",
+      "title": "maybe it's a bug? 🥹 #cat #catlife",
+      "link": "https://www.youtube.com/shorts/yyNKXvOTKFI",
+      "pubDate": "2026-12-11T19:33:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/yyNKXvOTKFI/mqdefault.jpg",
+      "channelId": "UCSJ4gkVC6NrvII8umztf0Ow",
+      "channelName": "Lofi Girl",
+      "category": "Müzik",
+      "isShort": true
+    },
+    {
+      "id": "FRxrnyYaNuc",
+      "title": "16 ants on a circle",
+      "link": "https://www.youtube.com/shorts/FRxrnyYaNuc",
+      "pubDate": "2026-12-11T14:39:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/FRxrnyYaNuc/mqdefault.jpg",
+      "channelId": "UCYO_jab_esuFRV4b17AJtAw",
+      "channelName": "3Blue1Brown",
+      "category": "Akademik",
+      "isShort": true
+    },
+    {
+      "id": "PjoqI7yKpec",
+      "title": "Unfathomable intricacy arising from simple expressions",
+      "link": "https://www.youtube.com/shorts/PjoqI7yKpec",
+      "pubDate": "2026-12-10T19:22:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PjoqI7yKpec/mqdefault.jpg",
+      "channelId": "UCYO_jab_esuFRV4b17AJtAw",
+      "channelName": "3Blue1Brown",
+      "category": "Akademik",
+      "isShort": true
+    },
+    {
+      "id": "_EDnCQiv9Dc",
+      "title": "a very busy day #dog #goldenretriever",
+      "link": "https://www.youtube.com/shorts/_EDnCQiv9Dc",
+      "pubDate": "2026-12-09T21:47:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_EDnCQiv9Dc/mqdefault.jpg",
+      "channelId": "UCSJ4gkVC6NrvII8umztf0Ow",
+      "channelName": "Lofi Girl",
+      "category": "Müzik",
+      "isShort": true
+    },
+    {
+      "id": "2i-S2N7cENw",
+      "title": "What produces most of the oxygen on Earth?",
+      "link": "https://www.youtube.com/shorts/2i-S2N7cENw",
+      "pubDate": "2026-12-09T14:38:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2i-S2N7cENw/mqdefault.jpg",
+      "channelId": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "channelName": "Veritasium",
+      "category": "Kişisel Gelişim",
+      "isShort": true
+    },
+    {
+      "id": "tJM1wvycAXg",
+      "title": "The music of 3blue1brown",
+      "link": "https://www.youtube.com/shorts/tJM1wvycAXg",
+      "pubDate": "2026-12-08T22:26:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tJM1wvycAXg/mqdefault.jpg",
+      "channelId": "UCYO_jab_esuFRV4b17AJtAw",
+      "channelName": "3Blue1Brown",
+      "category": "Akademik",
+      "isShort": true
+    },
+    {
+      "id": "7sYyuzqeTvs",
+      "title": "TFT goes lofi!",
+      "link": "https://www.youtube.com/shorts/7sYyuzqeTvs",
+      "pubDate": "2026-12-07T16:52:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7sYyuzqeTvs/mqdefault.jpg",
+      "channelId": "UCSJ4gkVC6NrvII8umztf0Ow",
+      "channelName": "Lofi Girl",
+      "category": "Müzik",
+      "isShort": true
+    },
+    {
+      "id": "KUFkneOCFos",
+      "title": "tightly wrapped and ready to ship #wrapped #nap #procrastinating",
+      "link": "https://www.youtube.com/shorts/KUFkneOCFos",
+      "pubDate": "2026-12-04T20:00:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KUFkneOCFos/mqdefault.jpg",
+      "channelId": "UCSJ4gkVC6NrvII8umztf0Ow",
+      "channelName": "Lofi Girl",
+      "category": "Müzik",
+      "isShort": true
+    },
+    {
+      "id": "Cg6ROOBmBOk",
+      "title": "This gemstone contains one of Earth's most dangerous minerals",
+      "link": "https://www.youtube.com/shorts/Cg6ROOBmBOk",
+      "pubDate": "2026-12-04T16:12:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Cg6ROOBmBOk/mqdefault.jpg",
+      "channelId": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "channelName": "Veritasium",
+      "category": "Kişisel Gelişim",
+      "isShort": true
+    },
+    {
+      "id": "urtdbyM4QEg",
+      "title": "to the person who canceled, thank you very much 🫶 #chillnight",
+      "link": "https://www.youtube.com/shorts/urtdbyM4QEg",
+      "pubDate": "2026-12-03T22:23:47+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/urtdbyM4QEg/mqdefault.jpg",
+      "channelId": "UCSJ4gkVC6NrvII8umztf0Ow",
+      "channelName": "Lofi Girl",
+      "category": "Müzik",
+      "isShort": true
+    },
+    {
+      "id": "EAuscabJPAk",
+      "title": "Why do astronauts on the International Space Station float?",
+      "link": "https://www.youtube.com/shorts/EAuscabJPAk",
+      "pubDate": "2026-12-01T14:00:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EAuscabJPAk/mqdefault.jpg",
+      "channelId": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "channelName": "Veritasium",
+      "category": "Kişisel Gelişim",
+      "isShort": true
+    },
+    {
+      "id": "jDa0PE8k-5o",
+      "title": "The three fruits puzzle",
+      "link": "https://www.youtube.com/shorts/jDa0PE8k-5o",
+      "pubDate": "2026-11-30T21:30:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jDa0PE8k-5o/mqdefault.jpg",
+      "channelId": "UCYO_jab_esuFRV4b17AJtAw",
+      "channelName": "3Blue1Brown",
+      "category": "Akademik",
+      "isShort": true
+    },
+    {
+      "id": "QIA-Oty8atE",
+      "title": "oh no, it took me straight to my bed... oh noooo...",
+      "link": "https://www.youtube.com/shorts/QIA-Oty8atE",
+      "pubDate": "2026-11-28T19:30:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QIA-Oty8atE/mqdefault.jpg",
+      "channelId": "UCSJ4gkVC6NrvII8umztf0Ow",
+      "channelName": "Lofi Girl",
+      "category": "Müzik",
+      "isShort": true
+    },
+    {
+      "id": "t81DrYDi3As",
+      "title": "Can a roll of tape really make X-rays?",
+      "link": "https://www.youtube.com/shorts/t81DrYDi3As",
+      "pubDate": "2026-11-26T15:20:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/t81DrYDi3As/mqdefault.jpg",
+      "channelId": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "channelName": "Veritasium",
+      "category": "Kişisel Gelişim",
+      "isShort": true
+    },
+    {
+      "id": "HZjRoKgDnow",
+      "title": "Does adding helium reduce a balloon’s mass?",
+      "link": "https://www.youtube.com/shorts/HZjRoKgDnow",
+      "pubDate": "2026-11-20T14:34:58+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HZjRoKgDnow/mqdefault.jpg",
+      "channelId": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "channelName": "Veritasium",
+      "category": "Kişisel Gelişim",
+      "isShort": true
+    },
+    {
+      "id": "0IZcjWtWmDA",
+      "title": "Encoding the encyclopedia on a rod",
+      "link": "https://www.youtube.com/shorts/0IZcjWtWmDA",
+      "pubDate": "2026-11-17T16:43:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0IZcjWtWmDA/mqdefault.jpg",
+      "channelId": "UCYO_jab_esuFRV4b17AJtAw",
+      "channelName": "3Blue1Brown",
+      "category": "Akademik",
+      "isShort": true
+    },
+    {
+      "id": "V_uq3v6xK-4",
+      "title": "The Sphere Intersection Puzzle",
+      "link": "https://www.youtube.com/shorts/V_uq3v6xK-4",
+      "pubDate": "2026-10-25T14:30:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/V_uq3v6xK-4/mqdefault.jpg",
+      "channelId": "UCYO_jab_esuFRV4b17AJtAw",
+      "channelName": "3Blue1Brown",
+      "category": "Akademik",
+      "isShort": true
+    }
+  ]
+}
