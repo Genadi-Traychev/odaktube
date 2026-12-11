@@ -7,28 +7,19 @@
     "Kaynak Teknolojileri",
     "Akademik/Optik",
     "Bulgarca",
-    "Teknoloji"
+    "Teknoloji",
+    "Spor",
   ],
   "channels": [
     {
       "id": "UC-1rYQKswP8j0KemPv2xWsw",
       "name": "BORGES TV",
-      "category": "Bulgarca"
+      "category": "Spor"
     },
     {
       "id": "UC-vV5f4KMa9ZwM2j9FxUx3g",
       "name": "Finansal Özgürlük Yolcusu - Ceren Sever",
       "category": "Kişisel Gelişim"
-    },
-    {
-      "id": "UC05u4YSkGnJoo3Bb4001FZg",
-      "name": "İsmail usta",
-      "category": "Kaynak Teknolojileri"
-    },
-    {
-      "id": "UC0D_87HAE2RiqaJo-w84gAg",
-      "name": "Erdem Kaynar",
-      "category": "Akademik"
     },
     {
       "id": "UC0WBZ9VBcCCMR-OsU65CAXw",
@@ -68,7 +59,7 @@
     {
       "id": "UCADNO-psPyZS2MDYkusm7cQ",
       "name": "Maçtayız",
-      "category": "Akademik"
+      "category": "Spor"
     },
     {
       "id": "UCAYWOZ5OYNl0t_03_truLaQ",
@@ -93,12 +84,12 @@
     {
       "id": "UCFG5CNOv-SJ__MMNwhsN1nw",
       "name": "Bora Öztoprak",
-      "category": "Kişisel Gelişim"
+      "category": "Müzik"
     },
     {
       "id": "UCFrDHMXMBvxkPryv1qRxhtw",
       "name": "Kayıt Dışı İktisat",
-      "category": "Akademik"
+      "category": "Kişisel Gelişim"
     },
     {
       "id": "UCGusjjB8lolsJKed2vRH2AQ",
@@ -108,7 +99,7 @@
     {
       "id": "UCH93im8hMIhPVV1J_xDUBZg",
       "name": "RetroSynth",
-      "category": "Teknoloji"
+      "category": "Müzik"
     },
     {
       "id": "UCHExW8VqaE0a3W0kwSe_BXg",
@@ -118,27 +109,22 @@
     {
       "id": "UCILkGpcTuwTwhLJMSTOwNFg",
       "name": "NOTE.",
-      "category": "Akademik"
+      "category": "Müzik"
     },
     {
       "id": "UCJDyqaoyVtWKhCiTPZVOoyA",
       "name": "Arthur tussik",
-      "category": "Akademik"
+      "category": "Kişisel Gelişim"
     },
     {
       "id": "UCJtUOos_MwJa_Ewii-R3cJA",
       "name": "Leila Gharani",
-      "category": "Akademik/Optik"
-    },
-    {
-      "id": "UCLtuEI0LZKcqyzoTYgM0C3g",
-      "name": "D.E.K. AKADEMİ (Dil, Eğitim ve Kültür Akademisi)",
-      "category": "Akademik"
+      "category": "Kişisel Gelişim"
     },
     {
       "id": "UCMPlontdgRVRzTp47rOef2g",
       "name": "Oktan Erdikmen",
-      "category": "Kişisel Gelişim"
+      "category": "Siyaset"
     },
     {
       "id": "UCNCVuaQDvPrZ4oTKG90iqOA",
@@ -146,29 +132,14 @@
       "category": "Siyaset"
     },
     {
-      "id": "UCNU_lfiiWBdtULKOw6X0Dig",
-      "name": "Krish Naik",
-      "category": "Akademik/Optik"
-    },
-    {
       "id": "UCO-_F5ZEUhy0oKrSa69DLMw",
       "name": "140journos",
       "category": "Siyaset"
     },
     {
-      "id": "UCOH-Oq6-E84QUrM_75ZusJw",
-      "name": "Karcher Center Tümhay",
-      "category": "Kaynak Teknolojileri"
-    },
-    {
       "id": "UCOJJEw-jAKcsntkxgIGGBlg",
       "name": "Sevdiğimiz Ne Varsa",
       "category": "Akademik"
-    },
-    {
-      "id": "UCOj4mYL9-06Xn7nELnNmbfQ",
-      "name": "Duygu Demirdağ",
-      "category": "Siyaset"
     },
     {
       "id": "UCPKVNqfbunZCkbvjBgf6CdA",
@@ -178,12 +149,12 @@
     {
       "id": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "name": "Eski Açık",
-      "category": "Siyaset"
+      "category": "Spor"
     },
     {
       "id": "UCPe9vNjHF1kEExT5kHwc7aw",
       "name": "beIN SPORTS Türkiye",
-      "category": "Akademik"
+      "category": "Spor"
     },
     {
       "id": "UCR8vMahbDD-23OjGXDQPu2Q",
@@ -223,26 +194,16 @@
     {
       "id": "UCY7myDArSRN-5BXEC_GxkbA",
       "name": "İYİ GELİR",
-      "category": "Akademik"
-    },
-    {
-      "id": "UCZNZj3mkdCGJfCoKyl4bSYQ",
-      "name": "Yazılım Bilimi",
-      "category": "Teknoloji"
+      "category": "Kişisel Gelişim"
     },
     {
       "id": "UC_5M90ICx0JooaMnLbLLRWw",
       "name": "İnan Demirel",
-      "category": "Akademik"
+      "category": "Siyaset"
     },
     {
       "id": "UC_TEp0dStx_v9liVWY1nKFA",
       "name": "Shainin",
-      "category": "Akademik/Optik"
-    },
-    {
-      "id": "UC_cM_kxphOIbu2bnEdx6QZQ",
-      "name": "Bilim Akademisi",
       "category": "Akademik/Optik"
     },
     {
@@ -256,14 +217,9 @@
       "category": "Kaynak Teknolojileri"
     },
     {
-      "id": "UCbOmzoxl_JLrboEvY7KINgg",
-      "name": "KIVANC OZBiLGiC",
-      "category": "Akademik"
-    },
-    {
       "id": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "name": "Mert Aydın Spor TV",
-      "category": "Akademik"
+      "category": "Spor"
     },
     {
       "id": "UCeZOywU-zg9j3SxYG0FdLtw",
@@ -273,7 +229,7 @@
     {
       "id": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "name": "Stüdyo Recap",
-      "category": "Akademik"
+      "category": "Siyaset"
     },
     {
       "id": "UCfeZdjH_RKcQgJCebxUpBSw",
@@ -293,22 +249,12 @@
     {
       "id": "UCfq-jgePoel72f4-DwIURPg",
       "name": "Socrates Club",
-      "category": "Akademik"
-    },
-    {
-      "id": "UCgipbKyhmyGAJt7mCkr3wCQ",
-      "name": "Canın Penceresi",
-      "category": "Akademik"
-    },
-    {
-      "id": "UCi6ydpwmLIFabzxD6T8cTbA",
-      "name": "Herkesin Popisi",
-      "category": "Akademik"
+      "category": "Spor"
     },
     {
       "id": "UCjQvcUBaLgccBFPhARlpyEg",
       "name": "Saha İçi",
-      "category": "Akademik"
+      "category": "Spor"
     },
     {
       "id": "UCjdUCRPvoqvTVBJZfEZrd1A",
@@ -316,49 +262,29 @@
       "category": "Kişisel Gelişim"
     },
     {
-      "id": "UClBrbJXNh2sFxOuvH4o5H9g",
-      "name": "lingoni GERMAN",
-      "category": "Kişisel Gelişim"
-    },
-    {
-      "id": "UCluezMcv4-RhiCls8jAHDBg",
-      "name": "Peter Heinrich",
-      "category": "Bulgarca"
-    },
-    {
       "id": "UCmEgRY1A2263UXrQhjDuU0Q",
       "name": "Sports Digitale",
-      "category": "Akademik"
+      "category": "Spor"
     },
     {
       "id": "UCmmYPA9LPYT5mtdXOklFhyA",
       "name": "NBA Digitale",
-      "category": "Akademik"
+      "category": "Spor"
     },
     {
       "id": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "name": "Peki",
-      "category": "Akademik"
-    },
-    {
-      "id": "UCoWj9KzdFJn72NnVKScWfYg",
-      "name": "Soğuk Savaş",
-      "category": "Akademik"
+      "category": "Siyaset"
     },
     {
       "id": "UComX9z3m4mZB48qDOm3Rqrg",
       "name": "Ömer Balık",
-      "category": "Akademik"
+      "category": "Spor"
     },
     {
       "id": "UCpExuV8qJMfCaSQNL1YG6bQ",
       "name": "Better Than Yesterday",
       "category": "Kişisel Gelişim"
-    },
-    {
-      "id": "UCqUUZBylX3d0CDzklmufcHw",
-      "name": "inonuvakfi",
-      "category": "Siyaset"
     },
     {
       "id": "UCs3cazhme2QXgJM3qJPDPIQ",
@@ -371,11 +297,6 @@
       "category": "Siyaset"
     },
     {
-      "id": "UCtpZyY6v2NoSet1nTRDrObw",
-      "name": "Struers  – your metallographic specialist",
-      "category": "Kaynak Teknolojileri"
-    },
-    {
       "id": "UCune493q6fu9nLH_JkwOUhw",
       "name": "Diffraction Limited",
       "category": "Akademik/Optik"
@@ -383,7 +304,7 @@
     {
       "id": "UCvgwLFmnppZoPVBQJwPaNsA",
       "name": "Socrates Dergi",
-      "category": "Akademik"
+      "category": "Spor"
     },
     {
       "id": "UCwIjCoyJ0DwJRvX4256Uigg",
@@ -403,7 +324,7 @@
     {
       "id": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "name": "Onur Alp Yılmaz",
-      "category": "Akademik"
+      "category": "Siyaset"
     },
     {
       "id": "UCzJMy0X4vYivbZHkNccpPhQ",
