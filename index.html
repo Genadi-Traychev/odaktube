@@ -64,6 +64,26 @@
         @media (min-width: 1280px) {
             .odak-video-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.25rem; }
         }
+        .odak-workspace {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            align-items: flex-start;
+        }
+        @media (min-width: 1024px) {
+            .odak-workspace {
+                flex-direction: row;
+                gap: 1.5rem;
+            }
+            .odak-channel-sidebar {
+                width: 15.5rem;
+                flex-shrink: 0;
+                position: sticky;
+                top: 7.75rem;
+                max-height: calc(100vh - 9.25rem);
+                overflow-y: auto;
+            }
+        }
     </style>
 </head>
 <body class="bg-zinc-50 text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100 min-h-screen flex flex-col transition-colors duration-200 selection:bg-rose-500 selection:text-white">
@@ -159,6 +179,33 @@
 
     <!-- Ana İçerik Alanı -->
     <main class="flex-1 max-w-[1600px] w-full mx-auto px-4 sm:px-6 lg:px-8 py-5">
+        <div class="odak-workspace">
+            <!-- Sol Kanal Listesi (Masaüstü Sabit Panel / Mobil Açılır Kutu) -->
+            <aside id="channelSidebar" class="w-full lg:w-64 shrink-0 rounded-2xl bg-white dark:bg-zinc-900/90 border border-zinc-200 dark:border-zinc-800/90 p-3.5 odak-channel-sidebar shadow-sm">
+                <div class="flex items-center justify-between gap-2 pb-2.5 mb-2.5 border-b border-zinc-100 dark:border-zinc-800">
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="list-video" class="w-4 h-4 text-rose-500"></i>
+                        <h2 class="text-xs font-bold uppercase tracking-wider text-zinc-700 dark:text-zinc-200">Kanallar</h2>
+                        <span id="sidebarChannelTotal" class="px-1.5 py-0.5 text-[10px] font-semibold rounded-md bg-zinc-100 dark:bg-zinc-800 text-zinc-500 dark:text-zinc-400">0</span>
+                    </div>
+                    <button type="button" onclick="window.toggleMobileChannelSidebar()" class="lg:hidden inline-flex items-center gap-1 px-2 py-1 rounded-lg text-[11px] font-medium bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300">
+                        <span id="mobileSidebarToggleText">Gizle</span>
+                        <i id="mobileSidebarChevron" data-lucide="chevron-up" class="w-3.5 h-3.5"></i>
+                    </button>
+                </div>
+
+                <div id="channelSidebarBody" class="space-y-2.5">
+                    <div class="relative">
+                        <i data-lucide="filter" class="w-3.5 h-3.5 absolute left-2.5 top-1/2 -translate-y-1/2 text-zinc-400"></i>
+                        <input type="text" id="sidebarChannelSearch" oninput="window.renderChannelSidebar()" placeholder="Kanal filtrele..." class="w-full pl-8 pr-2.5 py-1.5 text-xs rounded-xl bg-zinc-50 dark:bg-zinc-950/70 border border-zinc-200 dark:border-zinc-800 focus:outline-none focus:ring-2 focus:ring-rose-500/40 transition-all">
+                    </div>
+
+                    <div id="channelSidebarList" class="space-y-1 max-h-60 lg:max-h-[calc(100vh-15.5rem)] overflow-y-auto pr-0.5"></div>
+                </div>
+            </aside>
+
+            <!-- Sağ Video Akışı Sütunu -->
+            <div class="flex-1 min-w-0 w-full">
         
         <!-- Durum, Sıralama ve Arama Çubuğu -->
         <div class="flex flex-wrap items-center justify-between gap-4 mb-5">
@@ -214,6 +261,8 @@
             <button onclick="window.openManageModal('channels')" class="px-4 py-2.5 rounded-xl bg-rose-600 text-white text-sm font-medium hover:bg-rose-700 transition-colors">
                 Kanal Ekle veya CSV Yükle
             </button>
+        </div>
+            </div>
         </div>
     </main>
 
@@ -516,6 +565,7 @@
             watchedIds: [],
             youtubeApiKey: "",
             selectedCategory: "Tümü",
+            selectedChannelId: "all",
             hideWatched: false,
             sortOrder: "newest",
             videos: [],
@@ -1387,8 +1437,119 @@
             renderVideos();
         };
 
+        window.toggleMobileChannelSidebar = function() {
+            const body = document.getElementById("channelSidebarBody");
+            const txt = document.getElementById("mobileSidebarToggleText");
+            const chev = document.getElementById("mobileSidebarChevron");
+            if (!body) return;
+            const isHidden = body.classList.toggle("hidden");
+            if (txt) txt.textContent = isHidden ? "Göster" : "Gizle";
+            if (chev) chev.setAttribute("data-lucide", isHidden ? "chevron-down" : "chevron-up");
+            lucide.createIcons();
+        };
+
+        window.selectSidebarChannel = function(channelId) {
+            state.selectedChannelId = channelId || "all";
+            state.visibleLimit = PAGE_BATCH_SIZE;
+            renderVideos();
+        };
+
+        window.renderChannelSidebar = function() {
+            const listEl = document.getElementById("channelSidebarList");
+            const totalEl = document.getElementById("sidebarChannelTotal");
+            if (!listEl) return;
+
+            const isShortsTab = state.selectedCategory === "Shorts";
+            const sourceList = isShortsTab ? state.shorts : state.videos;
+            const channelFilterQuery = (document.getElementById("sidebarChannelSearch")?.value || "").toLowerCase().trim();
+
+            // Count items per channel within active category/tab scope
+            const countMap = new Map();
+            let scopedTotalCount = 0;
+            for (const item of sourceList) {
+                const matchesCat = isShortsTab || state.selectedCategory === "Tümü" || item.category === state.selectedCategory;
+                const isWatched = state.watchedIds.includes(item.id);
+                if (!matchesCat || (state.hideWatched && isWatched)) continue;
+                scopedTotalCount++;
+                countMap.set(item.channelId, (countMap.get(item.channelId) || 0) + 1);
+            }
+
+            // Build channel list synced with active category
+            let relevantChannels = state.channels.filter(ch => {
+                if (isShortsTab || state.selectedCategory === "Tümü") return true;
+                return ch.category === state.selectedCategory;
+            });
+
+            if (relevantChannels.length === 0 && !isShortsTab && state.selectedCategory !== "Tümü") {
+                relevantChannels = [...state.channels];
+            }
+
+            // Sort alphabetically by channel name
+            const sortedChannels = [...relevantChannels].sort((a, b) =>
+                decodeHtmlEntities(a.name).localeCompare(decodeHtmlEntities(b.name), "tr", { sensitivity: "base" })
+            );
+
+            // If selectedChannelId is not in sortedChannels (e.g., user switched category), reset to "all"
+            if (state.selectedChannelId !== "all" && !sortedChannels.some(c => c.id === state.selectedChannelId)) {
+                state.selectedChannelId = "all";
+            }
+
+            const filteredChannels = sortedChannels.filter(ch => {
+                if (!channelFilterQuery) return true;
+                const cleanName = decodeHtmlEntities(ch.name).toLowerCase();
+                const cleanCat = decodeHtmlEntities(ch.category || "").toLowerCase();
+                return cleanName.includes(channelFilterQuery) || cleanCat.includes(channelFilterQuery);
+            });
+
+            if (totalEl) totalEl.textContent = String(sortedChannels.length);
+
+            const isAllActive = state.selectedChannelId === "all";
+            const allBtnHtml = `
+                <button type="button" onclick="window.selectSidebarChannel('all')"
+                    class="w-full flex items-center justify-between gap-2 px-2.5 py-2 rounded-xl text-left text-xs font-semibold transition-all ${
+                        isAllActive
+                        ? "bg-rose-600 text-white shadow-sm shadow-rose-600/20"
+                        : "text-zinc-700 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-800/80"
+                    }">
+                    <span class="truncate">Tüm Kanallar</span>
+                    <span class="text-[10px] px-1.5 py-0.5 rounded-full shrink-0 ${
+                        isAllActive
+                        ? "bg-white/20 text-white"
+                        : "bg-zinc-100 dark:bg-zinc-800 text-zinc-500 dark:text-zinc-400"
+                    }">${scopedTotalCount}</span>
+                </button>
+            `;
+
+            const channelRowsHtml = filteredChannels.map(ch => {
+                const isSelected = state.selectedChannelId === ch.id;
+                const chCount = countMap.get(ch.id) || 0;
+                const cleanName = decodeHtmlEntities(ch.name);
+                return `
+                    <button type="button" onclick="window.selectSidebarChannel('${escapeHtml(ch.id)}')"
+                        title="${escapeHtml(cleanName)} (${escapeHtml(ch.category || '')})"
+                        class="w-full flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-xl text-left text-xs transition-all ${
+                            isSelected
+                            ? "bg-rose-600 text-white font-semibold shadow-sm shadow-rose-600/20"
+                            : "text-zinc-600 dark:text-zinc-400 hover:bg-zinc-100 dark:hover:bg-zinc-800/70 hover:text-zinc-900 dark:hover:text-zinc-100"
+                        }">
+                        <span class="truncate">${escapeHtml(cleanName)}</span>
+                        <span class="text-[10px] px-1.5 py-0.5 rounded-full shrink-0 ${
+                            isSelected
+                            ? "bg-white/20 text-white"
+                            : "bg-zinc-100 dark:bg-zinc-800/90 text-zinc-500 dark:text-zinc-400"
+                        }">${chCount}</span>
+                    </button>
+                `;
+            }).join("");
+
+            listEl.innerHTML = allBtnHtml + (channelRowsHtml || `
+                <p class="px-2.5 py-3 text-[11px] text-zinc-400 text-center">Kanal bulunamadı.</p>
+            `);
+        };
+
         window.renderVideos = function() {
             renderCategoryTabs();
+            renderChannelSidebar();
 
             const videoGrid = document.getElementById("videoGrid");
             const emptyState = document.getElementById("emptyState");
@@ -1416,6 +1577,7 @@
 
             let filtered = sourceList.filter(video => {
                 const matchesCategory = isShortsTab || state.selectedCategory === "Tümü" || video.category === state.selectedCategory;
+                const matchesChannel = state.selectedChannelId === "all" || video.channelId === state.selectedChannelId;
                 const isWatched = state.watchedIds.includes(video.id);
                 const matchesWatched = !state.hideWatched || !isWatched;
                 const cleanTitle = decodeHtmlEntities(video.title).toLowerCase();
@@ -1424,7 +1586,7 @@
                     cleanTitle.includes(searchQuery) || 
                     cleanChannel.includes(searchQuery);
 
-                return matchesCategory && matchesWatched && matchesSearch;
+                return matchesCategory && matchesChannel && matchesWatched && matchesSearch;
             });
 
             if (state.sortOrder === "priority") {
@@ -1544,6 +1706,7 @@
         // --- KULLANICI ETKİLEŞİMLERİ ---
         window.selectCategory = function(category) {
             state.selectedCategory = category;
+            state.selectedChannelId = "all";
             state.visibleLimit = PAGE_BATCH_SIZE;
             renderVideos();
         };
