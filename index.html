@@ -901,33 +901,49 @@
             lucide.createIcons();
         }
 
-        // --- GITHUB ACTIONS videos.json OKUYUCU ---
-        async function loadVideosJsonFeed() {
-            try {
-                const res = await fetch(`./videos.json?_t=${Date.now()}`, { cache: "no-store" });
-                if (!res || !res.ok) return false;
-                const data = await res.json();
-                if (!data || !Array.isArray(data.videos)) return false;
+        // --- GITHUB ACTIONS videos.json OKUYUCU (GitHub Raw Öncelikli) ---
+        const GITHUB_RAW_VIDEOS_URL = "https://raw.githubusercontent.com/Genadi-Traychev/odaktube/main/videos.json";
 
-                state.videos = data.videos.map(v => ({
+        async function parseAndApplyVideosJson(res) {
+            if (!res || !res.ok) return false;
+            const data = await res.json();
+            if (!data || !Array.isArray(data.videos)) return false;
+
+            state.videos = data.videos.map(v => ({
+                ...v,
+                description: "",
+                pubDate: new Date(v.pubDate),
+                isShort: false
+            }));
+            state.shorts = Array.isArray(data.shorts)
+                ? data.shorts.map(v => ({
                     ...v,
                     description: "",
                     pubDate: new Date(v.pubDate),
-                    isShort: false
-                }));
-                state.shorts = Array.isArray(data.shorts)
-                    ? data.shorts.map(v => ({
-                        ...v,
-                        description: "",
-                        pubDate: new Date(v.pubDate),
-                        isShort: true
-                    }))
-                    : [];
+                    isShort: true
+                }))
+                : [];
 
-                saveVideosToCache();
-                document.getElementById("loadingGrid").classList.add("hidden");
-                renderVideos();
-                return true;
+            saveVideosToCache();
+            document.getElementById("loadingGrid").classList.add("hidden");
+            renderVideos();
+            return true;
+        }
+
+        async function loadVideosJsonFeed() {
+            const bust = Date.now();
+            try {
+                const rawRes = await fetch(`${GITHUB_RAW_VIDEOS_URL}?_t=${bust}`, { cache: "no-store" });
+                if (await parseAndApplyVideosJson(rawRes)) {
+                    return true;
+                }
+            } catch (e) {
+                console.warn("GitHub raw videos.json okunamadı, yerel yedek deneniyor:", e);
+            }
+
+            try {
+                const localRes = await fetch(`./videos.json?_t=${bust}`, { cache: "no-store" });
+                return await parseAndApplyVideosJson(localRes);
             } catch (e) {
                 return false;
             }
