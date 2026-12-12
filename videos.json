@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T16:49:25.300092+00:00",
+  "generatedAt": "2026-12-12T17:33:40.489691+00:00",
   "categories": [
     "Akademik",
     "Siyaset",
@@ -12,6 +12,39 @@
     "Spor"
   ],
   "videos": [
+    {
+      "id": "ZxQUsQqh3dc",
+      "title": "O Da Bana Silah Çekiyor Pis Ayı - Şaban Oğlu Şaban",
+      "link": "https://www.youtube.com/watch?v=ZxQUsQqh3dc",
+      "pubDate": "2026-12-12T17:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZxQUsQqh3dc/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik",
+      "isShort": false
+    },
+    {
+      "id": "NoTIx8O34Z4",
+      "title": "Fenerbahçe - Trabzonspor | Maç Öncesi Takımlardan Son Gelişmeler | Derbiye Doğru",
+      "link": "https://www.youtube.com/watch?v=NoTIx8O34Z4",
+      "pubDate": "2026-12-12T16:48:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NoTIx8O34Z4/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isShort": false
+    },
+    {
+      "id": "6sEjC7g7GN4",
+      "title": "Fenerbahçe - Trabzonspor | Dev Derbi Öncesi Son Gelişmeler & Özel Röportajlar! | beIN Süper Lig",
+      "link": "https://www.youtube.com/watch?v=6sEjC7g7GN4",
+      "pubDate": "2026-12-12T16:44:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6sEjC7g7GN4/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isShort": false
+    },
     {
       "id": "ie5euvi4ki4",
       "title": "İktisat Gerçekten Bir Bilim mi? Newton’dan Marx’a | Kerem Cantekin",
@@ -164,17 +197,6 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
-      "isShort": false
-    },
-    {
-      "id": "WIfE1qYVDVk",
-      "title": "MetroPOLL anketi: Erdoğan seçimi kazanıp Meclis çoğunluğunu kaybedebilir mi? | Suat Kınıklıoğlu",
-      "link": "https://www.youtube.com/watch?v=WIfE1qYVDVk",
-      "pubDate": "2026-12-12T11:00:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WIfE1qYVDVk/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset",
       "isShort": false
     },
     {
@@ -846,17 +868,6 @@
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
-      "isShort": false
-    },
-    {
-      "id": "XqZfgza5cp0",
-      "title": "Benim Gibi Bir Erkek Güzelini Kim Kocası Yapmak İstemez - Erkek Güzeli Sefil Bilo",
-      "link": "https://www.youtube.com/watch?v=XqZfgza5cp0",
-      "pubDate": "2026-12-10T17:00:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XqZfgza5cp0/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik",
       "isShort": false
     },
     {
@@ -3282,6 +3293,50 @@
   ],
   "shorts": [
     {
+      "id": "7xNq1FaCgW4",
+      "title": "Kemal Can: \"Her şeyin Erdoğan'ın siyasi bekâsı üzerine kurgulanması saklanamaz hâle geldi\" #shorts",
+      "link": "https://www.youtube.com/shorts/7xNq1FaCgW4",
+      "pubDate": "2026-12-12T17:15:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7xNq1FaCgW4/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset",
+      "isShort": true
+    },
+    {
+      "id": "0DlR4VGPHaE",
+      "title": "Yapay Zekâyla Alıştırmada %48 Önde, Sınavda %17 Geride!",
+      "link": "https://www.youtube.com/shorts/0DlR4VGPHaE",
+      "pubDate": "2026-12-12T17:00:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0DlR4VGPHaE/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isShort": true
+    },
+    {
+      "id": "fKPjCD7IOBo",
+      "title": "In a way, @piri-io accidentally made an album.",
+      "link": "https://www.youtube.com/shorts/fKPjCD7IOBo",
+      "pubDate": "2026-12-12T17:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fKPjCD7IOBo/mqdefault.jpg",
+      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
+      "channelName": "Sofar Sounds",
+      "category": "Müzik",
+      "isShort": true
+    },
+    {
+      "id": "XmEp0-Vkiec",
+      "title": "👀 Eren Elmalı'nın sert şutunda Emre Bilgin'in şık kurtarışı! #shorts #galatasaray #eyüpspor",
+      "link": "https://www.youtube.com/shorts/XmEp0-Vkiec",
+      "pubDate": "2026-12-12T16:43:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XmEp0-Vkiec/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isShort": true
+    },
+    {
       "id": "VDrxLNkZWG0",
       "title": "Onur Alp Yılmaz: \"İmamoğlu'nu koy pusulaya, millet karar versin!\" #shorts",
       "link": "https://www.youtube.com/shorts/VDrxLNkZWG0",
@@ -3323,39 +3378,6 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset",
-      "isShort": true
-    },
-    {
-      "id": "yaUittk-LIA",
-      "title": "⚽ @mislicom ile maçın golü! 🔴⚪ Antoine Sekongo, yattığı yerden golü atıyor… #shorts",
-      "link": "https://www.youtube.com/shorts/yaUittk-LIA",
-      "pubDate": "2026-12-12T15:03:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/yaUittk-LIA/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isShort": true
-    },
-    {
-      "id": "2EGFMITaMVk",
-      "title": "👀 Spikerimiz Çağatay Uysal, Fenerbahçe'de forma giymiş futbolcuları hatırlamaya çalışıyor #shorts",
-      "link": "https://www.youtube.com/shorts/2EGFMITaMVk",
-      "pubDate": "2026-12-12T14:49:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2EGFMITaMVk/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isShort": true
-    },
-    {
-      "id": "r5_BYXBFdIw",
-      "title": "🟡🔵 Fenerbahçe x Trabzonspor 🔴🔵 | #FBvTS✨ Zeynep Özdemir ile Derbi Quiz heyecanı... #shorts",
-      "link": "https://www.youtube.com/shorts/r5_BYXBFdIw",
-      "pubDate": "2026-12-12T14:47:50+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/r5_BYXBFdIw/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isShort": true
     },
     {
@@ -4349,17 +4371,6 @@
       "isShort": true
     },
     {
-      "id": "9GB3XbASn0s",
-      "title": "Asgari ücrette %50 zam hesabı nereden geliyor?  #ekonomi #dolarkacoldu #asgariücret",
-      "link": "https://www.youtube.com/shorts/9GB3XbASn0s",
-      "pubDate": "2026-12-09T09:30:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9GB3XbASn0s/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isShort": true
-    },
-    {
       "id": "cJ5FMyiaJ7E",
       "title": "Türchen 9: Plätzchen backen | Learn German",
       "link": "https://www.youtube.com/shorts/cJ5FMyiaJ7E",
@@ -4489,17 +4500,6 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
-      "isShort": true
-    },
-    {
-      "id": "nEHJzyzJs60",
-      "title": "New vid featuring @piri-io coming WEDNESDAY",
-      "link": "https://www.youtube.com/shorts/nEHJzyzJs60",
-      "pubDate": "2026-12-07T20:14:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nEHJzyzJs60/mqdefault.jpg",
-      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
-      "channelName": "Sofar Sounds",
-      "category": "Müzik",
       "isShort": true
     },
     {
