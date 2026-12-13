@@ -4,17 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>OdakTube Cloud — Dikkat Dağıtmayan YouTube Akışı</title>
-    
-    <!-- PWA & Apple Cihaz Desteği (MacBook, iPhone, iPad) -->
+
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="OdakTube">
     <meta name="theme-color" content="#09090b">
 
-    <!-- Dinamik Inline PWA Manifest -->
-    <link rel="manifest" href='data:application/manifest+json,{"name":"OdakTube Cloud","short_name":"OdakTube","start_url":".","display":"standalone","background_color":"#09090b","theme_color":"#e11d48","icons":[{"src":"https://placehold.co/512x512/e11d48/ffffff?text=OT","sizes":"512x512","type":"image/png"}]}'>
-
-    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -29,12 +24,9 @@
         }
     </script>
 
-    <!-- Google Fonts: Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
 
     <style>
@@ -88,12 +80,9 @@
 </head>
 <body class="bg-zinc-50 text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100 min-h-screen flex flex-col transition-colors duration-200 selection:bg-rose-500 selection:text-white">
 
-    <!-- Üst Gezinme Çubuğu (Header) -->
     <header class="sticky top-0 z-30 bg-white/85 dark:bg-zinc-950/85 backdrop-blur-md border-b border-zinc-200 dark:border-zinc-800/80">
         <div class="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16 gap-2 sm:gap-3">
-                
-                <!-- Logo ve Bulut Senkronizasyon Durumu -->
                 <div class="flex items-center gap-2.5 shrink-0">
                     <div class="w-9 h-9 rounded-xl bg-rose-600 flex items-center justify-center text-white shadow-sm shadow-rose-600/20">
                         <i data-lucide="play" class="w-5 h-5 fill-current ml-0.5"></i>
@@ -101,7 +90,7 @@
                     <div>
                         <div class="flex items-center gap-1.5">
                             <h1 class="text-base sm:text-lg font-bold tracking-tight leading-none">OdakTube</h1>
-                            <button onclick="window.openManageModal('cloud')" id="cloudSyncBadge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10px] font-semibold bg-zinc-200 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-400 hover:opacity-80 transition-opacity" title="Bulut durumunu görüntüle">
+                            <button type="button" onclick="window.openManageModal('cloud')" id="cloudSyncBadge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10px] font-semibold bg-zinc-200 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-400 hover:opacity-80 transition-opacity">
                                 <span class="w-1.5 h-1.5 rounded-full bg-zinc-400" id="syncDot"></span>
                                 <span id="syncText">Yerel</span>
                             </button>
@@ -110,77 +99,65 @@
                     </div>
                 </div>
 
-                <!-- Sağ Kontroller -->
                 <div class="flex items-center gap-1.5 sm:gap-2.5">
-                    
-                    <!-- İzlenenleri Gizle Anahtarı -->
-                    <button id="toggleHideWatchedBtn" onclick="window.toggleHideWatched()" class="flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl text-xs font-medium border transition-all cursor-pointer select-none bg-zinc-100 dark:bg-zinc-900 border-zinc-200 dark:border-zinc-800 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200/70 dark:hover:bg-zinc-800" title="İzlenen videoları gizle">
+                    <button type="button" id="toggleHideWatchedBtn" onclick="window.toggleHideWatched()" class="flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl text-xs font-medium border transition-all cursor-pointer select-none bg-zinc-100 dark:bg-zinc-900 border-zinc-200 dark:border-zinc-800 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200/70 dark:hover:bg-zinc-800" title="İzlenen videoları gizle">
                         <i id="hideWatchedIcon" data-lucide="eye" class="w-4 h-4 text-zinc-500"></i>
                         <span class="hidden lg:inline">İzlenenleri Gizle</span>
                     </button>
 
-                    <!-- Akışı Yenile -->
-                    <button onclick="window.fetchAllFeeds(true)" class="p-2 rounded-xl bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200/70 dark:hover:bg-zinc-800 transition-all" title="Videoları Yenile">
+                    <button type="button" onclick="window.fetchAllFeeds(true)" class="p-2 rounded-xl bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200/70 dark:hover:bg-zinc-800 transition-all" title="Videoları Yenile">
                         <i id="refreshIcon" data-lucide="refresh-cw" class="w-4 h-4"></i>
                     </button>
 
-                    <!-- Tema Değiştirici -->
-                    <button onclick="window.toggleTheme()" class="p-2 rounded-xl bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200/70 dark:hover:bg-zinc-800 transition-all" title="Temayı Değiştir">
+                    <button type="button" onclick="window.toggleTheme()" class="p-2 rounded-xl bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200/70 dark:hover:bg-zinc-800 transition-all" title="Temayı Değiştir">
                         <i data-lucide="sun" class="w-4 h-4 hidden dark:block text-amber-400"></i>
                         <i data-lucide="moon" class="w-4 h-4 block dark:hidden text-zinc-700"></i>
                     </button>
 
-                    <!-- Google Giriş / Profil Alanı -->
                     <div id="authHeaderContainer">
-                        <button onclick="window.signInWithGoogle()" class="flex items-center gap-2 px-3 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold transition-all shadow-sm">
+                        <button type="button" onclick="window.signInWithGoogle()" class="flex items-center gap-2 px-3 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold transition-all shadow-sm">
                             <i data-lucide="log-in" class="w-3.5 h-3.5"></i>
                             <span>Google Giriş</span>
                         </button>
                     </div>
 
-                    <!-- Yönetim Paneli -->
-                    <button onclick="window.openManageModal('channels')" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 text-xs font-semibold hover:opacity-90 transition-all shadow-sm">
+                    <button type="button" onclick="window.openManageModal('channels')" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 text-xs font-semibold hover:opacity-90 transition-all shadow-sm">
                         <i data-lucide="sliders-horizontal" class="w-4 h-4"></i>
                         <span class="hidden sm:inline">Yönet</span>
                     </button>
                 </div>
             </div>
 
-            <!-- Dereceli Kategori Filtre Sekmeleri (#1, #2, #3... + Shorts Sekmesi) -->
             <div class="flex items-center gap-2 py-2.5 overflow-x-auto no-scrollbar border-t border-zinc-100 dark:border-zinc-900" id="categoryTabs"></div>
         </div>
     </header>
 
-    <!-- Bulut Bilgilendirme Şeridi -->
     <div id="guestBanner" class="bg-blue-600/10 border-b border-blue-500/20 px-4 py-2.5">
         <div class="max-w-[1600px] mx-auto flex flex-wrap items-center justify-between gap-2 text-xs">
             <div class="flex items-center gap-2 text-blue-700 dark:text-blue-300">
                 <i data-lucide="cloud" class="w-4 h-4 shrink-0"></i>
-                <span>MacBook, iPhone ve iPad arasında kanallarını ve izleme durumunu eşitlemek için <strong>Google ile Giriş Yap</strong>.</span>
+                <span>Cihazlar arasında kanallarını ve izleme durumunu eşitlemek için <strong>Google ile Giriş Yap</strong>.</span>
             </div>
-            <button onclick="window.signInWithGoogle()" class="px-3 py-1 rounded-lg bg-blue-600 text-white font-medium hover:bg-blue-700 transition-colors">
+            <button type="button" onclick="window.signInWithGoogle()" class="px-3 py-1 rounded-lg bg-blue-600 text-white font-medium hover:bg-blue-700 transition-colors">
                 Şimdi Bağlan
             </button>
         </div>
     </div>
 
-    <!-- Bulut Hata Detay Şeridi -->
     <div id="cloudErrorBanner" class="hidden bg-rose-600/10 border-b border-rose-500/25 px-4 py-2.5">
         <div class="max-w-[1600px] mx-auto flex flex-wrap items-center justify-between gap-2 text-xs text-rose-700 dark:text-rose-300">
             <div class="flex items-center gap-2">
                 <i data-lucide="alert-triangle" class="w-4 h-4 shrink-0 text-rose-500"></i>
                 <span id="cloudErrorBannerText">Bulut eşitleme uyarısı</span>
             </div>
-            <button onclick="window.openManageModal('cloud')" class="px-2.5 py-1 rounded-lg bg-rose-600 text-white font-medium hover:bg-rose-700 transition-colors">
+            <button type="button" onclick="window.openManageModal('cloud')" class="px-2.5 py-1 rounded-lg bg-rose-600 text-white font-medium hover:bg-rose-700 transition-colors">
                 Detayları Gör
             </button>
         </div>
     </div>
 
-    <!-- Ana İçerik Alanı -->
     <main class="flex-1 max-w-[1600px] w-full mx-auto px-4 sm:px-6 lg:px-8 py-5">
         <div class="odak-workspace">
-            <!-- Sol Kanal Listesi (Masaüstü Sabit Panel / Mobil Açılır Kutu) -->
             <aside id="channelSidebar" class="w-full lg:w-64 shrink-0 rounded-2xl bg-white dark:bg-zinc-900/90 border border-zinc-200 dark:border-zinc-800/90 p-3.5 odak-channel-sidebar shadow-sm">
                 <div class="flex items-center justify-between gap-2 pb-2.5 mb-2.5 border-b border-zinc-100 dark:border-zinc-800">
                     <div class="flex items-center gap-2">
@@ -204,10 +181,7 @@
                 </div>
             </aside>
 
-            <!-- Sağ Video Akışı Sütunu -->
             <div class="flex-1 min-w-0 w-full">
-        
-                <!-- Durum, Sıralama ve Arama Çubuğu -->
                 <div class="flex flex-wrap items-center justify-between gap-4 mb-5">
                     <div class="flex flex-wrap items-center gap-2 text-xs sm:text-sm text-zinc-500 dark:text-zinc-400">
                         <span id="feedStatusText">Videolar yükleniyor...</span>
@@ -215,20 +189,18 @@
                             <span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
                             <span id="scanProgressText">Güncelleniyor...</span>
                         </span>
-                        <button onclick="window.selectCategory('Shorts')" id="shortsTabShortcutBadge" class="hidden inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-medium bg-rose-500/10 text-rose-600 dark:text-rose-400 border border-rose-500/20 hover:bg-rose-500/15 transition-colors">
+                        <button type="button" onclick="window.selectCategory('Shorts')" id="shortsTabShortcutBadge" class="hidden inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-medium bg-rose-500/10 text-rose-600 dark:text-rose-400 border border-rose-500/20 hover:bg-rose-500/15 transition-colors">
                             <i data-lucide="zap" class="w-3.5 h-3.5"></i>
                             <span id="shortsCountText">0 Shorts ayrı sekmede</span>
                         </button>
                     </div>
 
                     <div class="flex flex-wrap items-center gap-2 w-full sm:w-auto">
-                        <!-- En Yeni vs Öncelik Sırası Seçici -->
                         <select id="sortOrderSelect" onchange="window.changeSortOrder(this.value)" class="px-3 py-1.5 text-xs sm:text-sm rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-700 dark:text-zinc-200 focus:outline-none focus:ring-2 focus:ring-rose-500/50 transition-all">
                             <option value="newest">🕒 En Yeni Videolar</option>
                             <option value="priority">★ Öncelik Sırası (#1 → #N)</option>
                         </select>
 
-                        <!-- Arama / Kanal İçi Hızlı Filtre -->
                         <div class="relative flex-1 sm:w-64">
                             <i data-lucide="search" class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-zinc-400"></i>
                             <input type="text" id="searchInput" oninput="window.resetVisibleLimitAndRender()" placeholder="Başlık veya kanal ara..." class="w-full pl-9 pr-3 py-1.5 text-sm rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 focus:outline-none focus:ring-2 focus:ring-rose-500/50 transition-all">
@@ -236,20 +208,15 @@
                     </div>
                 </div>
 
-                <!-- Yükleniyor İskeleti -->
                 <div id="loadingGrid" class="odak-video-grid"></div>
-
-                <!-- Video Kartları Izgarası -->
                 <div id="videoGrid" class="hidden odak-video-grid"></div>
 
-                <!-- Daha Fazla Göster Butonu -->
                 <div id="loadMoreContainer" class="hidden mt-8 flex justify-center">
-                    <button onclick="window.loadMoreVideos()" class="px-5 py-2.5 rounded-xl bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 text-xs sm:text-sm font-semibold hover:opacity-90 transition-opacity shadow-sm">
+                    <button type="button" onclick="window.loadMoreVideos()" class="px-5 py-2.5 rounded-xl bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 text-xs sm:text-sm font-semibold hover:opacity-90 transition-opacity shadow-sm">
                         Daha Fazla Video Göster (<span id="remainingVideosCount">0</span>)
                     </button>
                 </div>
 
-                <!-- Boş Durum -->
                 <div id="emptyState" class="hidden flex-col items-center justify-center text-center py-20 px-4">
                     <div class="w-16 h-16 rounded-2xl bg-zinc-100 dark:bg-zinc-900 flex items-center justify-center text-zinc-400 mb-4 border border-zinc-200 dark:border-zinc-800">
                         <i data-lucide="tv-2" class="w-8 h-8"></i>
@@ -258,7 +225,7 @@
                     <p id="emptyStateDesc" class="text-sm text-zinc-500 dark:text-zinc-400 max-w-md mb-6">
                         Bu kategoride henüz video yok veya "İzlenenleri Gizle" aktif olduğu için tüm videolar gizlendi.
                     </p>
-                    <button onclick="window.openManageModal('channels')" class="px-4 py-2.5 rounded-xl bg-rose-600 text-white text-sm font-medium hover:bg-rose-700 transition-colors">
+                    <button type="button" onclick="window.openManageModal('channels')" class="px-4 py-2.5 rounded-xl bg-rose-600 text-white text-sm font-medium hover:bg-rose-700 transition-colors">
                         Kanal Ekle veya CSV Yükle
                     </button>
                 </div>
@@ -266,17 +233,14 @@
         </div>
     </main>
 
-    <!-- Alt Bilgi -->
     <footer class="border-t border-zinc-200 dark:border-zinc-900 py-5 mt-12">
         <div class="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-zinc-500">
-            <p>OdakTube Cloud • GitHub Actions `videos.json` + Ayrı Shorts Sekmesi</p>
+            <p>OdakTube Cloud • `videos.json` + Ayrı Shorts Sekmesi</p>
             <p>Shorts Ayrı Sekmede • Algoritmasız Akış</p>
         </div>
     </footer>
 
-    <!-- ===================================================================== -->
-    <!-- MODAL 1: DİKKAT DAĞITMAYAN VİDEO OYNATICI                              -->
-    <!-- ===================================================================== -->
+    <!-- Oynatıcı Modal -->
     <div id="playerModal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6" onclick="window.closePlayerModal(event)">
         <div class="bg-zinc-900 border border-zinc-800 rounded-2xl w-full max-w-5xl overflow-hidden shadow-2xl flex flex-col" onclick="event.stopPropagation()">
             <div class="flex items-center justify-between px-4 py-3 border-b border-zinc-800 bg-zinc-950/60">
@@ -285,78 +249,69 @@
                     <p id="playerChannel" class="text-xs text-zinc-400 truncate">Kanal Adı</p>
                 </div>
                 <div class="flex items-center gap-2 shrink-0">
-                    <button onclick="window.markCurrentVideoWatched()" class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-zinc-800 hover:bg-zinc-700 text-zinc-200 transition-colors">
+                    <button type="button" onclick="window.markCurrentVideoWatched()" class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-zinc-800 hover:bg-zinc-700 text-zinc-200 transition-colors">
                         <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
                         <span>İzlendi İşaretle</span>
                     </button>
                     <a id="playerExternalLink" href="#" target="_blank" rel="noopener noreferrer" class="p-2 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-zinc-300 transition-colors" title="YouTube'da Aç">
                         <i data-lucide="external-link" class="w-4 h-4"></i>
                     </a>
-                    <button onclick="window.closePlayerModal()" class="p-2 rounded-xl bg-rose-600/20 hover:bg-rose-600 text-rose-400 hover:text-white transition-colors" title="Kapat (ESC)">
+                    <button type="button" onclick="window.closePlayerModal()" class="p-2 rounded-xl bg-rose-600/20 hover:bg-rose-600 text-rose-400 hover:text-white transition-colors" title="Kapat (ESC)">
                         <i data-lucide="x" class="w-4 h-4"></i>
                     </button>
                 </div>
             </div>
-            
             <div class="relative w-full pt-[56.25%] bg-black">
                 <iframe id="youtubeIframe" class="absolute inset-0 w-full h-full" src="" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
             </div>
         </div>
     </div>
 
-    <!-- ===================================================================== -->
-    <!-- MODAL 2: YÖNETİM PANELİ (KANALLAR, KATEGORİLER, CSV & BULUT/API)      -->
-    <!-- ===================================================================== -->
+    <!-- Yönetim Modal -->
     <div id="manageModal" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6" onclick="window.closeManageModal(event)">
         <div class="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl w-full max-w-4xl max-h-[90vh] flex flex-col shadow-2xl overflow-hidden" onclick="event.stopPropagation()">
-            
-            <!-- Başlık -->
             <div class="flex items-center justify-between px-6 py-4 border-b border-zinc-200 dark:border-zinc-800">
                 <div>
                     <h2 class="text-lg font-bold">OdakTube Yönetim Merkezi</h2>
-                    <p class="text-xs text-zinc-500 dark:text-zinc-400">Akıllı kanal ekleme, izleme sıklığı derecelendirme (#1..#N), CSV içe aktarma ve bulut ayarları</p>
+                    <p class="text-xs text-zinc-500 dark:text-zinc-400">Kanallar, kategoriler, CSV içe aktarma ve bulut ayarları</p>
                 </div>
-                <button onclick="window.closeManageModal()" class="p-2 rounded-xl bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 hover:bg-zinc-200 dark:hover:bg-zinc-700 transition-colors">
+                <button type="button" onclick="window.closeManageModal()" class="p-2 rounded-xl bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 hover:bg-zinc-200 dark:hover:bg-zinc-700 transition-colors">
                     <i data-lucide="x" class="w-5 h-5"></i>
                 </button>
             </div>
 
-            <!-- Sekmeler -->
             <div class="flex border-b border-zinc-200 dark:border-zinc-800 px-6 bg-zinc-50/50 dark:bg-zinc-950/30 overflow-x-auto no-scrollbar">
-                <button onclick="window.switchModalTab('channels')" id="tabBtn-channels" class="modal-tab-btn px-4 py-3 text-sm font-semibold border-b-2 border-rose-600 text-rose-600 dark:text-rose-400 whitespace-nowrap">
+                <button type="button" onclick="window.switchModalTab('channels')" id="tabBtn-channels" class="modal-tab-btn px-4 py-3 text-sm font-semibold border-b-2 border-rose-600 text-rose-600 dark:text-rose-400 whitespace-nowrap">
                     Kanallar (<span id="channelCountBadge">0</span>)
                 </button>
-                <button onclick="window.switchModalTab('categories')" id="tabBtn-categories" class="modal-tab-btn px-4 py-3 text-sm font-medium border-b-2 border-transparent text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 whitespace-nowrap">
+                <button type="button" onclick="window.switchModalTab('categories')" id="tabBtn-categories" class="modal-tab-btn px-4 py-3 text-sm font-medium border-b-2 border-transparent text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 whitespace-nowrap">
                     Kategoriler &amp; Derece
                 </button>
-                <button onclick="window.switchModalTab('importExport')" id="tabBtn-importExport" class="modal-tab-btn px-4 py-3 text-sm font-medium border-b-2 border-transparent text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 whitespace-nowrap">
+                <button type="button" onclick="window.switchModalTab('importExport')" id="tabBtn-importExport" class="modal-tab-btn px-4 py-3 text-sm font-medium border-b-2 border-transparent text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 whitespace-nowrap">
                     CSV İçe Aktar &amp; Yedek
                 </button>
-                <button onclick="window.switchModalTab('cloud')" id="tabBtn-cloud" class="modal-tab-btn px-4 py-3 text-sm font-medium border-b-2 border-transparent text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 whitespace-nowrap">
+                <button type="button" onclick="window.switchModalTab('cloud')" id="tabBtn-cloud" class="modal-tab-btn px-4 py-3 text-sm font-medium border-b-2 border-transparent text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200 whitespace-nowrap">
                     Bulut &amp; YouTube API
                 </button>
             </div>
 
-            <!-- İçerik Alanı -->
             <div class="p-6 overflow-y-auto flex-1 space-y-6">
-
-                <!-- SEKME 1: AKILLI KANAL EKLEME & KANAL LİSTESİ -->
                 <div id="tabContent-channels" class="space-y-6">
                     <form onsubmit="window.handleSmartAddChannel(event)" class="p-4 sm:p-5 rounded-2xl bg-zinc-50 dark:bg-zinc-950/60 border border-zinc-200 dark:border-zinc-800 space-y-4">
                         <div class="flex flex-wrap items-center justify-between gap-2">
                             <h3 class="text-sm font-semibold flex items-center gap-2">
                                 <i data-lucide="sparkles" class="w-4 h-4 text-rose-500"></i>
-                                Yeni Kanal Ekle (Akıllı Çözümleyici)
+                                Yeni Kanal Ekle
                             </h3>
                             <span class="text-[11px] text-zinc-500 dark:text-zinc-400">
-                                <code class="font-mono">@kullaniciadi</code>, Kanal URL'si veya <code class="font-mono">UC...</code> ID desteklenir
+                                <code class="font-mono">@kullaniciadi</code>, URL veya <code class="font-mono">UC...</code> ID
                             </span>
                         </div>
 
                         <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
                             <div class="sm:col-span-5">
                                 <label class="block text-xs font-medium text-zinc-500 mb-1">Kanal Linki, @Handle veya ID</label>
-                                <input type="text" id="smartChannelInput" required placeholder="Örn: https://youtube.com/@BarisOzcan veya UC..." class="w-full px-3 py-2 text-sm rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 focus:outline-none focus:ring-2 focus:ring-rose-500">
+                                <input type="text" id="smartChannelInput" required placeholder="https://youtube.com/@kanal veya UC..." class="w-full px-3 py-2 text-sm rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 focus:outline-none focus:ring-2 focus:ring-rose-500">
                             </div>
                             <div class="sm:col-span-4">
                                 <label class="block text-xs font-medium text-zinc-500 mb-1">Görünecek Ad (İsteğe Bağlı)</label>
@@ -377,7 +332,6 @@
                         </div>
                     </form>
 
-                    <!-- Kanal Listesi -->
                     <div class="space-y-3">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                             <h3 class="text-sm font-semibold">Takip Edilen Kanallar</h3>
@@ -387,12 +341,11 @@
                     </div>
                 </div>
 
-                <!-- SEKME 2: KATEGORİLER & İZLEME SIKLIĞI DERECESİ (#1, #2, #3...) -->
                 <div id="tabContent-categories" class="hidden space-y-6">
                     <div class="space-y-1">
                         <h3 class="text-sm font-semibold">İzleme Sıklığına Göre Kategori Önceliği</h3>
                         <p class="text-xs text-zinc-500 dark:text-zinc-400">
-                            Kategorileri <strong>↑</strong> ve <strong>↓</strong> ile sıralayın. <strong>#1</strong> en yüksek öncelikli kategoridir; üst kategori sekmeleri ve <em>Öncelik Sırası</em> akışı bu sıraya göre dizilir.
+                            Kategorileri <strong>↑</strong> ve <strong>↓</strong> ile sıralayın. <strong>#1</strong> en yüksek öncelikli kategoridir.
                         </p>
                     </div>
 
@@ -406,21 +359,12 @@
                     <div id="manageCategoryList" class="space-y-2.5"></div>
                 </div>
 
-                <!-- SEKME 3: CSV İÇE AKTAR & YEDEKLEME -->
                 <div id="tabContent-importExport" class="hidden space-y-6">
                     <div class="p-5 rounded-2xl bg-zinc-50 dark:bg-zinc-950/60 border border-zinc-200 dark:border-zinc-800 space-y-3">
-                        <div class="flex items-start gap-3">
-                            <div class="p-2.5 rounded-xl bg-rose-500/10 text-rose-500 shrink-0">
-                                <i data-lucide="file-spreadsheet" class="w-5 h-5"></i>
-                            </div>
-                            <div>
-                                <h3 class="text-sm font-semibold">Google Takeout CSV ile Toplu Abonelik Aktar</h3>
-                                <p class="text-xs text-zinc-500 dark:text-zinc-400 mt-1 leading-relaxed">
-                                    <strong>takeout.google.com</strong> üzerinden indirdiğiniz <code class="px-1 py-0.5 rounded bg-zinc-200 dark:bg-zinc-800">subscriptions.csv</code> veya <code class="px-1 py-0.5 rounded bg-zinc-200 dark:bg-zinc-800">abonelikler.csv</code> dosyasını seçin. Zaten kayıtlı kanallar atlanır, yalnızca yeniler eklenir.
-                                </p>
-                            </div>
-                        </div>
-
+                        <h3 class="text-sm font-semibold">Google Takeout CSV ile Toplu Abonelik Aktar</h3>
+                        <p class="text-xs text-zinc-500 dark:text-zinc-400">
+                            <code class="px-1 py-0.5 rounded bg-zinc-200 dark:bg-zinc-800">subscriptions.csv</code> dosyasını seçin.
+                        </p>
                         <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
                             <select id="csvTargetCategory" class="px-3 py-2 text-sm rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800"></select>
                             <label class="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border-2 border-dashed border-zinc-300 dark:border-zinc-700 hover:border-rose-500 cursor-pointer text-sm font-medium transition-colors">
@@ -434,10 +378,10 @@
                     <div class="p-5 rounded-2xl bg-zinc-50 dark:bg-zinc-950/60 border border-zinc-200 dark:border-zinc-800 flex flex-wrap items-center justify-between gap-3">
                         <div>
                             <h3 class="text-sm font-semibold">Manuel JSON Yedekleme</h3>
-                            <p class="text-xs text-zinc-500">Dereceli kategorilerini, kanallarını ve izleme geçmişini yedekle</p>
+                            <p class="text-xs text-zinc-500">Kategorileri, kanalları ve izleme geçmişini yedekle</p>
                         </div>
                         <div class="flex flex-wrap gap-2">
-                            <button onclick="window.exportBackupJSON()" class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 text-xs font-medium">
+                            <button type="button" onclick="window.exportBackupJSON()" class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 text-xs font-medium">
                                 <i data-lucide="download" class="w-3.5 h-3.5"></i>
                                 Yedek İndir
                             </button>
@@ -450,7 +394,6 @@
                     </div>
                 </div>
 
-                <!-- SEKME 4: BULUT & YOUTUBE API AYARLARI -->
                 <div id="tabContent-cloud" class="hidden space-y-5">
                     <div class="p-5 rounded-2xl bg-zinc-50 dark:bg-zinc-950/60 border border-zinc-200 dark:border-zinc-800 space-y-4">
                         <div class="flex items-center justify-between">
@@ -464,19 +407,19 @@
                         </div>
 
                         <div id="cloudUserDetails" class="text-xs text-zinc-600 dark:text-zinc-400 leading-relaxed">
-                            Google hesabınızla giriş yaptığınızda verileriniz <code>users/{uid}</code> yolunda gerçek zamanlı olarak eşitlenir.
+                            Google hesabınızla giriş yaptığınızda verileriniz <code>users/{uid}</code> yolunda eşitlenir.
                         </div>
 
                         <div id="cloudErrorDetailBox" class="hidden p-3 rounded-xl bg-rose-500/10 border border-rose-500/20 text-xs text-rose-600 dark:text-rose-400 font-mono break-all"></div>
 
                         <div id="cloudActionButtons" class="pt-1 flex flex-wrap gap-2.5">
-                            <button onclick="window.signInWithGoogle()" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold transition-colors">
+                            <button type="button" onclick="window.signInWithGoogle()" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold transition-colors">
                                 <i data-lucide="log-in" class="w-4 h-4"></i>
                                 Google ile Giriş Yap (Popup)
                             </button>
-                            <button onclick="window.signInWithGoogleRedirect()" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-zinc-200 dark:bg-zinc-800 hover:bg-zinc-300 dark:hover:bg-zinc-700 text-xs font-semibold transition-colors">
+                            <button type="button" onclick="window.signInWithGoogleRedirect()" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-zinc-200 dark:bg-zinc-800 hover:bg-zinc-300 dark:hover:bg-zinc-700 text-xs font-semibold transition-colors">
                                 <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                                Yönlendirme ile Giriş (Mobil/Safari)
+                                Yönlendirme ile Giriş
                             </button>
                         </div>
                     </div>
@@ -485,7 +428,7 @@
                         <div>
                             <h3 class="text-sm font-bold">YouTube Data API v3 Anahtarı (İsteğe Bağlı)</h3>
                             <p class="text-xs text-zinc-500 dark:text-zinc-400 mt-1">
-                                Tanımlarsanız kanal çözümleme ve video çekme işlemleri proxy yerine doğrudan resmi YouTube API üzerinden ultra hızlı çalışır.
+                                Tanımlarsanız kanal çözümleme ve video çekme işlemleri doğrudan YouTube API üzerinden çalışır.
                             </p>
                         </div>
                         <div class="flex flex-col sm:flex-row gap-2.5">
@@ -496,33 +439,28 @@
                         </div>
                     </form>
                 </div>
-
             </div>
         </div>
     </div>
 
-    <!-- Bildirim Toast Alanı -->
     <div id="toastContainer" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none max-w-sm"></div>
 
-    <!-- ===================================================================== -->
-    <!-- FIREBASE SDK & UYGULAMA MANTIĞI (ES MODULE)                            -->
-    <!-- ===================================================================== -->
     <script type="module">
         import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-        import { 
-            getAuth, 
-            GoogleAuthProvider, 
+        import {
+            getAuth,
+            GoogleAuthProvider,
             signInWithPopup,
             signInWithRedirect,
             getRedirectResult,
-            signOut, 
-            onAuthStateChanged 
+            signOut,
+            onAuthStateChanged
         } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
-        import { 
-            getFirestore, 
-            doc, 
-            setDoc, 
-            onSnapshot 
+        import {
+            getFirestore,
+            doc,
+            setDoc,
+            onSnapshot
         } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
         const firebaseConfig = {
@@ -540,13 +478,7 @@
         const db = getFirestore(app);
         const googleProvider = new GoogleAuthProvider();
 
-        const DEFAULT_CATEGORIES = [
-            "Akademik",
-            "Siyaset",
-            "Müzik",
-            "Kişisel Gelişim"
-        ];
-
+        const DEFAULT_CATEGORIES = ["Akademik", "Siyaset", "Müzik", "Kişisel Gelişim"];
         const DEFAULT_CHANNELS = [
             { id: "UCYO_jab_esuFRV4b17AJtAw", name: "3Blue1Brown", category: "Akademik" },
             { id: "UCHnyfMqiRRG1u-2MsSQLbXA", name: "Veritasium", category: "Kişisel Gelişim" },
@@ -556,6 +488,7 @@
 
         const PAGE_BATCH_SIZE = 60;
         const CACHE_TTL_MS = 15 * 60 * 1000;
+        const GITHUB_RAW_VIDEOS_URL = "https://raw.githubusercontent.com/Genadi-Traychev/odaktube/main/videos.json";
 
         let state = {
             user: null,
@@ -579,37 +512,33 @@
         function saveVideosToCache() {
             try {
                 const now = Date.now();
-                const compactVideos = state.videos.slice(0, 500).map(v => ({
-                    id: v.id,
-                    title: v.title,
-                    link: v.link,
-                    pubDate: v.pubDate instanceof Date && !isNaN(v.pubDate) ? v.pubDate.toISOString() : new Date().toISOString(),
-                    thumbnail: v.thumbnail,
-                    channelId: v.channelId,
-                    channelName: v.channelName,
-                    category: v.category,
-                    isShort: false
-                }));
-                const compactShorts = state.shorts.slice(0, 250).map(v => ({
-                    id: v.id,
-                    title: v.title,
-                    link: v.link,
-                    pubDate: v.pubDate instanceof Date && !isNaN(v.pubDate) ? v.pubDate.toISOString() : new Date().toISOString(),
-                    thumbnail: v.thumbnail,
-                    channelId: v.channelId,
-                    channelName: v.channelName,
-                    category: v.category,
-                    isShort: true
-                }));
-                state.lastCacheSavedAt = now;
                 localStorage.setItem("odaktube_cached_videos_v2", JSON.stringify({
                     savedAt: now,
-                    videos: compactVideos,
-                    shorts: compactShorts
+                    videos: state.videos.slice(0, 500).map(v => ({
+                        id: v.id,
+                        title: v.title,
+                        link: v.link,
+                        pubDate: v.pubDate instanceof Date && !isNaN(v.pubDate) ? v.pubDate.toISOString() : new Date().toISOString(),
+                        thumbnail: v.thumbnail,
+                        channelId: v.channelId,
+                        channelName: v.channelName,
+                        category: v.category,
+                        isShort: false
+                    })),
+                    shorts: state.shorts.slice(0, 250).map(v => ({
+                        id: v.id,
+                        title: v.title,
+                        link: v.link,
+                        pubDate: v.pubDate instanceof Date && !isNaN(v.pubDate) ? v.pubDate.toISOString() : new Date().toISOString(),
+                        thumbnail: v.thumbnail,
+                        channelId: v.channelId,
+                        channelName: v.channelName,
+                        category: v.category,
+                        isShort: true
+                    }))
                 }));
-            } catch (e) {
-                console.warn("Video önbelleği yazılamadı:", e);
-            }
+                state.lastCacheSavedAt = now;
+            } catch (e) {}
         }
 
         function loadVideosFromCache() {
@@ -619,19 +548,9 @@
                 const parsed = JSON.parse(raw);
                 if (!Array.isArray(parsed.videos)) return false;
 
-                state.videos = parsed.videos.map(v => ({
-                    ...v,
-                    description: "",
-                    pubDate: new Date(v.pubDate),
-                    isShort: false
-                }));
+                state.videos = parsed.videos.map(v => ({ ...v, description: "", pubDate: new Date(v.pubDate), isShort: false }));
                 state.shorts = Array.isArray(parsed.shorts)
-                    ? parsed.shorts.map(v => ({
-                        ...v,
-                        description: "",
-                        pubDate: new Date(v.pubDate),
-                        isShort: true
-                    }))
+                    ? parsed.shorts.map(v => ({ ...v, description: "", pubDate: new Date(v.pubDate), isShort: true }))
                     : [];
                 state.lastCacheSavedAt = Number(parsed.savedAt) || 0;
                 return state.videos.length > 0 || state.shorts.length > 0;
@@ -681,14 +600,9 @@
                 const sortSelect = document.getElementById("sortOrderSelect");
                 if (sortSelect) sortSelect.value = state.sortOrder;
 
-                if (theme === "light") {
-                    document.documentElement.classList.remove("dark");
-                } else {
-                    document.documentElement.classList.add("dark");
-                }
-            } catch (e) {
-                console.error("Yerel veri okuma hatası:", e);
-            }
+                if (theme === "light") document.documentElement.classList.remove("dark");
+                else document.documentElement.classList.add("dark");
+            } catch (e) {}
             updateHideWatchedUI();
         }
 
@@ -700,15 +614,12 @@
                 localStorage.setItem("odaktube_yt_apikey", state.youtubeApiKey || "");
                 localStorage.setItem("odaktube_hide_watched", state.hideWatched.toString());
                 localStorage.setItem("odaktube_sort_order", state.sortOrder);
-            } catch (e) {
-                console.warn("LocalStorage yazılamadı:", e);
-            }
+            } catch (e) {}
 
             if (state.user) {
                 setSyncIndicator("syncing");
                 try {
-                    const userRef = doc(db, "users", state.user.uid);
-                    await setDoc(userRef, {
+                    await setDoc(doc(db, "users", state.user.uid), {
                         categories: state.categories,
                         channels: state.channels,
                         watchedIds: state.watchedIds,
@@ -718,7 +629,6 @@
                     state.lastCloudError = "";
                     setSyncIndicator("synced");
                 } catch (err) {
-                    console.error("Firestore yazma hatası:", err);
                     state.lastCloudError = `${err.code || "error"}: ${err.message}`;
                     setSyncIndicator("error", state.lastCloudError);
                 }
@@ -768,10 +678,7 @@
         }
 
         getRedirectResult(auth).catch((error) => {
-            if (error) {
-                console.error("Redirect giriş hatası:", error);
-                showToast(`Giriş hatası: ${error.message}`, "error");
-            }
+            if (error) showToast(`Giriş hatası: ${error.message}`, "error");
         });
 
         onAuthStateChanged(auth, (user) => {
@@ -794,15 +701,12 @@
                         const data = snapshot.data();
                         const prevChannelsJson = JSON.stringify(state.channels);
 
-                        if (Array.isArray(data.categories) && data.categories.length > 0) {
-                            state.categories = data.categories;
-                        }
+                        if (Array.isArray(data.categories) && data.categories.length > 0) state.categories = data.categories;
                         if (Array.isArray(data.channels)) state.channels = data.channels;
                         if (Array.isArray(data.watchedIds)) state.watchedIds = data.watchedIds;
                         if (typeof data.youtubeApiKey === "string") state.youtubeApiKey = data.youtubeApiKey;
 
                         ensureCategoriesIncludeChannelCategories();
-
                         localStorage.setItem("odaktube_categories", JSON.stringify(state.categories));
                         localStorage.setItem("odaktube_channels", JSON.stringify(state.channels));
                         localStorage.setItem("odaktube_watched", JSON.stringify(state.watchedIds));
@@ -837,7 +741,6 @@
                         showToast("Bulut hesabınız oluşturuldu ve eşitlendi!", "success");
                     }
                 }, (error) => {
-                    console.error("Firestore dinleme hatası:", error);
                     state.lastCloudError = `${error.code || "permission-denied"}: ${error.message}`;
                     setSyncIndicator("error", state.lastCloudError);
                 });
@@ -857,12 +760,8 @@
                 const result = await signInWithPopup(auth, googleProvider);
                 showToast(`Hoş geldin, ${result.user.displayName || "Kullanıcı"}!`, "success");
             } catch (error) {
-                console.error("Popup giriş hatası:", error);
                 if (error.code === "auth/popup-blocked" || error.code === "auth/cancelled-popup-request") {
-                    showToast("Açılır pencere engellendi, yönlendirme ile giriş deneniyor...", "info");
                     await signInWithRedirect(auth, googleProvider);
-                } else if (error.code === "auth/unauthorized-domain") {
-                    showToast("Bu alan adı Firebase Authorized domains listesinde ekli değil.", "error");
                 } else {
                     showToast(`Giriş hatası: ${error.message}`, "error");
                 }
@@ -896,27 +795,22 @@
             if (state.user) {
                 guestBanner.classList.add("hidden");
                 const photoUrl = state.user.photoURL || `https://placehold.co/64x64/2563eb/ffffff?text=${encodeURIComponent((state.user.displayName || "U")[0])}`;
-                
                 headerContainer.innerHTML = `
-                    <button onclick="window.openManageModal('cloud')" class="flex items-center gap-2 pl-1.5 pr-2.5 py-1 rounded-xl bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:bg-zinc-200/70 dark:hover:bg-zinc-800 transition-all" title="${escapeHtml(state.user.email || '')}">
+                    <button type="button" onclick="window.openManageModal('cloud')" class="flex items-center gap-2 pl-1.5 pr-2.5 py-1 rounded-xl bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:bg-zinc-200/70 dark:hover:bg-zinc-800 transition-all">
                         <img src="${photoUrl}" alt="Profil" class="w-6 h-6 rounded-lg object-cover">
                         <span class="text-xs font-medium hidden md:inline max-w-[110px] truncate">${escapeHtml(state.user.displayName || "Hesabım")}</span>
                     </button>
                 `;
-
                 if (modalStatus) {
                     modalStatus.textContent = "Bağlı (Firestore)";
                     modalStatus.className = "px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-600 dark:text-emerald-400";
                 }
                 if (modalDetails) {
-                    modalDetails.innerHTML = `
-                        <p><strong>Hesap:</strong> ${escapeHtml(state.user.displayName || "")} (${escapeHtml(state.user.email || "")})</p>
-                        <p class="mt-1">Kategorileriniz, kanallarınız ve izlenen videolarınız tüm cihazlarınızla otomatik senkronize ediliyor.</p>
-                    `;
+                    modalDetails.innerHTML = `<p><strong>Hesap:</strong> ${escapeHtml(state.user.displayName || "")} (${escapeHtml(state.user.email || "")})</p>`;
                 }
                 if (modalActions) {
                     modalActions.innerHTML = `
-                        <button onclick="window.signOutUser()" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-rose-600/10 hover:bg-rose-600 text-rose-600 hover:text-white text-xs font-semibold transition-colors">
+                        <button type="button" onclick="window.signOutUser()" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-rose-600/10 hover:bg-rose-600 text-rose-600 hover:text-white text-xs font-semibold transition-colors">
                             <i data-lucide="log-out" class="w-4 h-4"></i>
                             Oturumu Kapat
                         </button>
@@ -925,53 +819,27 @@
             } else {
                 guestBanner.classList.remove("hidden");
                 headerContainer.innerHTML = `
-                    <button onclick="window.signInWithGoogle()" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold transition-all shadow-sm">
+                    <button type="button" onclick="window.signInWithGoogle()" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold transition-all shadow-sm">
                         <i data-lucide="log-in" class="w-3.5 h-3.5"></i>
                         <span>Google Giriş</span>
                     </button>
                 `;
-
                 if (modalStatus) {
                     modalStatus.textContent = "Yerel Mod";
                     modalStatus.className = "px-2.5 py-1 rounded-full text-xs font-semibold bg-zinc-200 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300";
                 }
-                if (modalActions) {
-                    modalActions.innerHTML = `
-                        <button onclick="window.signInWithGoogle()" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold transition-colors">
-                            <i data-lucide="log-in" class="w-4 h-4"></i>
-                            Google ile Giriş Yap (Popup)
-                        </button>
-                        <button onclick="window.signInWithGoogleRedirect()" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-zinc-200 dark:bg-zinc-800 hover:bg-zinc-300 dark:hover:bg-zinc-700 text-xs font-semibold transition-colors">
-                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                            Yönlendirme ile Giriş
-                        </button>
-                    `;
-                }
             }
             lucide.createIcons();
         }
-
-        // --- GITHUB ACTIONS videos.json OKUYUCU (Yerel/Pages Öncelikli, GitHub Raw Yedek) ---
-        const GITHUB_RAW_VIDEOS_URL = "https://raw.githubusercontent.com/Genadi-Traychev/odaktube/main/videos.json";
 
         async function parseAndApplyVideosJson(res) {
             if (!res || !res.ok) return false;
             const data = await res.json();
             if (!data || !Array.isArray(data.videos)) return false;
 
-            state.videos = data.videos.map(v => ({
-                ...v,
-                description: "",
-                pubDate: new Date(v.pubDate),
-                isShort: false
-            }));
+            state.videos = data.videos.map(v => ({ ...v, description: "", pubDate: new Date(v.pubDate), isShort: false }));
             state.shorts = Array.isArray(data.shorts)
-                ? data.shorts.map(v => ({
-                    ...v,
-                    description: "",
-                    pubDate: new Date(v.pubDate),
-                    isShort: true
-                }))
+                ? data.shorts.map(v => ({ ...v, description: "", pubDate: new Date(v.pubDate), isShort: true }))
                 : [];
 
             saveVideosToCache();
@@ -984,12 +852,8 @@
             const bust = Date.now();
             try {
                 const localRes = await fetch(`./videos.json?_t=${bust}`, { cache: "no-store" });
-                if (await parseAndApplyVideosJson(localRes)) {
-                    return true;
-                }
-            } catch (e) {
-                console.warn("Yerel videos.json okunamadı, GitHub raw deneniyor:", e);
-            }
+                if (await parseAndApplyVideosJson(localRes)) return true;
+            } catch (e) {}
 
             try {
                 const rawRes = await fetch(`${GITHUB_RAW_VIDEOS_URL}?_t=${bust}`, { cache: "no-store" });
@@ -999,7 +863,6 @@
             }
         }
 
-        // --- YEDEK PROXY & ZAMAN AŞIMI YARDIMCILARI ---
         async function fetchWithTimeout(url, timeoutMs = 2500) {
             const controller = new AbortController();
             const timer = setTimeout(() => controller.abort(), timeoutMs);
@@ -1025,7 +888,6 @@
                 `https://api.allorigins.win/get?url=${encodeURIComponent(targetUrl)}&_cb=${bust}`,
                 `https://api.codetabs.com/v1/proxy?quest=${encodeURIComponent(targetUrl)}`
             ];
-
             try {
                 return await Promise.any(proxyUrls.map(pUrl => fetchWithTimeout(pUrl, timeoutMs)));
             } catch (e) {
@@ -1035,7 +897,6 @@
 
         async function resolveYouTubeChannel(rawInput) {
             const cleaned = rawInput.trim();
-
             const ucDirectMatch = cleaned.match(/(UC[a-zA-Z0-9_-]{22})/);
             if (ucDirectMatch) {
                 const channelId = ucDirectMatch[1];
@@ -1056,24 +917,6 @@
                 targetUrl = `https://www.youtube.com/${handle}`;
             }
 
-            if (state.youtubeApiKey) {
-                try {
-                    const handleMatch = targetUrl.match(/youtube\.com\/(@[a-zA-Z0-9_.-]+)/i);
-                    if (handleMatch) {
-                        const apiRes = await fetch(`https://www.googleapis.com/youtube/v3/channels?part=snippet&forHandle=${encodeURIComponent(handleMatch[1])}&key=${encodeURIComponent(state.youtubeApiKey)}`);
-                        if (apiRes.ok) {
-                            const data = await apiRes.json();
-                            if (data.items && data.items.length > 0) {
-                                return {
-                                    id: data.items[0].id,
-                                    name: data.items[0].snippet.title
-                                };
-                            }
-                        }
-                    }
-                } catch (e) {}
-            }
-
             const html = await fetchTextWithCorsFallback(targetUrl, 3000);
             if (html) {
                 const patterns = [
@@ -1083,27 +926,15 @@
                     /"channelId"\s*:\s*"(UC[a-zA-Z0-9_-]{22})"/,
                     /"browseId"\s*:\s*"(UC[a-zA-Z0-9_-]{22})"/
                 ];
-
-                let foundId = "";
                 for (const regex of patterns) {
                     const m = html.match(regex);
                     if (m && m[1]) {
-                        foundId = m[1];
-                        break;
+                        const ogTitle = html.match(/<meta\s+property="og:title"\s+content="([^"]+)"/i) || html.match(/<title>([^<]+)<\/title>/i);
+                        const foundName = ogTitle && ogTitle[1] ? decodeHtmlEntities(ogTitle[1].replace(/\s*-\s*YouTube$/i, "").trim()) : "";
+                        return { id: m[1], name: foundName };
                     }
-                }
-
-                if (foundId) {
-                    let foundName = "";
-                    const ogTitle = html.match(/<meta\s+property="og:title"\s+content="([^"]+)"/i) ||
-                                    html.match(/<title>([^<]+)<\/title>/i);
-                    if (ogTitle && ogTitle[1]) {
-                        foundName = decodeHtmlEntities(ogTitle[1].replace(/\s*-\s*YouTube$/i, "").trim());
-                    }
-                    return { id: foundId, name: foundName };
                 }
             }
-
             return null;
         }
 
@@ -1122,110 +953,62 @@
             if (!rawInput) return;
 
             btnEl.disabled = true;
-            btnEl.classList.add("opacity-60", "cursor-not-allowed");
             btnTextEl.textContent = "Kanal Çözümleniyor...";
-            statusEl.textContent = "YouTube kanal kimliği ve adı aranıyor...";
-
             try {
                 const resolved = await resolveYouTubeChannel(rawInput);
-
                 if (!resolved || !resolved.id) {
-                    statusEl.textContent = "Kanal ID bulunamadı. Kanal sayfasından 'Kanalı paylaş → Kanal kimliğini kopyala' (UC...) ile deneyin.";
-                    showToast("Kanal adresi çözümlenemedi, doğrudan UC... ID deneyin.", "error");
+                    statusEl.textContent = "Kanal ID bulunamadı. UC... kanal kimliği ile deneyin.";
+                    showToast("Kanal adresi çözümlenemedi.", "error");
                     return;
                 }
-
                 if (state.channels.some(c => c.id === resolved.id)) {
-                    statusEl.textContent = "Bu kanal zaten takip listenizde mevcut.";
                     showToast("Bu kanal zaten listenizde ekli.", "info");
                     return;
                 }
-
                 const finalName = decodeHtmlEntities(manualName || resolved.name || resolved.id);
-                state.channels.unshift({
-                    id: resolved.id,
-                    name: finalName,
-                    category
-                });
-
+                state.channels.unshift({ id: resolved.id, name: finalName, category });
                 inputEl.value = "";
                 nameEl.value = "";
                 statusEl.textContent = "";
-
                 renderManageLists();
                 showToast(`${finalName} (${category}) eklendi!`, "success");
                 await persistState();
                 fetchAllFeeds(true);
             } finally {
                 btnEl.disabled = false;
-                btnEl.classList.remove("opacity-60", "cursor-not-allowed");
                 btnTextEl.textContent = "Kanalı Bul ve Ekle";
             }
         };
 
         async function fetchSingleChannelFeed(channel) {
-            if (state.youtubeApiKey && channel.id.startsWith("UC")) {
-                try {
-                    const uploadsPlaylistId = "UU" + channel.id.slice(2);
-                    const apiUrl = `https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&playlistId=${uploadsPlaylistId}&maxResults=8&key=${encodeURIComponent(state.youtubeApiKey)}`;
-                    const res = await fetch(apiUrl);
-                    if (res && res.ok) {
-                        const data = await res.json();
-                        if (Array.isArray(data.items) && data.items.length > 0) {
-                            return data.items.map(item => {
-                                const snippet = item.snippet || {};
-                                const videoId = snippet.resourceId?.videoId || "";
-                                return {
-                                    id: videoId,
-                                    title: decodeHtmlEntities(snippet.title || "Başlıksız Video"),
-                                    link: `https://www.youtube.com/watch?v=${videoId}`,
-                                    description: decodeHtmlEntities(snippet.description || ""),
-                                    pubDate: new Date(snippet.publishedAt || new Date().toISOString()),
-                                    thumbnail: `https://i.ytimg.com/vi/${videoId}/mqdefault.jpg`,
-                                    channelId: channel.id,
-                                    channelName: decodeHtmlEntities(channel.name),
-                                    category: channel.category
-                                };
-                            });
-                        }
-                    }
-                } catch (e) {}
-            }
-
             const rssUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=${channel.id}`;
             const xmlText = await fetchTextWithCorsFallback(rssUrl, 2500);
+            if (!xmlText || !xmlText.includes("<entry>")) return [];
 
-            if (xmlText && xmlText.includes("<entry>")) {
-                try {
-                    const parser = new DOMParser();
-                    const xml = parser.parseFromString(xmlText, "text/xml");
-                    const entries = Array.from(xml.querySelectorAll("entry")).slice(0, 8);
-                    if (entries.length > 0) {
-                        return entries.map(entry => {
-                            const videoId = entry.querySelector("videoId")?.textContent || "";
-                            const title = decodeHtmlEntities(entry.querySelector("title")?.textContent || "Başlıksız Video");
-                            const linkEl = entry.querySelector("link");
-                            const link = linkEl ? linkEl.getAttribute("href") : `https://www.youtube.com/watch?v=${videoId}`;
-                            const published = entry.querySelector("published")?.textContent || new Date().toISOString();
-                            const description = decodeHtmlEntities(entry.querySelector("description")?.textContent || "");
-
-                            return {
-                                id: videoId,
-                                title,
-                                link,
-                                description,
-                                pubDate: new Date(published),
-                                thumbnail: `https://i.ytimg.com/vi/${videoId}/mqdefault.jpg`,
-                                channelId: channel.id,
-                                channelName: decodeHtmlEntities(channel.name),
-                                category: channel.category
-                            };
-                        });
-                    }
-                } catch (e) {}
+            try {
+                const parser = new DOMParser();
+                const xml = parser.parseFromString(xmlText, "text/xml");
+                return Array.from(xml.querySelectorAll("entry")).slice(0, 8).map(entry => {
+                    const videoId = entry.querySelector("videoId")?.textContent || "";
+                    const title = decodeHtmlEntities(entry.querySelector("title")?.textContent || "Başlıksız Video");
+                    const link = entry.querySelector("link")?.getAttribute("href") || `https://www.youtube.com/watch?v=${videoId}`;
+                    const published = entry.querySelector("published")?.textContent || new Date().toISOString();
+                    const description = decodeHtmlEntities(entry.querySelector("description")?.textContent || "");
+                    return {
+                        id: videoId,
+                        title,
+                        link,
+                        description,
+                        pubDate: new Date(published),
+                        thumbnail: `https://i.ytimg.com/vi/${videoId}/mqdefault.jpg`,
+                        channelId: channel.id,
+                        channelName: decodeHtmlEntities(channel.name),
+                        category: channel.category
+                    };
+                });
+            } catch (e) {
+                return [];
             }
-
-            return [];
         }
 
         function isYouTubeShort(video) {
@@ -1233,11 +1016,7 @@
             const urlLower = (video.link || "").toLowerCase();
             const titleLower = (video.title || "").toLowerCase();
             const descLower = (video.description || "").toLowerCase();
-
-            if (urlLower.includes("/shorts/")) return true;
-            if (/(^|\s)#shorts?\b/i.test(titleLower) || /(^|\s)#shorts?\b/i.test(descLower)) return true;
-
-            return false;
+            return urlLower.includes("/shorts/") || /(^|\s)#shorts?\b/i.test(titleLower) || /(^|\s)#shorts?\b/i.test(descLower);
         }
 
         function getPrioritizedChannels() {
@@ -1248,9 +1027,10 @@
                     return (rA === -1 ? 999 : rA) - (rB === -1 ? 999 : rB);
                 });
             }
-            const prioritized = state.channels.filter(c => c.category === state.selectedCategory);
-            const rest = state.channels.filter(c => c.category !== state.selectedCategory);
-            return [...prioritized, ...rest];
+            return [
+                ...state.channels.filter(c => c.category === state.selectedCategory),
+                ...state.channels.filter(c => c.category !== state.selectedCategory)
+            ];
         }
 
         let activeFetchRunId = 0;
@@ -1263,16 +1043,10 @@
             const scanText = document.getElementById("scanProgressText");
 
             if (refreshIcon) refreshIcon.classList.add("animate-spin");
-
             try {
-                if (isManualRefresh) {
-                    const loadedFromJson = await loadVideosJsonFeed();
-                    if (loadedFromJson) {
-                        if (runId === activeFetchRunId) {
-                            showToast("videos.json üzerinden güncellendi!", "success");
-                        }
-                        return;
-                    }
+                if (isManualRefresh && await loadVideosJsonFeed()) {
+                    if (runId === activeFetchRunId) showToast("videos.json üzerinden güncellendi!", "success");
+                    return;
                 }
 
                 if (state.videos.length === 0 && state.shorts.length === 0) {
@@ -1293,43 +1067,25 @@
                 const normalMap = new Map(state.videos.map(v => [v.id, { ...v, isShort: false }]));
                 const shortsMap = new Map(state.shorts.map(v => [v.id, { ...v, isShort: true }]));
                 const orderedChannels = getPrioritizedChannels();
-                const totalChannels = orderedChannels.length;
-
                 if (scanBadge) scanBadge.classList.remove("hidden");
 
-                const chunks = [];
-                const firstChunkSize = 20;
-                const nextChunkSize = 24;
-
-                chunks.push(orderedChannels.slice(0, firstChunkSize));
-                for (let i = firstChunkSize; i < totalChannels; i += nextChunkSize) {
-                    chunks.push(orderedChannels.slice(i, i + nextChunkSize));
-                }
-
-                let processedCount = 0;
-                let fetchedAnyVideo = false;
-
-                for (const batch of chunks) {
+                let processed = 0;
+                let fetchedAny = false;
+                for (let i = 0; i < orderedChannels.length; i += 20) {
                     if (runId !== activeFetchRunId) return;
-                    if (batch.length === 0) continue;
+                    const batch = orderedChannels.slice(i, i + 20);
+                    processed = Math.min(processed + batch.length, orderedChannels.length);
+                    if (scanText) scanText.textContent = `Güncelleniyor (${processed}/${orderedChannels.length})`;
 
-                    processedCount = Math.min(processedCount + batch.length, totalChannels);
-                    if (scanText) {
-                        scanText.textContent = `Güncelleniyor (${processedCount}/${totalChannels})`;
-                    }
-
-                    const settled = await Promise.allSettled(
-                        batch.map(ch => fetchSingleChannelFeed(ch))
-                    );
-
+                    const settled = await Promise.allSettled(batch.map(ch => fetchSingleChannelFeed(ch)));
                     if (runId !== activeFetchRunId) return;
 
-                    let hasNewOrUpdated = false;
+                    let updated = false;
                     for (const res of settled) {
                         if (res.status !== "fulfilled" || !Array.isArray(res.value)) continue;
                         for (const video of res.value) {
                             if (!video.id) continue;
-                            fetchedAnyVideo = true;
+                            fetchedAny = true;
                             if (isYouTubeShort(video)) {
                                 shortsMap.set(video.id, { ...video, isShort: true });
                                 normalMap.delete(video.id);
@@ -1337,11 +1093,11 @@
                                 normalMap.set(video.id, { ...video, isShort: false });
                                 shortsMap.delete(video.id);
                             }
-                            hasNewOrUpdated = true;
+                            updated = true;
                         }
                     }
 
-                    if (hasNewOrUpdated) {
+                    if (updated) {
                         state.videos = Array.from(normalMap.values()).sort((a, b) => b.pubDate - a.pubDate);
                         state.shorts = Array.from(shortsMap.values()).sort((a, b) => b.pubDate - a.pubDate);
                         loadingGrid.classList.add("hidden");
@@ -1349,13 +1105,9 @@
                     }
                 }
 
-                if (runId !== activeFetchRunId) return;
-
-                if (fetchedAnyVideo) {
+                if (fetchedAny) {
                     saveVideosToCache();
                     if (isManualRefresh) showToast("Akış güncellendi!", "success");
-                } else if (isManualRefresh) {
-                    showToast("videos.json bulunamadı ve proxy yanıt vermedi.", "info");
                 }
                 renderVideos();
             } finally {
@@ -1365,10 +1117,8 @@
             }
         };
 
-        // --- ARAYÜZ ÇİZİMİ ---
         function renderSkeletons() {
-            const loadingGrid = document.getElementById("loadingGrid");
-            loadingGrid.innerHTML = Array(10).fill(0).map(() => `
+            document.getElementById("loadingGrid").innerHTML = Array(10).fill(0).map(() => `
                 <div class="rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800/80 overflow-hidden animate-pulse">
                     <div class="aspect-video bg-zinc-200 dark:bg-zinc-800"></div>
                     <div class="p-3 space-y-2">
@@ -1382,27 +1132,20 @@
         function renderCategoryTabs() {
             const container = document.getElementById("categoryTabs");
             const categoryTabs = ["Tümü", ...state.categories];
-
             if (state.selectedCategory !== "Shorts" && !categoryTabs.includes(state.selectedCategory)) {
                 state.selectedCategory = "Tümü";
             }
 
-            const mainButtonsHtml = categoryTabs.map((cat, idx) => {
+            const mainHtml = categoryTabs.map((cat, idx) => {
                 const isActive = state.selectedCategory === cat;
-                const count = cat === "Tümü" 
-                    ? state.videos.length 
-                    : state.videos.filter(v => v.category === cat).length;
-
+                const count = cat === "Tümü" ? state.videos.length : state.videos.filter(v => v.category === cat).length;
                 const rankBadge = cat !== "Tümü"
                     ? `<span class="inline-flex items-center justify-center px-1.5 py-0.2 rounded-md text-[10px] font-bold ${isActive ? "bg-white/20 text-white" : "bg-zinc-200 dark:bg-zinc-800 text-rose-600 dark:text-rose-400"}">#${idx}</span>`
                     : "";
-
                 return `
-                    <button onclick="window.selectCategory('${escapeHtml(cat)}')" 
+                    <button type="button" onclick="window.selectCategory('${escapeHtml(cat)}')" 
                         class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium whitespace-nowrap transition-all flex items-center gap-1.5 ${
-                            isActive 
-                            ? "bg-rose-600 text-white shadow-sm shadow-rose-600/20" 
-                            : "bg-zinc-100 dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400 hover:bg-zinc-200/70 dark:hover:bg-zinc-800 hover:text-zinc-900 dark:hover:text-zinc-200"
+                            isActive ? "bg-rose-600 text-white shadow-sm shadow-rose-600/20" : "bg-zinc-100 dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400 hover:bg-zinc-200/70 dark:hover:bg-zinc-800"
                         }">
                         ${rankBadge}
                         <span>${escapeHtml(decodeHtmlEntities(cat))}</span>
@@ -1412,19 +1155,16 @@
             }).join("");
 
             const isShortsActive = state.selectedCategory === "Shorts";
-            const shortsTabHtml = `
-                <button onclick="window.selectCategory('Shorts')" 
+            const shortsHtml = `
+                <button type="button" onclick="window.selectCategory('Shorts')" 
                     class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium whitespace-nowrap transition-all flex items-center gap-1.5 border ${
-                        isShortsActive 
-                        ? "bg-rose-600 text-white border-rose-600 shadow-sm shadow-rose-600/20" 
-                        : "bg-rose-500/10 border-rose-500/25 text-rose-600 dark:text-rose-400 hover:bg-rose-500/15"
+                        isShortsActive ? "bg-rose-600 text-white border-rose-600" : "bg-rose-500/10 border-rose-500/25 text-rose-600 dark:text-rose-400"
                     }">
                     <span>⚡ Shorts</span>
                     <span class="text-[11px] px-1.5 py-0.2 rounded-full ${isShortsActive ? "bg-white/20 text-white" : "bg-rose-500/15 text-rose-600 dark:text-rose-300"}">${state.shorts.length}</span>
                 </button>
             `;
-
-            container.innerHTML = mainButtonsHtml + shortsTabHtml;
+            container.innerHTML = mainHtml + shortsHtml;
         }
 
         window.resetVisibleLimitAndRender = function() {
@@ -1461,86 +1201,53 @@
 
             const isShortsTab = state.selectedCategory === "Shorts";
             const sourceList = isShortsTab ? state.shorts : state.videos;
-            const channelFilterQuery = (document.getElementById("sidebarChannelSearch")?.value || "").toLowerCase().trim();
+            const query = (document.getElementById("sidebarChannelSearch")?.value || "").toLowerCase().trim();
 
             const countMap = new Map();
-            let scopedTotalCount = 0;
+            let scopedTotal = 0;
             for (const item of sourceList) {
                 const matchesCat = isShortsTab || state.selectedCategory === "Tümü" || item.category === state.selectedCategory;
-                const isWatched = state.watchedIds.includes(item.id);
-                if (!matchesCat || (state.hideWatched && isWatched)) continue;
-                scopedTotalCount++;
+                if (!matchesCat || (state.hideWatched && state.watchedIds.includes(item.id))) continue;
+                scopedTotal++;
                 countMap.set(item.channelId, (countMap.get(item.channelId) || 0) + 1);
             }
 
-            let relevantChannels = state.channels.filter(ch => {
-                if (isShortsTab || state.selectedCategory === "Tümü") return true;
-                return ch.category === state.selectedCategory;
-            });
+            let relevant = state.channels.filter(ch => isShortsTab || state.selectedCategory === "Tümü" || ch.category === state.selectedCategory);
+            if (relevant.length === 0 && !isShortsTab && state.selectedCategory !== "Tümü") relevant = [...state.channels];
 
-            if (relevantChannels.length === 0 && !isShortsTab && state.selectedCategory !== "Tümü") {
-                relevantChannels = [...state.channels];
-            }
+            const sorted = [...relevant].sort((a, b) => decodeHtmlEntities(a.name).localeCompare(decodeHtmlEntities(b.name), "tr", { sensitivity: "base" }));
+            if (state.selectedChannelId !== "all" && !sorted.some(c => c.id === state.selectedChannelId)) state.selectedChannelId = "all";
 
-            const sortedChannels = [...relevantChannels].sort((a, b) =>
-                decodeHtmlEntities(a.name).localeCompare(decodeHtmlEntities(b.name), "tr", { sensitivity: "base" })
-            );
-
-            if (state.selectedChannelId !== "all" && !sortedChannels.some(c => c.id === state.selectedChannelId)) {
-                state.selectedChannelId = "all";
-            }
-
-            const filteredChannels = sortedChannels.filter(ch => {
-                if (!channelFilterQuery) return true;
-                const cleanName = decodeHtmlEntities(ch.name).toLowerCase();
-                const cleanCat = decodeHtmlEntities(ch.category || "").toLowerCase();
-                return cleanName.includes(channelFilterQuery) || cleanCat.includes(channelFilterQuery);
-            });
-
-            if (totalEl) totalEl.textContent = String(sortedChannels.length);
+            const filtered = sorted.filter(ch => !query || decodeHtmlEntities(ch.name).toLowerCase().includes(query) || (ch.category || "").toLowerCase().includes(query));
+            if (totalEl) totalEl.textContent = String(sorted.length);
 
             const isAllActive = state.selectedChannelId === "all";
-            const allBtnHtml = `
+            const allBtn = `
                 <button type="button" onclick="window.selectSidebarChannel('all')"
                     class="w-full flex items-center justify-between gap-2 px-2.5 py-2 rounded-xl text-left text-xs font-semibold transition-all ${
-                        isAllActive
-                        ? "bg-rose-600 text-white shadow-sm shadow-rose-600/20"
-                        : "text-zinc-700 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-800/80"
+                        isAllActive ? "bg-rose-600 text-white shadow-sm shadow-rose-600/20" : "text-zinc-700 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-800/80"
                     }">
                     <span class="truncate">Tüm Kanallar</span>
-                    <span class="text-[10px] px-1.5 py-0.5 rounded-full shrink-0 ${
-                        isAllActive
-                        ? "bg-white/20 text-white"
-                        : "bg-zinc-100 dark:bg-zinc-800 text-zinc-500 dark:text-zinc-400"
-                    }">${scopedTotalCount}</span>
+                    <span class="text-[10px] px-1.5 py-0.5 rounded-full shrink-0 ${isAllActive ? "bg-white/20 text-white" : "bg-zinc-100 dark:bg-zinc-800 text-zinc-500"}">${scopedTotal}</span>
                 </button>
             `;
 
-            const channelRowsHtml = filteredChannels.map(ch => {
+            const rows = filtered.map(ch => {
                 const isSelected = state.selectedChannelId === ch.id;
                 const chCount = countMap.get(ch.id) || 0;
                 const cleanName = decodeHtmlEntities(ch.name);
                 return `
                     <button type="button" onclick="window.selectSidebarChannel('${escapeHtml(ch.id)}')"
-                        title="${escapeHtml(cleanName)} (${escapeHtml(ch.category || '')})"
                         class="w-full flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-xl text-left text-xs transition-all ${
-                            isSelected
-                            ? "bg-rose-600 text-white font-semibold shadow-sm shadow-rose-600/20"
-                            : "text-zinc-600 dark:text-zinc-400 hover:bg-zinc-100 dark:hover:bg-zinc-800/70 hover:text-zinc-900 dark:hover:text-zinc-100"
+                            isSelected ? "bg-rose-600 text-white font-semibold shadow-sm shadow-rose-600/20" : "text-zinc-600 dark:text-zinc-400 hover:bg-zinc-100 dark:hover:bg-zinc-800/70"
                         }">
                         <span class="truncate">${escapeHtml(cleanName)}</span>
-                        <span class="text-[10px] px-1.5 py-0.5 rounded-full shrink-0 ${
-                            isSelected
-                            ? "bg-white/20 text-white"
-                            : "bg-zinc-100 dark:bg-zinc-800/90 text-zinc-500 dark:text-zinc-400"
-                        }">${chCount}</span>
+                        <span class="text-[10px] px-1.5 py-0.5 rounded-full shrink-0 ${isSelected ? "bg-white/20 text-white" : "bg-zinc-100 dark:bg-zinc-800/90 text-zinc-500"}">${chCount}</span>
                     </button>
                 `;
             }).join("");
 
-            listEl.innerHTML = allBtnHtml + (channelRowsHtml || `
-                <p class="px-2.5 py-3 text-[11px] text-zinc-400 text-center">Kanal bulunamadı.</p>
-            `);
+            listEl.innerHTML = allBtn + (rows || `<p class="px-2.5 py-3 text-[11px] text-zinc-400 text-center">Kanal bulunamadı.</p>`);
         };
 
         window.renderVideos = function() {
@@ -1549,15 +1256,12 @@
 
             const videoGrid = document.getElementById("videoGrid");
             const emptyState = document.getElementById("emptyState");
-            const emptyTitle = document.getElementById("emptyStateTitle");
-            const emptyDesc = document.getElementById("emptyStateDesc");
             const loadMoreContainer = document.getElementById("loadMoreContainer");
             const remainingVideosCount = document.getElementById("remainingVideosCount");
             const statusText = document.getElementById("feedStatusText");
             const shortsShortcut = document.getElementById("shortsTabShortcutBadge");
             const shortsCountText = document.getElementById("shortsCountText");
             const searchQuery = document.getElementById("searchInput").value.toLowerCase().trim();
-
             const isShortsTab = state.selectedCategory === "Shorts";
 
             if (shortsShortcut && shortsCountText) {
@@ -1570,51 +1274,34 @@
             }
 
             const sourceList = isShortsTab ? state.shorts : state.videos;
-
             let filtered = sourceList.filter(video => {
                 const matchesCategory = isShortsTab || state.selectedCategory === "Tümü" || video.category === state.selectedCategory;
                 const matchesChannel = state.selectedChannelId === "all" || video.channelId === state.selectedChannelId;
                 const isWatched = state.watchedIds.includes(video.id);
                 const matchesWatched = !state.hideWatched || !isWatched;
-                const cleanTitle = decodeHtmlEntities(video.title).toLowerCase();
-                const cleanChannel = decodeHtmlEntities(video.channelName).toLowerCase();
-                const matchesSearch = !searchQuery || 
-                    cleanTitle.includes(searchQuery) || 
-                    cleanChannel.includes(searchQuery);
-
+                const matchesSearch = !searchQuery || decodeHtmlEntities(video.title).toLowerCase().includes(searchQuery) || decodeHtmlEntities(video.channelName).toLowerCase().includes(searchQuery);
                 return matchesCategory && matchesChannel && matchesWatched && matchesSearch;
             });
 
             if (state.sortOrder === "priority") {
                 filtered.sort((a, b) => {
-                    const rankA = state.categories.indexOf(a.category);
-                    const rankB = state.categories.indexOf(b.category);
-                    const normA = rankA === -1 ? 999 : rankA;
-                    const normB = rankB === -1 ? 999 : rankB;
-                    if (normA !== normB) return normA - normB;
-                    return b.pubDate - a.pubDate;
+                    const rA = state.categories.indexOf(a.category);
+                    const rB = state.categories.indexOf(b.category);
+                    const nA = rA === -1 ? 999 : rA;
+                    const nB = rB === -1 ? 999 : rB;
+                    return nA !== nB ? nA - nB : b.pubDate - a.pubDate;
                 });
             } else {
                 filtered.sort((a, b) => b.pubDate - a.pubDate);
             }
 
-            statusText.textContent = isShortsTab
-                ? `${filtered.length} Shorts video listeleniyor`
-                : `${filtered.length} video listeleniyor`;
+            statusText.textContent = `${filtered.length} ${isShortsTab ? "Shorts " : ""}video listeleniyor`;
 
             if (filtered.length === 0) {
                 videoGrid.classList.add("hidden");
                 if (loadMoreContainer) loadMoreContainer.classList.add("hidden");
                 emptyState.classList.remove("hidden");
                 emptyState.classList.add("flex");
-                if (emptyTitle) {
-                    emptyTitle.textContent = isShortsTab ? "Shorts sekmesinde video bulunamadı" : "Gösterilecek video bulunamadı";
-                }
-                if (emptyDesc) {
-                    emptyDesc.textContent = isShortsTab
-                        ? "Takip ettiğin kanallarda #shorts veya /shorts/ olarak işaretlenmiş yeni bir içerik görünmüyor."
-                        : 'Bu kategoride henüz video yok veya "İzlenenleri Gizle" aktif olduğu için tüm videolar gizlendi.';
-                }
                 return;
             }
 
@@ -1624,7 +1311,6 @@
 
             const visibleItems = filtered.slice(0, state.visibleLimit);
             const remaining = filtered.length - visibleItems.length;
-
             if (loadMoreContainer && remainingVideosCount) {
                 if (remaining > 0) {
                     loadMoreContainer.classList.remove("hidden");
@@ -1635,10 +1321,8 @@
             }
 
             const watchedSet = new Set(state.watchedIds);
-
             videoGrid.innerHTML = visibleItems.map(video => {
                 const isWatched = watchedSet.has(video.id);
-                const timeAgo = formatTimeAgo(video.pubDate);
                 const cleanTitle = decodeHtmlEntities(video.title);
                 const cleanChannel = decodeHtmlEntities(video.channelName);
                 const cleanCat = decodeHtmlEntities(video.category);
@@ -1647,47 +1331,27 @@
                 const badgeText = isShortsTab ? `⚡ Shorts • ${rankLabel + cleanCat}` : (rankLabel + cleanCat);
 
                 return `
-                    <article class="group flex flex-col rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-800/90 overflow-hidden hover:border-zinc-300 dark:hover:border-zinc-700 hover:shadow-lg dark:hover:shadow-black/40 transition-all duration-200 ${isWatched ? "opacity-60" : ""}">
+                    <article class="group flex flex-col rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-800/90 overflow-hidden hover:border-zinc-300 dark:hover:border-zinc-700 hover:shadow-lg transition-all duration-200 ${isWatched ? "opacity-60" : ""}">
                         <div class="relative aspect-video bg-zinc-950 overflow-hidden cursor-pointer" onclick="window.openPlayerModal('${video.id}')">
                             <img src="${video.thumbnail}" alt="${escapeHtml(cleanTitle)}" loading="lazy" decoding="async"
                                 onerror="this.src='https://placehold.co/640x360/18181b/71717a?text=Video'"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                            
-                            <div class="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors flex items-center justify-center">
-                                <div class="w-10 h-10 rounded-full bg-rose-600/95 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 scale-90 group-hover:scale-100 transition-all shadow-lg">
-                                    <i data-lucide="play" class="w-4 h-4 fill-current ml-0.5"></i>
-                                </div>
-                            </div>
-
-                            <span class="absolute top-2 left-2 px-2 py-0.5 rounded-md text-[10px] font-semibold ${isShortsTab ? "bg-rose-600/90 text-white" : "bg-black/75 text-zinc-100"} backdrop-blur-md border border-white/10">
+                            <span class="absolute top-2 left-2 px-2 py-0.5 rounded-md text-[10px] font-semibold ${isShortsTab ? "bg-rose-600/90 text-white" : "bg-black/75 text-zinc-100"} backdrop-blur-md">
                                 ${escapeHtml(badgeText)}
                             </span>
-
-                            ${isWatched ? `
-                                <span class="absolute bottom-2 right-2 px-1.5 py-0.5 rounded text-[10px] font-semibold bg-emerald-600/90 text-white flex items-center gap-1">
-                                    <i data-lucide="check" class="w-3 h-3"></i> İzlendi
-                                </span>
-                            ` : ""}
                         </div>
-
                         <div class="p-3 flex-1 flex flex-col justify-between gap-2.5">
-                            <h3 onclick="window.openPlayerModal('${video.id}')" class="text-xs sm:text-[13px] font-semibold leading-snug line-clamp-2 cursor-pointer group-hover:text-rose-600 dark:group-hover:text-rose-400 transition-colors" title="${escapeHtml(cleanTitle)}">
+                            <h3 onclick="window.openPlayerModal('${video.id}')" class="text-xs sm:text-[13px] font-semibold leading-snug line-clamp-2 cursor-pointer group-hover:text-rose-600 dark:group-hover:text-rose-400 transition-colors">
                                 ${escapeHtml(cleanTitle)}
                             </h3>
-
                             <div class="flex items-start justify-between gap-2 pt-2 border-t border-zinc-100 dark:border-zinc-800/80 text-[11px] text-zinc-500 dark:text-zinc-400">
                                 <div class="min-w-0 flex-1">
-                                    <p class="font-medium text-zinc-700 dark:text-zinc-300 break-words leading-snug" title="${escapeHtml(cleanChannel)}">${escapeHtml(cleanChannel)}</p>
-                                    <p class="text-[10px] text-zinc-400 dark:text-zinc-500 mt-0.5">${timeAgo}</p>
+                                    <p class="font-medium text-zinc-700 dark:text-zinc-300 break-words leading-snug">${escapeHtml(cleanChannel)}</p>
+                                    <p class="text-[10px] text-zinc-400 dark:text-zinc-500 mt-0.5">${formatTimeAgo(video.pubDate)}</p>
                                 </div>
-
-                                <button onclick="window.toggleWatched('${video.id}')" 
-                                    class="p-1.5 rounded-lg border transition-colors shrink-0 ${
-                                        isWatched 
-                                        ? "bg-emerald-500/10 border-emerald-500/30 text-emerald-600 dark:text-emerald-400" 
-                                        : "bg-zinc-50 dark:bg-zinc-800/60 border-zinc-200 dark:border-zinc-700/60 text-zinc-400 hover:text-zinc-700 dark:hover:text-zinc-200"
-                                    }" 
-                                    title="${isWatched ? "İzlenmedi olarak işaretle" : "İzlendi olarak işaretle"}">
+                                <button type="button" onclick="window.toggleWatched('${video.id}')" class="p-1.5 rounded-lg border transition-colors shrink-0 ${
+                                    isWatched ? "bg-emerald-500/10 border-emerald-500/30 text-emerald-600 dark:text-emerald-400" : "bg-zinc-50 dark:bg-zinc-800/60 border-zinc-200 dark:border-zinc-700/60 text-zinc-400"
+                                }">
                                     <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>
                                 </button>
                             </div>
@@ -1699,7 +1363,6 @@
             lucide.createIcons();
         };
 
-        // --- KULLANICI ETKİLEŞİMLERİ ---
         window.selectCategory = function(category) {
             state.selectedCategory = category;
             state.selectedChannelId = "all";
@@ -1716,12 +1379,8 @@
 
         window.toggleWatched = async function(videoId) {
             const idx = state.watchedIds.indexOf(videoId);
-            if (idx === -1) {
-                state.watchedIds.push(videoId);
-                showToast("İzlendi olarak işaretlendi");
-            } else {
-                state.watchedIds.splice(idx, 1);
-            }
+            if (idx === -1) state.watchedIds.push(videoId);
+            else state.watchedIds.splice(idx, 1);
             renderVideos();
             await persistState();
         };
@@ -1753,20 +1412,14 @@
             localStorage.setItem("odaktube_theme", isDark ? "dark" : "light");
         };
 
-        // --- VİDEO OYNATICI ---
         window.openPlayerModal = function(videoId) {
             const video = state.videos.find(v => v.id === videoId) || state.shorts.find(v => v.id === videoId);
             if (!video) return;
-
-            const cleanTitle = decodeHtmlEntities(video.title);
-            const cleanChannel = decodeHtmlEntities(video.channelName);
-
             state.currentPlayingVideoId = videoId;
-            document.getElementById("playerTitle").textContent = cleanTitle;
-            document.getElementById("playerChannel").textContent = `${cleanChannel} • ${video.isShort ? "Shorts" : video.category}`;
+            document.getElementById("playerTitle").textContent = decodeHtmlEntities(video.title);
+            document.getElementById("playerChannel").textContent = `${decodeHtmlEntities(video.channelName)} • ${video.isShort ? "Shorts" : video.category}`;
             document.getElementById("playerExternalLink").href = `https://www.youtube.com/watch?v=${videoId}`;
             document.getElementById("youtubeIframe").src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1`;
-            
             document.getElementById("playerModal").classList.remove("hidden");
             document.body.style.overflow = "hidden";
             lucide.createIcons();
@@ -1785,7 +1438,6 @@
                 state.watchedIds.push(state.currentPlayingVideoId);
                 renderVideos();
                 await persistState();
-                showToast("Video izlendi olarak işaretlendi", "success");
             }
             window.closePlayerModal();
         };
@@ -1797,7 +1449,6 @@
             }
         });
 
-        // --- YÖNETİM MODALI ---
         window.openManageModal = function(initialTab = "channels") {
             renderManageLists();
             updateAuthUI();
@@ -1844,17 +1495,15 @@
 
             const channelList = document.getElementById("manageChannelList");
             const filterText = (document.getElementById("manageChannelSearch")?.value || "").toLowerCase().trim();
-
             if (channelList) {
                 const filteredChannels = state.channels
                     .map((ch, idx) => ({ ...ch, originalIndex: idx }))
                     .filter(ch => !filterText || ch.name.toLowerCase().includes(filterText) || ch.category.toLowerCase().includes(filterText));
 
-                if (filteredChannels.length === 0) {
-                    channelList.innerHTML = `<div class="p-6 text-center text-sm text-zinc-500">Eşleşen kanal bulunamadı.</div>`;
-                } else {
-                    channelList.innerHTML = filteredChannels.map(ch => `
-                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 bg-white dark:bg-zinc-900 hover:bg-zinc-50 dark:hover:bg-zinc-800/40 transition-colors">
+                channelList.innerHTML = filteredChannels.length === 0
+                    ? `<div class="p-6 text-center text-sm text-zinc-500">Eşleşen kanal bulunamadı.</div>`
+                    : filteredChannels.map(ch => `
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 bg-white dark:bg-zinc-900">
                             <div class="min-w-0">
                                 <p class="text-sm font-semibold break-words">${escapeHtml(decodeHtmlEntities(ch.name))}</p>
                                 <p class="text-xs text-zinc-400 font-mono truncate">${escapeHtml(ch.id)}</p>
@@ -1863,13 +1512,12 @@
                                 <select onchange="window.updateChannelCategory(${ch.originalIndex}, this.value)" class="px-2.5 py-1.5 text-xs rounded-lg bg-zinc-100 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700">
                                     ${state.categories.map((c, idx) => `<option value="${escapeHtml(c)}" ${c === ch.category ? "selected" : ""}>#${idx + 1} ${escapeHtml(c)}</option>`).join("")}
                                 </select>
-                                <button onclick="window.deleteChannel(${ch.originalIndex})" class="p-1.5 rounded-lg text-zinc-400 hover:text-rose-500 hover:bg-rose-500/10 transition-colors" title="Kanalı Sil">
+                                <button type="button" onclick="window.deleteChannel(${ch.originalIndex})" class="p-1.5 rounded-lg text-zinc-400 hover:text-rose-500">
                                     <i data-lucide="trash-2" class="w-4 h-4"></i>
                                 </button>
                             </div>
                         </div>
                     `).join("");
-                }
             }
 
             const categoryList = document.getElementById("manageCategoryList");
@@ -1886,10 +1534,10 @@
                                 </div>
                             </div>
                             <div class="flex items-center gap-1.5">
-                                <button onclick="window.moveCategory(${index}, -1)" ${index === 0 ? "disabled" : ""} class="px-2.5 py-1.5 rounded-lg bg-zinc-200/70 dark:bg-zinc-800 hover:bg-zinc-300 dark:hover:bg-zinc-700 text-xs font-semibold disabled:opacity-30 transition-colors" title="Yukarı Taşı">↑</button>
-                                <button onclick="window.moveCategory(${index}, 1)" ${index === state.categories.length - 1 ? "disabled" : ""} class="px-2.5 py-1.5 rounded-lg bg-zinc-200/70 dark:bg-zinc-800 hover:bg-zinc-300 dark:hover:bg-zinc-700 text-xs font-semibold disabled:opacity-30 transition-colors" title="Aşağı Taşı">↓</button>
+                                <button type="button" onclick="window.moveCategory(${index}, -1)" ${index === 0 ? "disabled" : ""} class="px-2.5 py-1.5 rounded-lg bg-zinc-200/70 dark:bg-zinc-800 text-xs font-semibold disabled:opacity-30">↑</button>
+                                <button type="button" onclick="window.moveCategory(${index}, 1)" ${index === state.categories.length - 1 ? "disabled" : ""} class="px-2.5 py-1.5 rounded-lg bg-zinc-200/70 dark:bg-zinc-800 text-xs font-semibold disabled:opacity-30">↓</button>
                                 ${state.categories.length > 1 ? `
-                                    <button onclick="window.deleteCategory(${index})" class="p-1.5 rounded-lg text-zinc-400 hover:text-rose-500 hover:bg-rose-500/10 transition-colors" title="Kategoriyi Sil">
+                                    <button type="button" onclick="window.deleteCategory(${index})" class="p-1.5 rounded-lg text-zinc-400 hover:text-rose-500">
                                         <i data-lucide="trash-2" class="w-4 h-4"></i>
                                     </button>
                                 ` : ""}
@@ -1904,29 +1552,20 @@
         window.moveCategory = async function(index, delta) {
             const targetIndex = index + delta;
             if (targetIndex < 0 || targetIndex >= state.categories.length) return;
-            const temp = state.categories[index];
-            state.categories[index] = state.categories[targetIndex];
-            state.categories[targetIndex] = temp;
-
+            [state.categories[index], state.categories[targetIndex]] = [state.categories[targetIndex], state.categories[index]];
             renderManageLists();
             renderVideos();
             await persistState();
-            showToast(`"${state.categories[targetIndex]}" #${targetIndex + 1} sırasına alındı`, "success");
         };
 
         window.updateChannelCategory = async function(index, newCategory) {
             state.channels[index].category = newCategory;
             const channelId = state.channels[index].id;
-            state.videos.forEach(v => {
-                if (v.channelId === channelId) v.category = newCategory;
-            });
-            state.shorts.forEach(v => {
-                if (v.channelId === channelId) v.category = newCategory;
-            });
+            state.videos.forEach(v => { if (v.channelId === channelId) v.category = newCategory; });
+            state.shorts.forEach(v => { if (v.channelId === channelId) v.category = newCategory; });
             saveVideosToCache();
             renderVideos();
             await persistState();
-            showToast("Kanal kategorisi güncellendi");
         };
 
         window.deleteChannel = async function(index) {
@@ -1937,56 +1576,38 @@
             renderManageLists();
             renderVideos();
             await persistState();
-            showToast(`${removed.name} silindi`);
         };
 
         window.handleAddCategory = async function(e) {
             e.preventDefault();
             const input = document.getElementById("newCategoryName");
             const name = input.value.trim();
-            if (!name) return;
-
-            if (state.categories.some(c => c.toLowerCase() === name.toLowerCase())) {
-                showToast("Bu kategori zaten var.", "error");
-                return;
-            }
-
+            if (!name || state.categories.some(c => c.toLowerCase() === name.toLowerCase())) return;
             state.categories.push(name);
             input.value = "";
             renderManageLists();
             renderCategoryTabs();
             await persistState();
-            showToast(`"${name}" kategorisi oluşturuldu`, "success");
         };
 
         window.deleteCategory = async function(index) {
             const removedCat = state.categories[index];
             const fallbackCat = state.categories.find((_, i) => i !== index) || "Genel";
-            
             state.categories.splice(index, 1);
-            state.channels.forEach(ch => {
-                if (ch.category === removedCat) ch.category = fallbackCat;
-            });
-            state.videos.forEach(v => {
-                if (v.category === removedCat) v.category = fallbackCat;
-            });
-            state.shorts.forEach(v => {
-                if (v.category === removedCat) v.category = fallbackCat;
-            });
+            state.channels.forEach(ch => { if (ch.category === removedCat) ch.category = fallbackCat; });
+            state.videos.forEach(v => { if (v.category === removedCat) v.category = fallbackCat; });
+            state.shorts.forEach(v => { if (v.category === removedCat) v.category = fallbackCat; });
             saveVideosToCache();
-
             renderManageLists();
             renderVideos();
             await persistState();
-            showToast(`Kategori silindi, kanallar "${fallbackCat}" altına taşındı`);
         };
 
         window.saveYoutubeApiKey = async function(e) {
             e.preventDefault();
-            const val = document.getElementById("youtubeApiKeyInput").value.trim();
-            state.youtubeApiKey = val;
+            state.youtubeApiKey = document.getElementById("youtubeApiKeyInput").value.trim();
             await persistState();
-            showToast(val ? "YouTube API anahtarı kaydedildi!" : "YouTube API anahtarı temizlendi.", "success");
+            showToast("API anahtarı kaydedildi.", "success");
         };
 
         function parseCSVLine(line) {
@@ -1996,18 +1617,12 @@
             for (let i = 0; i < line.length; i++) {
                 const char = line[i];
                 if (char === '"') {
-                    if (inQuotes && line[i + 1] === '"') {
-                        current += '"';
-                        i++;
-                    } else {
-                        inQuotes = !inQuotes;
-                    }
+                    if (inQuotes && line[i + 1] === '"') { current += '"'; i++; }
+                    else inQuotes = !inQuotes;
                 } else if (char === "," && !inQuotes) {
                     result.push(current.trim());
                     current = "";
-                } else {
-                    current += char;
-                }
+                } else current += char;
             }
             result.push(current.trim());
             return result;
@@ -2016,91 +1631,68 @@
         window.handleCSVUpload = function(event) {
             const file = event.target.files[0];
             if (!file) return;
-
             const targetCategory = document.getElementById("csvTargetCategory").value;
             const reader = new FileReader();
-
             reader.onload = async function(e) {
-                const text = e.target.result;
-                const lines = text.split(/\r?\n/);
+                const lines = e.target.result.split(/\r?\n/);
                 let addedCount = 0;
-
                 for (let i = 1; i < lines.length; i++) {
-                    const line = lines[i].trim();
-                    if (!line) continue;
-
-                    const cols = parseCSVLine(line);
+                    const cols = parseCSVLine(lines[i].trim());
                     if (cols.length >= 2) {
                         const chId = cols[0].replace(/^"|"$/g, "").trim();
                         const chTitle = decodeHtmlEntities((cols[2] || cols[1] || chId).replace(/^"|"$/g, "").trim());
-
                         if (chId.startsWith("UC") && !state.channels.some(c => c.id === chId)) {
-                            state.channels.push({
-                                id: chId,
-                                name: chTitle || chId,
-                                category: targetCategory
-                            });
+                            state.channels.push({ id: chId, name: chTitle || chId, category: targetCategory });
                             addedCount++;
                         }
                     }
                 }
-
                 event.target.value = "";
                 if (addedCount > 0) {
                     renderManageLists();
                     await persistState();
-                    showToast(`${addedCount} yeni kanal "${targetCategory}" kategorisine eklendi!`, "success");
+                    showToast(`${addedCount} yeni kanal eklendi!`, "success");
                     fetchAllFeeds(true);
-                } else {
-                    showToast("Yeni eklenecek kanal bulunamadı (tümü zaten ekli olabilir).", "info");
                 }
             };
             reader.readAsText(file);
         };
 
         window.exportBackupJSON = function() {
-            const backupData = {
+            const blob = new Blob([JSON.stringify({
                 app: "OdakTube Cloud",
                 version: 9,
                 exportedAt: new Date().toISOString(),
                 categories: state.categories,
                 channels: state.channels,
                 watchedIds: state.watchedIds
-            };
-
-            const blob = new Blob([JSON.stringify(backupData, null, 2)], { type: "application/json" });
+            }, null, 2)], { type: "application/json" });
             const url = URL.createObjectURL(blob);
             const a = document.createElement("a");
             a.href = url;
             a.download = `odaktube-yedek-${new Date().toISOString().slice(0, 10)}.json`;
             a.click();
             URL.revokeObjectURL(url);
-            showToast("Yedek dosyası indirildi!", "success");
         };
 
         window.importBackupJSON = function(event) {
             const file = event.target.files[0];
             if (!file) return;
-
             const reader = new FileReader();
             reader.onload = async function(e) {
                 try {
                     const data = JSON.parse(e.target.result);
-                    if (!Array.isArray(data.channels) || !Array.isArray(data.categories)) {
-                        throw new Error("Geçersiz dosya formatı");
-                    }
-
+                    if (!Array.isArray(data.channels) || !Array.isArray(data.categories)) throw new Error();
                     state.categories = data.categories;
                     state.channels = data.channels;
                     state.watchedIds = Array.isArray(data.watchedIds) ? data.watchedIds : [];
                     ensureCategoriesIncludeChannelCategories();
-                    
                     renderManageLists();
                     await persistState();
-                    showToast("Yedek başarıyla yüklendi ve eşitlendi!", "success");
+                    showToast("Yedek yüklendi!", "success");
                     fetchAllFeeds(true);
                 } catch (err) {
-                    showToast("Geçerli bir OdakTube JSON dosyası seçin.", "error");
+                    showToast("Geçersiz JSON dosyası.", "error");
                 }
                 event.target.value = "";
             };
@@ -2115,8 +1707,8 @@
                 success: "bg-emerald-600 text-white border-emerald-500",
                 error: "bg-rose-600 text-white border-rose-500"
             };
-            toast.className = `pointer-events-auto px-4 py-3 rounded-xl shadow-lg border text-xs sm:text-sm font-medium flex items-center gap-2 transform transition-all duration-300 translate-y-2 opacity-0 ${colors[type] || colors.info}`;
-            toast.innerHTML = `<span>${message}</span>`;
+            toast.className = `pointer-events-auto px-4 py-3 rounded-xl shadow-lg border text-xs sm:text-sm font-medium transform transition-all duration-300 translate-y-2 opacity-0 ${colors[type] || colors.info}`;
+            toast.textContent = message;
             container.appendChild(toast);
             requestAnimationFrame(() => toast.classList.remove("translate-y-2", "opacity-0"));
             setTimeout(() => {
@@ -2160,7 +1752,6 @@
                 .replace(/'/g, "&#039;");
         }
 
-        // Uygulamayı Başlat
         loadLocalState();
         lucide.createIcons();
         if (state.videos.length > 0 || state.shorts.length > 0) {
