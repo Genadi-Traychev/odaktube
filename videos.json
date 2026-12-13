@@ -1,15 +1,20 @@
 {
-  "generatedAt": "2026-12-13T17:07:48.917189+00:00",
+  "generatedAt": "2026-12-13T17:46:32.576948+00:00",
   "categories": [
+    "Siyaset/Gündem",
+    "Kişisel Gelişim",
+    "Spor",
+    "Müzik",
+    "Akademik & Mühendislik",
+    "Kaynak Teknolojileri",
+    "Sinema / Dizi",
+    "Ekonomi / Finans",
+    "Diğer",
     "Akademik",
     "Siyaset",
-    "Müzik",
-    "Kişisel Gelişim",
-    "Kaynak Teknolojileri",
     "Akademik/Optik",
     "Bulgarca",
-    "Teknoloji",
-    "Spor"
+    "Teknoloji"
   ],
   "videos": [
     {
@@ -64,17 +69,6 @@
       "thumbnail": "https://i.ytimg.com/vi/-O-Zq3ULY4s/mqdefault.jpg",
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isShort": false
-    },
-    {
-      "id": "6sEjC7g7GN4",
-      "title": "Fenerbahçe - Trabzonspor | Dev Derbi Öncesi Son Gelişmeler & Özel Röportajlar! | beIN Süper Lig",
-      "link": "https://www.youtube.com/watch?v=6sEjC7g7GN4",
-      "pubDate": "2026-12-13T15:53:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6sEjC7g7GN4/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isShort": false
     },
@@ -157,7 +151,7 @@
     },
     {
       "id": "Np8P5zCZYbo",
-      "title": "Derbi: Fenerbahçe - Trabzonspor l Berat Kunt, Doğuş Usta, Sinan Yılmaz, Niko Yenibayrak",
+      "title": "Derbi: Fenerbahçe - Trabzonspor l Berat Kunt, Doğuş Usta, Sinan Yılmaz, Hasan Hüseyin Alimoğlu",
       "link": "https://www.youtube.com/watch?v=Np8P5zCZYbo",
       "pubDate": "2026-12-13T09:08:36+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Np8P5zCZYbo/mqdefault.jpg",
@@ -2191,17 +2185,6 @@
       "isShort": false
     },
     {
-      "id": "NR9UbyewpUE",
-      "title": "Custom Hyundai Ioniq 5 Body Repair/ Нестандартный ремонт кузова Хюндай Ионик 5",
-      "link": "https://www.youtube.com/watch?v=NR9UbyewpUE",
-      "pubDate": "2026-11-08T17:00:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NR9UbyewpUE/mqdefault.jpg",
-      "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
-      "channelName": "Arthur tussik",
-      "category": "Kişisel Gelişim",
-      "isShort": false
-    },
-    {
       "id": "s5BUbXFAcNA",
       "title": "Finansman Şirketleri mi Banka Kredisi mi Kazançlı? İşte Güncel Oranlar",
       "link": "https://www.youtube.com/watch?v=s5BUbXFAcNA",
@@ -3216,6 +3199,50 @@
   ],
   "shorts": [
     {
+      "id": "KKrNogXko40",
+      "title": "🟡🔵 Vedat Muriqi’nin gol sevinci! #shorts #fenerbahçe",
+      "link": "https://www.youtube.com/shorts/KKrNogXko40",
+      "pubDate": "2026-12-13T17:31:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KKrNogXko40/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isShort": true
+    },
+    {
+      "id": "coMEJWQ0No0",
+      "title": "Japon Vidası Neden Türk Vidasından Daha Avrupalı?",
+      "link": "https://www.youtube.com/shorts/coMEJWQ0No0",
+      "pubDate": "2026-12-13T17:30:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/coMEJWQ0No0/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isShort": true
+    },
+    {
+      "id": "E1qaKDDmuXw",
+      "title": "🟡🔵 Mason Greenwood’un golünün ardından Fenerbahçe tribünleri! #shorts #fenerbahçe",
+      "link": "https://www.youtube.com/shorts/E1qaKDDmuXw",
+      "pubDate": "2026-12-13T17:20:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/E1qaKDDmuXw/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isShort": true
+    },
+    {
+      "id": "JrCuPozYZO0",
+      "title": "Wrecked Porsche 911 GT2 Rebuilt — Full body repair\\ Разбитый Porsche 911 GT2 — полный ремонт кузова",
+      "link": "https://www.youtube.com/shorts/JrCuPozYZO0",
+      "pubDate": "2026-12-13T17:00:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/JrCuPozYZO0/mqdefault.jpg",
+      "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
+      "channelName": "Arthur tussik",
+      "category": "Kişisel Gelişim",
+      "isShort": true
+    },
+    {
       "id": "N5pnWQMKCyQ",
       "title": "“Çoğu insan kendini Okan Hoca’ya dokunabilme hakkına sahip olduğunu hissediyor!”",
       "link": "https://www.youtube.com/shorts/N5pnWQMKCyQ",
@@ -3276,17 +3303,6 @@
       "link": "https://www.youtube.com/shorts/qCmgMVUQ84A",
       "pubDate": "2026-12-13T16:14:46+00:00",
       "thumbnail": "https://i.ytimg.com/vi/qCmgMVUQ84A/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isShort": true
-    },
-    {
-      "id": "BtZ2CpLGsSk",
-      "title": "Thomas Reis, Fenerbahçe yedek kulübesiyle mücadele öncesinde selamlaştı. #shorts",
-      "link": "https://www.youtube.com/shorts/BtZ2CpLGsSk",
-      "pubDate": "2026-12-13T16:06:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BtZ2CpLGsSk/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -4126,17 +4142,6 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset",
-      "isShort": true
-    },
-    {
-      "id": "WE7eGjDM4-I",
-      "title": "%39 faizin faturasını kim ödüyor?",
-      "link": "https://www.youtube.com/shorts/WE7eGjDM4-I",
-      "pubDate": "2026-12-11T06:30:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WE7eGjDM4-I/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isShort": true
     },
     {
