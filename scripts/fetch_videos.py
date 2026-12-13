@@ -12,11 +12,23 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 OUTPUT_FILE = ROOT_DIR / "videos.json"
 CHANNELS_FILE = ROOT_DIR / "scripts" / "channels.json"
 
-DEFAULT_CATEGORIES = ["Akademik", "Siyaset", "Müzik", "Kişisel Gelişim"]
+CANONICAL_CATEGORIES = [
+    "Siyaset/Gündem",
+    "Kişisel Gelişim",
+    "Spor",
+    "Müzik",
+    "Akademik & Mühendislik",
+    "Kaynak Teknolojileri",
+    "Sinema / Dizi",
+    "Ekonomi / Finans",
+    "Diğer",
+]
+
+DEFAULT_CATEGORIES = list(CANONICAL_CATEGORIES)
 DEFAULT_CHANNELS = [
-    {"id": "UCYO_jab_esuFRV4b17AJtAw", "name": "3Blue1Brown", "category": "Akademik"},
+    {"id": "UCYO_jab_esuFRV4b17AJtAw", "name": "3Blue1Brown", "category": "Akademik & Mühendislik"},
     {"id": "UCHnyfMqiRRG1u-2MsSQLbXA", "name": "Veritasium", "category": "Kişisel Gelişim"},
-    {"id": "UC6107grRI4m0o2-emgoDnAA", "name": "SmarterEveryDay", "category": "Akademik"},
+    {"id": "UC6107grRI4m0o2-emgoDnAA", "name": "SmarterEveryDay", "category": "Akademik & Mühendislik"},
     {"id": "UCSJ4gkVC6NrvII8umztf0Ow", "name": "Lofi Girl", "category": "Müzik"},
 ]
 
@@ -30,6 +42,18 @@ def clean_text(value: str) -> str:
     if not value:
         return ""
     return html.unescape(str(value)).strip()
+
+
+def normalize_categories(raw_categories) -> list[str]:
+    ordered = list(CANONICAL_CATEGORIES)
+    seen = set(ordered)
+    if isinstance(raw_categories, list):
+        for item in raw_categories:
+            cleaned = clean_text(item)
+            if cleaned and cleaned not in seen:
+                seen.add(cleaned)
+                ordered.append(cleaned)
+    return ordered
 
 
 def is_short(title: str, description: str, link: str) -> bool:
@@ -68,11 +92,11 @@ def load_config_from_firestore():
         if resp.status_code != 200:
             return None
         fields = resp.json().get("fields", {})
-        categories = parse_firestore_value(fields["categories"]) if "categories" in fields else DEFAULT_CATEGORIES
+        raw_categories = parse_firestore_value(fields["categories"]) if "categories" in fields else DEFAULT_CATEGORIES
         channels = parse_firestore_value(fields["channels"]) if "channels" in fields else DEFAULT_CHANNELS
         if isinstance(channels, list) and len(channels) > 0:
             return {
-                "categories": categories if isinstance(categories, list) and categories else DEFAULT_CATEGORIES,
+                "categories": normalize_categories(raw_categories),
                 "channels": channels,
             }
     except Exception as exc:
@@ -88,7 +112,7 @@ def load_channels_config():
     if CHANNELS_FILE.exists():
         try:
             data = json.loads(CHANNELS_FILE.read_text(encoding="utf-8"))
-            cats = data.get("categories") or DEFAULT_CATEGORIES
+            cats = normalize_categories(data.get("categories") or DEFAULT_CATEGORIES)
             chs = data.get("channels") or DEFAULT_CHANNELS
             if isinstance(chs, list) and chs:
                 return cats, chs
@@ -101,7 +125,7 @@ def load_channels_config():
 def fetch_channel_items(channel: dict, api_key: str = "") -> list[dict]:
     ch_id = (channel.get("id") or "").strip()
     ch_name = clean_text(channel.get("name") or ch_id)
-    ch_cat = clean_text(channel.get("category") or "Genel")
+    ch_cat = clean_text(channel.get("category") or "Diğer")
     if not ch_id:
         return []
 
