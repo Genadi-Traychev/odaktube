@@ -207,61 +207,61 @@
             <!-- Sağ Video Akışı Sütunu -->
             <div class="flex-1 min-w-0 w-full">
         
-        <!-- Durum, Sıralama ve Arama Çubuğu -->
-        <div class="flex flex-wrap items-center justify-between gap-4 mb-5">
-            <div class="flex flex-wrap items-center gap-2 text-xs sm:text-sm text-zinc-500 dark:text-zinc-400">
-                <span id="feedStatusText">Videolar yükleniyor...</span>
-                <span id="scanProgressBadge" class="hidden inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20">
-                    <span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
-                    <span id="scanProgressText">Güncelleniyor...</span>
-                </span>
-                <button onclick="window.selectCategory('Shorts')" id="shortsTabShortcutBadge" class="hidden inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-medium bg-rose-500/10 text-rose-600 dark:text-rose-400 border border-rose-500/20 hover:bg-rose-500/15 transition-colors">
-                    <i data-lucide="zap" class="w-3.5 h-3.5"></i>
-                    <span id="shortsCountText">0 Shorts ayrı sekmede</span>
-                </button>
-            </div>
+                <!-- Durum, Sıralama ve Arama Çubuğu -->
+                <div class="flex flex-wrap items-center justify-between gap-4 mb-5">
+                    <div class="flex flex-wrap items-center gap-2 text-xs sm:text-sm text-zinc-500 dark:text-zinc-400">
+                        <span id="feedStatusText">Videolar yükleniyor...</span>
+                        <span id="scanProgressBadge" class="hidden inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20">
+                            <span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
+                            <span id="scanProgressText">Güncelleniyor...</span>
+                        </span>
+                        <button onclick="window.selectCategory('Shorts')" id="shortsTabShortcutBadge" class="hidden inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-medium bg-rose-500/10 text-rose-600 dark:text-rose-400 border border-rose-500/20 hover:bg-rose-500/15 transition-colors">
+                            <i data-lucide="zap" class="w-3.5 h-3.5"></i>
+                            <span id="shortsCountText">0 Shorts ayrı sekmede</span>
+                        </button>
+                    </div>
 
-            <div class="flex flex-wrap items-center gap-2 w-full sm:w-auto">
-                <!-- En Yeni vs Öncelik Sırası Seçici -->
-                <select id="sortOrderSelect" onchange="window.changeSortOrder(this.value)" class="px-3 py-1.5 text-xs sm:text-sm rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-700 dark:text-zinc-200 focus:outline-none focus:ring-2 focus:ring-rose-500/50 transition-all">
-                    <option value="newest">🕒 En Yeni Videolar</option>
-                    <option value="priority">★ Öncelik Sırası (#1 → #N)</option>
-                </select>
+                    <div class="flex flex-wrap items-center gap-2 w-full sm:w-auto">
+                        <!-- En Yeni vs Öncelik Sırası Seçici -->
+                        <select id="sortOrderSelect" onchange="window.changeSortOrder(this.value)" class="px-3 py-1.5 text-xs sm:text-sm rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-700 dark:text-zinc-200 focus:outline-none focus:ring-2 focus:ring-rose-500/50 transition-all">
+                            <option value="newest">🕒 En Yeni Videolar</option>
+                            <option value="priority">★ Öncelik Sırası (#1 → #N)</option>
+                        </select>
 
-                <!-- Arama / Kanal İçi Hızlı Filtre -->
-                <div class="relative flex-1 sm:w-64">
-                    <i data-lucide="search" class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-zinc-400"></i>
-                    <input type="text" id="searchInput" oninput="window.resetVisibleLimitAndRender()" placeholder="Başlık veya kanal ara..." class="w-full pl-9 pr-3 py-1.5 text-sm rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 focus:outline-none focus:ring-2 focus:ring-rose-500/50 transition-all">
+                        <!-- Arama / Kanal İçi Hızlı Filtre -->
+                        <div class="relative flex-1 sm:w-64">
+                            <i data-lucide="search" class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-zinc-400"></i>
+                            <input type="text" id="searchInput" oninput="window.resetVisibleLimitAndRender()" placeholder="Başlık veya kanal ara..." class="w-full pl-9 pr-3 py-1.5 text-sm rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 focus:outline-none focus:ring-2 focus:ring-rose-500/50 transition-all">
+                        </div>
+                    </div>
                 </div>
-            </div>
-        </div>
 
-        <!-- Yükleniyor İskeleti -->
-        <div id="loadingGrid" class="odak-video-grid"></div>
+                <!-- Yükleniyor İskeleti -->
+                <div id="loadingGrid" class="odak-video-grid"></div>
 
-        <!-- Video Kartları Izgarası -->
-        <div id="videoGrid" class="hidden odak-video-grid"></div>
+                <!-- Video Kartları Izgarası -->
+                <div id="videoGrid" class="hidden odak-video-grid"></div>
 
-        <!-- Daha Fazla Göster Butonu -->
-        <div id="loadMoreContainer" class="hidden mt-8 flex justify-center">
-            <button onclick="window.loadMoreVideos()" class="px-5 py-2.5 rounded-xl bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 text-xs sm:text-sm font-semibold hover:opacity-90 transition-opacity shadow-sm">
-                Daha Fazla Video Göster (<span id="remainingVideosCount">0</span>)
-            </button>
-        </div>
+                <!-- Daha Fazla Göster Butonu -->
+                <div id="loadMoreContainer" class="hidden mt-8 flex justify-center">
+                    <button onclick="window.loadMoreVideos()" class="px-5 py-2.5 rounded-xl bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 text-xs sm:text-sm font-semibold hover:opacity-90 transition-opacity shadow-sm">
+                        Daha Fazla Video Göster (<span id="remainingVideosCount">0</span>)
+                    </button>
+                </div>
 
-        <!-- Boş Durum -->
-        <div id="emptyState" class="hidden flex-col items-center justify-center text-center py-20 px-4">
-            <div class="w-16 h-16 rounded-2xl bg-zinc-100 dark:bg-zinc-900 flex items-center justify-center text-zinc-400 mb-4 border border-zinc-200 dark:border-zinc-800">
-                <i data-lucide="tv-2" class="w-8 h-8"></i>
-            </div>
-            <h3 id="emptyStateTitle" class="text-lg font-semibold mb-1">Gösterilecek video bulunamadı</h3>
-            <p id="emptyStateDesc" class="text-sm text-zinc-500 dark:text-zinc-400 max-w-md mb-6">
-                Bu kategoride henüz video yok veya "İzlenenleri Gizle" aktif olduğu için tüm videolar gizlendi.
-            </p>
-            <button onclick="window.openManageModal('channels')" class="px-4 py-2.5 rounded-xl bg-rose-600 text-white text-sm font-medium hover:bg-rose-700 transition-colors">
-                Kanal Ekle veya CSV Yükle
-            </button>
-        </div>
+                <!-- Boş Durum -->
+                <div id="emptyState" class="hidden flex-col items-center justify-center text-center py-20 px-4">
+                    <div class="w-16 h-16 rounded-2xl bg-zinc-100 dark:bg-zinc-900 flex items-center justify-center text-zinc-400 mb-4 border border-zinc-200 dark:border-zinc-800">
+                        <i data-lucide="tv-2" class="w-8 h-8"></i>
+                    </div>
+                    <h3 id="emptyStateTitle" class="text-lg font-semibold mb-1">Gösterilecek video bulunamadı</h3>
+                    <p id="emptyStateDesc" class="text-sm text-zinc-500 dark:text-zinc-400 max-w-md mb-6">
+                        Bu kategoride henüz video yok veya "İzlenenleri Gizle" aktif olduğu için tüm videolar gizlendi.
+                    </p>
+                    <button onclick="window.openManageModal('channels')" class="px-4 py-2.5 rounded-xl bg-rose-600 text-white text-sm font-medium hover:bg-rose-700 transition-colors">
+                        Kanal Ekle veya CSV Yükle
+                    </button>
+                </div>
             </div>
         </div>
     </main>
@@ -951,7 +951,7 @@
             lucide.createIcons();
         }
 
-        // --- GITHUB ACTIONS videos.json OKUYUCU (GitHub Raw Öncelikli) ---
+        // --- GITHUB ACTIONS videos.json OKUYUCU (Yerel/Pages Öncelikli, GitHub Raw Yedek) ---
         const GITHUB_RAW_VIDEOS_URL = "https://raw.githubusercontent.com/Genadi-Traychev/odaktube/main/videos.json";
 
         async function parseAndApplyVideosJson(res) {
@@ -983,17 +983,17 @@
         async function loadVideosJsonFeed() {
             const bust = Date.now();
             try {
-                const rawRes = await fetch(`${GITHUB_RAW_VIDEOS_URL}?_t=${bust}`, { cache: "no-store" });
-                if (await parseAndApplyVideosJson(rawRes)) {
+                const localRes = await fetch(`./videos.json?_t=${bust}`, { cache: "no-store" });
+                if (await parseAndApplyVideosJson(localRes)) {
                     return true;
                 }
             } catch (e) {
-                console.warn("GitHub raw videos.json okunamadı, yerel yedek deneniyor:", e);
+                console.warn("Yerel videos.json okunamadı, GitHub raw deneniyor:", e);
             }
 
             try {
-                const localRes = await fetch(`./videos.json?_t=${bust}`, { cache: "no-store" });
-                return await parseAndApplyVideosJson(localRes);
+                const rawRes = await fetch(`${GITHUB_RAW_VIDEOS_URL}?_t=${bust}`, { cache: "no-store" });
+                return await parseAndApplyVideosJson(rawRes);
             } catch (e) {
                 return false;
             }
@@ -1463,7 +1463,6 @@
             const sourceList = isShortsTab ? state.shorts : state.videos;
             const channelFilterQuery = (document.getElementById("sidebarChannelSearch")?.value || "").toLowerCase().trim();
 
-            // Count items per channel within active category/tab scope
             const countMap = new Map();
             let scopedTotalCount = 0;
             for (const item of sourceList) {
@@ -1474,7 +1473,6 @@
                 countMap.set(item.channelId, (countMap.get(item.channelId) || 0) + 1);
             }
 
-            // Build channel list synced with active category
             let relevantChannels = state.channels.filter(ch => {
                 if (isShortsTab || state.selectedCategory === "Tümü") return true;
                 return ch.category === state.selectedCategory;
@@ -1484,12 +1482,10 @@
                 relevantChannels = [...state.channels];
             }
 
-            // Sort alphabetically by channel name
             const sortedChannels = [...relevantChannels].sort((a, b) =>
                 decodeHtmlEntities(a.name).localeCompare(decodeHtmlEntities(b.name), "tr", { sensitivity: "base" })
             );
 
-            // If selectedChannelId is not in sortedChannels (e.g., user switched category), reset to "all"
             if (state.selectedChannelId !== "all" && !sortedChannels.some(c => c.id === state.selectedChannelId)) {
                 state.selectedChannelId = "all";
             }
