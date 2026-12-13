@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>OdakTube Cloud — Dikkat Dağıtmayan YouTube Akışı</title>
 
+    <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="OdakTube">
@@ -504,29 +505,11 @@
             videos: [],
             shorts: [],
             lastCacheSavedAt: 0,
-            lastLocalMutationAt: 0,
             visibleLimit: PAGE_BATCH_SIZE,
             currentPlayingVideoId: null,
-            lastCloudError: ""
+            lastCloudError: "",
+            generatedAt: ""
         };
-
-        function mergePreservingOrder(currentOrder, incomingItems) {
-            const base = Array.isArray(currentOrder) ? [...currentOrder] : [];
-            const seen = new Set(base);
-            if (Array.isArray(incomingItems)) {
-                for (const item of incomingItems) {
-                    if (typeof item === "string" && item.trim() && !seen.has(item)) {
-                        base.push(item);
-                        seen.add(item);
-                    }
-                }
-            }
-            return base;
-        }
-
-        function markLocalMutation() {
-            state.lastLocalMutationAt = Date.now();
-        }
 
         function saveVideosToCache() {
             try {
@@ -579,12 +562,16 @@
         }
 
         function ensureCategoriesIncludeChannelCategories() {
-            const merged = mergePreservingOrder(
-                state.categories,
-                state.channels.map(ch => ch.category).filter(Boolean)
-            );
-            if (JSON.stringify(merged) !== JSON.stringify(state.categories)) {
-                state.categories = merged;
+            const set = new Set(state.categories);
+            let added = false;
+            for (const ch of state.channels) {
+                if (ch.category && !set.has(ch.category)) {
+                    set.add(ch.category);
+                    added = true;
+                }
+            }
+            if (added) {
+                state.categories = Array.from(set);
                 localStorage.setItem("odaktube_categories", JSON.stringify(state.categories));
             }
         }
@@ -639,8 +626,7 @@
                         channels: state.channels,
                         watchedIds: state.watchedIds,
                         youtubeApiKey: state.youtubeApiKey || "",
-                        updatedAt: new Date().toISOString(),
-                        clientMutatedAt: state.lastLocalMutationAt || Date.now()
+                        updatedAt: new Date().toISOString()
                     }, { merge: true });
                     state.lastCloudError = "";
                     setSyncIndicator("synced");
@@ -715,25 +701,10 @@
                     state.lastCloudError = "";
                     if (snapshot.exists()) {
                         const data = snapshot.data();
-                        const remoteMutatedAt = Number(data.clientMutatedAt) || 0;
-                        const hasRecentLocalMutation = (Date.now() - state.lastLocalMutationAt) < 10000 && state.lastLocalMutationAt > remoteMutatedAt;
-
-                        if (hasRecentLocalMutation) {
-                            setSyncIndicator("synced");
-                            return;
-                        }
-
                         const prevChannelsJson = JSON.stringify(state.channels);
 
-                        if (Array.isArray(data.categories) && data.categories.length > 0) {
-                            state.categories = mergePreservingOrder(
-                                state.categories.length > 0 ? state.categories : data.categories,
-                                data.categories
-                            );
-                        }
-                        if (Array.isArray(data.channels) && data.channels.length > 0) {
-                            state.channels = data.channels;
-                        }
+                        if (Array.isArray(data.categories) && data.categories.length > 0) state.categories = data.categories;
+                        if (Array.isArray(data.channels)) state.channels = data.channels;
                         if (Array.isArray(data.watchedIds)) state.watchedIds = data.watchedIds;
                         if (typeof data.youtubeApiKey === "string") state.youtubeApiKey = data.youtubeApiKey;
 
@@ -863,14 +834,21 @@
             lucide.createIcons();
         }
 
-        async function parseAndApplyVideosJson(res) {
-            if (!res || !res.ok) return false;
+        async function fetchVideosJson(url) {
+            const sep = url.includes("?") ? "&" : "?";
+            const res = await fetch(`${url}${sep}_t=${Date.now()}`, { cache: "no-store" });
+            if (!res || !res.ok) throw new Error(`HTTP ${res ? res.status : "?"}`);
             const data = await res.json();
-            if (!data || !Array.isArray(data.videos)) return false;
+            if (!data || !Array.isArray(data.videos)) throw new Error("Geçersiz videos.json");
+            return data;
+        }
+
+        function applyVideosData(data) {
+            state.generatedAt = data.generatedAt || "";
 
             if (Array.isArray(data.categories) && data.categories.length > 0) {
-                // Kullanıcının #1 -> #N öncelik sırasını koru, yeni kategorileri sona ekle
-                state.categories = mergePreservingOrder(state.categories, data.categories);
+                const merged = new Set([...data.categories, ...state.categories]);
+                state.categories = Array.from(merged);
                 try {
                     localStorage.setItem("odaktube_categories", JSON.stringify(state.categories));
                 } catch (e) {}
@@ -885,7 +863,6 @@
             saveVideosToCache();
             document.getElementById("loadingGrid").classList.add("hidden");
             renderVideos();
-            return true;
         }
 
         let activeJsonFeedPromise = null;
@@ -893,15 +870,18 @@
         async function loadVideosJsonFeed() {
             if (activeJsonFeedPromise) return activeJsonFeedPromise;
             activeJsonFeedPromise = (async () => {
-                const bust = Date.now();
                 try {
-                    const localRes = await fetch(`./videos.json?_t=${bust}`, { cache: "no-store" });
-                    if (await parseAndApplyVideosJson(localRes)) return true;
-                } catch (e) {}
+                    const results = await Promise.allSettled([
+                        fetchVideosJson("./videos.json"),
+                        fetchVideosJson(GITHUB_RAW_VIDEOS_URL)
+                    ]);
+                    const datas = results.filter(r => r.status === "fulfilled").map(r => r.value);
+                    if (datas.length === 0) return false;
 
-                try {
-                    const rawRes = await fetch(`${GITHUB_RAW_VIDEOS_URL}?_t=${bust}`, { cache: "no-store" });
-                    return await parseAndApplyVideosJson(rawRes);
+                    const ts = d => Date.parse(d.generatedAt) || 0;
+                    datas.sort((a, b) => ts(b) - ts(a));
+                    applyVideosData(datas[0]);
+                    return true;
                 } catch (e) {
                     return false;
                 } finally {
@@ -1015,7 +995,6 @@
                 }
                 const finalName = decodeHtmlEntities(manualName || resolved.name || resolved.id);
                 state.channels.unshift({ id: resolved.id, name: finalName, category });
-                markLocalMutation();
                 inputEl.value = "";
                 nameEl.value = "";
                 statusEl.textContent = "";
@@ -1094,7 +1073,12 @@
             if (refreshIcon) refreshIcon.classList.add("animate-spin");
             try {
                 if (isManualRefresh && await loadVideosJsonFeed()) {
-                    if (runId === activeFetchRunId) showToast("videos.json üzerinden güncellendi!", "success");
+                    if (runId === activeFetchRunId) {
+                        const when = state.generatedAt
+                            ? new Date(state.generatedAt).toLocaleString("tr-TR", { day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" })
+                            : "";
+                        showToast(when ? `videos.json yenilendi (üretim: ${when})` : "videos.json yenilendi!", "success");
+                    }
                     return;
                 }
 
@@ -1185,30 +1169,23 @@
                 state.selectedCategory = "Tümü";
             }
 
-            const mainHtml = categoryTabs
-                .filter((cat) => {
-                    if (cat === "Tümü") return true;
-                    const count = state.videos.filter(v => v.category === cat).length;
-                    return count > 0 || state.selectedCategory === cat;
-                })
-                .map((cat) => {
-                    const priorityIndex = state.categories.indexOf(cat);
-                    const isActive = state.selectedCategory === cat;
-                    const count = cat === "Tümü" ? state.videos.length : state.videos.filter(v => v.category === cat).length;
-                    const rankBadge = priorityIndex !== -1
-                        ? `<span class="inline-flex items-center justify-center px-1.5 py-0.2 rounded-md text-[10px] font-bold ${isActive ? "bg-white/20 text-white" : "bg-zinc-200 dark:bg-zinc-800 text-rose-600 dark:text-rose-400"}">#${priorityIndex + 1}</span>`
-                        : "";
-                    return `
-                        <button type="button" onclick="window.selectCategory('${escapeHtml(cat)}')" 
-                            class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium whitespace-nowrap transition-all flex items-center gap-1.5 ${
-                                isActive ? "bg-rose-600 text-white shadow-sm shadow-rose-600/20" : "bg-zinc-100 dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400 hover:bg-zinc-200/70 dark:hover:bg-zinc-800"
-                            }">
-                            ${rankBadge}
-                            <span>${escapeHtml(decodeHtmlEntities(cat))}</span>
-                            <span class="text-[11px] px-1.5 py-0.2 rounded-full ${isActive ? "bg-white/20 text-white" : "bg-zinc-200/80 dark:bg-zinc-800 text-zinc-500"}">${count}</span>
-                        </button>
-                    `;
-                }).join("");
+            const mainHtml = categoryTabs.map((cat, idx) => {
+                const isActive = state.selectedCategory === cat;
+                const count = cat === "Tümü" ? state.videos.length : state.videos.filter(v => v.category === cat).length;
+                const rankBadge = cat !== "Tümü"
+                    ? `<span class="inline-flex items-center justify-center px-1.5 py-0.2 rounded-md text-[10px] font-bold ${isActive ? "bg-white/20 text-white" : "bg-zinc-200 dark:bg-zinc-800 text-rose-600 dark:text-rose-400"}">#${idx}</span>`
+                    : "";
+                return `
+                    <button type="button" onclick="window.selectCategory('${escapeHtml(cat)}')" 
+                        class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium whitespace-nowrap transition-all flex items-center gap-1.5 ${
+                            isActive ? "bg-rose-600 text-white shadow-sm shadow-rose-600/20" : "bg-zinc-100 dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400 hover:bg-zinc-200/70 dark:hover:bg-zinc-800"
+                        }">
+                        ${rankBadge}
+                        <span>${escapeHtml(decodeHtmlEntities(cat))}</span>
+                        <span class="text-[11px] px-1.5 py-0.2 rounded-full ${isActive ? "bg-white/20 text-white" : "bg-zinc-200/80 dark:bg-zinc-800 text-zinc-500"}">${count}</span>
+                    </button>
+                `;
+            }).join("");
 
             const isShortsActive = state.selectedCategory === "Shorts";
             const shortsHtml = `
@@ -1429,7 +1406,6 @@
         window.changeSortOrder = async function(order) {
             state.sortOrder = order;
             state.visibleLimit = PAGE_BATCH_SIZE;
-            markLocalMutation();
             renderVideos();
             await persistState();
         };
@@ -1438,7 +1414,6 @@
             const idx = state.watchedIds.indexOf(videoId);
             if (idx === -1) state.watchedIds.push(videoId);
             else state.watchedIds.splice(idx, 1);
-            markLocalMutation();
             renderVideos();
             await persistState();
         };
@@ -1494,7 +1469,6 @@
         window.markCurrentVideoWatched = async function() {
             if (state.currentPlayingVideoId && !state.watchedIds.includes(state.currentPlayingVideoId)) {
                 state.watchedIds.push(state.currentPlayingVideoId);
-                markLocalMutation();
                 renderVideos();
                 await persistState();
             }
@@ -1612,7 +1586,6 @@
             const targetIndex = index + delta;
             if (targetIndex < 0 || targetIndex >= state.categories.length) return;
             [state.categories[index], state.categories[targetIndex]] = [state.categories[targetIndex], state.categories[index]];
-            markLocalMutation();
             renderManageLists();
             renderVideos();
             await persistState();
@@ -1623,7 +1596,6 @@
             const channelId = state.channels[index].id;
             state.videos.forEach(v => { if (v.channelId === channelId) v.category = newCategory; });
             state.shorts.forEach(v => { if (v.channelId === channelId) v.category = newCategory; });
-            markLocalMutation();
             saveVideosToCache();
             renderVideos();
             await persistState();
@@ -1633,7 +1605,6 @@
             const removed = state.channels.splice(index, 1)[0];
             state.videos = state.videos.filter(v => v.channelId !== removed.id);
             state.shorts = state.shorts.filter(v => v.channelId !== removed.id);
-            markLocalMutation();
             saveVideosToCache();
             renderManageLists();
             renderVideos();
@@ -1646,7 +1617,6 @@
             const name = input.value.trim();
             if (!name || state.categories.some(c => c.toLowerCase() === name.toLowerCase())) return;
             state.categories.push(name);
-            markLocalMutation();
             input.value = "";
             renderManageLists();
             renderCategoryTabs();
@@ -1660,7 +1630,6 @@
             state.channels.forEach(ch => { if (ch.category === removedCat) ch.category = fallbackCat; });
             state.videos.forEach(v => { if (v.category === removedCat) v.category = fallbackCat; });
             state.shorts.forEach(v => { if (v.category === removedCat) v.category = fallbackCat; });
-            markLocalMutation();
             saveVideosToCache();
             renderManageLists();
             renderVideos();
@@ -1670,7 +1639,6 @@
         window.saveYoutubeApiKey = async function(e) {
             e.preventDefault();
             state.youtubeApiKey = document.getElementById("youtubeApiKeyInput").value.trim();
-            markLocalMutation();
             await persistState();
             showToast("API anahtarı kaydedildi.", "success");
         };
@@ -1714,7 +1682,6 @@
                 }
                 event.target.value = "";
                 if (addedCount > 0) {
-                    markLocalMutation();
                     renderManageLists();
                     await persistState();
                     showToast(`${addedCount} yeni kanal eklendi!`, "success");
@@ -1752,7 +1719,6 @@
                     state.categories = data.categories;
                     state.channels = data.channels;
                     state.watchedIds = Array.isArray(data.watchedIds) ? data.watchedIds : [];
-                    markLocalMutation();
                     ensureCategoriesIncludeChannelCategories();
                     renderManageLists();
                     await persistState();
