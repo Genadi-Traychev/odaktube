@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:11:32.104608+00:00",
+  "generatedAt": "2026-12-13T16:28:07.401273+00:00",
   "categories": [
     "Akademik",
     "Siyaset",
@@ -13,47 +13,58 @@
   ],
   "videos": [
     {
-      "id": "gEknTEe8XyM",
-      "title": "ÖZET | Türk Telekom - Trabzonspor | Türkiye Sigorta Basketbol Süper Ligi",
-      "link": "https://www.youtube.com/watch?v=gEknTEe8XyM",
-      "pubDate": "2026-12-13T13:09:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gEknTEe8XyM/mqdefault.jpg",
+      "id": "-O-Zq3ULY4s",
+      "title": "\"SON YILLARIN EN KUVVETLİ TAKIMI!\" | Fenerbahçe - Trabzonspor İlk 11'ler, Salah, Greenwood, Oğuz",
+      "link": "https://www.youtube.com/watch?v=-O-Zq3ULY4s",
+      "pubDate": "2026-12-13T15:55:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-O-Zq3ULY4s/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isShort": false
+    },
+    {
+      "id": "6sEjC7g7GN4",
+      "title": "Fenerbahçe - Trabzonspor | Dev Derbi Öncesi Son Gelişmeler & Özel Röportajlar! | beIN Süper Lig",
+      "link": "https://www.youtube.com/watch?v=6sEjC7g7GN4",
+      "pubDate": "2026-12-13T15:53:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6sEjC7g7GN4/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isShort": false
     },
     {
-      "id": "UT_j58TvUXM",
-      "title": "Boluspor - İstanbulspor | 18. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=UT_j58TvUXM",
-      "pubDate": "2026-12-13T12:58:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UT_j58TvUXM/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
+      "id": "YAqTvR-iBzk",
+      "title": "Made in Europe Kapısında Kaldık: Suç Brüksel'de mi, Ankara'da mı?",
+      "link": "https://www.youtube.com/watch?v=YAqTvR-iBzk",
+      "pubDate": "2026-12-13T15:16:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YAqTvR-iBzk/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isShort": false
+    },
+    {
+      "id": "PjNGhpk-RoM",
+      "title": "KAYIPSIZ GEÇİLDİ! | EYÜPSPOR 0-4 GALATASARAY | DAKİKA DAKİKA ANALİZ",
+      "link": "https://www.youtube.com/watch?v=PjNGhpk-RoM",
+      "pubDate": "2026-12-13T14:30:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PjNGhpk-RoM/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
       "category": "Spor",
       "isShort": false
     },
     {
-      "id": "H6iWt4gWqkY",
-      "title": "Bandırmaspor - Kayserispor | 18. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=H6iWt4gWqkY",
-      "pubDate": "2026-12-13T12:52:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/H6iWt4gWqkY/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isShort": false
-    },
-    {
-      "id": "eKVgc_zrBeA",
-      "title": "Kocaelispor - Gençlerbirliği - Highlights/Özet | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=eKVgc_zrBeA",
-      "pubDate": "2026-12-13T12:49:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/eKVgc_zrBeA/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
+      "id": "3uGi2bHWIEE",
+      "title": "Fonda Vurgun Yiyenler Kartal'dan Ne Mesaj Verdi? Özgür Özel, Dutlulu Krizini Çözdü mü? #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=3uGi2bHWIEE",
+      "pubDate": "2026-12-13T14:07:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3uGi2bHWIEE/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset",
       "isShort": false
     },
     {
@@ -233,17 +244,6 @@
       "isShort": false
     },
     {
-      "id": "KSCG2NMnFno",
-      "title": "Ankara’da “Halk İçin Bütçe, Demokratik Türkiye” Mitingi | Binlerce kişi Tandoğan’da! #CANLI",
-      "link": "https://www.youtube.com/watch?v=KSCG2NMnFno",
-      "pubDate": "2026-12-13T00:21:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KSCG2NMnFno/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset",
-      "isShort": false
-    },
-    {
       "id": "Sc0dtqN6o5A",
       "title": "FENERBAHÇE'DEN DERBİ ZAFERİ | Beşiktaş'ın Sorunu Sakatlıklar, Pablo Laso, Shane Larkin, Jasikevičius",
       "link": "https://www.youtube.com/watch?v=Sc0dtqN6o5A",
@@ -252,17 +252,6 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
-      "isShort": false
-    },
-    {
-      "id": "vF8ZHzseV-I",
-      "title": "TBMM'de 2027 bütçe görüşmeleri altıncı gününde devam ediyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=vF8ZHzseV-I",
-      "pubDate": "2026-12-12T21:50:40+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vF8ZHzseV-I/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset",
       "isShort": false
     },
     {
@@ -351,17 +340,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik",
-      "isShort": false
-    },
-    {
-      "id": "NoTIx8O34Z4",
-      "title": "Fenerbahçe - Trabzonspor | Maç Öncesi Takımlardan Son Gelişmeler | Derbiye Doğru",
-      "link": "https://www.youtube.com/watch?v=NoTIx8O34Z4",
-      "pubDate": "2026-12-12T16:48:51+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NoTIx8O34Z4/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isShort": false
     },
     {
@@ -1410,17 +1388,6 @@
       "isShort": false
     },
     {
-      "id": "3MkT8E3uwQI",
-      "title": "CANLI BİLGİSAYARLAR | O KONU BİRAZ ŞEY #16 | ÖZGÜR MUMCU",
-      "link": "https://www.youtube.com/watch?v=3MkT8E3uwQI",
-      "pubDate": "2026-12-07T18:59:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3MkT8E3uwQI/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
-      "isShort": false
-    },
-    {
       "id": "kCbRf3bCxZc",
       "title": "Merkez Bankası Ve Fed Faizi Ne Yapacak? & Kur Yeni Siyasi Krizleri Kaldırmaz! | Atilla Yeşilada",
       "link": "https://www.youtube.com/watch?v=kCbRf3bCxZc",
@@ -1440,17 +1407,6 @@
       "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
       "channelName": "Başka Sinema",
       "category": "Müzik",
-      "isShort": false
-    },
-    {
-      "id": "zKQoaTfUvlQ",
-      "title": "Fon Vurgununda Yine Fatma Betül Sayan: Tera'da da varmış, kimse satamazken o satmış: #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=zKQoaTfUvlQ",
-      "pubDate": "2026-12-07T14:08:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/zKQoaTfUvlQ/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset",
       "isShort": false
     },
     {
@@ -3216,6 +3172,160 @@
   ],
   "shorts": [
     {
+      "id": "aoA-Arwnly8",
+      "title": "Onur Alp Yılmaz: \"Türkiye'nin bütün meseleleri Kürt sorunuyla iç içe\" #shorts",
+      "link": "https://www.youtube.com/shorts/aoA-Arwnly8",
+      "pubDate": "2026-12-13T16:15:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/aoA-Arwnly8/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset",
+      "isShort": true
+    },
+    {
+      "id": "qCmgMVUQ84A",
+      "title": "⚽️ İki güzel hareket!👉 Mason Greenwood’un kafa vuruşunda, Andre Onana’dan kurtarış… #shorts",
+      "link": "https://www.youtube.com/shorts/qCmgMVUQ84A",
+      "pubDate": "2026-12-13T16:14:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qCmgMVUQ84A/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isShort": true
+    },
+    {
+      "id": "BtZ2CpLGsSk",
+      "title": "Thomas Reis, Fenerbahçe yedek kulübesiyle mücadele öncesinde selamlaştı. #shorts",
+      "link": "https://www.youtube.com/shorts/BtZ2CpLGsSk",
+      "pubDate": "2026-12-13T16:06:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/BtZ2CpLGsSk/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isShort": true
+    },
+    {
+      "id": "Z7TZzXy-MUk",
+      "title": "Şaban Masayı Topluyor #arzufilm #tosunpaşa #kemalsunal #adilenaşit #ayşengruda",
+      "link": "https://www.youtube.com/shorts/Z7TZzXy-MUk",
+      "pubDate": "2026-12-13T16:00:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Z7TZzXy-MUk/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik",
+      "isShort": true
+    },
+    {
+      "id": "SIpC36AUMb8",
+      "title": "Dev Derbi Öncesinde Mohamed Salah... #shorts #trabzonspor",
+      "link": "https://www.youtube.com/shorts/SIpC36AUMb8",
+      "pubDate": "2026-12-13T15:40:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SIpC36AUMb8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isShort": true
+    },
+    {
+      "id": "DpjZaI8ipmc",
+      "title": "⚡️ Mason Greenwood, taraftarları selamlıyor! #shorts #fenerbahçe",
+      "link": "https://www.youtube.com/shorts/DpjZaI8ipmc",
+      "pubDate": "2026-12-13T15:39:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DpjZaI8ipmc/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isShort": true
+    },
+    {
+      "id": "6p76aABl-xI",
+      "title": "👋 Mohamed Salah, Trabzonspor tribünlerini selamlıyor! #shorts #trabzonspor",
+      "link": "https://www.youtube.com/shorts/6p76aABl-xI",
+      "pubDate": "2026-12-13T15:37:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6p76aABl-xI/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isShort": true
+    },
+    {
+      "id": "3bu88rj8Zi0",
+      "title": "✨ Fenerbahçeli oyuncular, tribünleri selamladı! #shorts #fenerbahçe",
+      "link": "https://www.youtube.com/shorts/3bu88rj8Zi0",
+      "pubDate": "2026-12-13T15:35:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3bu88rj8Zi0/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isShort": true
+    },
+    {
+      "id": "VHvcPevhlA0",
+      "title": "🔴🔵 Trabzonspor sahada! #trabzonspor #shorts",
+      "link": "https://www.youtube.com/shorts/VHvcPevhlA0",
+      "pubDate": "2026-12-13T15:34:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VHvcPevhlA0/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isShort": true
+    },
+    {
+      "id": "fGcXyEW1GY8",
+      "title": "Üniversitelerin eğitim yılı 3 yıla mı inmeli, 5 yıla mı çıkmalı? Erhan Erkut anlatıyor #shorts",
+      "link": "https://www.youtube.com/shorts/fGcXyEW1GY8",
+      "pubDate": "2026-12-13T15:15:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fGcXyEW1GY8/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset",
+      "isShort": true
+    },
+    {
+      "id": "j2WEx__Yf0k",
+      "title": "Bahçeli’nin kayyum açıklaması | Deniz Zeyrek",
+      "link": "https://www.youtube.com/shorts/j2WEx__Yf0k",
+      "pubDate": "2026-12-13T14:55:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/j2WEx__Yf0k/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset",
+      "isShort": true
+    },
+    {
+      "id": "nh5LdSQICNQ",
+      "title": "Hocam Tahta Kırılmadı #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
+      "link": "https://www.youtube.com/shorts/nh5LdSQICNQ",
+      "pubDate": "2026-12-13T14:00:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nh5LdSQICNQ/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik",
+      "isShort": true
+    },
+    {
+      "id": "zx3dBh5m_Ao",
+      "title": "Arkamda oluşan sıradan ben sorumlu değilim.",
+      "link": "https://www.youtube.com/shorts/zx3dBh5m_Ao",
+      "pubDate": "2026-12-13T14:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/zx3dBh5m_Ao/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isShort": true
+    },
+    {
+      "id": "0iq-LYgPeVg",
+      "title": "Tag Heuer tarihine geçen iki ikon!",
+      "link": "https://www.youtube.com/shorts/0iq-LYgPeVg",
+      "pubDate": "2026-12-13T13:27:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0iq-LYgPeVg/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
+      "isShort": true
+    },
+    {
       "id": "2JxmaONWKCY",
       "title": "İstanbul Şimdi Size Daha Yakın ✨",
       "link": "https://www.youtube.com/shorts/2JxmaONWKCY",
@@ -3235,39 +3345,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isShort": true
-    },
-    {
-      "id": "UEW0T4BbSSA",
-      "title": "⚽ Florent Hasani, harika bir kaydederek hat-trick'i tamamlıyor! #shorts #kayserispor",
-      "link": "https://www.youtube.com/shorts/UEW0T4BbSSA",
-      "pubDate": "2026-12-13T12:45:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UEW0T4BbSSA/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isShort": true
-    },
-    {
-      "id": "L0j6OxNSC84",
-      "title": "🟡⚫ İstanbulspor'un Boluspor deplasmanında 7 dakika içerisinde yaşadığı 2 farklı sekans... #shorts",
-      "link": "https://www.youtube.com/shorts/L0j6OxNSC84",
-      "pubDate": "2026-12-13T12:39:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/L0j6OxNSC84/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isShort": true
-    },
-    {
-      "id": "TeLNZanR7Ns",
-      "title": "⚽ @mislicom ile maçın golü! Berkan Kutlu'nun kazandığı topta Florian Aye golü buluyor!",
-      "link": "https://www.youtube.com/shorts/TeLNZanR7Ns",
-      "pubDate": "2026-12-13T12:36:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TeLNZanR7Ns/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isShort": true
     },
     {
@@ -3700,17 +3777,6 @@
       "isShort": true
     },
     {
-      "id": "wjbSyklQH7A",
-      "title": "Bülent Timurlenk: ''İzleyicinin zekasını hafife alır gibi davranma''",
-      "link": "https://www.youtube.com/shorts/wjbSyklQH7A",
-      "pubDate": "2026-12-12T10:30:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wjbSyklQH7A/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isShort": true
-    },
-    {
       "id": "uTRDCh2nRpE",
       "title": "f*cking snakes.",
       "link": "https://www.youtube.com/shorts/uTRDCh2nRpE",
@@ -3807,17 +3873,6 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset",
-      "isShort": true
-    },
-    {
-      "id": "7h3-FHv9uMU",
-      "title": "\"TEK BİR ŞEY ABARTILMIYOR: BAŞARILARI\"",
-      "link": "https://www.youtube.com/shorts/7h3-FHv9uMU",
-      "pubDate": "2026-12-12T06:00:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/7h3-FHv9uMU/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
-      "category": "Spor",
       "isShort": true
     },
     {
@@ -3931,17 +3986,6 @@
       "isShort": true
     },
     {
-      "id": "8yqsq2vohGI",
-      "title": "Gözlerimden Ateş Çıkaramıyorum #arzufilm #tosunpaşa #kemalsunal #adilenaşit #ayşengruda",
-      "link": "https://www.youtube.com/shorts/8yqsq2vohGI",
-      "pubDate": "2026-12-11T14:00:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8yqsq2vohGI/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik",
-      "isShort": true
-    },
-    {
       "id": "aHMvPvioEI8",
       "title": "Karşıdan top yerine bir canavar gelirse....",
       "link": "https://www.youtube.com/shorts/aHMvPvioEI8",
@@ -3961,17 +4005,6 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset",
-      "isShort": true
-    },
-    {
-      "id": "WnS3K1nYidI",
-      "title": "Babaparatoru Tanıtırken Bizim Haller #shorts #sütkardeşler #kemalsunal #halitakçatepe #şenerşen",
-      "link": "https://www.youtube.com/shorts/WnS3K1nYidI",
-      "pubDate": "2026-12-11T12:00:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WnS3K1nYidI/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik",
       "isShort": true
     },
     {
@@ -4162,17 +4195,6 @@
       "isShort": true
     },
     {
-      "id": "XjAopsT_HGg",
-      "title": "Merkez Bankası faizi %36 ise bankalar neden %39 ödüyor?",
-      "link": "https://www.youtube.com/shorts/XjAopsT_HGg",
-      "pubDate": "2026-12-10T16:30:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XjAopsT_HGg/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isShort": true
-    },
-    {
       "id": "4D52wuZdLsM",
       "title": "This is the kind of life I'm working towards",
       "link": "https://www.youtube.com/shorts/4D52wuZdLsM",
@@ -4214,17 +4236,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isShort": true
-    },
-    {
-      "id": "RjWLUm9zICM",
-      "title": "Basına Sansür Nereye Kadar? | Deniz Zeyrek",
-      "link": "https://www.youtube.com/shorts/RjWLUm9zICM",
-      "pubDate": "2026-12-10T14:05:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/RjWLUm9zICM/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset",
       "isShort": true
     },
     {
@@ -4346,17 +4357,6 @@
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset",
-      "isShort": true
-    },
-    {
-      "id": "9e5KuHqKEE8",
-      "title": "Kalp kırıklığında da böyle oluyor mu peki?",
-      "link": "https://www.youtube.com/shorts/9e5KuHqKEE8",
-      "pubDate": "2026-12-09T17:45:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9e5KuHqKEE8/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
       "isShort": true
     },
     {
