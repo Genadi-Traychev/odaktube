@@ -2,15 +2,23 @@ name: Update OdakTube Videos JSON
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    # GitHub'ın zamanlayıcısı :00 ve :30 gibi yuvarlak dakikalarda çok yoğun olur
+    # ve çalıştırmaları sık sık atlar. Daha sakin dakikalara (7 ve 37) kaydırıldı.
+    - cron: "7,37 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+# Aynı anda iki çalıştırma birbirinin push'unu bozmasın.
+concurrency:
+  group: update-videos
+  cancel-in-progress: false
+
 jobs:
   build-videos-json:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -37,7 +45,17 @@ jobs:
           git add videos.json
           if git diff --staged --quiet; then
             echo "No changes in videos.json"
-          else
-            git commit -m "chore: update videos.json"
-            git push
+            exit 0
           fi
+          git commit -m "chore: update videos.json"
+          # Arada sen index.html vb. dosyaları commit'lediysen push reddedilmesin:
+          # önce güncel main'in üstüne al, çakışmada botun (yeni) videos.json'u kazansın.
+          for i in 1 2 3; do
+            if git pull --rebase -X theirs origin main && git push; then
+              exit 0
+            fi
+            echo "Push denemesi $i başarısız, tekrar deneniyor..."
+            sleep 5
+          done
+          echo "Push 3 denemede de başarısız oldu."
+          exit 1
