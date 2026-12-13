@@ -837,30 +837,47 @@
             const data = await res.json();
             if (!data || !Array.isArray(data.videos)) return false;
 
+            if (Array.isArray(data.categories) && data.categories.length > 0) {
+                const merged = new Set([...data.categories, ...state.categories]);
+                state.categories = Array.from(merged);
+                try {
+                    localStorage.setItem("odaktube_categories", JSON.stringify(state.categories));
+                } catch (e) {}
+            }
+
             state.videos = data.videos.map(v => ({ ...v, description: "", pubDate: new Date(v.pubDate), isShort: false }));
             state.shorts = Array.isArray(data.shorts)
                 ? data.shorts.map(v => ({ ...v, description: "", pubDate: new Date(v.pubDate), isShort: true }))
                 : [];
 
+            ensureCategoriesIncludeChannelCategories();
             saveVideosToCache();
             document.getElementById("loadingGrid").classList.add("hidden");
             renderVideos();
             return true;
         }
 
-        async function loadVideosJsonFeed() {
-            const bust = Date.now();
-            try {
-                const localRes = await fetch(`./videos.json?_t=${bust}`, { cache: "no-store" });
-                if (await parseAndApplyVideosJson(localRes)) return true;
-            } catch (e) {}
+        let activeJsonFeedPromise = null;
 
-            try {
-                const rawRes = await fetch(`${GITHUB_RAW_VIDEOS_URL}?_t=${bust}`, { cache: "no-store" });
-                return await parseAndApplyVideosJson(rawRes);
-            } catch (e) {
-                return false;
-            }
+        async function loadVideosJsonFeed() {
+            if (activeJsonFeedPromise) return activeJsonFeedPromise;
+            activeJsonFeedPromise = (async () => {
+                const bust = Date.now();
+                try {
+                    const localRes = await fetch(`./videos.json?_t=${bust}`, { cache: "no-store" });
+                    if (await parseAndApplyVideosJson(localRes)) return true;
+                } catch (e) {}
+
+                try {
+                    const rawRes = await fetch(`${GITHUB_RAW_VIDEOS_URL}?_t=${bust}`, { cache: "no-store" });
+                    return await parseAndApplyVideosJson(rawRes);
+                } catch (e) {
+                    return false;
+                } finally {
+                    activeJsonFeedPromise = null;
+                }
+            })();
+            return activeJsonFeedPromise;
         }
 
         async function fetchWithTimeout(url, timeoutMs = 2500) {
