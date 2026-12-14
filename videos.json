@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:31:00.617002+00:00",
+  "generatedAt": "2026-12-14T21:01:08.239882+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "_iKH_n0PB-k",
+      "title": "\"SERIE A'DA FORMA GİYEN STOPER...\" | Vlahovic Açıklamaları, Orkun Kökçü, Djalo, Cerny, Italiano",
+      "link": "https://www.youtube.com/watch?v=_iKH_n0PB-k",
+      "pubDate": "2026-12-14T20:39:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_iKH_n0PB-k/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "vFP8rcqxcmU",
+      "title": "Oğuz Kaan Salıcı CHP Genel Başkanlığına adaylığını açıklıyor! #CANLI",
+      "link": "https://www.youtube.com/watch?v=vFP8rcqxcmU",
+      "pubDate": "2026-12-14T20:38:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vFP8rcqxcmU/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "AfnBZ_uJRN8",
       "title": "Gaziantep FK - Beşiktaş Maç Sonu Teknik Direktör Volkan Demirel'in Açıklamaları",
@@ -303,18 +327,6 @@
       "isShort": false
     },
     {
-      "id": "8Qe60REZ9f4",
-      "title": "Bir Arada Yalnız filmi: Ölüm, aile ve şehirde yalnızlaşan insan | Ali Vatansever | Şehir Hepimizin",
-      "link": "https://www.youtube.com/watch?v=8Qe60REZ9f4",
-      "pubDate": "2026-12-14T13:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8Qe60REZ9f4/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "xMkOqFKXERE",
       "title": "''İNŞALLAH BARCELONA’YA GİTMEZ'' | Fenerbahçe 3-1 Trabzonspor, Mücadele & Oyun Gücü, Belözoğlu Farkı",
       "link": "https://www.youtube.com/watch?v=xMkOqFKXERE",
@@ -538,18 +550,6 @@
       "thumbnail": "https://i.ytimg.com/vi/PjNGhpk-RoM/mqdefault.jpg",
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "_iKH_n0PB-k",
-      "title": "GAZİANTEP FK - BEŞİKTAŞ MAÇ SONU CANLI | Bora Beyzade, Sercan Dikme, Fırat Günayer, Berkay Tokgöz",
-      "link": "https://www.youtube.com/watch?v=_iKH_n0PB-k",
-      "pubDate": "2026-12-13T14:18:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_iKH_n0PB-k/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": false
