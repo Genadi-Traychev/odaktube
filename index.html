@@ -508,6 +508,40 @@
             "Diğer"
         ];
 
+        const CATEGORY_ALIAS_MAP = {
+            "siyaset": "Siyaset/Gündem",
+            "gündem": "Siyaset/Gündem",
+            "siyaset / gündem": "Siyaset/Gündem",
+            "siyaset/gündem": "Siyaset/Gündem",
+            "kişisel gelişim": "Kişisel Gelişim",
+            "spor": "Spor",
+            "müzik": "Müzik",
+            "akademik": "Akademik & Mühendislik",
+            "mühendislik": "Akademik & Mühendislik",
+            "akademik & mühendislik": "Akademik & Mühendislik",
+            "akademik ve mühendislik": "Akademik & Mühendislik",
+            "kaynak": "Kaynak Teknolojileri",
+            "kaynak teknolojileri": "Kaynak Teknolojileri",
+            "sinema": "Sinema / Dizi",
+            "dizi": "Sinema / Dizi",
+            "sinema/dizi": "Sinema / Dizi",
+            "sinema / dizi": "Sinema / Dizi",
+            "ekonomi": "Ekonomi / Finans",
+            "finans": "Ekonomi / Finans",
+            "ekonomi/finans": "Ekonomi / Finans",
+            "ekonomi / finans": "Ekonomi / Finans",
+            "diğer": "Diğer",
+            "genel": "Diğer"
+        };
+
+        function normalizeCategoryName(rawCat) {
+            const cleaned = decodeHtmlEntities(String(rawCat || "")).trim();
+            if (!cleaned) return "Diğer";
+            const mapped = CATEGORY_ALIAS_MAP[cleaned.toLowerCase()];
+            if (mapped) return mapped;
+            return CANONICAL_CATEGORIES.includes(cleaned) ? cleaned : "Diğer";
+        }
+
         const DEFAULT_CATEGORIES = [...CANONICAL_CATEGORIES];
         const DEFAULT_CHANNELS = [
             { id: "UCYO_jab_esuFRV4b17AJtAw", name: "3Blue1Brown", category: "Akademik & Mühendislik" },
@@ -521,16 +555,22 @@
             const known = new Set(ordered);
             if (Array.isArray(incomingCategories)) {
                 for (const cat of incomingCategories) {
-                    if (typeof cat === "string") {
-                        const cleaned = cat.trim();
-                        if (cleaned && !known.has(cleaned)) {
-                            known.add(cleaned);
-                            ordered.push(cleaned);
-                        }
+                    const mapped = normalizeCategoryName(cat);
+                    if (mapped && !known.has(mapped)) {
+                        known.add(mapped);
+                        ordered.push(mapped);
                     }
                 }
             }
             return ordered;
+        }
+
+        function normalizeChannelsList(channels = []) {
+            if (!Array.isArray(channels)) return [...DEFAULT_CHANNELS];
+            return channels.map(ch => ({
+                ...ch,
+                category: normalizeCategoryName(ch.category)
+            }));
         }
 
         const PAGE_BATCH_SIZE = 60;
@@ -571,7 +611,7 @@
                         thumbnail: v.thumbnail,
                         channelId: v.channelId,
                         channelName: v.channelName,
-                        category: v.category,
+                        category: normalizeCategoryName(v.category),
                         isLive: true,
                         isShort: false
                     })),
@@ -583,7 +623,7 @@
                         thumbnail: v.thumbnail,
                         channelId: v.channelId,
                         channelName: v.channelName,
-                        category: v.category,
+                        category: normalizeCategoryName(v.category),
                         isLive: false,
                         isShort: false
                     })),
@@ -595,7 +635,7 @@
                         thumbnail: v.thumbnail,
                         channelId: v.channelId,
                         channelName: v.channelName,
-                        category: v.category,
+                        category: normalizeCategoryName(v.category),
                         isLive: false,
                         isShort: true
                     }))
@@ -612,11 +652,11 @@
                 if (!Array.isArray(parsed.videos)) return false;
 
                 state.live = Array.isArray(parsed.live)
-                    ? parsed.live.map(v => ({ ...v, description: "", pubDate: new Date(v.pubDate), isLive: true, isShort: false }))
+                    ? parsed.live.map(v => ({ ...v, category: normalizeCategoryName(v.category), description: "", pubDate: new Date(v.pubDate), isLive: true, isShort: false }))
                     : [];
-                state.videos = parsed.videos.map(v => ({ ...v, description: "", pubDate: new Date(v.pubDate), isLive: false, isShort: false }));
+                state.videos = parsed.videos.map(v => ({ ...v, category: normalizeCategoryName(v.category), description: "", pubDate: new Date(v.pubDate), isLive: false, isShort: false }));
                 state.shorts = Array.isArray(parsed.shorts)
-                    ? parsed.shorts.map(v => ({ ...v, description: "", pubDate: new Date(v.pubDate), isLive: false, isShort: true }))
+                    ? parsed.shorts.map(v => ({ ...v, category: normalizeCategoryName(v.category), description: "", pubDate: new Date(v.pubDate), isLive: false, isShort: true }))
                     : [];
                 state.lastCacheSavedAt = Number(parsed.savedAt) || 0;
                 return state.videos.length > 0 || state.shorts.length > 0 || state.live.length > 0;
@@ -626,18 +666,10 @@
         }
 
         function ensureCategoriesIncludeChannelCategories() {
-            const set = new Set(state.categories);
-            let added = false;
-            for (const ch of state.channels) {
-                if (ch.category && !set.has(ch.category)) {
-                    set.add(ch.category);
-                    added = true;
-                }
-            }
-            if (added) {
-                state.categories = normalizeCategoryOrder(Array.from(set));
-                localStorage.setItem("odaktube_categories", JSON.stringify(state.categories));
-            }
+            state.categories = normalizeCategoryOrder(state.categories);
+            state.channels = normalizeChannelsList(state.channels);
+            localStorage.setItem("odaktube_categories", JSON.stringify(state.categories));
+            localStorage.setItem("odaktube_channels", JSON.stringify(state.channels));
         }
 
         function loadLocalState() {
@@ -650,15 +682,8 @@
                 const so = localStorage.getItem("odaktube_sort_order");
                 const theme = localStorage.getItem("odaktube_theme");
 
-                if (c) {
-                    const parsedCats = JSON.parse(c);
-                    if (Array.isArray(parsedCats) && parsedCats.length > 0) {
-                        state.categories = normalizeCategoryOrder(parsedCats);
-                    }
-                } else {
-                    state.categories = [...CANONICAL_CATEGORIES];
-                }
-                if (ch) state.channels = JSON.parse(ch);
+                state.categories = c ? normalizeCategoryOrder(JSON.parse(c)) : [...CANONICAL_CATEGORIES];
+                if (ch) state.channels = normalizeChannelsList(JSON.parse(ch));
                 if (w) state.watchedIds = JSON.parse(w);
                 if (apiKey) state.youtubeApiKey = apiKey;
                 state.hideWatched = hw === "true";
@@ -677,6 +702,8 @@
         }
 
         async function persistState() {
+            state.categories = normalizeCategoryOrder(state.categories);
+            state.channels = normalizeChannelsList(state.channels);
             try {
                 localStorage.setItem("odaktube_categories", JSON.stringify(state.categories));
                 localStorage.setItem("odaktube_channels", JSON.stringify(state.channels));
@@ -771,18 +798,20 @@
                         const data = snapshot.data();
                         const prevChannelsJson = JSON.stringify(state.channels);
 
-                        if (Array.isArray(data.categories) && data.categories.length > 0) {
-                            state.categories = normalizeCategoryOrder(data.categories);
-                        }
-                        if (Array.isArray(data.channels)) state.channels = data.channels;
+                        const rawCatsJson = JSON.stringify(data.categories || []);
+                        const rawChsJson = JSON.stringify(data.channels || []);
+
+                        state.categories = normalizeCategoryOrder(data.categories || []);
+                        if (Array.isArray(data.channels)) state.channels = normalizeChannelsList(data.channels);
                         if (Array.isArray(data.watchedIds)) state.watchedIds = data.watchedIds;
                         if (typeof data.youtubeApiKey === "string") state.youtubeApiKey = data.youtubeApiKey;
 
                         ensureCategoriesIncludeChannelCategories();
-                        localStorage.setItem("odaktube_categories", JSON.stringify(state.categories));
-                        localStorage.setItem("odaktube_channels", JSON.stringify(state.channels));
-                        localStorage.setItem("odaktube_watched", JSON.stringify(state.watchedIds));
-                        localStorage.setItem("odaktube_yt_apikey", state.youtubeApiKey);
+
+                        // Firestore'da eski kategori etiketleri kalmışsa otomatik temizleyip buluta geri yaz
+                        if (rawCatsJson !== JSON.stringify(state.categories) || rawChsJson !== JSON.stringify(state.channels)) {
+                            await persistState();
+                        }
 
                         const apiInput = document.getElementById("youtubeApiKeyInput");
                         if (apiInput) apiInput.value = state.youtubeApiKey;
@@ -915,20 +944,17 @@
 
         function applyVideosData(data) {
             state.generatedAt = data.generatedAt || "";
-
-            if (Array.isArray(data.categories) && data.categories.length > 0) {
-                state.categories = normalizeCategoryOrder([...data.categories, ...state.categories]);
-                try {
-                    localStorage.setItem("odaktube_categories", JSON.stringify(state.categories));
-                } catch (e) {}
-            }
+            state.categories = normalizeCategoryOrder([...(data.categories || []), ...state.categories]);
+            try {
+                localStorage.setItem("odaktube_categories", JSON.stringify(state.categories));
+            } catch (e) {}
 
             state.live = Array.isArray(data.live)
-                ? data.live.map(v => ({ ...v, description: "", pubDate: new Date(v.pubDate), isLive: true, isShort: false }))
+                ? data.live.map(v => ({ ...v, category: normalizeCategoryName(v.category), description: "", pubDate: new Date(v.pubDate), isLive: true, isShort: false }))
                 : [];
-            state.videos = data.videos.map(v => ({ ...v, description: "", pubDate: new Date(v.pubDate), isLive: false, isShort: false }));
+            state.videos = data.videos.map(v => ({ ...v, category: normalizeCategoryName(v.category), description: "", pubDate: new Date(v.pubDate), isLive: false, isShort: false }));
             state.shorts = Array.isArray(data.shorts)
-                ? data.shorts.map(v => ({ ...v, description: "", pubDate: new Date(v.pubDate), isLive: false, isShort: true }))
+                ? data.shorts.map(v => ({ ...v, category: normalizeCategoryName(v.category), description: "", pubDate: new Date(v.pubDate), isLive: false, isShort: true }))
                 : [];
 
             ensureCategoriesIncludeChannelCategories();
@@ -1049,7 +1075,7 @@
 
             const rawInput = inputEl.value.trim();
             const manualName = nameEl.value.trim();
-            const category = catEl.value;
+            const category = normalizeCategoryName(catEl.value);
             if (!rawInput) return;
 
             btnEl.disabled = true;
@@ -1103,7 +1129,7 @@
                         thumbnail: `https://i.ytimg.com/vi/${videoId}/mqdefault.jpg`,
                         channelId: channel.id,
                         channelName: decodeHtmlEntities(channel.name),
-                        category: channel.category
+                        category: normalizeCategoryName(channel.category)
                     };
                 });
             } catch (e) {
@@ -1122,14 +1148,14 @@
         function getPrioritizedChannels() {
             if (state.selectedCategory === "Tümü" || state.selectedCategory === "Shorts") {
                 return [...state.channels].sort((a, b) => {
-                    const rA = state.categories.indexOf(a.category);
-                    const rB = state.categories.indexOf(b.category);
+                    const rA = state.categories.indexOf(normalizeCategoryName(a.category));
+                    const rB = state.categories.indexOf(normalizeCategoryName(b.category));
                     return (rA === -1 ? 999 : rA) - (rB === -1 ? 999 : rB);
                 });
             }
             return [
-                ...state.channels.filter(c => c.category === state.selectedCategory),
-                ...state.channels.filter(c => c.category !== state.selectedCategory)
+                ...state.channels.filter(c => normalizeCategoryName(c.category) === state.selectedCategory),
+                ...state.channels.filter(c => normalizeCategoryName(c.category) !== state.selectedCategory)
             ];
         }
 
@@ -1243,7 +1269,9 @@
 
             const mainHtml = categoryTabs.map((cat, idx) => {
                 const isActive = state.selectedCategory === cat;
-                const count = cat === "Tümü" ? state.videos.length : state.videos.filter(v => v.category === cat).length;
+                const count = cat === "Tümü"
+                    ? state.videos.length
+                    : state.videos.filter(v => normalizeCategoryName(v.category) === cat).length;
                 const rankBadge = cat !== "Tümü"
                     ? `<span class="inline-flex items-center justify-center px-1.5 py-0.2 rounded-md text-[10px] font-bold ${isActive ? "bg-white/20 text-white" : "bg-zinc-200 dark:bg-zinc-800 text-rose-600 dark:text-rose-400"}">#${idx}</span>`
                     : "";
@@ -1311,19 +1339,19 @@
             const countMap = new Map();
             let scopedTotal = 0;
             for (const item of sourceList) {
-                const matchesCat = isShortsTab || state.selectedCategory === "Tümü" || item.category === state.selectedCategory;
+                const matchesCat = isShortsTab || state.selectedCategory === "Tümü" || normalizeCategoryName(item.category) === state.selectedCategory;
                 if (!matchesCat || (state.hideWatched && state.watchedIds.includes(item.id))) continue;
                 scopedTotal++;
                 countMap.set(item.channelId, (countMap.get(item.channelId) || 0) + 1);
             }
 
-            let relevant = state.channels.filter(ch => isShortsTab || state.selectedCategory === "Tümü" || ch.category === state.selectedCategory);
+            let relevant = state.channels.filter(ch => isShortsTab || state.selectedCategory === "Tümü" || normalizeCategoryName(ch.category) === state.selectedCategory);
             if (relevant.length === 0 && !isShortsTab && state.selectedCategory !== "Tümü") relevant = [...state.channels];
 
             const sorted = [...relevant].sort((a, b) => decodeHtmlEntities(a.name).localeCompare(decodeHtmlEntities(b.name), "tr", { sensitivity: "base" }));
             if (state.selectedChannelId !== "all" && !sorted.some(c => c.id === state.selectedChannelId)) state.selectedChannelId = "all";
 
-            const filtered = sorted.filter(ch => !query || decodeHtmlEntities(ch.name).toLowerCase().includes(query) || (ch.category || "").toLowerCase().includes(query));
+            const filtered = sorted.filter(ch => !query || decodeHtmlEntities(ch.name).toLowerCase().includes(query) || normalizeCategoryName(ch.category).toLowerCase().includes(query));
             if (totalEl) totalEl.textContent = String(sorted.length);
 
             const isAllActive = state.selectedChannelId === "all";
@@ -1368,7 +1396,7 @@
             }
 
             const filteredLive = state.live.filter(item => {
-                const matchesCategory = state.selectedCategory === "Tümü" || item.category === state.selectedCategory;
+                const matchesCategory = state.selectedCategory === "Tümü" || normalizeCategoryName(item.category) === state.selectedCategory;
                 const matchesChannel = state.selectedChannelId === "all" || item.channelId === state.selectedChannelId;
                 const isWatched = state.watchedIds.includes(item.id);
                 const matchesWatched = !state.hideWatched || !isWatched;
@@ -1390,7 +1418,7 @@
                 const isWatched = watchedSet.has(video.id);
                 const cleanTitle = decodeHtmlEntities(video.title);
                 const cleanChannel = decodeHtmlEntities(video.channelName);
-                const cleanCat = decodeHtmlEntities(video.category);
+                const cleanCat = normalizeCategoryName(video.category);
                 return `
                     <article class="group flex flex-col rounded-xl bg-white dark:bg-zinc-900 border border-rose-500/30 overflow-hidden hover:border-rose-500/60 hover:shadow-lg transition-all duration-200 ${isWatched ? "opacity-60" : ""}">
                         <div class="relative aspect-video bg-zinc-950 overflow-hidden cursor-pointer" onclick="window.openPlayerModal('${video.id}')">
@@ -1449,7 +1477,8 @@
 
             const sourceList = isShortsTab ? state.shorts : state.videos;
             let filtered = sourceList.filter(video => {
-                const matchesCategory = isShortsTab || state.selectedCategory === "Tümü" || video.category === state.selectedCategory;
+                const normalizedCat = normalizeCategoryName(video.category);
+                const matchesCategory = isShortsTab || state.selectedCategory === "Tümü" || normalizedCat === state.selectedCategory;
                 const matchesChannel = state.selectedChannelId === "all" || video.channelId === state.selectedChannelId;
                 const isWatched = state.watchedIds.includes(video.id);
                 const matchesWatched = !state.hideWatched || !isWatched;
@@ -1459,8 +1488,8 @@
 
             if (state.sortOrder === "priority") {
                 filtered.sort((a, b) => {
-                    const rA = state.categories.indexOf(a.category);
-                    const rB = state.categories.indexOf(b.category);
+                    const rA = state.categories.indexOf(normalizeCategoryName(a.category));
+                    const rB = state.categories.indexOf(normalizeCategoryName(b.category));
                     const nA = rA === -1 ? 999 : rA;
                     const nB = rB === -1 ? 999 : rB;
                     return nA !== nB ? nA - nB : b.pubDate - a.pubDate;
@@ -1500,8 +1529,8 @@
                 const isWatched = watchedSet.has(video.id);
                 const cleanTitle = decodeHtmlEntities(video.title);
                 const cleanChannel = decodeHtmlEntities(video.channelName);
-                const cleanCat = decodeHtmlEntities(video.category);
-                const catRank = state.categories.indexOf(video.category);
+                const cleanCat = normalizeCategoryName(video.category);
+                const catRank = state.categories.indexOf(cleanCat);
                 const rankLabel = catRank !== -1 ? `#${catRank + 1} ` : "";
                 const badgeText = isShortsTab ? `⚡ Shorts • ${rankLabel + cleanCat}` : (rankLabel + cleanCat);
 
@@ -1592,7 +1621,7 @@
             if (!video) return;
             state.currentPlayingVideoId = videoId;
             document.getElementById("playerTitle").textContent = decodeHtmlEntities(video.title);
-            const modeLabel = video.isLive ? "CANLI" : (video.isShort ? "Shorts" : video.category);
+            const modeLabel = video.isLive ? "CANLI" : (video.isShort ? "Shorts" : normalizeCategoryName(video.category));
             document.getElementById("playerChannel").textContent = `${decodeHtmlEntities(video.channelName)} • ${modeLabel}`;
             document.getElementById("playerExternalLink").href = `https://www.youtube.com/watch?v=${videoId}`;
             document.getElementById("youtubeIframe").src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1`;
@@ -1673,7 +1702,7 @@
             const filterText = (document.getElementById("manageChannelSearch")?.value || "").toLowerCase().trim();
             if (channelList) {
                 const filteredChannels = state.channels
-                    .map((ch, idx) => ({ ...ch, originalIndex: idx }))
+                    .map((ch, idx) => ({ ...ch, category: normalizeCategoryName(ch.category), originalIndex: idx }))
                     .filter(ch => !filterText || ch.name.toLowerCase().includes(filterText) || ch.category.toLowerCase().includes(filterText));
 
                 channelList.innerHTML = filteredChannels.length === 0
@@ -1699,7 +1728,7 @@
             const categoryList = document.getElementById("manageCategoryList");
             if (categoryList) {
                 categoryList.innerHTML = state.categories.map((cat, index) => {
-                    const count = state.channels.filter(c => c.category === cat).length;
+                    const count = state.channels.filter(c => normalizeCategoryName(c.category) === cat).length;
                     return `
                         <div class="flex items-center justify-between p-3.5 rounded-xl bg-zinc-50 dark:bg-zinc-950/60 border border-zinc-200 dark:border-zinc-800">
                             <div class="flex items-center gap-3">
@@ -1735,11 +1764,12 @@
         };
 
         window.updateChannelCategory = async function(index, newCategory) {
-            state.channels[index].category = newCategory;
+            const mapped = normalizeCategoryName(newCategory);
+            state.channels[index].category = mapped;
             const channelId = state.channels[index].id;
-            state.live.forEach(v => { if (v.channelId === channelId) v.category = newCategory; });
-            state.videos.forEach(v => { if (v.channelId === channelId) v.category = newCategory; });
-            state.shorts.forEach(v => { if (v.channelId === channelId) v.category = newCategory; });
+            state.live.forEach(v => { if (v.channelId === channelId) v.category = mapped; });
+            state.videos.forEach(v => { if (v.channelId === channelId) v.category = mapped; });
+            state.shorts.forEach(v => { if (v.channelId === channelId) v.category = mapped; });
             saveVideosToCache();
             renderVideos();
             await persistState();
@@ -1810,7 +1840,7 @@
         window.handleCSVUpload = function(event) {
             const file = event.target.files[0];
             if (!file) return;
-            const targetCategory = document.getElementById("csvTargetCategory").value;
+            const targetCategory = normalizeCategoryName(document.getElementById("csvTargetCategory").value);
             const reader = new FileReader();
             reader.onload = async function(e) {
                 const lines = e.target.result.split(/\r?\n/);
@@ -1840,7 +1870,7 @@
         window.exportBackupJSON = function() {
             const blob = new Blob([JSON.stringify({
                 app: "OdakTube Cloud",
-                version: 10,
+                version: 11,
                 exportedAt: new Date().toISOString(),
                 categories: state.categories,
                 channels: state.channels,
@@ -1863,7 +1893,7 @@
                     const data = JSON.parse(e.target.result);
                     if (!Array.isArray(data.channels) || !Array.isArray(data.categories)) throw new Error();
                     state.categories = normalizeCategoryOrder(data.categories);
-                    state.channels = data.channels;
+                    state.channels = normalizeChannelsList(data.channels);
                     state.watchedIds = Array.isArray(data.watchedIds) ? data.watchedIds : [];
                     ensureCategoriesIncludeChannelCategories();
                     renderManageLists();
