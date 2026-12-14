@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:01:08.239882+00:00",
+  "generatedAt": "2026-12-14T21:30:55.247808+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "WuzBX_rWt6Y",
+      "title": "“Ligin En İyi Yedek Forveti” | Gaziantep FK 1-3 Beşiktaş, Oh & Vlahovic, Cerny, Volkan Demirel",
+      "link": "https://www.youtube.com/watch?v=WuzBX_rWt6Y",
+      "pubDate": "2026-12-14T21:29:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WuzBX_rWt6Y/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "_iKH_n0PB-k",
       "title": "\"SERIE A'DA FORMA GİYEN STOPER...\" | Vlahovic Açıklamaları, Orkun Kökçü, Djalo, Cerny, Italiano",
@@ -311,18 +323,6 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "WuzBX_rWt6Y",
-      "title": "Beşiktaş Gaziantep Deplasmanında | Taylan Kılıç, Enes Güntekin, Hasan Hüseyin Alimoğlu",
-      "link": "https://www.youtube.com/watch?v=WuzBX_rWt6Y",
-      "pubDate": "2026-12-14T14:00:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WuzBX_rWt6Y/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
