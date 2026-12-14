@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:53:08.091099+00:00",
+  "generatedAt": "2026-12-14T19:24:17.102920+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -16,7 +16,164 @@
     "Bulgarca",
     "Teknoloji"
   ],
+  "live": [],
   "videos": [
+    {
+      "id": "NhqHqi4tcqE",
+      "title": "Cumhuriyet'e meydan okuma | 14 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=NhqHqi4tcqE",
+      "pubDate": "2026-12-14T19:09:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NhqHqi4tcqE/mqdefault.jpg",
+      "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
+      "channelName": "Onur Alp Yılmaz",
+      "category": "Siyaset",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Zg989NHwl9g",
+      "title": "Dusan Vlahovic'in Skoru Belirleyen Golü! | Gaziantep FK - Beşiktaş | Trendyol Süper Lig",
+      "link": "https://www.youtube.com/watch?v=Zg989NHwl9g",
+      "pubDate": "2026-12-14T19:01:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Zg989NHwl9g/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "KanxR3xs5kI",
+      "title": "Pelé'den Mbappé'ye: 10 Numaranın Değişen Anlamı | Cihat Akbel ile Buraya Nasıl Geldik?",
+      "link": "https://www.youtube.com/watch?v=KanxR3xs5kI",
+      "pubDate": "2026-12-14T19:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KanxR3xs5kI/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Y_94s949BxY",
+      "title": "Hyeon-gyu Oh Takipçiliğini Konuşturuyor! | Gaziantep FK - Beşiktaş | Trendyol Süper Lig",
+      "link": "https://www.youtube.com/watch?v=Y_94s949BxY",
+      "pubDate": "2026-12-14T18:57:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Y_94s949BxY/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "a8dYwRUOIPg",
+      "title": "Almanya'da Kira Reformu Geliyor! Yüksek Kira İsteyene Ceza... | 14 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=a8dYwRUOIPg",
+      "pubDate": "2026-12-14T18:47:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/a8dYwRUOIPg/mqdefault.jpg",
+      "channelId": "UCMPlontdgRVRzTp47rOef2g",
+      "channelName": "Oktan Erdikmen",
+      "category": "Siyaset",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "gHNhDBRHqZE",
+      "title": "\"EN ZAYIF OYUNLARINDAN...\" Gaziantep FK 0-0 Beşiktaş İlk Yarı Sonucu, Vlahovic, Orkun, İlhan, Djalo",
+      "link": "https://www.youtube.com/watch?v=gHNhDBRHqZE",
+      "pubDate": "2026-12-14T18:03:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gHNhDBRHqZE/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "gj2dXiUZAvE",
+      "title": "Barışın demokratik zemini kimin ellerinde? | İş yerlerindeki seri katil: Denetimsizlik  | 8. Gün",
+      "link": "https://www.youtube.com/watch?v=gj2dXiUZAvE",
+      "pubDate": "2026-12-14T18:00:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gj2dXiUZAvE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "4obpD4aTlSU",
+      "title": "music for intense coding & vibe coding | pomodoro 50/10",
+      "link": "https://www.youtube.com/watch?v=4obpD4aTlSU",
+      "pubDate": "2026-12-14T17:58:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4obpD4aTlSU/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "O6rzl797I_Y",
+      "title": "Çorum FK - Amed SF | 15. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=O6rzl797I_Y",
+      "pubDate": "2026-12-14T17:12:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/O6rzl797I_Y/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "uBWTrRG7-dg",
+      "title": "Milli Tenisçiler Ahmet Kaplan Ve Tuncay Duran Stüdyo Konuğumuz Oldu! | beIN Tenis",
+      "link": "https://www.youtube.com/watch?v=uBWTrRG7-dg",
+      "pubDate": "2026-12-14T17:00:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uBWTrRG7-dg/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ZnXlZr-_YXk",
+      "title": "Hülleci Olacaksın - Süt Kardeşler",
+      "link": "https://www.youtube.com/watch?v=ZnXlZr-_YXk",
+      "pubDate": "2026-12-14T17:00:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZnXlZr-_YXk/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ELSDL7puPf4",
+      "title": "Siyasette transfer sezonu kapanmıyor | Diploma meselesi ve üniversitelerimiz | Türkiye'nin Gidişatı",
+      "link": "https://www.youtube.com/watch?v=ELSDL7puPf4",
+      "pubDate": "2026-12-14T17:00:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ELSDL7puPf4/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "7tAdPK3cWyo",
+      "title": "Türkiye'nin Gidişatı: Siyasette transfer sezonu kapanmıyor | Diploma meselesi ve üniversitelerimiz",
+      "link": "https://www.youtube.com/watch?v=7tAdPK3cWyo",
+      "pubDate": "2026-12-14T17:00:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7tAdPK3cWyo/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "yKOFDMWQGrM",
       "title": "Anadolu Efes-Galatasaray Karşılaşması, Beşiktaş'ın 15 Sayıdan Dönerek Kazanması | Taktik Tahtası #11",
@@ -26,6 +183,7 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -37,6 +195,7 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -48,6 +207,7 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -59,6 +219,7 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -70,6 +231,7 @@
       "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
       "channelName": "Laser Engraving 911",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -81,6 +243,7 @@
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -92,6 +255,7 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -103,6 +267,7 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -114,6 +279,7 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -125,6 +291,7 @@
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -136,6 +303,7 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -147,6 +315,7 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -158,6 +327,7 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -169,6 +339,7 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -180,6 +351,7 @@
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -191,6 +363,7 @@
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -202,6 +375,7 @@
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -213,6 +387,7 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -224,6 +399,7 @@
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -235,17 +411,7 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isShort": false
-    },
-    {
-      "id": "NhqHqi4tcqE",
-      "title": "Cumhuriyet'e meydan okuma | 14 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=NhqHqi4tcqE",
-      "pubDate": "2026-12-14T05:16:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NhqHqi4tcqE/mqdefault.jpg",
-      "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
-      "channelName": "Onur Alp Yılmaz",
-      "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -257,6 +423,7 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -268,6 +435,7 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -279,17 +447,7 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset",
-      "isShort": false
-    },
-    {
-      "id": "tha8PfX-MTI",
-      "title": "''EN İYİ OYUN'' | Fenerbahçe 3 - 1 Trabzonspor, Devamlılık Sorunu, Vedat Muriqi, Greenwood, Kante",
-      "link": "https://www.youtube.com/watch?v=tha8PfX-MTI",
-      "pubDate": "2026-12-13T21:48:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tha8PfX-MTI/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -301,6 +459,7 @@
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -312,6 +471,7 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -323,17 +483,7 @@
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset",
-      "isShort": false
-    },
-    {
-      "id": "J6mKUP29pw4",
-      "title": "\"HERKESİ HAYATA DÖNDÜREN GALİBİYET!\" | Fenerbahçe 3-1 Trabzonspor, Greenwood, Brown, Vedat, Salah",
-      "link": "https://www.youtube.com/watch?v=J6mKUP29pw4",
-      "pubDate": "2026-12-13T19:44:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/J6mKUP29pw4/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -345,6 +495,7 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -356,6 +507,7 @@
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -367,6 +519,7 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -378,6 +531,7 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -389,6 +543,19 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "_iKH_n0PB-k",
+      "title": "GAZİANTEP FK - BEŞİKTAŞ MAÇ SONU CANLI | Bora Beyzade, Sercan Dikme, Fırat Günayer, Berkay Tokgöz",
+      "link": "https://www.youtube.com/watch?v=_iKH_n0PB-k",
+      "pubDate": "2026-12-13T14:18:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_iKH_n0PB-k/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -400,6 +567,7 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -411,6 +579,7 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -422,6 +591,7 @@
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -433,6 +603,7 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -444,6 +615,7 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -455,6 +627,7 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -466,6 +639,7 @@
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -477,6 +651,7 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -488,6 +663,7 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -499,6 +675,7 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -510,6 +687,7 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -521,6 +699,7 @@
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -532,6 +711,7 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -543,6 +723,7 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -554,6 +735,7 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -565,6 +747,7 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -576,6 +759,7 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -587,17 +771,7 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
-      "isShort": false
-    },
-    {
-      "id": "ZxQUsQqh3dc",
-      "title": "O Da Bana Silah Çekiyor Pis Ayı - Şaban Oğlu Şaban",
-      "link": "https://www.youtube.com/watch?v=ZxQUsQqh3dc",
-      "pubDate": "2026-12-12T17:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ZxQUsQqh3dc/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -609,6 +783,7 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -620,6 +795,7 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -631,6 +807,7 @@
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -642,6 +819,7 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -653,6 +831,7 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -664,6 +843,7 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -675,6 +855,7 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -686,6 +867,7 @@
       "channelId": "UCxgAuX3XZROujMmGphN_scA",
       "channelName": "Mark Tilbury",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -697,6 +879,7 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -708,6 +891,7 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -719,6 +903,7 @@
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -730,6 +915,7 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -741,6 +927,7 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -752,6 +939,7 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -763,6 +951,7 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -774,6 +963,7 @@
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -785,6 +975,7 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -796,6 +987,7 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -807,6 +999,7 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -818,6 +1011,7 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -829,6 +1023,7 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -840,6 +1035,7 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -851,6 +1047,7 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -862,6 +1059,7 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -873,6 +1071,7 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -884,6 +1083,7 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -895,6 +1095,7 @@
       "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
       "channelName": "Kendine Milyoner",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -906,6 +1107,7 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -917,6 +1119,7 @@
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -928,6 +1131,7 @@
       "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
       "channelName": "Başka Sinema",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -939,6 +1143,7 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -950,6 +1155,7 @@
       "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
       "channelName": "Başka Sinema",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -961,6 +1167,7 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -972,6 +1179,7 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -983,6 +1191,7 @@
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -994,6 +1203,7 @@
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1005,6 +1215,7 @@
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1016,6 +1227,7 @@
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1027,6 +1239,7 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1038,6 +1251,7 @@
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1049,6 +1263,7 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1060,6 +1275,7 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1071,6 +1287,7 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1082,17 +1299,7 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset",
-      "isShort": false
-    },
-    {
-      "id": "5v3BteEwa58",
-      "title": "NEW RELEASE RADAR #44 | Best New Synthwave, Synth-Pop & Electronic Music",
-      "link": "https://www.youtube.com/watch?v=5v3BteEwa58",
-      "pubDate": "2026-12-10T23:00:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5v3BteEwa58/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
-      "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1104,17 +1311,7 @@
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
       "category": "Siyaset",
-      "isShort": false
-    },
-    {
-      "id": "nrey-VHH068",
-      "title": "ABD Kürtleri Irak'ta da satacak mı? | Doç. Dr. İkbal Dürre ile söyleşi",
-      "link": "https://www.youtube.com/watch?v=nrey-VHH068",
-      "pubDate": "2026-12-10T18:00:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nrey-VHH068/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1126,17 +1323,7 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset",
-      "isShort": false
-    },
-    {
-      "id": "oh4paaVhJKM",
-      "title": "1984 Mücadelesi | Resmi Tanıtım Fragmanı | Netflix",
-      "link": "https://www.youtube.com/watch?v=oh4paaVhJKM",
-      "pubDate": "2026-12-10T15:39:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/oh4paaVhJKM/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1148,6 +1335,7 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1159,6 +1347,7 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1170,6 +1359,7 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1181,6 +1371,7 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1192,6 +1383,7 @@
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1203,6 +1395,7 @@
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1214,6 +1407,7 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1225,6 +1419,7 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1236,6 +1431,7 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1247,6 +1443,7 @@
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1258,6 +1455,7 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1269,6 +1467,7 @@
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1280,6 +1479,7 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1291,6 +1491,7 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1302,6 +1503,7 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1313,6 +1515,7 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1324,6 +1527,7 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1335,6 +1539,7 @@
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1346,6 +1551,7 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1357,6 +1563,7 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1368,6 +1575,7 @@
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1379,6 +1587,7 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1390,6 +1599,7 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1401,6 +1611,7 @@
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1412,6 +1623,7 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1423,6 +1635,7 @@
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1434,6 +1647,7 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1445,6 +1659,7 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1456,6 +1671,7 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Bulgarca",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1467,6 +1683,7 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1478,6 +1695,7 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1489,6 +1707,7 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1500,6 +1719,7 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1511,6 +1731,7 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1522,6 +1743,7 @@
       "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
       "channelName": "Başka Sinema",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1533,6 +1755,7 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Bulgarca",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1544,6 +1767,7 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1555,6 +1779,7 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1566,6 +1791,7 @@
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1577,6 +1803,7 @@
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1588,6 +1815,7 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Bulgarca",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1599,6 +1827,7 @@
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1610,6 +1839,7 @@
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1621,6 +1851,7 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1632,6 +1863,7 @@
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1643,6 +1875,7 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1654,6 +1887,7 @@
       "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
       "channelName": "Kendine Milyoner",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1665,6 +1899,7 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1676,6 +1911,7 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1687,6 +1923,7 @@
       "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
       "channelName": "RIKODISCO",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1698,6 +1935,7 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1709,6 +1947,7 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1720,6 +1959,7 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1731,6 +1971,7 @@
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1742,6 +1983,7 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1753,6 +1995,7 @@
       "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
       "channelName": "RIKODISCO",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1764,6 +2007,7 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1775,6 +2019,7 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1786,6 +2031,7 @@
       "channelId": "UCTk5CQ6u178dlZPZ4S18JqA",
       "channelName": "Malzeme Bilimi ve Mekanik Şeyler",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1797,6 +2043,7 @@
       "channelId": "UCDXjfL7ABWPaF9PHlOnbZxQ",
       "channelName": "Finansal Özgürlük Yolcusu",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1808,6 +2055,7 @@
       "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
       "channelName": "Bilgin Gökberk",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1819,6 +2067,7 @@
       "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
       "channelName": "Arthur tussik",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1830,6 +2079,7 @@
       "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
       "channelName": "Bilgin Gökberk",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1841,6 +2091,7 @@
       "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
       "channelName": "Kendine Milyoner",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1852,6 +2103,7 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Bulgarca",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1863,6 +2115,7 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1874,6 +2127,7 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1885,6 +2139,7 @@
       "channelId": "UCJtUOos_MwJa_Ewii-R3cJA",
       "channelName": "Leila Gharani",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1896,6 +2151,7 @@
       "channelId": "UCO-_F5ZEUhy0oKrSa69DLMw",
       "channelName": "140journos",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1907,6 +2163,7 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1918,6 +2175,7 @@
       "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
       "channelName": "Laser Engraving 911",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1929,6 +2187,7 @@
       "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
       "channelName": "Başka Sinema",
       "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1940,6 +2199,7 @@
       "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
       "channelName": "Bilgin Gökberk",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1951,6 +2211,7 @@
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1962,6 +2223,7 @@
       "channelId": "UCDXjfL7ABWPaF9PHlOnbZxQ",
       "channelName": "Finansal Özgürlük Yolcusu",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1973,6 +2235,7 @@
       "channelId": "UCxgAuX3XZROujMmGphN_scA",
       "channelName": "Mark Tilbury",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1984,6 +2247,7 @@
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
       "category": "Akademik/Optik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -1995,6 +2259,7 @@
       "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
       "channelName": "Kendine Milyoner",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2006,6 +2271,7 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Bulgarca",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2017,6 +2283,7 @@
       "channelId": "UCTk5CQ6u178dlZPZ4S18JqA",
       "channelName": "Malzeme Bilimi ve Mekanik Şeyler",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2028,6 +2295,7 @@
       "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
       "channelName": "Bilgin Gökberk",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2039,6 +2307,7 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2050,6 +2319,7 @@
       "channelId": "UCTk5CQ6u178dlZPZ4S18JqA",
       "channelName": "Malzeme Bilimi ve Mekanik Şeyler",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2061,6 +2331,7 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Bulgarca",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2072,6 +2343,7 @@
       "channelId": "UCJtUOos_MwJa_Ewii-R3cJA",
       "channelName": "Leila Gharani",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2083,6 +2355,7 @@
       "channelId": "UCxgAuX3XZROujMmGphN_scA",
       "channelName": "Mark Tilbury",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2094,6 +2367,7 @@
       "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
       "channelName": "Bilgin Gökberk",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2105,6 +2379,7 @@
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2116,6 +2391,7 @@
       "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
       "channelName": "Kendine Milyoner",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2127,6 +2403,7 @@
       "channelId": "UCO-_F5ZEUhy0oKrSa69DLMw",
       "channelName": "140journos",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2138,6 +2415,7 @@
       "channelId": "UCJtUOos_MwJa_Ewii-R3cJA",
       "channelName": "Leila Gharani",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2149,6 +2427,7 @@
       "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
       "channelName": "Laser Engraving 911",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2160,6 +2439,7 @@
       "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
       "channelName": "Kendine Milyoner",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2171,6 +2451,7 @@
       "channelId": "UCTk5CQ6u178dlZPZ4S18JqA",
       "channelName": "Malzeme Bilimi ve Mekanik Şeyler",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2182,6 +2463,7 @@
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2193,6 +2475,7 @@
       "channelId": "UCDXjfL7ABWPaF9PHlOnbZxQ",
       "channelName": "Finansal Özgürlük Yolcusu",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2204,6 +2487,7 @@
       "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
       "channelName": "Kendine Milyoner",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2215,6 +2499,7 @@
       "channelId": "UCTk5CQ6u178dlZPZ4S18JqA",
       "channelName": "Malzeme Bilimi ve Mekanik Şeyler",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2226,6 +2511,7 @@
       "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
       "channelName": "Laser Engraving 911",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2237,6 +2523,7 @@
       "channelId": "UCTk5CQ6u178dlZPZ4S18JqA",
       "channelName": "Malzeme Bilimi ve Mekanik Şeyler",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2248,6 +2535,7 @@
       "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
       "channelName": "Laser Engraving 911",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2259,6 +2547,7 @@
       "channelId": "UCChJiYKTFcDXsPqk0Bu7zrA",
       "channelName": "The Weld Nugget",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2270,6 +2559,7 @@
       "channelId": "UCDXjfL7ABWPaF9PHlOnbZxQ",
       "channelName": "Finansal Özgürlük Yolcusu",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2281,6 +2571,7 @@
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2292,6 +2583,7 @@
       "channelId": "UCTk5CQ6u178dlZPZ4S18JqA",
       "channelName": "Malzeme Bilimi ve Mekanik Şeyler",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2303,6 +2595,7 @@
       "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
       "channelName": "Kendine Milyoner",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2314,6 +2607,7 @@
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2325,6 +2619,7 @@
       "channelId": "UCTk5CQ6u178dlZPZ4S18JqA",
       "channelName": "Malzeme Bilimi ve Mekanik Şeyler",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2336,6 +2631,7 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Bulgarca",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2347,6 +2643,7 @@
       "channelId": "UCChJiYKTFcDXsPqk0Bu7zrA",
       "channelName": "The Weld Nugget",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2358,6 +2655,7 @@
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2369,6 +2667,7 @@
       "channelId": "UComX9z3m4mZB48qDOm3Rqrg",
       "channelName": "Ömer Balık",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2380,6 +2679,7 @@
       "channelId": "UCChJiYKTFcDXsPqk0Bu7zrA",
       "channelName": "The Weld Nugget",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2391,6 +2691,7 @@
       "channelId": "UCChJiYKTFcDXsPqk0Bu7zrA",
       "channelName": "The Weld Nugget",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2402,6 +2703,7 @@
       "channelId": "UCDXjfL7ABWPaF9PHlOnbZxQ",
       "channelName": "Finansal Özgürlük Yolcusu",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2413,6 +2715,7 @@
       "channelId": "UCChJiYKTFcDXsPqk0Bu7zrA",
       "channelName": "The Weld Nugget",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2424,6 +2727,7 @@
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
       "category": "Akademik/Optik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2435,6 +2739,7 @@
       "channelId": "UCChJiYKTFcDXsPqk0Bu7zrA",
       "channelName": "The Weld Nugget",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2446,6 +2751,7 @@
       "channelId": "UCDXjfL7ABWPaF9PHlOnbZxQ",
       "channelName": "Finansal Özgürlük Yolcusu",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2457,6 +2763,7 @@
       "channelId": "UCChJiYKTFcDXsPqk0Bu7zrA",
       "channelName": "The Weld Nugget",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2468,6 +2775,7 @@
       "channelId": "UCChJiYKTFcDXsPqk0Bu7zrA",
       "channelName": "The Weld Nugget",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2479,6 +2787,7 @@
       "channelId": "UCDXjfL7ABWPaF9PHlOnbZxQ",
       "channelName": "Finansal Özgürlük Yolcusu",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2490,6 +2799,7 @@
       "channelId": "UCDXjfL7ABWPaF9PHlOnbZxQ",
       "channelName": "Finansal Özgürlük Yolcusu",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2501,6 +2811,7 @@
       "channelId": "UComX9z3m4mZB48qDOm3Rqrg",
       "channelName": "Ömer Balık",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2512,6 +2823,7 @@
       "channelId": "UC0WBZ9VBcCCMR-OsU65CAXw",
       "channelName": "Zeynep CANDAN AKTAŞ",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2523,6 +2835,7 @@
       "channelId": "UC0WBZ9VBcCCMR-OsU65CAXw",
       "channelName": "Zeynep CANDAN AKTAŞ",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2534,6 +2847,7 @@
       "channelId": "UCO-_F5ZEUhy0oKrSa69DLMw",
       "channelName": "140journos",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2545,6 +2859,7 @@
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
       "category": "Akademik/Optik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2556,6 +2871,7 @@
       "channelId": "UCO-_F5ZEUhy0oKrSa69DLMw",
       "channelName": "140journos",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2567,6 +2883,7 @@
       "channelId": "UC-vV5f4KMa9ZwM2j9FxUx3g",
       "channelName": "Finansal Özgürlük Yolcusu - Ceren Sever",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2578,6 +2895,7 @@
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
       "category": "Akademik/Optik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2589,6 +2907,7 @@
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
       "category": "Akademik/Optik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2600,6 +2919,7 @@
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
       "category": "Akademik/Optik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2611,6 +2931,7 @@
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
       "category": "Akademik/Optik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2622,6 +2943,7 @@
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
       "category": "Akademik/Optik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2633,6 +2955,7 @@
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
       "category": "Akademik/Optik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2644,6 +2967,7 @@
       "channelId": "UCpExuV8qJMfCaSQNL1YG6bQ",
       "channelName": "Better Than Yesterday",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2655,6 +2979,7 @@
       "channelId": "UC-vV5f4KMa9ZwM2j9FxUx3g",
       "channelName": "Finansal Özgürlük Yolcusu - Ceren Sever",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2666,6 +2991,7 @@
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
       "category": "Akademik/Optik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2677,6 +3003,7 @@
       "channelId": "UCO-_F5ZEUhy0oKrSa69DLMw",
       "channelName": "140journos",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2688,6 +3015,7 @@
       "channelId": "UC0WBZ9VBcCCMR-OsU65CAXw",
       "channelName": "Zeynep CANDAN AKTAŞ",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2699,6 +3027,7 @@
       "channelId": "UComX9z3m4mZB48qDOm3Rqrg",
       "channelName": "Ömer Balık",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2710,6 +3039,7 @@
       "channelId": "UC0WBZ9VBcCCMR-OsU65CAXw",
       "channelName": "Zeynep CANDAN AKTAŞ",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2721,6 +3051,7 @@
       "channelId": "UCpExuV8qJMfCaSQNL1YG6bQ",
       "channelName": "Better Than Yesterday",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2732,6 +3063,7 @@
       "channelId": "UComX9z3m4mZB48qDOm3Rqrg",
       "channelName": "Ömer Balık",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2743,6 +3075,7 @@
       "channelId": "UCO-_F5ZEUhy0oKrSa69DLMw",
       "channelName": "140journos",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2754,6 +3087,7 @@
       "channelId": "UC0WBZ9VBcCCMR-OsU65CAXw",
       "channelName": "Zeynep CANDAN AKTAŞ",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2765,6 +3099,7 @@
       "channelId": "UC0WBZ9VBcCCMR-OsU65CAXw",
       "channelName": "Zeynep CANDAN AKTAŞ",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2776,6 +3111,7 @@
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
       "category": "Akademik/Optik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2787,6 +3123,7 @@
       "channelId": "UCOJJEw-jAKcsntkxgIGGBlg",
       "channelName": "Sevdiğimiz Ne Varsa",
       "category": "Akademik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2798,6 +3135,7 @@
       "channelId": "UCOJJEw-jAKcsntkxgIGGBlg",
       "channelName": "Sevdiğimiz Ne Varsa",
       "category": "Akademik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2809,6 +3147,7 @@
       "channelId": "UCOJJEw-jAKcsntkxgIGGBlg",
       "channelName": "Sevdiğimiz Ne Varsa",
       "category": "Akademik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2820,6 +3159,7 @@
       "channelId": "UCO-_F5ZEUhy0oKrSa69DLMw",
       "channelName": "140journos",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2831,6 +3171,7 @@
       "channelId": "UCpExuV8qJMfCaSQNL1YG6bQ",
       "channelName": "Better Than Yesterday",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2842,6 +3183,7 @@
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
       "category": "Akademik/Optik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2853,6 +3195,7 @@
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
       "category": "Akademik/Optik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2864,6 +3207,7 @@
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
       "category": "Akademik/Optik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2875,6 +3219,7 @@
       "channelId": "UCO-_F5ZEUhy0oKrSa69DLMw",
       "channelName": "140journos",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2886,6 +3231,7 @@
       "channelId": "UC7ewdyLtsAhq18R3M5cNESw",
       "channelName": "FluentU German",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2897,6 +3243,7 @@
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
       "category": "Akademik/Optik",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2908,6 +3255,7 @@
       "channelId": "UCpExuV8qJMfCaSQNL1YG6bQ",
       "channelName": "Better Than Yesterday",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2919,6 +3267,7 @@
       "channelId": "UComX9z3m4mZB48qDOm3Rqrg",
       "channelName": "Ömer Balık",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2930,6 +3279,7 @@
       "channelId": "UC7ewdyLtsAhq18R3M5cNESw",
       "channelName": "FluentU German",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2941,6 +3291,7 @@
       "channelId": "UC7ewdyLtsAhq18R3M5cNESw",
       "channelName": "FluentU German",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2952,6 +3303,7 @@
       "channelId": "UCpExuV8qJMfCaSQNL1YG6bQ",
       "channelName": "Better Than Yesterday",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2963,6 +3315,7 @@
       "channelId": "UC7ewdyLtsAhq18R3M5cNESw",
       "channelName": "FluentU German",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2974,6 +3327,7 @@
       "channelId": "UC7ewdyLtsAhq18R3M5cNESw",
       "channelName": "FluentU German",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2985,6 +3339,7 @@
       "channelId": "UC7ewdyLtsAhq18R3M5cNESw",
       "channelName": "FluentU German",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -2996,6 +3351,7 @@
       "channelId": "UComX9z3m4mZB48qDOm3Rqrg",
       "channelName": "Ömer Balık",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -3007,6 +3363,7 @@
       "channelId": "UC7ewdyLtsAhq18R3M5cNESw",
       "channelName": "FluentU German",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -3018,6 +3375,7 @@
       "channelId": "UC7ewdyLtsAhq18R3M5cNESw",
       "channelName": "FluentU German",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -3029,6 +3387,7 @@
       "channelId": "UComX9z3m4mZB48qDOm3Rqrg",
       "channelName": "Ömer Balık",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -3040,6 +3399,7 @@
       "channelId": "UCpExuV8qJMfCaSQNL1YG6bQ",
       "channelName": "Better Than Yesterday",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -3051,6 +3411,7 @@
       "channelId": "UCpExuV8qJMfCaSQNL1YG6bQ",
       "channelName": "Better Than Yesterday",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -3062,6 +3423,7 @@
       "channelId": "UComX9z3m4mZB48qDOm3Rqrg",
       "channelName": "Ömer Balık",
       "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -3073,6 +3435,7 @@
       "channelId": "UCpExuV8qJMfCaSQNL1YG6bQ",
       "channelName": "Better Than Yesterday",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -3084,6 +3447,7 @@
       "channelId": "UCbF8OzRwKmnzMZXeSzuoing",
       "channelName": "Lehrstuhl für Lasertechnik LLT",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -3095,6 +3459,7 @@
       "channelId": "UCbF8OzRwKmnzMZXeSzuoing",
       "channelName": "Lehrstuhl für Lasertechnik LLT",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -3106,6 +3471,7 @@
       "channelId": "UCbF8OzRwKmnzMZXeSzuoing",
       "channelName": "Lehrstuhl für Lasertechnik LLT",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -3117,6 +3483,7 @@
       "channelId": "UCbF8OzRwKmnzMZXeSzuoing",
       "channelName": "Lehrstuhl für Lasertechnik LLT",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -3128,6 +3495,7 @@
       "channelId": "UCbF8OzRwKmnzMZXeSzuoing",
       "channelName": "Lehrstuhl für Lasertechnik LLT",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -3139,6 +3507,7 @@
       "channelId": "UCbF8OzRwKmnzMZXeSzuoing",
       "channelName": "Lehrstuhl für Lasertechnik LLT",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -3150,6 +3519,7 @@
       "channelId": "UCbF8OzRwKmnzMZXeSzuoing",
       "channelName": "Lehrstuhl für Lasertechnik LLT",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     },
     {
@@ -3161,10 +3531,95 @@
       "channelId": "UCbF8OzRwKmnzMZXeSzuoing",
       "channelName": "Lehrstuhl für Lasertechnik LLT",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": false
     }
   ],
   "shorts": [
+    {
+      "id": "CflWq0uDrY4",
+      "title": "🟡🔵 Mason Greenwood'un attığı golün İngilizce anlatımı! #shorts #fenerbahçe #trabzonspor",
+      "link": "https://www.youtube.com/shorts/CflWq0uDrY4",
+      "pubDate": "2026-12-14T18:49:40+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/CflWq0uDrY4/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "YLgBvwLjGpw",
+      "title": "İzlemeye karar vermem için 25 saniye yetti.",
+      "link": "https://www.youtube.com/shorts/YLgBvwLjGpw",
+      "pubDate": "2026-12-14T18:33:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YLgBvwLjGpw/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "1SGYzL1VXGM",
+      "title": "Redrive. One hell of a ride",
+      "link": "https://www.youtube.com/shorts/1SGYzL1VXGM",
+      "pubDate": "2026-12-14T18:16:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1SGYzL1VXGM/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "K87B5Vjvoos",
+      "title": "❌ Ronald Araujo, maçın son dakikalarında konsantrasyonunu koruyor ve gole izin vermiyor!",
+      "link": "https://www.youtube.com/shorts/K87B5Vjvoos",
+      "pubDate": "2026-12-14T18:07:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/K87B5Vjvoos/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "o_Uu8APuRJY",
+      "title": "Fiyat Aynı, Paket 1 Kilodan 790 Grama Düştü! Zam Yüzde Kaç?",
+      "link": "https://www.youtube.com/shorts/o_Uu8APuRJY",
+      "pubDate": "2026-12-14T17:40:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/o_Uu8APuRJY/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "0IK5BFmAheA",
+      "title": "@piri-io gets vulnerable about how her relationship ended and what it meant for their music.",
+      "link": "https://www.youtube.com/shorts/0IK5BFmAheA",
+      "pubDate": "2026-12-14T17:00:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0IK5BFmAheA/mqdefault.jpg",
+      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
+      "channelName": "Sofar Sounds",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "bueb5PjDQMQ",
+      "title": "500 Bin doları 2 Mercedes'i taşımak için harcamışlar",
+      "link": "https://www.youtube.com/shorts/bueb5PjDQMQ",
+      "pubDate": "2026-12-14T16:52:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bueb5PjDQMQ/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "OXIQY0EwW3Y",
       "title": "Ruşen Çakır: \"Şamil Tayyar'a ne oldu? İktidarla ilişkinin sonu hüsran\" #shorts",
@@ -3174,6 +3629,7 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3185,17 +3641,7 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isShort": true
-    },
-    {
-      "id": "YZd1uS7xCjg",
-      "title": "💫 Mohamed Salah, büyük maçları boş geçmedi! #shorts #trabzonspor",
-      "link": "https://www.youtube.com/shorts/YZd1uS7xCjg",
-      "pubDate": "2026-12-14T16:04:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/YZd1uS7xCjg/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3207,17 +3653,7 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik",
-      "isShort": true
-    },
-    {
-      "id": "hd6E3tpAMXQ",
-      "title": "🔋 \"İkinci yarıya oyuncular yepyeni bir takım olarak çıktı.\" #shorts #beinteknik",
-      "link": "https://www.youtube.com/shorts/hd6E3tpAMXQ",
-      "pubDate": "2026-12-14T15:59:49+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hd6E3tpAMXQ/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3229,6 +3665,7 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3240,6 +3677,7 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3251,6 +3689,7 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3262,6 +3701,7 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3273,17 +3713,7 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset",
-      "isShort": true
-    },
-    {
-      "id": "CDo7OThmrPA",
-      "title": "🔎 Mason Greenwood'un golünün analizi #shorts #beinteknik",
-      "link": "https://www.youtube.com/shorts/CDo7OThmrPA",
-      "pubDate": "2026-12-14T14:27:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CDo7OThmrPA/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3295,6 +3725,7 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3306,6 +3737,7 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3317,6 +3749,7 @@
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3328,6 +3761,7 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3339,6 +3773,7 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3350,6 +3785,7 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3361,6 +3797,7 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3372,17 +3809,7 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
-      "isShort": true
-    },
-    {
-      "id": "JqOF3FMWR0Q",
-      "title": "Sırbistan'da mühimmat fabrikasında patlama: Uydu görüntüleri yıkımı ortaya koydu #shorts",
-      "link": "https://www.youtube.com/shorts/JqOF3FMWR0Q",
-      "pubDate": "2026-12-14T12:50:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/JqOF3FMWR0Q/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3394,6 +3821,7 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3405,17 +3833,7 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik",
-      "isShort": true
-    },
-    {
-      "id": "aVvD3KQWWXU",
-      "title": "Fırat Fıstık'tan: “Yüzümüze bakarak dalga geçer gibi kararlar alınıyor” #shorts",
-      "link": "https://www.youtube.com/shorts/aVvD3KQWWXU",
-      "pubDate": "2026-12-14T11:15:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/aVvD3KQWWXU/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3427,6 +3845,7 @@
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3438,6 +3857,7 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3449,6 +3869,7 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3460,6 +3881,7 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3471,6 +3893,7 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3482,6 +3905,7 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3493,39 +3917,7 @@
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset",
-      "isShort": true
-    },
-    {
-      "id": "YnNsDQtGDsg",
-      "title": "🤳 Saha içinden Vedat Muriqi’nin golü ve golün ardından yaşanan coşku!",
-      "link": "https://www.youtube.com/shorts/YnNsDQtGDsg",
-      "pubDate": "2026-12-14T09:09:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/YnNsDQtGDsg/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isShort": true
-    },
-    {
-      "id": "J6l3XreTH6w",
-      "title": "👀 Matias Fernandez-Pardo'dan klas trivela golü! #shorts #pl",
-      "link": "https://www.youtube.com/shorts/J6l3XreTH6w",
-      "pubDate": "2026-12-14T09:05:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/J6l3XreTH6w/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isShort": true
-    },
-    {
-      "id": "L5c8HBuOFyE",
-      "title": "👏 Fenerbahçe taraftarları, N'Golo Kante'nin performansının hakkını teslim ediyor!",
-      "link": "https://www.youtube.com/shorts/L5c8HBuOFyE",
-      "pubDate": "2026-12-14T09:03:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/L5c8HBuOFyE/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3537,6 +3929,7 @@
       "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
       "channelName": "Learn German",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3548,6 +3941,7 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3559,6 +3953,7 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3570,6 +3965,7 @@
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3581,6 +3977,7 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3592,6 +3989,7 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3603,6 +4001,7 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3614,6 +4013,7 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3625,6 +4025,7 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3636,6 +4037,7 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3647,6 +4049,7 @@
       "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
       "channelName": "Arthur tussik",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3658,6 +4061,7 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3669,6 +4073,7 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3680,6 +4085,7 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3691,6 +4097,7 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3702,6 +4109,7 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3713,6 +4121,7 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3724,6 +4133,7 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3735,6 +4145,7 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3746,6 +4157,7 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3757,6 +4169,7 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3768,6 +4181,7 @@
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3779,6 +4193,7 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3790,6 +4205,7 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3801,6 +4217,7 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3812,6 +4229,7 @@
       "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
       "channelName": "RIKODISCO",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3823,6 +4241,7 @@
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3834,6 +4253,7 @@
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3845,6 +4265,7 @@
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3856,6 +4277,7 @@
       "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
       "channelName": "Learn German",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3867,6 +4289,7 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3878,6 +4301,7 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3889,6 +4313,7 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3900,6 +4325,7 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3911,6 +4337,7 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3922,17 +4349,7 @@
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
       "category": "Spor",
-      "isShort": true
-    },
-    {
-      "id": "0DlR4VGPHaE",
-      "title": "Yapay Zekâyla Alıştırmada %48 Önde, Sınavda %17 Geride!",
-      "link": "https://www.youtube.com/shorts/0DlR4VGPHaE",
-      "pubDate": "2026-12-12T17:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0DlR4VGPHaE/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3944,6 +4361,7 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3955,6 +4373,7 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3966,6 +4385,7 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3977,6 +4397,7 @@
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3988,6 +4409,7 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -3999,6 +4421,7 @@
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
       "category": "Akademik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4010,6 +4433,7 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4021,6 +4445,7 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4032,6 +4457,7 @@
       "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
       "channelName": "RIKODISCO",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4043,6 +4469,7 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4054,6 +4481,7 @@
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4065,6 +4493,7 @@
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4076,6 +4505,7 @@
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4087,6 +4517,7 @@
       "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
       "channelName": "Learn German",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4098,6 +4529,7 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4109,6 +4541,7 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4120,6 +4553,7 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4131,6 +4565,7 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4142,6 +4577,7 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4153,6 +4589,7 @@
       "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
       "channelName": "RIKODISCO",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4164,6 +4601,7 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4175,6 +4613,7 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4186,6 +4625,7 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4197,6 +4637,7 @@
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4208,6 +4649,7 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4219,6 +4661,7 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4230,6 +4673,7 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4241,6 +4685,7 @@
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4252,6 +4697,7 @@
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4263,6 +4709,7 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4274,6 +4721,7 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4285,6 +4733,7 @@
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4296,6 +4745,7 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4307,6 +4757,7 @@
       "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
       "channelName": "Learn German",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4318,6 +4769,7 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4329,6 +4781,7 @@
       "channelId": "UCxgAuX3XZROujMmGphN_scA",
       "channelName": "Mark Tilbury",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4340,6 +4793,7 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4351,6 +4805,7 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4362,6 +4817,7 @@
       "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
       "channelName": "RIKODISCO",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4373,6 +4829,7 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4384,6 +4841,7 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4395,6 +4853,7 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4406,6 +4865,7 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4417,6 +4877,7 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4428,6 +4889,7 @@
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4439,17 +4901,7 @@
       "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
       "channelName": "Learn German",
       "category": "Kişisel Gelişim",
-      "isShort": true
-    },
-    {
-      "id": "b4DvfIOO3hM",
-      "title": "Almanya nükleerden çıktı, elektriği Fransa'dan alıyor",
-      "link": "https://www.youtube.com/shorts/b4DvfIOO3hM",
-      "pubDate": "2026-12-10T07:32:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/b4DvfIOO3hM/mqdefault.jpg",
-      "channelId": "UCMPlontdgRVRzTp47rOef2g",
-      "channelName": "Oktan Erdikmen",
-      "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4461,17 +4913,7 @@
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset",
-      "isShort": true
-    },
-    {
-      "id": "EnMidJM8ZfU",
-      "title": "\"People don't think that you can do it all yourself.\" – Piri",
-      "link": "https://www.youtube.com/shorts/EnMidJM8ZfU",
-      "pubDate": "2026-12-09T17:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EnMidJM8ZfU/mqdefault.jpg",
-      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
-      "channelName": "Sofar Sounds",
-      "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4483,6 +4925,7 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4494,6 +4937,7 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4505,6 +4949,7 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4516,17 +4961,7 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isShort": true
-    },
-    {
-      "id": "UVo6Lue5FQs",
-      "title": "Tüm kuralları baştan yazan o saat⌚️Tissot PRX fenomeni nasıl başladı?",
-      "link": "https://www.youtube.com/shorts/UVo6Lue5FQs",
-      "pubDate": "2026-12-09T10:16:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UVo6Lue5FQs/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4538,6 +4973,7 @@
       "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
       "channelName": "RIKODISCO",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4549,17 +4985,7 @@
       "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
       "channelName": "Learn German",
       "category": "Kişisel Gelişim",
-      "isShort": true
-    },
-    {
-      "id": "pdPNYX4vipM",
-      "title": "Savcı Sayan neden yayına çıkmadı?",
-      "link": "https://www.youtube.com/shorts/pdPNYX4vipM",
-      "pubDate": "2026-12-09T05:47:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pdPNYX4vipM/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4571,6 +4997,7 @@
       "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
       "channelName": "Arthur tussik",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4582,6 +5009,7 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4593,6 +5021,7 @@
       "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
       "channelName": "RIKODISCO",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4604,6 +5033,7 @@
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4615,6 +5045,7 @@
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4626,6 +5057,7 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4637,6 +5069,7 @@
       "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
       "channelName": "Learn German",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4648,6 +5081,7 @@
       "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
       "channelName": "Bilgin Gökberk",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4659,6 +5093,7 @@
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4670,6 +5105,7 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4681,6 +5117,7 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4692,6 +5129,7 @@
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4703,6 +5141,7 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4714,6 +5153,7 @@
       "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
       "channelName": "Learn German",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4725,6 +5165,7 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4736,6 +5177,7 @@
       "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
       "channelName": "Arthur tussik",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4747,6 +5189,7 @@
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
       "category": "Akademik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4758,6 +5201,7 @@
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4769,6 +5213,7 @@
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4780,6 +5225,7 @@
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4791,6 +5237,7 @@
       "channelId": "UCxgAuX3XZROujMmGphN_scA",
       "channelName": "Mark Tilbury",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4802,6 +5249,7 @@
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4813,6 +5261,7 @@
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4824,6 +5273,7 @@
       "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
       "channelName": "Laser Engraving 911",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4835,17 +5285,7 @@
       "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
       "channelName": "Bilgin Gökberk",
       "category": "Siyaset",
-      "isShort": true
-    },
-    {
-      "id": "x9io2mRTJZ4",
-      "title": "Vice City Vibes — Chill Music for Free Roaming",
-      "link": "https://www.youtube.com/shorts/x9io2mRTJZ4",
-      "pubDate": "2026-12-02T09:01:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/x9io2mRTJZ4/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4857,6 +5297,7 @@
       "channelId": "UCJtUOos_MwJa_Ewii-R3cJA",
       "channelName": "Leila Gharani",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4868,6 +5309,7 @@
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4879,6 +5321,7 @@
       "channelId": "UCJtUOos_MwJa_Ewii-R3cJA",
       "channelName": "Leila Gharani",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4890,6 +5333,7 @@
       "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
       "channelName": "Başka Sinema",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4901,6 +5345,7 @@
       "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
       "channelName": "Başka Sinema",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4912,6 +5357,7 @@
       "channelId": "UCxgAuX3XZROujMmGphN_scA",
       "channelName": "Mark Tilbury",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4923,6 +5369,7 @@
       "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
       "channelName": "Arthur tussik",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4934,6 +5381,7 @@
       "channelId": "UCJtUOos_MwJa_Ewii-R3cJA",
       "channelName": "Leila Gharani",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4945,6 +5393,7 @@
       "channelId": "UCJtUOos_MwJa_Ewii-R3cJA",
       "channelName": "Leila Gharani",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4956,6 +5405,7 @@
       "channelId": "UCJtUOos_MwJa_Ewii-R3cJA",
       "channelName": "Leila Gharani",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4967,6 +5417,7 @@
       "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
       "channelName": "Arthur tussik",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4978,6 +5429,7 @@
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
       "category": "Akademik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -4989,6 +5441,7 @@
       "channelId": "UCxgAuX3XZROujMmGphN_scA",
       "channelName": "Mark Tilbury",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5000,6 +5453,7 @@
       "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
       "channelName": "Bilgin Gökberk",
       "category": "Siyaset",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5011,6 +5465,7 @@
       "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
       "channelName": "Başka Sinema",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5022,6 +5477,7 @@
       "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
       "channelName": "Başka Sinema",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5033,6 +5489,7 @@
       "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
       "channelName": "Arthur tussik",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5044,6 +5501,7 @@
       "channelId": "UCxgAuX3XZROujMmGphN_scA",
       "channelName": "Mark Tilbury",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5055,6 +5513,7 @@
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
       "category": "Akademik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5066,6 +5525,7 @@
       "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
       "channelName": "Arthur tussik",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5077,6 +5537,7 @@
       "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
       "channelName": "Laser Engraving 911",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5088,6 +5549,7 @@
       "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
       "channelName": "Laser Engraving 911",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5099,6 +5561,7 @@
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
       "category": "Akademik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5110,6 +5573,7 @@
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
       "category": "Akademik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5121,6 +5585,7 @@
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
       "category": "Akademik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5132,6 +5597,7 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Bulgarca",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5143,6 +5609,7 @@
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
       "category": "Akademik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5154,6 +5621,7 @@
       "channelId": "UC-vV5f4KMa9ZwM2j9FxUx3g",
       "channelName": "Finansal Özgürlük Yolcusu - Ceren Sever",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5165,6 +5633,7 @@
       "channelId": "UC-vV5f4KMa9ZwM2j9FxUx3g",
       "channelName": "Finansal Özgürlük Yolcusu - Ceren Sever",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5176,6 +5645,7 @@
       "channelId": "UC-vV5f4KMa9ZwM2j9FxUx3g",
       "channelName": "Finansal Özgürlük Yolcusu - Ceren Sever",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5187,6 +5657,7 @@
       "channelId": "UC-vV5f4KMa9ZwM2j9FxUx3g",
       "channelName": "Finansal Özgürlük Yolcusu - Ceren Sever",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5198,6 +5669,7 @@
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
       "category": "Akademik/Optik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5209,6 +5681,7 @@
       "channelId": "UCFG5CNOv-SJ__MMNwhsN1nw",
       "channelName": "Bora Öztoprak",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5220,6 +5693,7 @@
       "channelId": "UCFG5CNOv-SJ__MMNwhsN1nw",
       "channelName": "Bora Öztoprak",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5231,6 +5705,7 @@
       "channelId": "UCFG5CNOv-SJ__MMNwhsN1nw",
       "channelName": "Bora Öztoprak",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5242,6 +5717,7 @@
       "channelId": "UCFG5CNOv-SJ__MMNwhsN1nw",
       "channelName": "Bora Öztoprak",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5253,6 +5729,7 @@
       "channelId": "UCFG5CNOv-SJ__MMNwhsN1nw",
       "channelName": "Bora Öztoprak",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5264,6 +5741,7 @@
       "channelId": "UCFG5CNOv-SJ__MMNwhsN1nw",
       "channelName": "Bora Öztoprak",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5275,6 +5753,7 @@
       "channelId": "UCFG5CNOv-SJ__MMNwhsN1nw",
       "channelName": "Bora Öztoprak",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5286,6 +5765,7 @@
       "channelId": "UC-vV5f4KMa9ZwM2j9FxUx3g",
       "channelName": "Finansal Özgürlük Yolcusu - Ceren Sever",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5297,6 +5777,7 @@
       "channelId": "UCFG5CNOv-SJ__MMNwhsN1nw",
       "channelName": "Bora Öztoprak",
       "category": "Müzik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5308,6 +5789,7 @@
       "channelId": "UC-vV5f4KMa9ZwM2j9FxUx3g",
       "channelName": "Finansal Özgürlük Yolcusu - Ceren Sever",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5319,6 +5801,7 @@
       "channelId": "UC0WBZ9VBcCCMR-OsU65CAXw",
       "channelName": "Zeynep CANDAN AKTAŞ",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5330,6 +5813,7 @@
       "channelId": "UC0WBZ9VBcCCMR-OsU65CAXw",
       "channelName": "Zeynep CANDAN AKTAŞ",
       "category": "Kişisel Gelişim",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5341,6 +5825,7 @@
       "channelId": "UCOJJEw-jAKcsntkxgIGGBlg",
       "channelName": "Sevdiğimiz Ne Varsa",
       "category": "Akademik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5352,6 +5837,7 @@
       "channelId": "UCOJJEw-jAKcsntkxgIGGBlg",
       "channelName": "Sevdiğimiz Ne Varsa",
       "category": "Akademik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5363,6 +5849,7 @@
       "channelId": "UCOJJEw-jAKcsntkxgIGGBlg",
       "channelName": "Sevdiğimiz Ne Varsa",
       "category": "Akademik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5374,6 +5861,7 @@
       "channelId": "UCOJJEw-jAKcsntkxgIGGBlg",
       "channelName": "Sevdiğimiz Ne Varsa",
       "category": "Akademik",
+      "isLive": false,
       "isShort": true
     },
     {
@@ -5385,6 +5873,7 @@
       "channelId": "UCOJJEw-jAKcsntkxgIGGBlg",
       "channelName": "Sevdiğimiz Ne Varsa",
       "category": "Akademik",
+      "isLive": false,
       "isShort": true
     }
   ]
