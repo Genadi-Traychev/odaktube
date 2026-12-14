@@ -24,6 +24,32 @@ CANONICAL_CATEGORIES = [
     "Diğer",
 ]
 
+CATEGORY_ALIAS_MAP = {
+    "siyaset": "Siyaset/Gündem",
+    "gündem": "Siyaset/Gündem",
+    "siyaset / gündem": "Siyaset/Gündem",
+    "siyaset/gündem": "Siyaset/Gündem",
+    "kişisel gelişim": "Kişisel Gelişim",
+    "spor": "Spor",
+    "müzik": "Müzik",
+    "akademik": "Akademik & Mühendislik",
+    "mühendislik": "Akademik & Mühendislik",
+    "akademik & mühendislik": "Akademik & Mühendislik",
+    "akademik ve mühendislik": "Akademik & Mühendislik",
+    "kaynak": "Kaynak Teknolojileri",
+    "kaynak teknolojileri": "Kaynak Teknolojileri",
+    "sinema": "Sinema / Dizi",
+    "dizi": "Sinema / Dizi",
+    "sinema/dizi": "Sinema / Dizi",
+    "sinema / dizi": "Sinema / Dizi",
+    "ekonomi": "Ekonomi / Finans",
+    "finans": "Ekonomi / Finans",
+    "ekonomi/finans": "Ekonomi / Finans",
+    "ekonomi / finans": "Ekonomi / Finans",
+    "diğer": "Diğer",
+    "genel": "Diğer",
+}
+
 DEFAULT_CATEGORIES = list(CANONICAL_CATEGORIES)
 DEFAULT_CHANNELS = [
     {"id": "UCYO_jab_esuFRV4b17AJtAw", "name": "3Blue1Brown", "category": "Akademik & Mühendislik"},
@@ -44,16 +70,44 @@ def clean_text(value: str) -> str:
     return html.unescape(str(value)).strip()
 
 
+def normalize_category_name(raw_cat: str) -> str:
+    cleaned = clean_text(raw_cat)
+    if not cleaned:
+        return "Diğer"
+    mapped = CATEGORY_ALIAS_MAP.get(cleaned.lower())
+    if mapped:
+        return mapped
+    return cleaned if cleaned in CANONICAL_CATEGORIES else "Diğer"
+
+
 def normalize_categories(raw_categories) -> list[str]:
     ordered = list(CANONICAL_CATEGORIES)
     seen = set(ordered)
     if isinstance(raw_categories, list):
         for item in raw_categories:
-            cleaned = clean_text(item)
-            if cleaned and cleaned not in seen:
-                seen.add(cleaned)
-                ordered.append(cleaned)
+            mapped = normalize_category_name(item)
+            if mapped and mapped not in seen:
+                seen.add(mapped)
+                ordered.append(mapped)
     return ordered
+
+
+def normalize_channels(raw_channels) -> list[dict]:
+    if not isinstance(raw_channels, list):
+        return list(DEFAULT_CHANNELS)
+    normalized = []
+    for ch in raw_channels:
+        if not isinstance(ch, dict):
+            continue
+        ch_id = clean_text(ch.get("id") or "")
+        if not ch_id:
+            continue
+        normalized.append({
+            "id": ch_id,
+            "name": clean_text(ch.get("name") or ch_id),
+            "category": normalize_category_name(ch.get("category") or "Diğer"),
+        })
+    return normalized
 
 
 def is_short(title: str, description: str, link: str) -> bool:
@@ -97,7 +151,7 @@ def load_config_from_firestore():
         if isinstance(channels, list) and len(channels) > 0:
             return {
                 "categories": normalize_categories(raw_categories),
-                "channels": channels,
+                "channels": normalize_channels(channels),
             }
     except Exception as exc:
         print(f"Firestore okuma uyarısı: {exc}")
@@ -113,8 +167,8 @@ def load_channels_config():
         try:
             data = json.loads(CHANNELS_FILE.read_text(encoding="utf-8"))
             cats = normalize_categories(data.get("categories") or DEFAULT_CATEGORIES)
-            chs = data.get("channels") or DEFAULT_CHANNELS
-            if isinstance(chs, list) and chs:
+            chs = normalize_channels(data.get("channels") or DEFAULT_CHANNELS)
+            if chs:
                 return cats, chs
         except Exception as exc:
             print(f"channels.json okuma hatası: {exc}")
@@ -125,7 +179,7 @@ def load_channels_config():
 def fetch_channel_items(channel: dict, api_key: str = "") -> list[dict]:
     ch_id = (channel.get("id") or "").strip()
     ch_name = clean_text(channel.get("name") or ch_id)
-    ch_cat = clean_text(channel.get("category") or "Diğer")
+    ch_cat = normalize_category_name(channel.get("category") or "Diğer")
     if not ch_id:
         return []
 
@@ -209,7 +263,7 @@ def fetch_channel_live_streams(channel: dict, api_key: str = "") -> list[dict]:
         return []
     ch_id = (channel.get("id") or "").strip()
     ch_name = clean_text(channel.get("name") or ch_id)
-    ch_cat = clean_text(channel.get("category") or "Diğer")
+    ch_cat = normalize_category_name(channel.get("category") or "Diğer")
     if not ch_id:
         return []
 
@@ -273,9 +327,8 @@ def main():
                     shorts_map.pop(vid, None)
 
     if api_key:
-        live_candidates = channels
         with ThreadPoolExecutor(max_workers=8) as live_pool:
-            live_futures = [live_pool.submit(fetch_channel_live_streams, ch, api_key) for ch in live_candidates]
+            live_futures = [live_pool.submit(fetch_channel_live_streams, ch, api_key) for ch in channels]
             for fut in as_completed(live_futures):
                 try:
                     live_items = fut.result()
