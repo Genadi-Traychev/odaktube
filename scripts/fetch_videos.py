@@ -24,8 +24,6 @@ CANONICAL_CATEGORIES = [
     "Diğer",
 ]
 
-LIVE_PRIORITY_CATEGORIES = {"Siyaset/Gündem", "Spor"}
-
 DEFAULT_CATEGORIES = list(CANONICAL_CATEGORIES)
 DEFAULT_CHANNELS = [
     {"id": "UCYO_jab_esuFRV4b17AJtAw", "name": "3Blue1Brown", "category": "Akademik & Mühendislik"},
@@ -275,11 +273,8 @@ def main():
                     shorts_map.pop(vid, None)
 
     if api_key:
-        live_candidates = [
-            ch for ch in channels
-            if clean_text(ch.get("category") or "") in LIVE_PRIORITY_CATEGORIES
-        ]
-        with ThreadPoolExecutor(max_workers=6) as live_pool:
+        live_candidates = channels
+        with ThreadPoolExecutor(max_workers=8) as live_pool:
             live_futures = [live_pool.submit(fetch_channel_live_streams, ch, api_key) for ch in live_candidates]
             for fut in as_completed(live_futures):
                 try:
