@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:01:10.599378+00:00",
+  "generatedAt": "2026-12-14T22:31:03.892622+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "t-pxtATl66w",
+      "title": "TBMM'de bütçe görüşmeleri sürüyor: Çevre ve Tarım Bakanlıklarının 2027 bütçesi görüşülüyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=t-pxtATl66w",
+      "pubDate": "2026-12-14T22:04:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/t-pxtATl66w/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "WuzBX_rWt6Y",
       "title": "“Ligin En İyi Yedek Forveti” | Gaziantep FK 1-3 Beşiktaş, Oh & Vlahovic, Cerny, Volkan Demirel",
@@ -406,18 +418,6 @@
       "thumbnail": "https://i.ytimg.com/vi/NXRU57eXbDg/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "t-pxtATl66w",
-      "title": "TBMM'de bütçe görüşmeleri sürüyor: Çevre ve Tarım Bakanlıklarının 2027 bütçesi görüşülüyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=t-pxtATl66w",
-      "pubDate": "2026-12-14T06:19:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/t-pxtATl66w/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
