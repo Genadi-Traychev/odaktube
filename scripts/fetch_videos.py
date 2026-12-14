@@ -298,49 +298,61 @@ def fetch_channel_live_via_page(channel: dict) -> list[dict]:
         return []
 
 
-def fetch_channel_live_streams(channel: dict, api_key: str = "") -> list[dict]:
-    ch_id = (channel.get("id") or "").strip()
-    ch_name = clean_text(channel.get("name") or ch_id)
-    ch_cat = normalize_category_name(channel.get("category") or "Diğer")
-    if not ch_id:
-        return []
-
-    if api_key:
+def fetch_video_details(video_ids: list[str], api_key: str) -> dict:
+    """videos.list ile 50'şerli gruplar halinde canlı yayın durumunu sorgular.
+    Her istek yalnızca 1 kota birimi harcar (search.list 100 birimdi)."""
+    details = {}
+    if not api_key or not video_ids:
+        return details
+    ids = list(dict.fromkeys(video_ids))
+    for i in range(0, len(ids), 50):
+        chunk = ids[i:i + 50]
         try:
-            url = (
-                "https://www.googleapis.com/youtube/v3/search"
-                f"?part=snippet&channelId={ch_id}&eventType=live&type=video&maxResults=3&key={api_key}"
+            r = SESSION.get(
+                "https://www.googleapis.com/youtube/v3/videos",
+                params={
+                    "part": "snippet,liveStreamingDetails",
+                    "id": ",".join(chunk),
+                    "maxResults": 50,
+                    "key": api_key,
+                },
+                timeout=15,
             )
-            r = SESSION.get(url, timeout=12)
-            if r.status_code == 200:
-                items = r.json().get("items", [])
-                out = []
-                for it in items:
-                    sn = it.get("snippet", {})
-                    vid = (it.get("id") or {}).get("videoId", "")
-                    if not vid:
-                        continue
-                    title = clean_text(sn.get("title") or "Canlı Yayın")
-                    link = f"https://www.youtube.com/watch?v={vid}"
-                    pub = sn.get("publishedAt") or datetime.now(timezone.utc).isoformat()
-                    out.append({
-                        "id": vid,
-                        "title": title,
-                        "link": link,
-                        "pubDate": pub,
-                        "thumbnail": f"https://i.ytimg.com/vi/{vid}/mqdefault.jpg",
-                        "channelId": ch_id,
-                        "channelName": ch_name,
-                        "category": ch_cat,
-                        "isLive": True,
-                        "isShort": False,
-                    })
-                if out:
-                    return out
-        except Exception:
-            pass
+            if r.status_code != 200:
+                print(f"videos.list uyarısı: HTTP {r.status_code}")
+                break
+            for it in r.json().get("items", []):
+                sn = it.get("snippet", {})
+                lsd = it.get("liveStreamingDetails", {})
+                details[it.get("id")] = {
+                    "liveBroadcastContent": sn.get("liveBroadcastContent", "none"),
+                    "title": clean_text(sn.get("title") or ""),
+                    "actualStartTime": lsd.get("actualStartTime"),
+                }
+        except Exception as exc:
+            print(f"videos.list hatası: {exc}")
+            break
+    return details
 
-    return fetch_channel_live_via_page(channel)
+
+def load_previous_live_dates() -> dict:
+    """Önceki videos.json'daki canlı yayınların pubDate değerleri.
+    Sayfa taramasıyla bulunan yayınlarda başlangıç zamanı bilinmediği için
+    her çalışmada değişmesin diye eski değer korunur."""
+    try:
+        old = json.loads(OUTPUT_FILE.read_text(encoding="utf-8"))
+        return {v["id"]: v["pubDate"] for v in old.get("live", []) if v.get("id") and v.get("pubDate")}
+    except Exception:
+        return {}
+
+
+def content_unchanged(payload: dict) -> bool:
+    try:
+        old = json.loads(OUTPUT_FILE.read_text(encoding="utf-8"))
+    except Exception:
+        return False
+    strip = lambda d: {k: v for k, v in d.items() if k != "generatedAt"}
+    return strip(old) == strip(payload)
 
 
 def main():
@@ -367,15 +379,41 @@ def main():
                     videos_map[vid] = v
                     shorts_map.pop(vid, None)
 
+    # 1) API varsa: son yüklenen videoların canlı durumunu ucuza sorgula (~1 birim / 50 video).
+    if api_key:
+        details = fetch_video_details(list(videos_map) + list(shorts_map), api_key)
+        for vid, d in details.items():
+            if d["liveBroadcastContent"] != "live":
+                continue
+            src = videos_map.pop(vid, None) or shorts_map.pop(vid, None)
+            if not src:
+                continue
+            live_map[vid] = {
+                **src,
+                "title": d["title"] or src["title"],
+                "pubDate": d["actualStartTime"] or src["pubDate"],
+                "isLive": True,
+                "isShort": False,
+            }
+
+    # 2) Kotasız yedek: kanal /live sayfalarını tara. Uzun süredir açık yayınları
+    #    (son yüklemeler arasında görünmeyen 7/24 yayınlar gibi) bu yakalar.
+    prev_live_dates = load_previous_live_dates()
     with ThreadPoolExecutor(max_workers=8) as live_pool:
-        live_futures = [live_pool.submit(fetch_channel_live_streams, ch, api_key) for ch in channels]
+        live_futures = [live_pool.submit(fetch_channel_live_via_page, ch) for ch in channels]
         for fut in as_completed(live_futures):
             try:
                 live_items = fut.result()
             except Exception:
                 continue
             for lv in live_items:
+                if lv["id"] in live_map:
+                    continue
+                if lv["id"] in prev_live_dates:
+                    lv["pubDate"] = prev_live_dates[lv["id"]]
                 live_map[lv["id"]] = lv
+                videos_map.pop(lv["id"], None)
+                shorts_map.pop(lv["id"], None)
 
     videos_sorted = sorted(videos_map.values(), key=lambda x: x.get("pubDate", ""), reverse=True)[:500]
     shorts_sorted = sorted(shorts_map.values(), key=lambda x: x.get("pubDate", ""), reverse=True)[:250]
@@ -388,6 +426,10 @@ def main():
         "videos": videos_sorted,
         "shorts": shorts_sorted,
     }
+
+    if content_unchanged(payload):
+        print("İçerik değişmedi, videos.json yazılmadı.")
+        return
 
     OUTPUT_FILE.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Kaydedildi: {len(live_sorted)} canlı, {len(videos_sorted)} video, {len(shorts_sorted)} shorts")
