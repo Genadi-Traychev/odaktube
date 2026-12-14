@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:27:47.120221+00:00",
+  "generatedAt": "2026-12-14T20:31:00.617002+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,90 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "-xbkaForF3o",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=-xbkaForF3o",
-      "pubDate": "2026-12-14T20:27:47.119243+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-xbkaForF3o/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "_iKH_n0PB-k",
-      "title": "Sports Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=_iKH_n0PB-k",
-      "pubDate": "2026-12-14T20:27:46.436932+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_iKH_n0PB-k/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "GQ6t0cq2n2c",
-      "title": "ARZU FİLM - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
-      "pubDate": "2026-12-14T20:27:45.762216+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "i7UpPgxfZZ8",
-      "title": "beIN SPORTS Türkiye - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
-      "pubDate": "2026-12-14T20:27:45.497431+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "t-pxtATl66w",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=t-pxtATl66w",
-      "pubDate": "2026-12-14T20:27:45.219763+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/t-pxtATl66w/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "WuzBX_rWt6Y",
-      "title": "Maçtayız - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=WuzBX_rWt6Y",
-      "pubDate": "2026-12-14T20:27:45.069340+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WuzBX_rWt6Y/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "qlxf_LuCQxU",
-      "title": "NOTE. - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
-      "pubDate": "2026-12-14T20:27:45.026771+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "fuFLwUHaMK8",
       "title": "Peki - Canlı Yayın",
@@ -171,18 +87,6 @@
       "isShort": false
     },
     {
-      "id": "D9MQGFe8syA",
-      "title": "Gaziantep FK - Beşiktaş - Highlights/Özet | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=D9MQGFe8syA",
-      "pubDate": "2026-12-14T19:20:40+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/D9MQGFe8syA/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "NhqHqi4tcqE",
       "title": "Cumhuriyet'e meydan okuma | 14 Aralık 2026",
       "link": "https://www.youtube.com/watch?v=NhqHqi4tcqE",
@@ -195,18 +99,6 @@
       "isShort": false
     },
     {
-      "id": "Zg989NHwl9g",
-      "title": "Dusan Vlahovic'in Skoru Belirleyen Golü! | Gaziantep FK - Beşiktaş | Trendyol Süper Lig",
-      "link": "https://www.youtube.com/watch?v=Zg989NHwl9g",
-      "pubDate": "2026-12-14T19:01:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Zg989NHwl9g/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "KanxR3xs5kI",
       "title": "Pelé'den Mbappé'ye: 10 Numaranın Değişen Anlamı | Cihat Akbel ile Buraya Nasıl Geldik?",
       "link": "https://www.youtube.com/watch?v=KanxR3xs5kI",
@@ -214,18 +106,6 @@
       "thumbnail": "https://i.ytimg.com/vi/KanxR3xs5kI/mqdefault.jpg",
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Y_94s949BxY",
-      "title": "Hyeon-gyu Oh Takipçiliğini Konuşturuyor! | Gaziantep FK - Beşiktaş | Trendyol Süper Lig",
-      "link": "https://www.youtube.com/watch?v=Y_94s949BxY",
-      "pubDate": "2026-12-14T18:57:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Y_94s949BxY/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -407,6 +287,18 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "WuzBX_rWt6Y",
+      "title": "Beşiktaş Gaziantep Deplasmanında | Taylan Kılıç, Enes Güntekin, Hasan Hüseyin Alimoğlu",
+      "link": "https://www.youtube.com/watch?v=WuzBX_rWt6Y",
+      "pubDate": "2026-12-14T14:00:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WuzBX_rWt6Y/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -646,6 +538,18 @@
       "thumbnail": "https://i.ytimg.com/vi/PjNGhpk-RoM/mqdefault.jpg",
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "_iKH_n0PB-k",
+      "title": "GAZİANTEP FK - BEŞİKTAŞ MAÇ SONU CANLI | Bora Beyzade, Sercan Dikme, Fırat Günayer, Berkay Tokgöz",
+      "link": "https://www.youtube.com/watch?v=_iKH_n0PB-k",
+      "pubDate": "2026-12-13T14:18:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_iKH_n0PB-k/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -1823,6 +1727,18 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "-xbkaForF3o",
+      "title": "The Kind of Music That Makes You Want to Code — Live 24/7",
+      "link": "https://www.youtube.com/watch?v=-xbkaForF3o",
+      "pubDate": "2026-12-07T13:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-xbkaForF3o/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3592,6 +3508,42 @@
     }
   ],
   "shorts": [
+    {
+      "id": "RtY8Iupm4eA",
+      "title": "⚫⚪ Hyeon-gyu Oh, bir yönetmen gibi...  #shorts #beşiktaş",
+      "link": "https://www.youtube.com/shorts/RtY8Iupm4eA",
+      "pubDate": "2026-12-14T20:28:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/RtY8Iupm4eA/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "i5ii3vcGoRo",
+      "title": "🗣️ Dusan Vlahovic: Burada olmaktan dolayı çok mutluyum",
+      "link": "https://www.youtube.com/shorts/i5ii3vcGoRo",
+      "pubDate": "2026-12-14T20:21:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i5ii3vcGoRo/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "bquXc2dDdRA",
+      "title": "🇹🇷 Hyeon-gyu Oh, Türkçe derslerine doludizgin devam ediyor...",
+      "link": "https://www.youtube.com/shorts/bquXc2dDdRA",
+      "pubDate": "2026-12-14T20:19:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bquXc2dDdRA/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "lg7ayOI_ZAg",
       "title": "⚽ @mislicom ile maçın golü! ⚫⚪ Hyeon-gyu Oh, takipçiliğini konuşturuyor!",
