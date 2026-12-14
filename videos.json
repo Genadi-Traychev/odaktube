@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:30:55.247808+00:00",
+  "generatedAt": "2026-12-14T22:01:10.599378+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -406,6 +406,18 @@
       "thumbnail": "https://i.ytimg.com/vi/NXRU57eXbDg/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "t-pxtATl66w",
+      "title": "TBMM'de bütçe görüşmeleri sürüyor: Çevre ve Tarım Bakanlıklarının 2027 bütçesi görüşülüyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=t-pxtATl66w",
+      "pubDate": "2026-12-14T06:19:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/t-pxtATl66w/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3769,18 +3781,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Uo3rLASGKaM",
-      "title": "Filipinler'de helikopter düştü: 5 yaralı #shorts",
-      "link": "https://www.youtube.com/shorts/Uo3rLASGKaM",
-      "pubDate": "2026-12-14T13:30:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Uo3rLASGKaM/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
