@@ -479,13 +479,42 @@
         const db = getFirestore(app);
         const googleProvider = new GoogleAuthProvider();
 
-        const DEFAULT_CATEGORIES = ["Akademik", "Siyaset", "Müzik", "Kişisel Gelişim"];
+        const CANONICAL_CATEGORIES = [
+            "Siyaset/Gündem",
+            "Kişisel Gelişim",
+            "Spor",
+            "Müzik",
+            "Akademik & Mühendislik",
+            "Kaynak Teknolojileri",
+            "Sinema / Dizi",
+            "Ekonomi / Finans",
+            "Diğer"
+        ];
+
+        const DEFAULT_CATEGORIES = [...CANONICAL_CATEGORIES];
         const DEFAULT_CHANNELS = [
-            { id: "UCYO_jab_esuFRV4b17AJtAw", name: "3Blue1Brown", category: "Akademik" },
+            { id: "UCYO_jab_esuFRV4b17AJtAw", name: "3Blue1Brown", category: "Akademik & Mühendislik" },
             { id: "UCHnyfMqiRRG1u-2MsSQLbXA", name: "Veritasium", category: "Kişisel Gelişim" },
-            { id: "UC6107grRI4m0o2-emgoDnAA", name: "SmarterEveryDay", category: "Akademik" },
+            { id: "UC6107grRI4m0o2-emgoDnAA", name: "SmarterEveryDay", category: "Akademik & Mühendislik" },
             { id: "UCSJ4gkVC6NrvII8umztf0Ow", name: "Lofi Girl", category: "Müzik" }
         ];
+
+        function normalizeCategoryOrder(incomingCategories = []) {
+            const ordered = [...CANONICAL_CATEGORIES];
+            const known = new Set(ordered);
+            if (Array.isArray(incomingCategories)) {
+                for (const cat of incomingCategories) {
+                    if (typeof cat === "string") {
+                        const cleaned = cat.trim();
+                        if (cleaned && !known.has(cleaned)) {
+                            known.add(cleaned);
+                            ordered.push(cleaned);
+                        }
+                    }
+                }
+            }
+            return ordered;
+        }
 
         const PAGE_BATCH_SIZE = 60;
         const CACHE_TTL_MS = 15 * 60 * 1000;
@@ -571,7 +600,7 @@
                 }
             }
             if (added) {
-                state.categories = Array.from(set);
+                state.categories = normalizeCategoryOrder(Array.from(set));
                 localStorage.setItem("odaktube_categories", JSON.stringify(state.categories));
             }
         }
@@ -588,7 +617,11 @@
 
                 if (c) {
                     const parsedCats = JSON.parse(c);
-                    if (Array.isArray(parsedCats) && parsedCats.length > 0) state.categories = parsedCats;
+                    if (Array.isArray(parsedCats) && parsedCats.length > 0) {
+                        state.categories = normalizeCategoryOrder(parsedCats);
+                    }
+                } else {
+                    state.categories = [...CANONICAL_CATEGORIES];
                 }
                 if (ch) state.channels = JSON.parse(ch);
                 if (w) state.watchedIds = JSON.parse(w);
@@ -703,7 +736,9 @@
                         const data = snapshot.data();
                         const prevChannelsJson = JSON.stringify(state.channels);
 
-                        if (Array.isArray(data.categories) && data.categories.length > 0) state.categories = data.categories;
+                        if (Array.isArray(data.categories) && data.categories.length > 0) {
+                            state.categories = normalizeCategoryOrder(data.categories);
+                        }
                         if (Array.isArray(data.channels)) state.channels = data.channels;
                         if (Array.isArray(data.watchedIds)) state.watchedIds = data.watchedIds;
                         if (typeof data.youtubeApiKey === "string") state.youtubeApiKey = data.youtubeApiKey;
@@ -847,8 +882,7 @@
             state.generatedAt = data.generatedAt || "";
 
             if (Array.isArray(data.categories) && data.categories.length > 0) {
-                const merged = new Set([...data.categories, ...state.categories]);
-                state.categories = Array.from(merged);
+                state.categories = normalizeCategoryOrder([...data.categories, ...state.categories]);
                 try {
                     localStorage.setItem("odaktube_categories", JSON.stringify(state.categories));
                 } catch (e) {}
@@ -1625,7 +1659,7 @@
 
         window.deleteCategory = async function(index) {
             const removedCat = state.categories[index];
-            const fallbackCat = state.categories.find((_, i) => i !== index) || "Genel";
+            const fallbackCat = state.categories.find((_, i) => i !== index) || "Diğer";
             state.categories.splice(index, 1);
             state.channels.forEach(ch => { if (ch.category === removedCat) ch.category = fallbackCat; });
             state.videos.forEach(v => { if (v.category === removedCat) v.category = fallbackCat; });
@@ -1716,7 +1750,7 @@
                 try {
                     const data = JSON.parse(e.target.result);
                     if (!Array.isArray(data.channels) || !Array.isArray(data.categories)) throw new Error();
-                    state.categories = data.categories;
+                    state.categories = normalizeCategoryOrder(data.categories);
                     state.channels = data.channels;
                     state.watchedIds = Array.isArray(data.watchedIds) ? data.watchedIds : [];
                     ensureCategoriesIncludeChannelCategories();
@@ -1793,8 +1827,7 @@
         }
         loadVideosJsonFeed().then(loaded => {
             if (!loaded) {
-                const isCacheFresh = (state.videos.length > 0 || state.shorts.length > 0) && (Date.now() - state.lastCacheSavedAt < CACHE_TTL_MS);
-                if (!isCacheFresh) fetchAllFeeds(false);
+                fetchAllFeeds(false);
             }
         });
     </script>
