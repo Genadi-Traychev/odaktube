@@ -34,6 +34,7 @@ CATEGORY_ALIAS_MAP = {
     "müzik": "Müzik",
     "akademik": "Akademik & Mühendislik",
     "mühendislik": "Akademik & Mühendislik",
+    "akademik/optik": "Akademik & Mühendislik",
     "akademik & mühendislik": "Akademik & Mühendislik",
     "akademik ve mühendislik": "Akademik & Mühendislik",
     "kaynak": "Kaynak Teknolojileri",
@@ -46,6 +47,9 @@ CATEGORY_ALIAS_MAP = {
     "finans": "Ekonomi / Finans",
     "ekonomi/finans": "Ekonomi / Finans",
     "ekonomi / finans": "Ekonomi / Finans",
+    "teknoloji": "Diğer",
+    "teknoloji & bilim": "Diğer",
+    "bulgarca": "Diğer",
     "diğer": "Diğer",
     "genel": "Diğer",
 }
@@ -60,7 +64,8 @@ DEFAULT_CHANNELS = [
 
 SESSION = requests.Session()
 SESSION.headers.update({
-    "User-Agent": "Mozilla/5.0 (compatible; OdakTubeBot/1.0)"
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "Accept-Language": "tr-TR,tr;q=0.9,en-US;q=0.8,en;q=0.7",
 })
 
 
@@ -80,16 +85,9 @@ def normalize_category_name(raw_cat: str) -> str:
     return cleaned if cleaned in CANONICAL_CATEGORIES else "Diğer"
 
 
-def normalize_categories(raw_categories) -> list[str]:
-    ordered = list(CANONICAL_CATEGORIES)
-    seen = set(ordered)
-    if isinstance(raw_categories, list):
-        for item in raw_categories:
-            mapped = normalize_category_name(item)
-            if mapped and mapped not in seen:
-                seen.add(mapped)
-                ordered.append(mapped)
-    return ordered
+def normalize_categories(_raw_categories=None) -> list[str]:
+    # #9 Diğer sonrasını tamamen keser; yalnızca 9 sabit kategori döner.
+    return list(CANONICAL_CATEGORIES)
 
 
 def normalize_channels(raw_channels) -> list[dict]:
@@ -146,11 +144,10 @@ def load_config_from_firestore():
         if resp.status_code != 200:
             return None
         fields = resp.json().get("fields", {})
-        raw_categories = parse_firestore_value(fields["categories"]) if "categories" in fields else DEFAULT_CATEGORIES
         channels = parse_firestore_value(fields["channels"]) if "channels" in fields else DEFAULT_CHANNELS
         if isinstance(channels, list) and len(channels) > 0:
             return {
-                "categories": normalize_categories(raw_categories),
+                "categories": list(CANONICAL_CATEGORIES),
                 "channels": normalize_channels(channels),
             }
     except Exception as exc:
@@ -166,14 +163,13 @@ def load_channels_config():
     if CHANNELS_FILE.exists():
         try:
             data = json.loads(CHANNELS_FILE.read_text(encoding="utf-8"))
-            cats = normalize_categories(data.get("categories") or DEFAULT_CATEGORIES)
             chs = normalize_channels(data.get("channels") or DEFAULT_CHANNELS)
             if chs:
-                return cats, chs
+                return list(CANONICAL_CATEGORIES), chs
         except Exception as exc:
             print(f"channels.json okuma hatası: {exc}")
 
-    return DEFAULT_CATEGORIES, DEFAULT_CHANNELS
+    return list(CANONICAL_CATEGORIES), list(DEFAULT_CHANNELS)
 
 
 def fetch_channel_items(channel: dict, api_key: str = "") -> list[dict]:
@@ -258,48 +254,93 @@ def fetch_channel_items(channel: dict, api_key: str = "") -> list[dict]:
         return []
 
 
-def fetch_channel_live_streams(channel: dict, api_key: str = "") -> list[dict]:
-    if not api_key:
+def fetch_channel_live_via_page(channel: dict) -> list[dict]:
+    ch_id = (channel.get("id") or "").strip()
+    ch_name = clean_text(channel.get("name") or ch_id)
+    ch_cat = normalize_category_name(channel.get("category") or "Diğer")
+    if not ch_id.startswith("UC"):
         return []
+
+    try:
+        live_url = f"https://www.youtube.com/channel/{ch_id}/live"
+        r = SESSION.get(live_url, timeout=12, allow_redirects=True)
+        if r.status_code != 200 or not r.text:
+            return []
+        body = r.text
+        if '"isLive":true' not in body and "BADGE_STYLE_TYPE_LIVE_NOW" not in body:
+            return []
+
+        vid_match = (
+            re.search(r'"videoId"\s*:\s*"([a-zA-Z0-9_-]{11})"[^}]*"isLive"\s*:\s*true', body)
+            or re.search(r'"isLive"\s*:\s*true[^}]*"videoId"\s*:\s*"([a-zA-Z0-9_-]{11})"', body)
+            or re.search(r'https://www\.youtube\.com/watch\?v=([a-zA-Z0-9_-]{11})', body)
+        )
+        if not vid_match:
+            return []
+
+        vid = vid_match.group(1)
+        title_match = re.search(r'<meta\s+property="og:title"\s+content="([^"]+)"', body)
+        title = clean_text(title_match.group(1) if title_match else f"{ch_name} - Canlı Yayın")
+
+        return [{
+            "id": vid,
+            "title": title,
+            "link": f"https://www.youtube.com/watch?v={vid}",
+            "pubDate": datetime.now(timezone.utc).isoformat(),
+            "thumbnail": f"https://i.ytimg.com/vi/{vid}/mqdefault.jpg",
+            "channelId": ch_id,
+            "channelName": ch_name,
+            "category": ch_cat,
+            "isLive": True,
+            "isShort": False,
+        }]
+    except Exception:
+        return []
+
+
+def fetch_channel_live_streams(channel: dict, api_key: str = "") -> list[dict]:
     ch_id = (channel.get("id") or "").strip()
     ch_name = clean_text(channel.get("name") or ch_id)
     ch_cat = normalize_category_name(channel.get("category") or "Diğer")
     if not ch_id:
         return []
 
-    try:
-        url = (
-            "https://www.googleapis.com/youtube/v3/search"
-            f"?part=snippet&channelId={ch_id}&eventType=live&type=video&maxResults=3&key={api_key}"
-        )
-        r = SESSION.get(url, timeout=12)
-        if r.status_code != 200:
-            return []
-        items = r.json().get("items", [])
-        out = []
-        for it in items:
-            sn = it.get("snippet", {})
-            vid = (it.get("id") or {}).get("videoId", "")
-            if not vid:
-                continue
-            title = clean_text(sn.get("title") or "Canlı Yayın")
-            link = f"https://www.youtube.com/watch?v={vid}"
-            pub = sn.get("publishedAt") or datetime.now(timezone.utc).isoformat()
-            out.append({
-                "id": vid,
-                "title": title,
-                "link": link,
-                "pubDate": pub,
-                "thumbnail": f"https://i.ytimg.com/vi/{vid}/mqdefault.jpg",
-                "channelId": ch_id,
-                "channelName": ch_name,
-                "category": ch_cat,
-                "isLive": True,
-                "isShort": False,
-            })
-        return out
-    except Exception:
-        return []
+    if api_key:
+        try:
+            url = (
+                "https://www.googleapis.com/youtube/v3/search"
+                f"?part=snippet&channelId={ch_id}&eventType=live&type=video&maxResults=3&key={api_key}"
+            )
+            r = SESSION.get(url, timeout=12)
+            if r.status_code == 200:
+                items = r.json().get("items", [])
+                out = []
+                for it in items:
+                    sn = it.get("snippet", {})
+                    vid = (it.get("id") or {}).get("videoId", "")
+                    if not vid:
+                        continue
+                    title = clean_text(sn.get("title") or "Canlı Yayın")
+                    link = f"https://www.youtube.com/watch?v={vid}"
+                    pub = sn.get("publishedAt") or datetime.now(timezone.utc).isoformat()
+                    out.append({
+                        "id": vid,
+                        "title": title,
+                        "link": link,
+                        "pubDate": pub,
+                        "thumbnail": f"https://i.ytimg.com/vi/{vid}/mqdefault.jpg",
+                        "channelId": ch_id,
+                        "channelName": ch_name,
+                        "category": ch_cat,
+                        "isLive": True,
+                        "isShort": False,
+                    })
+                if out:
+                    return out
+        except Exception:
+            pass
+
+    return fetch_channel_live_via_page(channel)
 
 
 def main():
@@ -326,16 +367,15 @@ def main():
                     videos_map[vid] = v
                     shorts_map.pop(vid, None)
 
-    if api_key:
-        with ThreadPoolExecutor(max_workers=8) as live_pool:
-            live_futures = [live_pool.submit(fetch_channel_live_streams, ch, api_key) for ch in channels]
-            for fut in as_completed(live_futures):
-                try:
-                    live_items = fut.result()
-                except Exception:
-                    continue
-                for lv in live_items:
-                    live_map[lv["id"]] = lv
+    with ThreadPoolExecutor(max_workers=8) as live_pool:
+        live_futures = [live_pool.submit(fetch_channel_live_streams, ch, api_key) for ch in channels]
+        for fut in as_completed(live_futures):
+            try:
+                live_items = fut.result()
+            except Exception:
+                continue
+            for lv in live_items:
+                live_map[lv["id"]] = lv
 
     videos_sorted = sorted(videos_map.values(), key=lambda x: x.get("pubDate", ""), reverse=True)[:500]
     shorts_sorted = sorted(shorts_map.values(), key=lambda x: x.get("pubDate", ""), reverse=True)[:250]
