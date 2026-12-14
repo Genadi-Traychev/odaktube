@@ -24,6 +24,8 @@ CANONICAL_CATEGORIES = [
     "Diğer",
 ]
 
+LIVE_PRIORITY_CATEGORIES = {"Siyaset/Gündem", "Spor"}
+
 DEFAULT_CATEGORIES = list(CANONICAL_CATEGORIES)
 DEFAULT_CHANNELS = [
     {"id": "UCYO_jab_esuFRV4b17AJtAw", "name": "3Blue1Brown", "category": "Akademik & Mühendislik"},
@@ -158,6 +160,7 @@ def fetch_channel_items(channel: dict, api_key: str = "") -> list[dict]:
                         "channelId": ch_id,
                         "channelName": ch_name,
                         "category": ch_cat,
+                        "isLive": False,
                         "isShort": is_short(title, desc, link),
                     })
                 if out:
@@ -195,7 +198,52 @@ def fetch_channel_items(channel: dict, api_key: str = "") -> list[dict]:
                 "channelId": ch_id,
                 "channelName": ch_name,
                 "category": ch_cat,
+                "isLive": False,
                 "isShort": is_short(title, desc, link),
+            })
+        return out
+    except Exception:
+        return []
+
+
+def fetch_channel_live_streams(channel: dict, api_key: str = "") -> list[dict]:
+    if not api_key:
+        return []
+    ch_id = (channel.get("id") or "").strip()
+    ch_name = clean_text(channel.get("name") or ch_id)
+    ch_cat = clean_text(channel.get("category") or "Diğer")
+    if not ch_id:
+        return []
+
+    try:
+        url = (
+            "https://www.googleapis.com/youtube/v3/search"
+            f"?part=snippet&channelId={ch_id}&eventType=live&type=video&maxResults=3&key={api_key}"
+        )
+        r = SESSION.get(url, timeout=12)
+        if r.status_code != 200:
+            return []
+        items = r.json().get("items", [])
+        out = []
+        for it in items:
+            sn = it.get("snippet", {})
+            vid = (it.get("id") or {}).get("videoId", "")
+            if not vid:
+                continue
+            title = clean_text(sn.get("title") or "Canlı Yayın")
+            link = f"https://www.youtube.com/watch?v={vid}"
+            pub = sn.get("publishedAt") or datetime.now(timezone.utc).isoformat()
+            out.append({
+                "id": vid,
+                "title": title,
+                "link": link,
+                "pubDate": pub,
+                "thumbnail": f"https://i.ytimg.com/vi/{vid}/mqdefault.jpg",
+                "channelId": ch_id,
+                "channelName": ch_name,
+                "category": ch_cat,
+                "isLive": True,
+                "isShort": False,
             })
         return out
     except Exception:
@@ -208,6 +256,7 @@ def main():
 
     videos_map = {}
     shorts_map = {}
+    live_map = {}
 
     with ThreadPoolExecutor(max_workers=12) as pool:
         futures = [pool.submit(fetch_channel_items, ch, api_key) for ch in channels]
@@ -225,18 +274,35 @@ def main():
                     videos_map[vid] = v
                     shorts_map.pop(vid, None)
 
+    if api_key:
+        live_candidates = [
+            ch for ch in channels
+            if clean_text(ch.get("category") or "") in LIVE_PRIORITY_CATEGORIES
+        ]
+        with ThreadPoolExecutor(max_workers=6) as live_pool:
+            live_futures = [live_pool.submit(fetch_channel_live_streams, ch, api_key) for ch in live_candidates]
+            for fut in as_completed(live_futures):
+                try:
+                    live_items = fut.result()
+                except Exception:
+                    continue
+                for lv in live_items:
+                    live_map[lv["id"]] = lv
+
     videos_sorted = sorted(videos_map.values(), key=lambda x: x.get("pubDate", ""), reverse=True)[:500]
     shorts_sorted = sorted(shorts_map.values(), key=lambda x: x.get("pubDate", ""), reverse=True)[:250]
+    live_sorted = sorted(live_map.values(), key=lambda x: x.get("pubDate", ""), reverse=True)[:50]
 
     payload = {
         "generatedAt": datetime.now(timezone.utc).isoformat(),
         "categories": categories,
+        "live": live_sorted,
         "videos": videos_sorted,
         "shorts": shorts_sorted,
     }
 
     OUTPUT_FILE.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Kaydedildi: {len(videos_sorted)} video, {len(shorts_sorted)} shorts")
+    print(f"Kaydedildi: {len(live_sorted)} canlı, {len(videos_sorted)} video, {len(shorts_sorted)} shorts")
 
 
 if __name__ == "__main__":
