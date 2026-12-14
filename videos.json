@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:31:06.652781+00:00",
+  "generatedAt": "2026-12-14T19:39:38.434918+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -9,12 +9,7 @@
     "Kaynak Teknolojileri",
     "Sinema / Dizi",
     "Ekonomi / Finans",
-    "Diğer",
-    "Akademik",
-    "Siyaset",
-    "Akademik/Optik",
-    "Bulgarca",
-    "Teknoloji"
+    "Diğer"
   ],
   "live": [],
   "videos": [
@@ -50,7 +45,7 @@
       "thumbnail": "https://i.ytimg.com/vi/NhqHqi4tcqE/mqdefault.jpg",
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -98,7 +93,7 @@
       "thumbnail": "https://i.ytimg.com/vi/a8dYwRUOIPg/mqdefault.jpg",
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -122,7 +117,7 @@
       "thumbnail": "https://i.ytimg.com/vi/gj2dXiUZAvE/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -170,7 +165,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ZnXlZr-_YXk/mqdefault.jpg",
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -182,7 +177,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ELSDL7puPf4/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -194,7 +189,7 @@
       "thumbnail": "https://i.ytimg.com/vi/7tAdPK3cWyo/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -230,7 +225,7 @@
       "thumbnail": "https://i.ytimg.com/vi/2-IJxGMTk1U/mqdefault.jpg",
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -254,7 +249,7 @@
       "thumbnail": "https://i.ytimg.com/vi/OpAlbwmBf-M/mqdefault.jpg",
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -266,7 +261,7 @@
       "thumbnail": "https://i.ytimg.com/vi/qY0u2w4sq7A/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -290,7 +285,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ktZfiCq8WPI/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -314,7 +309,7 @@
       "thumbnail": "https://i.ytimg.com/vi/8Qe60REZ9f4/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -326,7 +321,7 @@
       "thumbnail": "https://i.ytimg.com/vi/fuFLwUHaMK8/mqdefault.jpg",
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -374,7 +369,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ZXpX_ybFTZI/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -386,7 +381,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ML0nV_kY_RE/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -410,7 +405,7 @@
       "thumbnail": "https://i.ytimg.com/vi/NXRU57eXbDg/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -434,7 +429,7 @@
       "thumbnail": "https://i.ytimg.com/vi/zeRLRDeDJw0/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -446,7 +441,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ebO5CjFRr8I/mqdefault.jpg",
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -458,7 +453,7 @@
       "thumbnail": "https://i.ytimg.com/vi/rH04qvBpT0U/mqdefault.jpg",
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -494,7 +489,7 @@
       "thumbnail": "https://i.ytimg.com/vi/3uGi2bHWIEE/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -530,7 +525,7 @@
       "thumbnail": "https://i.ytimg.com/vi/CF6ILIN_Hq8/mqdefault.jpg",
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -602,7 +597,7 @@
       "thumbnail": "https://i.ytimg.com/vi/kuo1xwwkL6g/mqdefault.jpg",
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -614,7 +609,7 @@
       "thumbnail": "https://i.ytimg.com/vi/qdSyI038bHA/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -626,7 +621,7 @@
       "thumbnail": "https://i.ytimg.com/vi/4x-1Eaw7NE8/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -650,7 +645,7 @@
       "thumbnail": "https://i.ytimg.com/vi/fPnKXbWA7zQ/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -686,7 +681,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ybrsl3yBzhs/mqdefault.jpg",
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -830,7 +825,7 @@
       "thumbnail": "https://i.ytimg.com/vi/EcI6-lXs5a8/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -854,7 +849,7 @@
       "thumbnail": "https://i.ytimg.com/vi/L_kbXdwzt28/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -914,7 +909,7 @@
       "thumbnail": "https://i.ytimg.com/vi/t2_UHl8PWx0/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -926,7 +921,7 @@
       "thumbnail": "https://i.ytimg.com/vi/sQAWji5fzUk/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -950,7 +945,7 @@
       "thumbnail": "https://i.ytimg.com/vi/a6qkGmwKLaA/mqdefault.jpg",
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -986,7 +981,7 @@
       "thumbnail": "https://i.ytimg.com/vi/zp0HeUXCb5k/mqdefault.jpg",
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1046,7 +1041,7 @@
       "thumbnail": "https://i.ytimg.com/vi/4pPJ0bpn05E/mqdefault.jpg",
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1070,7 +1065,7 @@
       "thumbnail": "https://i.ytimg.com/vi/Eq9R0qsSBg8/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1082,7 +1077,7 @@
       "thumbnail": "https://i.ytimg.com/vi/SxrfefVq-uw/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1094,7 +1089,7 @@
       "thumbnail": "https://i.ytimg.com/vi/y4oRcbvgUFI/mqdefault.jpg",
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1130,7 +1125,7 @@
       "thumbnail": "https://i.ytimg.com/vi/SO6sTJS5fuU/mqdefault.jpg",
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1202,7 +1197,7 @@
       "thumbnail": "https://i.ytimg.com/vi/W4Xc6YEVWZs/mqdefault.jpg",
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1214,7 +1209,7 @@
       "thumbnail": "https://i.ytimg.com/vi/rWpFd672gDc/mqdefault.jpg",
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1226,7 +1221,7 @@
       "thumbnail": "https://i.ytimg.com/vi/BNiEsSuKUrE/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1238,7 +1233,7 @@
       "thumbnail": "https://i.ytimg.com/vi/LcYBWNPsLV0/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1250,7 +1245,7 @@
       "thumbnail": "https://i.ytimg.com/vi/dXBTToA_Jus/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1262,7 +1257,7 @@
       "thumbnail": "https://i.ytimg.com/vi/Keq8QbxH-DU/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1298,7 +1293,7 @@
       "thumbnail": "https://i.ytimg.com/vi/DomYWKKTMVA/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1310,7 +1305,7 @@
       "thumbnail": "https://i.ytimg.com/vi/omUlrEIKyBI/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1322,7 +1317,7 @@
       "thumbnail": "https://i.ytimg.com/vi/kVzcZvAaIsw/mqdefault.jpg",
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1334,7 +1329,7 @@
       "thumbnail": "https://i.ytimg.com/vi/WSOnTBOaXVU/mqdefault.jpg",
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1346,7 +1341,7 @@
       "thumbnail": "https://i.ytimg.com/vi/xr8d_ZyUj94/mqdefault.jpg",
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1394,7 +1389,7 @@
       "thumbnail": "https://i.ytimg.com/vi/aPUPWSEXKxQ/mqdefault.jpg",
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1406,7 +1401,7 @@
       "thumbnail": "https://i.ytimg.com/vi/jidpGQg4vNo/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1442,7 +1437,7 @@
       "thumbnail": "https://i.ytimg.com/vi/x0Ut_AH9eJg/mqdefault.jpg",
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1454,7 +1449,7 @@
       "thumbnail": "https://i.ytimg.com/vi/Fyj477srO60/mqdefault.jpg",
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1478,7 +1473,7 @@
       "thumbnail": "https://i.ytimg.com/vi/YnYaqrCs_X0/mqdefault.jpg",
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1502,7 +1497,7 @@
       "thumbnail": "https://i.ytimg.com/vi/CYtUFu2reC4/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1514,7 +1509,7 @@
       "thumbnail": "https://i.ytimg.com/vi/wHLLOQ9f_H4/mqdefault.jpg",
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1586,7 +1581,7 @@
       "thumbnail": "https://i.ytimg.com/vi/RGoBc-EZK6w/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1622,7 +1617,7 @@
       "thumbnail": "https://i.ytimg.com/vi/NVr10BIw3XY/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1634,7 +1629,7 @@
       "thumbnail": "https://i.ytimg.com/vi/heVTX-ri2mE/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1646,7 +1641,7 @@
       "thumbnail": "https://i.ytimg.com/vi/4szvZK3aWCI/mqdefault.jpg",
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1682,7 +1677,7 @@
       "thumbnail": "https://i.ytimg.com/vi/xA4NtGBYlN8/mqdefault.jpg",
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
-      "category": "Bulgarca",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -1718,7 +1713,7 @@
       "thumbnail": "https://i.ytimg.com/vi/oqnZbSdHBNg/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1766,7 +1761,7 @@
       "thumbnail": "https://i.ytimg.com/vi/RbivpP2gIy8/mqdefault.jpg",
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
-      "category": "Bulgarca",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -1814,7 +1809,7 @@
       "thumbnail": "https://i.ytimg.com/vi/bmBzB5ele_k/mqdefault.jpg",
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1826,7 +1821,7 @@
       "thumbnail": "https://i.ytimg.com/vi/6qP8MHl6-74/mqdefault.jpg",
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
-      "category": "Bulgarca",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -1838,7 +1833,7 @@
       "thumbnail": "https://i.ytimg.com/vi/a7u6Qrs1NEM/mqdefault.jpg",
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1862,7 +1857,7 @@
       "thumbnail": "https://i.ytimg.com/vi/R3wElb0WLf0/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1874,7 +1869,7 @@
       "thumbnail": "https://i.ytimg.com/vi/VPAdfMm1pxk/mqdefault.jpg",
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1922,7 +1917,7 @@
       "thumbnail": "https://i.ytimg.com/vi/NtuiXPyNUts/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1958,7 +1953,7 @@
       "thumbnail": "https://i.ytimg.com/vi/V8BxmFLDKtU/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1982,7 +1977,7 @@
       "thumbnail": "https://i.ytimg.com/vi/NiAkcWCDjao/mqdefault.jpg",
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2018,7 +2013,7 @@
       "thumbnail": "https://i.ytimg.com/vi/jWiOG3xhdwc/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2066,7 +2061,7 @@
       "thumbnail": "https://i.ytimg.com/vi/Xto5hLI-qcM/mqdefault.jpg",
       "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
       "channelName": "Bilgin Gökberk",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2090,7 +2085,7 @@
       "thumbnail": "https://i.ytimg.com/vi/-Fdk27SSGZY/mqdefault.jpg",
       "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
       "channelName": "Bilgin Gökberk",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2114,7 +2109,7 @@
       "thumbnail": "https://i.ytimg.com/vi/Qi7uMMNOpxU/mqdefault.jpg",
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
-      "category": "Bulgarca",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -2162,7 +2157,7 @@
       "thumbnail": "https://i.ytimg.com/vi/BG6ZtTr83ps/mqdefault.jpg",
       "channelId": "UCO-_F5ZEUhy0oKrSa69DLMw",
       "channelName": "140journos",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2210,7 +2205,7 @@
       "thumbnail": "https://i.ytimg.com/vi/duS756El1GA/mqdefault.jpg",
       "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
       "channelName": "Bilgin Gökberk",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2222,7 +2217,7 @@
       "thumbnail": "https://i.ytimg.com/vi/OcLPmx5bhtQ/mqdefault.jpg",
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2258,7 +2253,7 @@
       "thumbnail": "https://i.ytimg.com/vi/Bg3WY90u0Vk/mqdefault.jpg",
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
-      "category": "Akademik/Optik",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -2282,7 +2277,7 @@
       "thumbnail": "https://i.ytimg.com/vi/lyULAEU3IHY/mqdefault.jpg",
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
-      "category": "Bulgarca",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -2306,7 +2301,7 @@
       "thumbnail": "https://i.ytimg.com/vi/oFX2XEpjw-8/mqdefault.jpg",
       "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
       "channelName": "Bilgin Gökberk",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2342,7 +2337,7 @@
       "thumbnail": "https://i.ytimg.com/vi/bLIEcTyjIjE/mqdefault.jpg",
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
-      "category": "Bulgarca",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -2378,7 +2373,7 @@
       "thumbnail": "https://i.ytimg.com/vi/K-atJ1F113c/mqdefault.jpg",
       "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
       "channelName": "Bilgin Gökberk",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2390,7 +2385,7 @@
       "thumbnail": "https://i.ytimg.com/vi/WojgGy5h_LE/mqdefault.jpg",
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2414,7 +2409,7 @@
       "thumbnail": "https://i.ytimg.com/vi/WRZVnK-1Av0/mqdefault.jpg",
       "channelId": "UCO-_F5ZEUhy0oKrSa69DLMw",
       "channelName": "140journos",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2474,7 +2469,7 @@
       "thumbnail": "https://i.ytimg.com/vi/s6G2q4zNDuk/mqdefault.jpg",
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2582,7 +2577,7 @@
       "thumbnail": "https://i.ytimg.com/vi/_QcW2UT2QKs/mqdefault.jpg",
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2618,7 +2613,7 @@
       "thumbnail": "https://i.ytimg.com/vi/elgMMFVZVyk/mqdefault.jpg",
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2642,7 +2637,7 @@
       "thumbnail": "https://i.ytimg.com/vi/R8Sz8Ys8XP4/mqdefault.jpg",
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
-      "category": "Bulgarca",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -2666,7 +2661,7 @@
       "thumbnail": "https://i.ytimg.com/vi/7oa2SAt8_TA/mqdefault.jpg",
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2738,7 +2733,7 @@
       "thumbnail": "https://i.ytimg.com/vi/UvV2CH5il3Q/mqdefault.jpg",
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
-      "category": "Akademik/Optik",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -2858,7 +2853,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ze9cRutAVFs/mqdefault.jpg",
       "channelId": "UCO-_F5ZEUhy0oKrSa69DLMw",
       "channelName": "140journos",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2870,7 +2865,7 @@
       "thumbnail": "https://i.ytimg.com/vi/l26sCJn0sB4/mqdefault.jpg",
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
-      "category": "Akademik/Optik",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -2882,7 +2877,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ks9635ok9O0/mqdefault.jpg",
       "channelId": "UCO-_F5ZEUhy0oKrSa69DLMw",
       "channelName": "140journos",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2906,7 +2901,7 @@
       "thumbnail": "https://i.ytimg.com/vi/bAZvUoJ2HrU/mqdefault.jpg",
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
-      "category": "Akademik/Optik",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -2918,7 +2913,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ed3BtJa4UA0/mqdefault.jpg",
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
-      "category": "Akademik/Optik",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -2930,7 +2925,7 @@
       "thumbnail": "https://i.ytimg.com/vi/XpJVcBcyURE/mqdefault.jpg",
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
-      "category": "Akademik/Optik",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -2942,7 +2937,7 @@
       "thumbnail": "https://i.ytimg.com/vi/9vxOsqy1PaQ/mqdefault.jpg",
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
-      "category": "Akademik/Optik",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -2954,7 +2949,7 @@
       "thumbnail": "https://i.ytimg.com/vi/2d3jocbruw0/mqdefault.jpg",
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
-      "category": "Akademik/Optik",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -2966,7 +2961,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ED-dIpvDCOM/mqdefault.jpg",
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
-      "category": "Akademik/Optik",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -3002,7 +2997,7 @@
       "thumbnail": "https://i.ytimg.com/vi/NM2KXvRGmpg/mqdefault.jpg",
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
-      "category": "Akademik/Optik",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -3014,7 +3009,7 @@
       "thumbnail": "https://i.ytimg.com/vi/wrm4cgBy-kg/mqdefault.jpg",
       "channelId": "UCO-_F5ZEUhy0oKrSa69DLMw",
       "channelName": "140journos",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3086,7 +3081,7 @@
       "thumbnail": "https://i.ytimg.com/vi/l-Zgmk00yrg/mqdefault.jpg",
       "channelId": "UCO-_F5ZEUhy0oKrSa69DLMw",
       "channelName": "140journos",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3122,7 +3117,7 @@
       "thumbnail": "https://i.ytimg.com/vi/MgQbPdiuUTw/mqdefault.jpg",
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
-      "category": "Akademik/Optik",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -3134,7 +3129,7 @@
       "thumbnail": "https://i.ytimg.com/vi/M3VyzuU8tKk/mqdefault.jpg",
       "channelId": "UCOJJEw-jAKcsntkxgIGGBlg",
       "channelName": "Sevdiğimiz Ne Varsa",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -3146,7 +3141,7 @@
       "thumbnail": "https://i.ytimg.com/vi/SVR40oWa1-A/mqdefault.jpg",
       "channelId": "UCOJJEw-jAKcsntkxgIGGBlg",
       "channelName": "Sevdiğimiz Ne Varsa",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -3158,7 +3153,7 @@
       "thumbnail": "https://i.ytimg.com/vi/Q6zIEK8wMNY/mqdefault.jpg",
       "channelId": "UCOJJEw-jAKcsntkxgIGGBlg",
       "channelName": "Sevdiğimiz Ne Varsa",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -3170,7 +3165,7 @@
       "thumbnail": "https://i.ytimg.com/vi/bV7jUdAXNMg/mqdefault.jpg",
       "channelId": "UCO-_F5ZEUhy0oKrSa69DLMw",
       "channelName": "140journos",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3194,7 +3189,7 @@
       "thumbnail": "https://i.ytimg.com/vi/-mgqq0qdDRM/mqdefault.jpg",
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
-      "category": "Akademik/Optik",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -3206,7 +3201,7 @@
       "thumbnail": "https://i.ytimg.com/vi/5nHnRYjYQMY/mqdefault.jpg",
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
-      "category": "Akademik/Optik",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -3218,7 +3213,7 @@
       "thumbnail": "https://i.ytimg.com/vi/KWQ5ZjJ8wp4/mqdefault.jpg",
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
-      "category": "Akademik/Optik",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -3230,7 +3225,7 @@
       "thumbnail": "https://i.ytimg.com/vi/aepLFK6Hxmk/mqdefault.jpg",
       "channelId": "UCO-_F5ZEUhy0oKrSa69DLMw",
       "channelName": "140journos",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3254,7 +3249,7 @@
       "thumbnail": "https://i.ytimg.com/vi/t9rJ3EzahMI/mqdefault.jpg",
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
-      "category": "Akademik/Optik",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -3628,7 +3623,7 @@
       "thumbnail": "https://i.ytimg.com/vi/bueb5PjDQMQ/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -3640,7 +3635,7 @@
       "thumbnail": "https://i.ytimg.com/vi/OXIQY0EwW3Y/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -3652,7 +3647,7 @@
       "thumbnail": "https://i.ytimg.com/vi/NGMISzASXXc/mqdefault.jpg",
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -3676,7 +3671,7 @@
       "thumbnail": "https://i.ytimg.com/vi/5OqW1m1HdSo/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -3700,7 +3695,7 @@
       "thumbnail": "https://i.ytimg.com/vi/eoTAvtAY4Wg/mqdefault.jpg",
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -3712,7 +3707,7 @@
       "thumbnail": "https://i.ytimg.com/vi/yaaeYnOxQTM/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -3724,7 +3719,7 @@
       "thumbnail": "https://i.ytimg.com/vi/AGIawJQbzgc/mqdefault.jpg",
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -3748,7 +3743,7 @@
       "thumbnail": "https://i.ytimg.com/vi/0VaHSCSKL5Q/mqdefault.jpg",
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -3772,7 +3767,7 @@
       "thumbnail": "https://i.ytimg.com/vi/Uo3rLASGKaM/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -3784,7 +3779,7 @@
       "thumbnail": "https://i.ytimg.com/vi/rKFGnSDilRg/mqdefault.jpg",
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -3820,7 +3815,7 @@
       "thumbnail": "https://i.ytimg.com/vi/IUTHrT4DA4c/mqdefault.jpg",
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -3832,7 +3827,7 @@
       "thumbnail": "https://i.ytimg.com/vi/Ce71KLLyeJM/mqdefault.jpg",
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -3844,7 +3839,7 @@
       "thumbnail": "https://i.ytimg.com/vi/RBxW7ma0Zt0/mqdefault.jpg",
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -3892,7 +3887,7 @@
       "thumbnail": "https://i.ytimg.com/vi/HxgUmn58r2o/mqdefault.jpg",
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -3916,7 +3911,7 @@
       "thumbnail": "https://i.ytimg.com/vi/2F41E-ROCF8/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -3964,7 +3959,7 @@
       "thumbnail": "https://i.ytimg.com/vi/1xk7To6fObw/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -3988,7 +3983,7 @@
       "thumbnail": "https://i.ytimg.com/vi/v49ve0y6OK8/mqdefault.jpg",
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4072,7 +4067,7 @@
       "thumbnail": "https://i.ytimg.com/vi/Z7TZzXy-MUk/mqdefault.jpg",
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -4084,7 +4079,7 @@
       "thumbnail": "https://i.ytimg.com/vi/j2WEx__Yf0k/mqdefault.jpg",
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4096,7 +4091,7 @@
       "thumbnail": "https://i.ytimg.com/vi/nh5LdSQICNQ/mqdefault.jpg",
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -4132,7 +4127,7 @@
       "thumbnail": "https://i.ytimg.com/vi/2JxmaONWKCY/mqdefault.jpg",
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4168,7 +4163,7 @@
       "thumbnail": "https://i.ytimg.com/vi/gFkGEX6liAU/mqdefault.jpg",
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -4192,7 +4187,7 @@
       "thumbnail": "https://i.ytimg.com/vi/T-hwz09VyUg/mqdefault.jpg",
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4204,7 +4199,7 @@
       "thumbnail": "https://i.ytimg.com/vi/QOY_mf4jxkI/mqdefault.jpg",
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4252,7 +4247,7 @@
       "thumbnail": "https://i.ytimg.com/vi/6wibQledz58/mqdefault.jpg",
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4264,7 +4259,7 @@
       "thumbnail": "https://i.ytimg.com/vi/HZ6OAoiZqy8/mqdefault.jpg",
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4336,7 +4331,7 @@
       "thumbnail": "https://i.ytimg.com/vi/8PMAtk6HZM0/mqdefault.jpg",
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4420,7 +4415,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ARqZeVk9QCg/mqdefault.jpg",
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -4432,7 +4427,7 @@
       "thumbnail": "https://i.ytimg.com/vi/TpJsZx8r6pA/mqdefault.jpg",
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4480,7 +4475,7 @@
       "thumbnail": "https://i.ytimg.com/vi/BDgFWp3miYc/mqdefault.jpg",
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4492,7 +4487,7 @@
       "thumbnail": "https://i.ytimg.com/vi/86JroHp5BTQ/mqdefault.jpg",
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4504,7 +4499,7 @@
       "thumbnail": "https://i.ytimg.com/vi/pcwe4NgYaQM/mqdefault.jpg",
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4528,7 +4523,7 @@
       "thumbnail": "https://i.ytimg.com/vi/TD03FPn1P2E/mqdefault.jpg",
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4540,7 +4535,7 @@
       "thumbnail": "https://i.ytimg.com/vi/I0Eltd0oQIw/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4612,7 +4607,7 @@
       "thumbnail": "https://i.ytimg.com/vi/BxDPzHmsKLw/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4672,7 +4667,7 @@
       "thumbnail": "https://i.ytimg.com/vi/axsgHo3KCGo/mqdefault.jpg",
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4684,7 +4679,7 @@
       "thumbnail": "https://i.ytimg.com/vi/jRrurD3Igx8/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4696,7 +4691,7 @@
       "thumbnail": "https://i.ytimg.com/vi/VQbJLnzpgBI/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4732,7 +4727,7 @@
       "thumbnail": "https://i.ytimg.com/vi/inbYG_cjutA/mqdefault.jpg",
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4768,7 +4763,7 @@
       "thumbnail": "https://i.ytimg.com/vi/XnPJQy0Gz0I/mqdefault.jpg",
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4804,7 +4799,7 @@
       "thumbnail": "https://i.ytimg.com/vi/Kw3qt2ReUFo/mqdefault.jpg",
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4840,7 +4835,7 @@
       "thumbnail": "https://i.ytimg.com/vi/wqspjVlnJLw/mqdefault.jpg",
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4852,7 +4847,7 @@
       "thumbnail": "https://i.ytimg.com/vi/YKopVeTmpoM/mqdefault.jpg",
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4912,7 +4907,7 @@
       "thumbnail": "https://i.ytimg.com/vi/jiKcDwG1U4Y/mqdefault.jpg",
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4924,7 +4919,7 @@
       "thumbnail": "https://i.ytimg.com/vi/HtnDBsoiFts/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4936,7 +4931,7 @@
       "thumbnail": "https://i.ytimg.com/vi/T0xnKRpu_z0/mqdefault.jpg",
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5032,7 +5027,7 @@
       "thumbnail": "https://i.ytimg.com/vi/E0qKgJlIfyo/mqdefault.jpg",
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5044,7 +5039,7 @@
       "thumbnail": "https://i.ytimg.com/vi/SjJVeVmiDE0/mqdefault.jpg",
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5080,7 +5075,7 @@
       "thumbnail": "https://i.ytimg.com/vi/DwN0EPd6Zio/mqdefault.jpg",
       "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
       "channelName": "Bilgin Gökberk",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5092,7 +5087,7 @@
       "thumbnail": "https://i.ytimg.com/vi/jcipMqbfiXk/mqdefault.jpg",
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5128,7 +5123,7 @@
       "thumbnail": "https://i.ytimg.com/vi/lYJT257z3xg/mqdefault.jpg",
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5188,7 +5183,7 @@
       "thumbnail": "https://i.ytimg.com/vi/epxsqQ65mHU/mqdefault.jpg",
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -5200,7 +5195,7 @@
       "thumbnail": "https://i.ytimg.com/vi/gDZUW-FS0zs/mqdefault.jpg",
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5212,7 +5207,7 @@
       "thumbnail": "https://i.ytimg.com/vi/jrRJYGaCSqw/mqdefault.jpg",
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5224,7 +5219,7 @@
       "thumbnail": "https://i.ytimg.com/vi/g8Gt0EN3yxs/mqdefault.jpg",
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5248,7 +5243,7 @@
       "thumbnail": "https://i.ytimg.com/vi/4bVqoOjuyOM/mqdefault.jpg",
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5260,7 +5255,7 @@
       "thumbnail": "https://i.ytimg.com/vi/8iJ5mo756FY/mqdefault.jpg",
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5284,7 +5279,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ZfZNydlPGz4/mqdefault.jpg",
       "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
       "channelName": "Bilgin Gökberk",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5308,7 +5303,7 @@
       "thumbnail": "https://i.ytimg.com/vi/4zPR6mkJOVE/mqdefault.jpg",
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5428,7 +5423,7 @@
       "thumbnail": "https://i.ytimg.com/vi/jW0QR07SykY/mqdefault.jpg",
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -5452,7 +5447,7 @@
       "thumbnail": "https://i.ytimg.com/vi/TDBeIWGwsfE/mqdefault.jpg",
       "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
       "channelName": "Bilgin Gökberk",
-      "category": "Siyaset",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5512,7 +5507,7 @@
       "thumbnail": "https://i.ytimg.com/vi/X4xOSvcREyI/mqdefault.jpg",
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -5560,7 +5555,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ZwZo-3ZLbA4/mqdefault.jpg",
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -5572,7 +5567,7 @@
       "thumbnail": "https://i.ytimg.com/vi/v2SCcxmWckI/mqdefault.jpg",
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -5584,7 +5579,7 @@
       "thumbnail": "https://i.ytimg.com/vi/fkAESEp1ZiA/mqdefault.jpg",
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -5596,7 +5591,7 @@
       "thumbnail": "https://i.ytimg.com/vi/jDAgZ8FNcoc/mqdefault.jpg",
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
-      "category": "Bulgarca",
+      "category": "Diğer",
       "isLive": false,
       "isShort": true
     },
@@ -5608,7 +5603,7 @@
       "thumbnail": "https://i.ytimg.com/vi/iZS0b9U9UPs/mqdefault.jpg",
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -5668,7 +5663,7 @@
       "thumbnail": "https://i.ytimg.com/vi/6pnXaL3cIsY/mqdefault.jpg",
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
-      "category": "Akademik/Optik",
+      "category": "Diğer",
       "isLive": false,
       "isShort": true
     },
@@ -5824,7 +5819,7 @@
       "thumbnail": "https://i.ytimg.com/vi/upxItYBUqes/mqdefault.jpg",
       "channelId": "UCOJJEw-jAKcsntkxgIGGBlg",
       "channelName": "Sevdiğimiz Ne Varsa",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -5836,7 +5831,7 @@
       "thumbnail": "https://i.ytimg.com/vi/u02MVpDDmqg/mqdefault.jpg",
       "channelId": "UCOJJEw-jAKcsntkxgIGGBlg",
       "channelName": "Sevdiğimiz Ne Varsa",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -5848,7 +5843,7 @@
       "thumbnail": "https://i.ytimg.com/vi/TmZGMnuO3tA/mqdefault.jpg",
       "channelId": "UCOJJEw-jAKcsntkxgIGGBlg",
       "channelName": "Sevdiğimiz Ne Varsa",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -5860,7 +5855,7 @@
       "thumbnail": "https://i.ytimg.com/vi/vjmHb46Lksg/mqdefault.jpg",
       "channelId": "UCOJJEw-jAKcsntkxgIGGBlg",
       "channelName": "Sevdiğimiz Ne Varsa",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -5872,7 +5867,7 @@
       "thumbnail": "https://i.ytimg.com/vi/9spmEVQNasA/mqdefault.jpg",
       "channelId": "UCOJJEw-jAKcsntkxgIGGBlg",
       "channelName": "Sevdiğimiz Ne Varsa",
-      "category": "Akademik",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     }
