@@ -182,53 +182,70 @@
                 </div>
             </aside>
 
-            <div class="flex-1 min-w-0 w-full">
-                <div class="flex flex-wrap items-center justify-between gap-4 mb-5">
-                    <div class="flex flex-wrap items-center gap-2 text-xs sm:text-sm text-zinc-500 dark:text-zinc-400">
-                        <span id="feedStatusText">Videolar yükleniyor...</span>
-                        <span id="scanProgressBadge" class="hidden inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20">
-                            <span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
-                            <span id="scanProgressText">Güncelleniyor...</span>
-                        </span>
-                        <button type="button" onclick="window.selectCategory('Shorts')" id="shortsTabShortcutBadge" class="hidden inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-medium bg-rose-500/10 text-rose-600 dark:text-rose-400 border border-rose-500/20 hover:bg-rose-500/15 transition-colors">
-                            <i data-lucide="zap" class="w-3.5 h-3.5"></i>
-                            <span id="shortsCountText">0 Shorts ayrı sekmede</span>
+            <div class="flex-1 min-w-0 w-full space-y-6">
+                <!-- Aktif Canlı Yayınlar Bölümü -->
+                <section id="liveStreamsSection" class="hidden rounded-2xl bg-rose-500/5 dark:bg-rose-950/15 border border-rose-500/25 p-4 space-y-3">
+                    <div class="flex items-center justify-between gap-2">
+                        <div class="flex items-center gap-2">
+                            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-rose-600 text-white">
+                                <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
+                                CANLI
+                            </span>
+                            <h2 class="text-sm font-bold text-zinc-900 dark:text-zinc-100">Şu An Yayında</h2>
+                            <span id="liveCountBadge" class="text-xs font-semibold text-rose-600 dark:text-rose-400">0</span>
+                        </div>
+                    </div>
+                    <div id="liveStreamsGrid" class="odak-video-grid"></div>
+                </section>
+
+                <div>
+                    <div class="flex flex-wrap items-center justify-between gap-4 mb-5">
+                        <div class="flex flex-wrap items-center gap-2 text-xs sm:text-sm text-zinc-500 dark:text-zinc-400">
+                            <span id="feedStatusText">Videolar yükleniyor...</span>
+                            <span id="scanProgressBadge" class="hidden inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20">
+                                <span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
+                                <span id="scanProgressText">Güncelleniyor...</span>
+                            </span>
+                            <button type="button" onclick="window.selectCategory('Shorts')" id="shortsTabShortcutBadge" class="hidden inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-medium bg-rose-500/10 text-rose-600 dark:text-rose-400 border border-rose-500/20 hover:bg-rose-500/15 transition-colors">
+                                <i data-lucide="zap" class="w-3.5 h-3.5"></i>
+                                <span id="shortsCountText">0 Shorts ayrı sekmede</span>
+                            </button>
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-2 w-full sm:w-auto">
+                            <select id="sortOrderSelect" onchange="window.changeSortOrder(this.value)" class="px-3 py-1.5 text-xs sm:text-sm rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-700 dark:text-zinc-200 focus:outline-none focus:ring-2 focus:ring-rose-500/50 transition-all">
+                                <option value="newest">🕒 En Yeni Videolar</option>
+                                <option value="priority">★ Öncelik Sırası (#1 → #N)</option>
+                            </select>
+
+                            <div class="relative flex-1 sm:w-64">
+                                <i data-lucide="search" class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-zinc-400"></i>
+                                <input type="text" id="searchInput" oninput="window.resetVisibleLimitAndRender()" placeholder="Başlık veya kanal ara..." class="w-full pl-9 pr-3 py-1.5 text-sm rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 focus:outline-none focus:ring-2 focus:ring-rose-500/50 transition-all">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="loadingGrid" class="odak-video-grid"></div>
+                    <div id="videoGrid" class="hidden odak-video-grid"></div>
+
+                    <div id="loadMoreContainer" class="hidden mt-8 flex justify-center">
+                        <button type="button" onclick="window.loadMoreVideos()" class="px-5 py-2.5 rounded-xl bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 text-xs sm:text-sm font-semibold hover:opacity-90 transition-opacity shadow-sm">
+                            Daha Fazla Video Göster (<span id="remainingVideosCount">0</span>)
                         </button>
                     </div>
 
-                    <div class="flex flex-wrap items-center gap-2 w-full sm:w-auto">
-                        <select id="sortOrderSelect" onchange="window.changeSortOrder(this.value)" class="px-3 py-1.5 text-xs sm:text-sm rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-700 dark:text-zinc-200 focus:outline-none focus:ring-2 focus:ring-rose-500/50 transition-all">
-                            <option value="newest">🕒 En Yeni Videolar</option>
-                            <option value="priority">★ Öncelik Sırası (#1 → #N)</option>
-                        </select>
-
-                        <div class="relative flex-1 sm:w-64">
-                            <i data-lucide="search" class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-zinc-400"></i>
-                            <input type="text" id="searchInput" oninput="window.resetVisibleLimitAndRender()" placeholder="Başlık veya kanal ara..." class="w-full pl-9 pr-3 py-1.5 text-sm rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 focus:outline-none focus:ring-2 focus:ring-rose-500/50 transition-all">
+                    <div id="emptyState" class="hidden flex-col items-center justify-center text-center py-20 px-4">
+                        <div class="w-16 h-16 rounded-2xl bg-zinc-100 dark:bg-zinc-900 flex items-center justify-center text-zinc-400 mb-4 border border-zinc-200 dark:border-zinc-800">
+                            <i data-lucide="tv-2" class="w-8 h-8"></i>
                         </div>
+                        <h3 id="emptyStateTitle" class="text-lg font-semibold mb-1">Gösterilecek video bulunamadı</h3>
+                        <p id="emptyStateDesc" class="text-sm text-zinc-500 dark:text-zinc-400 max-w-md mb-6">
+                            Bu kategoride henüz video yok veya "İzlenenleri Gizle" aktif olduğu için tüm videolar gizlendi.
+                        </p>
+                        <button type="button" onclick="window.openManageModal('channels')" class="px-4 py-2.5 rounded-xl bg-rose-600 text-white text-sm font-medium hover:bg-rose-700 transition-colors">
+                            Kanal Ekle veya CSV Yükle
+                        </button>
                     </div>
-                </div>
-
-                <div id="loadingGrid" class="odak-video-grid"></div>
-                <div id="videoGrid" class="hidden odak-video-grid"></div>
-
-                <div id="loadMoreContainer" class="hidden mt-8 flex justify-center">
-                    <button type="button" onclick="window.loadMoreVideos()" class="px-5 py-2.5 rounded-xl bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 text-xs sm:text-sm font-semibold hover:opacity-90 transition-opacity shadow-sm">
-                        Daha Fazla Video Göster (<span id="remainingVideosCount">0</span>)
-                    </button>
-                </div>
-
-                <div id="emptyState" class="hidden flex-col items-center justify-center text-center py-20 px-4">
-                    <div class="w-16 h-16 rounded-2xl bg-zinc-100 dark:bg-zinc-900 flex items-center justify-center text-zinc-400 mb-4 border border-zinc-200 dark:border-zinc-800">
-                        <i data-lucide="tv-2" class="w-8 h-8"></i>
-                    </div>
-                    <h3 id="emptyStateTitle" class="text-lg font-semibold mb-1">Gösterilecek video bulunamadı</h3>
-                    <p id="emptyStateDesc" class="text-sm text-zinc-500 dark:text-zinc-400 max-w-md mb-6">
-                        Bu kategoride henüz video yok veya "İzlenenleri Gizle" aktif olduğu için tüm videolar gizlendi.
-                    </p>
-                    <button type="button" onclick="window.openManageModal('channels')" class="px-4 py-2.5 rounded-xl bg-rose-600 text-white text-sm font-medium hover:bg-rose-700 transition-colors">
-                        Kanal Ekle veya CSV Yükle
-                    </button>
                 </div>
             </div>
         </div>
@@ -236,7 +253,7 @@
 
     <footer class="border-t border-zinc-200 dark:border-zinc-900 py-5 mt-12">
         <div class="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-zinc-500">
-            <p>OdakTube Cloud • `videos.json` + Ayrı Shorts Sekmesi</p>
+            <p>OdakTube Cloud • `videos.json` + Canlı Yayın + Ayrı Shorts Sekmesi</p>
             <p>Shorts Ayrı Sekmede • Algoritmasız Akış</p>
         </div>
     </footer>
@@ -429,7 +446,7 @@
                         <div>
                             <h3 class="text-sm font-bold">YouTube Data API v3 Anahtarı (İsteğe Bağlı)</h3>
                             <p class="text-xs text-zinc-500 dark:text-zinc-400 mt-1">
-                                Tanımlarsanız kanal çözümleme ve video çekme işlemleri doğrudan YouTube API üzerinden çalışır.
+                                Tanımlarsanız kanal çözümleme, video çekme ve canlı yayın sorguları doğrudan YouTube API üzerinden çalışır.
                             </p>
                         </div>
                         <div class="flex flex-col sm:flex-row gap-2.5">
@@ -531,6 +548,7 @@
             selectedChannelId: "all",
             hideWatched: false,
             sortOrder: "newest",
+            live: [],
             videos: [],
             shorts: [],
             lastCacheSavedAt: 0,
@@ -545,6 +563,18 @@
                 const now = Date.now();
                 localStorage.setItem("odaktube_cached_videos_v2", JSON.stringify({
                     savedAt: now,
+                    live: state.live.slice(0, 50).map(v => ({
+                        id: v.id,
+                        title: v.title,
+                        link: v.link,
+                        pubDate: v.pubDate instanceof Date && !isNaN(v.pubDate) ? v.pubDate.toISOString() : new Date().toISOString(),
+                        thumbnail: v.thumbnail,
+                        channelId: v.channelId,
+                        channelName: v.channelName,
+                        category: v.category,
+                        isLive: true,
+                        isShort: false
+                    })),
                     videos: state.videos.slice(0, 500).map(v => ({
                         id: v.id,
                         title: v.title,
@@ -554,6 +584,7 @@
                         channelId: v.channelId,
                         channelName: v.channelName,
                         category: v.category,
+                        isLive: false,
                         isShort: false
                     })),
                     shorts: state.shorts.slice(0, 250).map(v => ({
@@ -565,6 +596,7 @@
                         channelId: v.channelId,
                         channelName: v.channelName,
                         category: v.category,
+                        isLive: false,
                         isShort: true
                     }))
                 }));
@@ -579,12 +611,15 @@
                 const parsed = JSON.parse(raw);
                 if (!Array.isArray(parsed.videos)) return false;
 
-                state.videos = parsed.videos.map(v => ({ ...v, description: "", pubDate: new Date(v.pubDate), isShort: false }));
+                state.live = Array.isArray(parsed.live)
+                    ? parsed.live.map(v => ({ ...v, description: "", pubDate: new Date(v.pubDate), isLive: true, isShort: false }))
+                    : [];
+                state.videos = parsed.videos.map(v => ({ ...v, description: "", pubDate: new Date(v.pubDate), isLive: false, isShort: false }));
                 state.shorts = Array.isArray(parsed.shorts)
-                    ? parsed.shorts.map(v => ({ ...v, description: "", pubDate: new Date(v.pubDate), isShort: true }))
+                    ? parsed.shorts.map(v => ({ ...v, description: "", pubDate: new Date(v.pubDate), isLive: false, isShort: true }))
                     : [];
                 state.lastCacheSavedAt = Number(parsed.savedAt) || 0;
-                return state.videos.length > 0 || state.shorts.length > 0;
+                return state.videos.length > 0 || state.shorts.length > 0 || state.live.length > 0;
             } catch (e) {
                 return false;
             }
@@ -888,9 +923,12 @@
                 } catch (e) {}
             }
 
-            state.videos = data.videos.map(v => ({ ...v, description: "", pubDate: new Date(v.pubDate), isShort: false }));
+            state.live = Array.isArray(data.live)
+                ? data.live.map(v => ({ ...v, description: "", pubDate: new Date(v.pubDate), isLive: true, isShort: false }))
+                : [];
+            state.videos = data.videos.map(v => ({ ...v, description: "", pubDate: new Date(v.pubDate), isLive: false, isShort: false }));
             state.shorts = Array.isArray(data.shorts)
-                ? data.shorts.map(v => ({ ...v, description: "", pubDate: new Date(v.pubDate), isShort: true }))
+                ? data.shorts.map(v => ({ ...v, description: "", pubDate: new Date(v.pubDate), isLive: false, isShort: true }))
                 : [];
 
             ensureCategoriesIncludeChannelCategories();
@@ -1317,6 +1355,73 @@
             listEl.innerHTML = allBtn + (rows || `<p class="px-2.5 py-3 text-[11px] text-zinc-400 text-center">Kanal bulunamadı.</p>`);
         };
 
+        function renderLiveStreamsSection(searchQuery, isShortsTab) {
+            const sectionEl = document.getElementById("liveStreamsSection");
+            const gridEl = document.getElementById("liveStreamsGrid");
+            const countBadgeEl = document.getElementById("liveCountBadge");
+            if (!sectionEl || !gridEl) return;
+
+            if (isShortsTab || !Array.isArray(state.live) || state.live.length === 0) {
+                sectionEl.classList.add("hidden");
+                gridEl.innerHTML = "";
+                return;
+            }
+
+            const filteredLive = state.live.filter(item => {
+                const matchesCategory = state.selectedCategory === "Tümü" || item.category === state.selectedCategory;
+                const matchesChannel = state.selectedChannelId === "all" || item.channelId === state.selectedChannelId;
+                const isWatched = state.watchedIds.includes(item.id);
+                const matchesWatched = !state.hideWatched || !isWatched;
+                const matchesSearch = !searchQuery || decodeHtmlEntities(item.title).toLowerCase().includes(searchQuery) || decodeHtmlEntities(item.channelName).toLowerCase().includes(searchQuery);
+                return matchesCategory && matchesChannel && matchesWatched && matchesSearch;
+            });
+
+            if (filteredLive.length === 0) {
+                sectionEl.classList.add("hidden");
+                gridEl.innerHTML = "";
+                return;
+            }
+
+            sectionEl.classList.remove("hidden");
+            if (countBadgeEl) countBadgeEl.textContent = String(filteredLive.length);
+
+            const watchedSet = new Set(state.watchedIds);
+            gridEl.innerHTML = filteredLive.map(video => {
+                const isWatched = watchedSet.has(video.id);
+                const cleanTitle = decodeHtmlEntities(video.title);
+                const cleanChannel = decodeHtmlEntities(video.channelName);
+                const cleanCat = decodeHtmlEntities(video.category);
+                return `
+                    <article class="group flex flex-col rounded-xl bg-white dark:bg-zinc-900 border border-rose-500/30 overflow-hidden hover:border-rose-500/60 hover:shadow-lg transition-all duration-200 ${isWatched ? "opacity-60" : ""}">
+                        <div class="relative aspect-video bg-zinc-950 overflow-hidden cursor-pointer" onclick="window.openPlayerModal('${video.id}')">
+                            <img src="${video.thumbnail}" alt="${escapeHtml(cleanTitle)}" loading="lazy" decoding="async"
+                                onerror="this.src='https://placehold.co/640x360/18181b/71717a?text=Canli'"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                            <span class="absolute top-2 left-2 px-2 py-0.5 rounded-md text-[10px] font-bold bg-rose-600 text-white shadow-sm">
+                                ● CANLI • ${escapeHtml(cleanCat)}
+                            </span>
+                        </div>
+                        <div class="p-3 flex-1 flex flex-col justify-between gap-2.5">
+                            <h3 onclick="window.openPlayerModal('${video.id}')" class="text-xs sm:text-[13px] font-semibold leading-snug line-clamp-2 cursor-pointer group-hover:text-rose-600 dark:group-hover:text-rose-400 transition-colors">
+                                ${escapeHtml(cleanTitle)}
+                            </h3>
+                            <div class="flex items-start justify-between gap-2 pt-2 border-t border-zinc-100 dark:border-zinc-800/80 text-[11px] text-zinc-500 dark:text-zinc-400">
+                                <div class="min-w-0 flex-1">
+                                    <p class="font-medium text-zinc-700 dark:text-zinc-300 break-words leading-snug">${escapeHtml(cleanChannel)}</p>
+                                    <p class="text-[10px] text-rose-500 font-medium mt-0.5">Canlı Yayın</p>
+                                </div>
+                                <button type="button" onclick="window.toggleWatched('${video.id}')" class="p-1.5 rounded-lg border transition-colors shrink-0 ${
+                                    isWatched ? "bg-emerald-500/10 border-emerald-500/30 text-emerald-600 dark:text-emerald-400" : "bg-zinc-50 dark:bg-zinc-800/60 border-zinc-200 dark:border-zinc-700/60 text-zinc-400"
+                                }">
+                                    <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join("");
+        }
+
         window.renderVideos = function() {
             renderCategoryTabs();
             renderChannelSidebar();
@@ -1330,6 +1435,8 @@
             const shortsCountText = document.getElementById("shortsCountText");
             const searchQuery = document.getElementById("searchInput").value.toLowerCase().trim();
             const isShortsTab = state.selectedCategory === "Shorts";
+
+            renderLiveStreamsSection(searchQuery, isShortsTab);
 
             if (shortsShortcut && shortsCountText) {
                 if (state.shorts.length > 0 && !isShortsTab) {
@@ -1369,6 +1476,7 @@
                 if (loadMoreContainer) loadMoreContainer.classList.add("hidden");
                 emptyState.classList.remove("hidden");
                 emptyState.classList.add("flex");
+                lucide.createIcons();
                 return;
             }
 
@@ -1480,11 +1588,12 @@
         };
 
         window.openPlayerModal = function(videoId) {
-            const video = state.videos.find(v => v.id === videoId) || state.shorts.find(v => v.id === videoId);
+            const video = state.live.find(v => v.id === videoId) || state.videos.find(v => v.id === videoId) || state.shorts.find(v => v.id === videoId);
             if (!video) return;
             state.currentPlayingVideoId = videoId;
             document.getElementById("playerTitle").textContent = decodeHtmlEntities(video.title);
-            document.getElementById("playerChannel").textContent = `${decodeHtmlEntities(video.channelName)} • ${video.isShort ? "Shorts" : video.category}`;
+            const modeLabel = video.isLive ? "CANLI" : (video.isShort ? "Shorts" : video.category);
+            document.getElementById("playerChannel").textContent = `${decodeHtmlEntities(video.channelName)} • ${modeLabel}`;
             document.getElementById("playerExternalLink").href = `https://www.youtube.com/watch?v=${videoId}`;
             document.getElementById("youtubeIframe").src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1`;
             document.getElementById("playerModal").classList.remove("hidden");
@@ -1628,6 +1737,7 @@
         window.updateChannelCategory = async function(index, newCategory) {
             state.channels[index].category = newCategory;
             const channelId = state.channels[index].id;
+            state.live.forEach(v => { if (v.channelId === channelId) v.category = newCategory; });
             state.videos.forEach(v => { if (v.channelId === channelId) v.category = newCategory; });
             state.shorts.forEach(v => { if (v.channelId === channelId) v.category = newCategory; });
             saveVideosToCache();
@@ -1637,6 +1747,7 @@
 
         window.deleteChannel = async function(index) {
             const removed = state.channels.splice(index, 1)[0];
+            state.live = state.live.filter(v => v.channelId !== removed.id);
             state.videos = state.videos.filter(v => v.channelId !== removed.id);
             state.shorts = state.shorts.filter(v => v.channelId !== removed.id);
             saveVideosToCache();
@@ -1662,6 +1773,7 @@
             const fallbackCat = state.categories.find((_, i) => i !== index) || "Diğer";
             state.categories.splice(index, 1);
             state.channels.forEach(ch => { if (ch.category === removedCat) ch.category = fallbackCat; });
+            state.live.forEach(v => { if (v.category === removedCat) v.category = fallbackCat; });
             state.videos.forEach(v => { if (v.category === removedCat) v.category = fallbackCat; });
             state.shorts.forEach(v => { if (v.category === removedCat) v.category = fallbackCat; });
             saveVideosToCache();
@@ -1728,7 +1840,7 @@
         window.exportBackupJSON = function() {
             const blob = new Blob([JSON.stringify({
                 app: "OdakTube Cloud",
-                version: 9,
+                version: 10,
                 exportedAt: new Date().toISOString(),
                 categories: state.categories,
                 channels: state.channels,
@@ -1821,7 +1933,7 @@
 
         loadLocalState();
         lucide.createIcons();
-        if (state.videos.length > 0 || state.shorts.length > 0) {
+        if (state.videos.length > 0 || state.shorts.length > 0 || state.live.length > 0) {
             document.getElementById("loadingGrid").classList.add("hidden");
             renderVideos();
         }
