@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:39:38.434918+00:00",
+  "generatedAt": "2026-12-14T20:20:45.672674+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,8 +11,69 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "fuFLwUHaMK8",
+      "title": "Peki - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=fuFLwUHaMK8",
+      "pubDate": "2026-12-14T20:20:44.924444+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fuFLwUHaMK8/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
+    {
+      "id": "AfnBZ_uJRN8",
+      "title": "Gaziantep FK - Beşiktaş Maç Sonu Teknik Direktör Volkan Demirel'in Açıklamaları",
+      "link": "https://www.youtube.com/watch?v=AfnBZ_uJRN8",
+      "pubDate": "2026-12-14T20:06:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/AfnBZ_uJRN8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "FSJ_3wdR4U0",
+      "title": "Gaziantep FK - Beşiktaş Maç Sonu Teknik Direktör Vincenzo Italiano'nun Açıklamaları",
+      "link": "https://www.youtube.com/watch?v=FSJ_3wdR4U0",
+      "pubDate": "2026-12-14T20:03:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/FSJ_3wdR4U0/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "10wXyCPqRGQ",
+      "title": "Beşiktaş, sezonun en kötü ilk yarısını oynadı.",
+      "link": "https://www.youtube.com/watch?v=10wXyCPqRGQ",
+      "pubDate": "2026-12-14T19:56:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/10wXyCPqRGQ/mqdefault.jpg",
+      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
+      "channelName": "Mert Aydın Spor TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Bf_p0XWiAIE",
+      "title": "Avrupa'nın Formda Orta Sahaları, Man City 3-3 Chelsea, Roma Derbisi, Münih'in Düşüşü | Box2Box #14",
+      "link": "https://www.youtube.com/watch?v=Bf_p0XWiAIE",
+      "pubDate": "2026-12-14T19:30:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Bf_p0XWiAIE/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "iGNtWFUd4ZQ",
       "title": "Vanspor FK - Esenler Erokspor | 18. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
@@ -130,30 +191,6 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "O6rzl797I_Y",
-      "title": "Çorum FK - Amed SF | 15. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=O6rzl797I_Y",
-      "pubDate": "2026-12-14T17:12:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/O6rzl797I_Y/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "uBWTrRG7-dg",
-      "title": "Milli Tenisçiler Ahmet Kaplan Ve Tuncay Duran Stüdyo Konuğumuz Oldu! | beIN Tenis",
-      "link": "https://www.youtube.com/watch?v=uBWTrRG7-dg",
-      "pubDate": "2026-12-14T17:00:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uBWTrRG7-dg/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1022,18 +1059,6 @@
       "isShort": false
     },
     {
-      "id": "mGBYkEK_a0M",
-      "title": "Kupada Final: Spurs vs. Celtics, Pelicans-Nets Takası, Orlando Magic I Amerikan Mutfak #22",
-      "link": "https://www.youtube.com/watch?v=mGBYkEK_a0M",
-      "pubDate": "2026-12-11T16:00:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mGBYkEK_a0M/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "4pPJ0bpn05E",
       "title": "3 Yılda 71,6 Trilyon TL Vergi, 13,9 Trilyon TL Faiz! | Deniz Zeyrek & Ozan Bingöl",
       "link": "https://www.youtube.com/watch?v=4pPJ0bpn05E",
@@ -1426,18 +1451,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "x0Ut_AH9eJg",
-      "title": "Cem Onat Kat & Gözde Cığacı & Devrim Aktaş / Tattoo Studio Live #12",
-      "link": "https://www.youtube.com/watch?v=x0Ut_AH9eJg",
-      "pubDate": "2026-12-10T01:23:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/x0Ut_AH9eJg/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2253,7 +2266,7 @@
       "thumbnail": "https://i.ytimg.com/vi/Bg3WY90u0Vk/mqdefault.jpg",
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
-      "category": "Diğer",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -2733,7 +2746,7 @@
       "thumbnail": "https://i.ytimg.com/vi/UvV2CH5il3Q/mqdefault.jpg",
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
-      "category": "Diğer",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -2865,7 +2878,7 @@
       "thumbnail": "https://i.ytimg.com/vi/l26sCJn0sB4/mqdefault.jpg",
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
-      "category": "Diğer",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -2901,7 +2914,7 @@
       "thumbnail": "https://i.ytimg.com/vi/bAZvUoJ2HrU/mqdefault.jpg",
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
-      "category": "Diğer",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -2913,7 +2926,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ed3BtJa4UA0/mqdefault.jpg",
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
-      "category": "Diğer",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -2925,7 +2938,7 @@
       "thumbnail": "https://i.ytimg.com/vi/XpJVcBcyURE/mqdefault.jpg",
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
-      "category": "Diğer",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -2937,7 +2950,7 @@
       "thumbnail": "https://i.ytimg.com/vi/9vxOsqy1PaQ/mqdefault.jpg",
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
-      "category": "Diğer",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -2949,7 +2962,7 @@
       "thumbnail": "https://i.ytimg.com/vi/2d3jocbruw0/mqdefault.jpg",
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
-      "category": "Diğer",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -2961,7 +2974,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ED-dIpvDCOM/mqdefault.jpg",
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
-      "category": "Diğer",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -2997,7 +3010,7 @@
       "thumbnail": "https://i.ytimg.com/vi/NM2KXvRGmpg/mqdefault.jpg",
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
-      "category": "Diğer",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -3117,7 +3130,7 @@
       "thumbnail": "https://i.ytimg.com/vi/MgQbPdiuUTw/mqdefault.jpg",
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
-      "category": "Diğer",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -3189,7 +3202,7 @@
       "thumbnail": "https://i.ytimg.com/vi/-mgqq0qdDRM/mqdefault.jpg",
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
-      "category": "Diğer",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -3201,7 +3214,7 @@
       "thumbnail": "https://i.ytimg.com/vi/5nHnRYjYQMY/mqdefault.jpg",
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
-      "category": "Diğer",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -3213,7 +3226,7 @@
       "thumbnail": "https://i.ytimg.com/vi/KWQ5ZjJ8wp4/mqdefault.jpg",
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
-      "category": "Diğer",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -3249,7 +3262,7 @@
       "thumbnail": "https://i.ytimg.com/vi/t9rJ3EzahMI/mqdefault.jpg",
       "channelId": "UCune493q6fu9nLH_JkwOUhw",
       "channelName": "Diffraction Limited",
-      "category": "Diğer",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -3544,14 +3557,38 @@
   ],
   "shorts": [
     {
-      "id": "CflWq0uDrY4",
-      "title": "🟡🔵 Mason Greenwood'un attığı golün İngilizce anlatımı! #shorts #fenerbahçe #trabzonspor",
-      "link": "https://www.youtube.com/shorts/CflWq0uDrY4",
-      "pubDate": "2026-12-14T18:49:40+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CflWq0uDrY4/mqdefault.jpg",
+      "id": "lg7ayOI_ZAg",
+      "title": "⚽ @mislicom ile maçın golü! ⚫⚪ Hyeon-gyu Oh, takipçiliğini konuşturuyor!",
+      "link": "https://www.youtube.com/shorts/lg7ayOI_ZAg",
+      "pubDate": "2026-12-14T19:57:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lg7ayOI_ZAg/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "3V_DZQzFYnU",
+      "title": "🎙️ Cem Yılmaz, Darüşşafaka yardım gecesinde muhabirimiz Egemen Güven’in sorusunu yanıtladı.",
+      "link": "https://www.youtube.com/shorts/3V_DZQzFYnU",
+      "pubDate": "2026-12-14T19:55:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3V_DZQzFYnU/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "WFXEg7Vl6D8",
+      "title": "Sedat Peker ifşaları engellenmedi mi?",
+      "link": "https://www.youtube.com/shorts/WFXEg7Vl6D8",
+      "pubDate": "2026-12-14T19:54:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WFXEg7Vl6D8/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -3576,18 +3613,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "K87B5Vjvoos",
-      "title": "❌ Ronald Araujo, maçın son dakikalarında konsantrasyonunu koruyor ve gole izin vermiyor!",
-      "link": "https://www.youtube.com/shorts/K87B5Vjvoos",
-      "pubDate": "2026-12-14T18:07:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/K87B5Vjvoos/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -5128,18 +5153,6 @@
       "isShort": true
     },
     {
-      "id": "GEVgEef5EJk",
-      "title": "Maltepe Stadı’nı Fenerbahçe’ye kakalama projesi… #shorts",
-      "link": "https://www.youtube.com/shorts/GEVgEef5EJk",
-      "pubDate": "2026-12-07T12:06:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GEVgEef5EJk/mqdefault.jpg",
-      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
-      "channelName": "Mert Aydın Spor TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "-3D1Ey6agTg",
       "title": "Türchen 7: Der Weihnachtsmarkt | Learn German",
       "link": "https://www.youtube.com/shorts/-3D1Ey6agTg",
@@ -5663,7 +5676,7 @@
       "thumbnail": "https://i.ytimg.com/vi/6pnXaL3cIsY/mqdefault.jpg",
       "channelId": "UC_TEp0dStx_v9liVWY1nKFA",
       "channelName": "Shainin",
-      "category": "Diğer",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
