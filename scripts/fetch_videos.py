@@ -62,6 +62,18 @@ DEFAULT_CHANNELS = [
     {"id": "UCSJ4gkVC6NrvII8umztf0Ow", "name": "Lofi Girl", "category": "Müzik"},
 ]
 
+import threading
+from collections import Counter
+
+FETCH_STATS = Counter()
+_STATS_LOCK = threading.Lock()
+
+
+def note(key: str):
+    with _STATS_LOCK:
+        FETCH_STATS[key] += 1
+
+
 SESSION = requests.Session()
 SESSION.headers.update({
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
@@ -187,6 +199,7 @@ def fetch_channel_items(channel: dict, api_key: str = "") -> list[dict]:
                 f"?part=snippet&playlistId={uploads_id}&maxResults=8&key={api_key}"
             )
             r = SESSION.get(url, timeout=12)
+            note(f"API playlistItems HTTP {r.status_code}")
             if r.status_code == 200:
                 items = r.json().get("items", [])
                 out = []
@@ -219,6 +232,7 @@ def fetch_channel_items(channel: dict, api_key: str = "") -> list[dict]:
     rss_url = f"https://www.youtube.com/feeds/videos.xml?channel_id={ch_id}"
     try:
         r = SESSION.get(rss_url, timeout=12)
+        note(f"RSS HTTP {r.status_code}")
         if r.status_code != 200 or not r.text:
             return []
         root = ET.fromstring(r.text)
@@ -335,6 +349,22 @@ def fetch_video_details(video_ids: list[str], api_key: str) -> dict:
     return details
 
 
+def load_previous_items_by_channel() -> dict:
+    """Önceki videos.json'daki video ve shorts'ları kanala göre gruplar.
+    Bir kanal bu çalışmada çekilemezse (kota, RSS engeli vb.) eski videoları korunur."""
+    by_channel = {}
+    try:
+        old = json.loads(OUTPUT_FILE.read_text(encoding="utf-8"))
+    except Exception:
+        return by_channel
+    for key, is_short_flag in (("videos", False), ("shorts", True)):
+        for v in old.get(key, []) or []:
+            ch = v.get("channelId")
+            if ch and v.get("id"):
+                by_channel.setdefault(ch, []).append({**v, "isLive": False, "isShort": is_short_flag})
+    return by_channel
+
+
 def load_previous_live_dates() -> dict:
     """Önceki videos.json'daki canlı yayınların pubDate değerleri.
     Sayfa taramasıyla bulunan yayınlarda başlangıç zamanı bilinmediği için
@@ -363,13 +393,21 @@ def main():
     shorts_map = {}
     live_map = {}
 
+    previous_by_channel = load_previous_items_by_channel()
+    failed_channels = []
+
     with ThreadPoolExecutor(max_workers=12) as pool:
-        futures = [pool.submit(fetch_channel_items, ch, api_key) for ch in channels]
+        futures = {pool.submit(fetch_channel_items, ch, api_key): ch for ch in channels}
         for fut in as_completed(futures):
+            ch = futures[fut]
             try:
                 items = fut.result()
             except Exception:
-                continue
+                items = []
+            if not items:
+                # Çekilemedi: boş liste yazmak yerine önceki videoları koru.
+                failed_channels.append(ch.get("name") or ch.get("id"))
+                items = previous_by_channel.get(ch.get("id"), [])
             for v in items:
                 vid = v["id"]
                 if v["isShort"]:
@@ -426,6 +464,11 @@ def main():
         "videos": videos_sorted,
         "shorts": shorts_sorted,
     }
+
+    print("İstek durumları:", dict(FETCH_STATS))
+    if failed_channels:
+        print(f"Çekilemeyen {len(failed_channels)}/{len(channels)} kanal (önceki videoları korundu): "
+              + ", ".join(failed_channels[:15]) + (" ..." if len(failed_channels) > 15 else ""))
 
     if content_unchanged(payload):
         print("İçerik değişmedi, videos.json yazılmadı.")
