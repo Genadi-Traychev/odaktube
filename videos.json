@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:31:08.467621+00:00",
+  "generatedAt": "2026-12-15T09:01:07.323013+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,18 +13,6 @@
   ],
   "live": [
     {
-      "id": "-xbkaForF3o",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=-xbkaForF3o",
-      "pubDate": "2026-12-15T08:31:08.466857+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-xbkaForF3o/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
       "id": "Ce9s8dbOnN4",
       "title": "Saha İçi - Canlı Yayın",
       "link": "https://www.youtube.com/watch?v=Ce9s8dbOnN4",
@@ -35,33 +23,21 @@
       "category": "Spor",
       "isLive": true,
       "isShort": false
-    },
-    {
-      "id": "i7UpPgxfZZ8",
-      "title": "beIN SPORTS Türkiye - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
-      "pubDate": "2026-12-15T08:31:06.930595+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "qlxf_LuCQxU",
-      "title": "NOTE. - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
-      "pubDate": "2026-12-15T08:31:06.643759+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "KTbVS9BuZY0",
+      "title": "Tantara | Kamera Arkası | Netflix",
+      "link": "https://www.youtube.com/watch?v=KTbVS9BuZY0",
+      "pubDate": "2026-12-15T09:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KTbVS9BuZY0/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "9DY_1OOvf-s",
       "title": "Tülay Hatimoğulları ve Tuncer Bakırhan, Ahmet Türk’ü ziyaret ediyor #CANLI",
@@ -760,7 +736,7 @@
     },
     {
       "id": "kuo1xwwkL6g",
-      "title": "Slick Chick Groove Affair: Broken Beats & Afro-Latin Flavours with Pladedamen",
+      "title": "Broken Beats & Afro-Latin Flavours with Pladedamen",
       "link": "https://www.youtube.com/watch?v=kuo1xwwkL6g",
       "pubDate": "2026-12-13T09:57:39+00:00",
       "thumbnail": "https://i.ytimg.com/vi/kuo1xwwkL6g/mqdefault.jpg",
@@ -1827,6 +1803,18 @@
       "isShort": false
     },
     {
+      "id": "-xbkaForF3o",
+      "title": "The Kind of Music That Makes You Want to Code — Live 24/7",
+      "link": "https://www.youtube.com/watch?v=-xbkaForF3o",
+      "pubDate": "2026-12-07T13:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-xbkaForF3o/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "0Axhs_FvtYA",
       "title": "Winter Spice | Refined Chill House for a Calm & Productive Day",
       "link": "https://www.youtube.com/watch?v=0Axhs_FvtYA",
@@ -1883,18 +1871,6 @@
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "rQ9nLE94hfU",
-      "title": "Mekteb-i Kadim | GALATASARAY - RİZESPOR MAÇ SONU! | AEK Maçı Öncesi ve Tarihi",
-      "link": "https://www.youtube.com/watch?v=rQ9nLE94hfU",
-      "pubDate": "2026-12-05T18:02:51+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/rQ9nLE94hfU/mqdefault.jpg",
-      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
-      "channelName": "Saha İçi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3581,6 +3557,18 @@
   ],
   "shorts": [
     {
+      "id": "cLspgBLqq94",
+      "title": "Sercan Dikme: ''Amir Rrahmani, Beşiktaş’ın transfer listesinde olan oyunculardan biri.''",
+      "link": "https://www.youtube.com/shorts/cLspgBLqq94",
+      "pubDate": "2026-12-15T08:30:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/cLspgBLqq94/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "-s9xei5zQjY",
       "title": "Alp Eralp: ''Futbolculara yönelik protestoların bize bir yararı yok. Buna son vermemiz gerekiyor''",
       "link": "https://www.youtube.com/shorts/-s9xei5zQjY",
@@ -3961,18 +3949,6 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "8oCoRlDmL5Y",
-      "title": "Berkay Tokgöz: \"Fenerbahçe'nin sahada her şeyi yapabilen bir oyuncusu var.\"",
-      "link": "https://www.youtube.com/shorts/8oCoRlDmL5Y",
-      "pubDate": "2026-12-14T10:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8oCoRlDmL5Y/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -4741,18 +4717,6 @@
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "tdcoiBggm6c",
-      "title": "Keşke önceden kendi aranızda anlaşsaydınız.",
-      "link": "https://www.youtube.com/shorts/tdcoiBggm6c",
-      "pubDate": "2026-12-11T11:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tdcoiBggm6c/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
