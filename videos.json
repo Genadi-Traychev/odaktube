@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:31:12.337022+00:00",
+  "generatedAt": "2026-12-15T11:01:09.835340+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,66 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "-xbkaForF3o",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=-xbkaForF3o",
-      "pubDate": "2026-12-15T10:31:12.336237+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-xbkaForF3o/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "GQ6t0cq2n2c",
-      "title": "ARZU FİLM - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
-      "pubDate": "2026-12-15T10:31:10.361820+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "i7UpPgxfZZ8",
-      "title": "beIN SPORTS Türkiye - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
-      "pubDate": "2026-12-15T10:31:10.076820+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "t8JFA_6x1T0",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=t8JFA_6x1T0",
-      "pubDate": "2026-12-15T10:31:09.751473+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/t8JFA_6x1T0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "qlxf_LuCQxU",
-      "title": "NOTE. - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
-      "pubDate": "2026-12-15T10:31:09.733805+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "Ce9s8dbOnN4",
       "title": "Saha İçi - Canlı Yayın",
@@ -86,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "m3qm4kSoB1E",
+      "title": "Cozy Glow | Elegant Chill House for Mindful Focus & Coding",
+      "link": "https://www.youtube.com/watch?v=m3qm4kSoB1E",
+      "pubDate": "2026-12-15T11:00:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/m3qm4kSoB1E/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "9pdl62W1qdA",
       "title": "Beşiktaş Deplasmanda Güldü, Dominant Galatasaray, Bağlantı: Ayberk Karapo, Lutin | Adrese Teslim #15",
@@ -116,6 +68,18 @@
       "link": "https://www.youtube.com/watch?v=9DY_1OOvf-s",
       "pubDate": "2026-12-15T08:04:02+00:00",
       "thumbnail": "https://i.ytimg.com/vi/9DY_1OOvf-s/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "t8JFA_6x1T0",
+      "title": "Adalet Bakanlığı ile Gençlik ve Spor Bakanlığı bütçeleri | TBMM'de bütçe görüşmeleri sürüyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=t8JFA_6x1T0",
+      "pubDate": "2026-12-15T07:54:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/t8JFA_6x1T0/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -387,18 +351,6 @@
       "isShort": false
     },
     {
-      "id": "gHNhDBRHqZE",
-      "title": "\"EN ZAYIF OYUNLARINDAN...\" Gaziantep FK 0-0 Beşiktaş İlk Yarı Sonucu, Vlahovic, Orkun, İlhan, Djalo",
-      "link": "https://www.youtube.com/watch?v=gHNhDBRHqZE",
-      "pubDate": "2026-12-14T18:03:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gHNhDBRHqZE/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "gj2dXiUZAvE",
       "title": "Barışın demokratik zemini kimin ellerinde? | İş yerlerindeki seri katil: Denetimsizlik  | 8. Gün",
       "link": "https://www.youtube.com/watch?v=gj2dXiUZAvE",
@@ -431,18 +383,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ELSDL7puPf4",
-      "title": "Siyasette transfer sezonu kapanmıyor | Diploma meselesi ve üniversitelerimiz | Türkiye'nin Gidişatı",
-      "link": "https://www.youtube.com/watch?v=ELSDL7puPf4",
-      "pubDate": "2026-12-14T17:00:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ELSDL7puPf4/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1671,18 +1611,6 @@
       "isShort": false
     },
     {
-      "id": "_lBZTSsRSzA",
-      "title": "Okan Hoca, Barış Alper’e kırmızı kartı aldırdı!",
-      "link": "https://www.youtube.com/watch?v=_lBZTSsRSzA",
-      "pubDate": "2026-12-09T05:15:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_lBZTSsRSzA/mqdefault.jpg",
-      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
-      "channelName": "Mert Aydın Spor TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "NVr10BIw3XY",
       "title": "Günün Fon Sorusu: Şahap Kavcıoğlu'nun incelemesi mi önce biter Susuz Yaz'ınki mi? #VerManşeti",
       "link": "https://www.youtube.com/watch?v=NVr10BIw3XY",
@@ -1823,6 +1751,18 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "-xbkaForF3o",
+      "title": "The Kind of Music That Makes You Want to Code — Live 24/7",
+      "link": "https://www.youtube.com/watch?v=-xbkaForF3o",
+      "pubDate": "2026-12-07T13:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-xbkaForF3o/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -1991,18 +1931,6 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "F04nUkHt1Ac",
-      "title": "Winter Melody | Refined Chill House for Study & Quiet Focus",
-      "link": "https://www.youtube.com/watch?v=F04nUkHt1Ac",
-      "pubDate": "2026-12-03T11:00:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/F04nUkHt1Ac/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3568,6 +3496,42 @@
     }
   ],
   "shorts": [
+    {
+      "id": "oRowFm5QsRo",
+      "title": "Kıvılcımı Kante yaktı. #shorts",
+      "link": "https://www.youtube.com/shorts/oRowFm5QsRo",
+      "pubDate": "2026-12-15T11:00:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/oRowFm5QsRo/mqdefault.jpg",
+      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
+      "channelName": "Mert Aydın Spor TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "l7AxO-pdlIE",
+      "title": "Murat Zorlu: ''Ligin en iyi sol beki!''",
+      "link": "https://www.youtube.com/shorts/l7AxO-pdlIE",
+      "pubDate": "2026-12-15T10:30:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/l7AxO-pdlIE/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "ToD848D1GGk",
+      "title": "Doğalgaz neden ısıtmıyor? Önder Algedik: \"Yanmayan kombi değil, yanan cüzdanımız\" #shorts",
+      "link": "https://www.youtube.com/shorts/ToD848D1GGk",
+      "pubDate": "2026-12-15T10:27:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ToD848D1GGk/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "BIVrztTk48A",
       "title": "🤔 Peki siz burçlara inanıyor musunuz?",
