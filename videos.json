@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:01:07.323013+00:00",
+  "generatedAt": "2026-12-15T09:30:56.659872+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "9pdl62W1qdA",
+      "title": "Beşiktaş Deplasmanda Güldü, Dominant Galatasaray, Bağlantı: Ayberk Karapo, Lutin | Adrese Teslim #15",
+      "link": "https://www.youtube.com/watch?v=9pdl62W1qdA",
+      "pubDate": "2026-12-15T09:06:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9pdl62W1qdA/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "KTbVS9BuZY0",
       "title": "Tantara | Kamera Arkası | Netflix",
@@ -555,18 +567,6 @@
       "isShort": false
     },
     {
-      "id": "NXRU57eXbDg",
-      "title": "Buğday yok, para yok, hırsız yok ama ekonomiye etkisi sınırlı!",
-      "link": "https://www.youtube.com/watch?v=NXRU57eXbDg",
-      "pubDate": "2026-12-14T06:33:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NXRU57eXbDg/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "vooYCorb0yI",
       "title": "Dünkü Leşber Toplantısından, instagram,face,whatsapp kapuut",
       "link": "https://www.youtube.com/watch?v=vooYCorb0yI",
@@ -1055,18 +1055,6 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "kiIEEYp-RGk",
-      "title": "Ormanın Kralı Rooney, Messi'nin 2026'sı, United'ın Çaresi, İnternetsizlik Özlemi | Socrates FC #16",
-      "link": "https://www.youtube.com/watch?v=kiIEEYp-RGk",
-      "pubDate": "2026-12-12T08:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/kiIEEYp-RGk/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3557,6 +3545,66 @@
   ],
   "shorts": [
     {
+      "id": "lPcLcSlsIhU",
+      "title": "Gülmezsek delireceğiz!",
+      "link": "https://www.youtube.com/shorts/lPcLcSlsIhU",
+      "pubDate": "2026-12-15T09:11:40+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lPcLcSlsIhU/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "1JcUIONiCeY",
+      "title": "Kim bu yakışıklı? Aaa, benmişim!",
+      "link": "https://www.youtube.com/shorts/1JcUIONiCeY",
+      "pubDate": "2026-12-15T09:06:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1JcUIONiCeY/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "uGR9Q0GBD1o",
+      "title": "Murat Zorlu: ''Keşke sezon başında gelseymiş...'' dedirteceğine inanıyorum.",
+      "link": "https://www.youtube.com/shorts/uGR9Q0GBD1o",
+      "pubDate": "2026-12-15T09:00:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uGR9Q0GBD1o/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "a7ApFcf3c6g",
+      "title": "Türchen 15: Der Wunschzettel | Learn German",
+      "link": "https://www.youtube.com/shorts/a7ApFcf3c6g",
+      "pubDate": "2026-12-15T09:00:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/a7ApFcf3c6g/mqdefault.jpg",
+      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
+      "channelName": "Learn German",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "CyJWxeSpOHQ",
+      "title": "Raketli Protestocu Sayıyı Aldı mı? #MirgünCabas #Teyit #Shorts",
+      "link": "https://www.youtube.com/shorts/CyJWxeSpOHQ",
+      "pubDate": "2026-12-15T09:00:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/CyJWxeSpOHQ/mqdefault.jpg",
+      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
+      "channelName": "Mirgün Cabas",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "cLspgBLqq94",
       "title": "Sercan Dikme: ''Amir Rrahmani, Beşiktaş’ın transfer listesinde olan oyunculardan biri.''",
       "link": "https://www.youtube.com/shorts/cLspgBLqq94",
@@ -3912,18 +3960,6 @@
       "thumbnail": "https://i.ytimg.com/vi/mqtFquuewCM/mqdefault.jpg",
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Z2M6BaNlrEA",
-      "title": "İbrahim Yavuz: \"Kante'nin oynadığı futbol, kamu spotu olarak spor kanallarında izletilmeli.\"",
-      "link": "https://www.youtube.com/shorts/Z2M6BaNlrEA",
-      "pubDate": "2026-12-14T11:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Z2M6BaNlrEA/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": true
@@ -4709,18 +4745,6 @@
       "isShort": true
     },
     {
-      "id": "jRrurD3Igx8",
-      "title": "Yoksulluğun nereye vardığını anlatan haber!",
-      "link": "https://www.youtube.com/shorts/jRrurD3Igx8",
-      "pubDate": "2026-12-11T11:33:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jRrurD3Igx8/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "X52PODqfeZs",
       "title": "Cengiz Uygur: \"Doncic'in ilk 10-12 maç yaptıkları uzaylı performansıydı.\"",
       "link": "https://www.youtube.com/shorts/X52PODqfeZs",
@@ -5045,18 +5069,6 @@
       "isShort": true
     },
     {
-      "id": "SjJVeVmiDE0",
-      "title": "Tanju Çolak'ın Yapay Zeka Sınavı #TanjuÇolak #MirgünCabas #Shorts",
-      "link": "https://www.youtube.com/shorts/SjJVeVmiDE0",
-      "pubDate": "2026-12-08T10:18:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/SjJVeVmiDE0/mqdefault.jpg",
-      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
-      "channelName": "Mirgün Cabas",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "FPJ0F22YFYc",
       "title": "Morning focus music for a productive day",
       "link": "https://www.youtube.com/shorts/FPJ0F22YFYc",
@@ -5137,18 +5149,6 @@
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "-3D1Ey6agTg",
-      "title": "Türchen 7: Der Weihnachtsmarkt | Learn German",
-      "link": "https://www.youtube.com/shorts/-3D1Ey6agTg",
-      "pubDate": "2026-12-07T09:00:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-3D1Ey6agTg/mqdefault.jpg",
-      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
-      "channelName": "Learn German",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
