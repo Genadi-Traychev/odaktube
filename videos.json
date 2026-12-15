@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:01:09.835340+00:00",
+  "generatedAt": "2026-12-15T11:31:05.740699+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -1042,18 +1042,6 @@
       "thumbnail": "https://i.ytimg.com/vi/sQAWji5fzUk/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "a6qkGmwKLaA",
-      "title": "Risorgimento ve yeniden canlanan bağlar | Bilgece Sohbetler - Deniz Zeyrek, Bilge Yamen",
-      "link": "https://www.youtube.com/watch?v=a6qkGmwKLaA",
-      "pubDate": "2026-12-12T06:00:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/a6qkGmwKLaA/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3505,6 +3493,18 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "3yeJALFPZy4",
+      "title": "Ak Partililer Neden Rahatsız! | Deniz Zeyrek",
+      "link": "https://www.youtube.com/shorts/3yeJALFPZy4",
+      "pubDate": "2026-12-15T10:59:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3yeJALFPZy4/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
