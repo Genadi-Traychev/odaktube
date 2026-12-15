@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:31:05.740699+00:00",
+  "generatedAt": "2026-12-15T12:01:12.826508+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -971,18 +971,6 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "YNIimEwlZkI",
-      "title": "Fenerbahçe Derbide Rahat, Anadolu Efes'te Sorun Kimde?, Beşiktaş'ta Sakatlık Krizi | EuroStep #12",
-      "link": "https://www.youtube.com/watch?v=YNIimEwlZkI",
-      "pubDate": "2026-12-12T11:00:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/YNIimEwlZkI/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3485,6 +3473,42 @@
   ],
   "shorts": [
     {
+      "id": "g-NuRw85b2g",
+      "title": "Fung Hu #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
+      "link": "https://www.youtube.com/shorts/g-NuRw85b2g",
+      "pubDate": "2026-12-15T12:00:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/g-NuRw85b2g/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "9BpBF85x5MM",
+      "title": "Asgari Ücrete %25 Zam Gelirse Alım Gücü Sadece 200 TL mi Artar?",
+      "link": "https://www.youtube.com/shorts/9BpBF85x5MM",
+      "pubDate": "2026-12-15T12:00:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9BpBF85x5MM/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "0QGfHjXQnVM",
+      "title": "🗯️ “Bu takım, Alperen’in takımı.” | #shorts",
+      "link": "https://www.youtube.com/shorts/0QGfHjXQnVM",
+      "pubDate": "2026-12-15T11:34:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0QGfHjXQnVM/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "oRowFm5QsRo",
       "title": "Kıvılcımı Kante yaktı. #shorts",
       "link": "https://www.youtube.com/shorts/oRowFm5QsRo",
@@ -4229,18 +4253,6 @@
       "isShort": true
     },
     {
-      "id": "gFkGEX6liAU",
-      "title": "Ayak İzleri Arayalım #shorts #sütkardeşler #kemalsunal #halitakçatepe #şenerşen",
-      "link": "https://www.youtube.com/shorts/gFkGEX6liAU",
-      "pubDate": "2026-12-13T12:00:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gFkGEX6liAU/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "U4QbGrD2AY8",
       "title": "🎙️ “Deniz Golcülük Anlamında Kafamdaki Soru İşaretlerini Artırdı.”",
       "link": "https://www.youtube.com/shorts/U4QbGrD2AY8",
@@ -4417,18 +4429,6 @@
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "0DlR4VGPHaE",
-      "title": "Yapay Zekâyla Alıştırmada %48 Önde, Sınavda %17 Geride!",
-      "link": "https://www.youtube.com/shorts/0DlR4VGPHaE",
-      "pubDate": "2026-12-12T17:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0DlR4VGPHaE/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
