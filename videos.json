@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T18:01:14.966029+00:00",
+  "generatedAt": "2026-12-15T18:30:58.552387+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "9fMpNyKymyI",
+      "title": "24 Trilyon Dolarlık Sepet: ETF Nedir, Türkiye'den Nasıl Alınır?",
+      "link": "https://www.youtube.com/watch?v=9fMpNyKymyI",
+      "pubDate": "2026-12-15T18:14:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9fMpNyKymyI/mqdefault.jpg",
+      "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
+      "channelName": "İYİ GELİR",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "h9LCWUgGZJY",
+      "title": "Roma Derbisi İncelemesi: Lazio 2-1 Roma, Birebir Baskı, Zaccagni, Namağlup Lider | MasterClass #08",
+      "link": "https://www.youtube.com/watch?v=h9LCWUgGZJY",
+      "pubDate": "2026-12-15T18:00:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/h9LCWUgGZJY/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "8iKCR2LfsfM",
       "title": "AKP'ye geçme sırası Bakırköy'de mi? Belediye Başkanı Ayşegül Ovalıoğlu ilk kez konuştu",
@@ -839,18 +863,6 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "upRxGHIK0XM",
-      "title": "Tarihin En İyileri ve En Kötüleri I NBA Mitleri S2B8",
-      "link": "https://www.youtube.com/watch?v=upRxGHIK0XM",
-      "pubDate": "2026-12-13T09:59:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/upRxGHIK0XM/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -2099,18 +2111,6 @@
       "channelId": "UCO-_F5ZEUhy0oKrSa69DLMw",
       "channelName": "140journos",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "xs06hY1i_Lw",
-      "title": "Faizler Düşerken Hangi Fonlar Öne Çıkabilir?",
-      "link": "https://www.youtube.com/watch?v=xs06hY1i_Lw",
-      "pubDate": "2026-11-23T16:30:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xs06hY1i_Lw/mqdefault.jpg",
-      "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
-      "channelName": "İYİ GELİR",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
