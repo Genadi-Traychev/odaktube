@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T20:31:11.290663+00:00",
+  "generatedAt": "2026-12-15T21:01:18.367237+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -21,18 +21,6 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "MhhZxbWoXBA",
-      "title": "Hilmi Hacaloğlu - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=MhhZxbWoXBA",
-      "pubDate": "2026-12-15T20:31:11.117590+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MhhZxbWoXBA/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
       "isLive": true,
       "isShort": false
     },
@@ -98,6 +86,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "MhhZxbWoXBA",
+      "title": "\"Burada Liste Kesinlikle Aramayın\" Adalet Bakanı Akın Gürlek'ten Fon Vurgunu Çıkışı #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=MhhZxbWoXBA",
+      "pubDate": "2026-12-15T20:51:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MhhZxbWoXBA/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "I8WghjhSAKQ",
       "title": "NATO ve BM Sonrası G-20 | Çavuşesku'nun Termometresi #334",
