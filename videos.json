@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T22:30:56.735124+00:00",
+  "generatedAt": "2026-12-15T23:01:23.242392+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,19 +13,79 @@
   ],
   "live": [
     {
-      "id": "Ce9s8dbOnN4",
-      "title": "Saha İçi - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=Ce9s8dbOnN4",
-      "pubDate": "2026-12-15T22:01:15.303093+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ce9s8dbOnN4/mqdefault.jpg",
-      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
-      "channelName": "Saha İçi",
+      "id": "vvp9Cudv1pQ",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
+      "pubDate": "2026-12-15T23:01:23.240769+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-15T23:01:21.953868+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-15T23:01:21.853549+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-15T23:01:21.295473+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
       "isLive": true,
       "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "t8JFA_6x1T0",
+      "title": "Adalet Bakanlığı ile Gençlik ve Spor Bakanlığı bütçeleri | TBMM'de bütçe görüşmeleri sürüyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=t8JFA_6x1T0",
+      "pubDate": "2026-12-15T22:57:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/t8JFA_6x1T0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Ce9s8dbOnN4",
+      "title": "İLK DEVRENİN ENLERİ! | Süper Lig'de Öne Çıkanlar, Oyuncu Performansları",
+      "link": "https://www.youtube.com/watch?v=Ce9s8dbOnN4",
+      "pubDate": "2026-12-15T22:49:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ce9s8dbOnN4/mqdefault.jpg",
+      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
+      "channelName": "Saha İçi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "fuFLwUHaMK8",
       "title": "2026: Yapay Zekanın Ergenlik Yılı / Prof. Dr. Sinan Alper & İlkan Dalkuç / Biz Ne Yaşıyoruz? #37",
@@ -327,18 +387,6 @@
       "isShort": false
     },
     {
-      "id": "hWpGtetv49M",
-      "title": "Özgür Özel, Mardin Artuklu 1. Cadde'de esnafı ziyaret ediyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=hWpGtetv49M",
-      "pubDate": "2026-12-15T13:20:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hWpGtetv49M/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "6mO1QCl4zPI",
       "title": "‘’YERDE YUVARLANAN HOCAYI DEĞİL…’’ | Değişen Fenerbahçe, Belözoğlu, Okan Buruk, Osimhen, Beşiktaş",
       "link": "https://www.youtube.com/watch?v=6mO1QCl4zPI",
@@ -347,18 +395,6 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "vvp9Cudv1pQ",
-      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Radio",
-      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
-      "pubDate": "2026-12-15T13:13:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
