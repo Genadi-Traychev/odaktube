@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T05:30:57.127011+00:00",
+  "generatedAt": "2026-12-15T06:01:04.747836+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "1-EdpL_dxRg",
+      "title": "Ünsal Ünlü - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=1-EdpL_dxRg",
+      "pubDate": "2026-12-15T06:01:04.194978+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1-EdpL_dxRg/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "fuFLwUHaMK8",
       "title": "Peki - Canlı Yayın",
