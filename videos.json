@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:01:12.826508+00:00",
+  "generatedAt": "2026-12-15T12:31:01.995159+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "Ou3permDqn0",
+      "title": "Erzurumspor - Kasımpaşa | 15. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=Ou3permDqn0",
+      "pubDate": "2026-12-15T12:09:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ou3permDqn0/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "QePi9mZkyg4",
+      "title": "Eczacıbaşı 0-3 VakıfBank, MVP Markova, En Verimli Transfer, Antropova Nerede? | Voleybol Nesli #10",
+      "link": "https://www.youtube.com/watch?v=QePi9mZkyg4",
+      "pubDate": "2026-12-15T12:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QePi9mZkyg4/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "m3qm4kSoB1E",
       "title": "Cozy Glow | Elegant Chill House for Mindful Focus & Coding",
@@ -272,18 +296,6 @@
       "link": "https://www.youtube.com/watch?v=AfnBZ_uJRN8",
       "pubDate": "2026-12-14T20:06:24+00:00",
       "thumbnail": "https://i.ytimg.com/vi/AfnBZ_uJRN8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "FSJ_3wdR4U0",
-      "title": "Gaziantep FK - Beşiktaş Maç Sonu Teknik Direktör Vincenzo Italiano'nun Açıklamaları",
-      "link": "https://www.youtube.com/watch?v=FSJ_3wdR4U0",
-      "pubDate": "2026-12-14T20:03:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/FSJ_3wdR4U0/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -4441,18 +4453,6 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "ICnxq4rC1IA",
-      "title": "🤔 2006’da MVP kim olmalıydı? | #shorts",
-      "link": "https://www.youtube.com/shorts/ICnxq4rC1IA",
-      "pubDate": "2026-12-12T13:39:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ICnxq4rC1IA/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
