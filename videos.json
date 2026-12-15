@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:01:08.476340+00:00",
+  "generatedAt": "2026-12-15T16:31:08.389325+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,54 @@
     }
   ],
   "videos": [
+    {
+      "id": "RuR8RbG462Y",
+      "title": "Trendyol 1. Lig'de 18. Haftanın Bütün Golleri | 2026/27",
+      "link": "https://www.youtube.com/watch?v=RuR8RbG462Y",
+      "pubDate": "2026-12-15T16:15:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/RuR8RbG462Y/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "wCC5-0LUGzg",
+      "title": "Portekiz Süper Lig'inde 14. Haftanın Bütün Golleri | 2026/27",
+      "link": "https://www.youtube.com/watch?v=wCC5-0LUGzg",
+      "pubDate": "2026-12-15T16:12:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wCC5-0LUGzg/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "wYbvkOufMsc",
+      "title": "Ligue 1 McDonald's 14. Haftanın Bütün Golleri | 2026/27",
+      "link": "https://www.youtube.com/watch?v=wYbvkOufMsc",
+      "pubDate": "2026-12-15T16:10:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wYbvkOufMsc/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "xDDG7BEsDCw",
+      "title": "Boston-San Antonio Finali, Wembanyama, Curry, Cedric Coward I Amerikan Mutfak #23",
+      "link": "https://www.youtube.com/watch?v=xDDG7BEsDCw",
+      "pubDate": "2026-12-15T16:00:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xDDG7BEsDCw/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "m7LEigHhg7M",
       "title": "The Sticks | Resmi Fragman | Netflix",
@@ -303,18 +351,6 @@
       "isShort": false
     },
     {
-      "id": "czdAGmfCgIw",
-      "title": "Gaziantep FK - Beşiktaş Maçının Tartışmalı Pozisyonları | Trio",
-      "link": "https://www.youtube.com/watch?v=czdAGmfCgIw",
-      "pubDate": "2026-12-15T06:00:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/czdAGmfCgIw/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "F0UrorkvBsg",
       "title": "Dolar Endeksi Tavanda, Avustralya Sattı, Çin Kağıt Altın Oyununa Uyandı",
       "link": "https://www.youtube.com/watch?v=F0UrorkvBsg",
@@ -359,30 +395,6 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "gBIVCyZylnU",
-      "title": "Benfica - Braga | 14. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
-      "link": "https://www.youtube.com/watch?v=gBIVCyZylnU",
-      "pubDate": "2026-12-14T23:09:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gBIVCyZylnU/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "mWdzI_ae2Ak",
-      "title": "Hull City - Tottenham | 15. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=mWdzI_ae2Ak",
-      "pubDate": "2026-12-14T23:06:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mWdzI_ae2Ak/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -875,18 +887,6 @@
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "hgyqadQWhTM",
-      "title": "Özel Röportaj: İpek Öz, 400 Basamak Yükseliş, WTA125 Şampiyonluğu, Solak Tenis & İyi Servis | 0-40",
-      "link": "https://www.youtube.com/watch?v=hgyqadQWhTM",
-      "pubDate": "2026-12-13T08:00:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hgyqadQWhTM/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3473,6 +3473,54 @@
   ],
   "shorts": [
     {
+      "id": "jiJuFinxDxw",
+      "title": "Tehlikelidir Isırabilir #arzufilm #tosunpaşa #kemalsunal #adilenaşit #ayşengruda",
+      "link": "https://www.youtube.com/shorts/jiJuFinxDxw",
+      "pubDate": "2026-12-15T16:00:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jiJuFinxDxw/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "hluVAqOV9Zw",
+      "title": "Şansal Büyüka: Galatasaraylı, yerde yuvarlanan değil ayakta aslan gibi duran hocasını tercih eder.",
+      "link": "https://www.youtube.com/shorts/hluVAqOV9Zw",
+      "pubDate": "2026-12-15T16:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hluVAqOV9Zw/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "ZZJzYMZwn-U",
+      "title": "🧤 İrfan Can Eğribayat, yediği golün ardından zemine tepkili...",
+      "link": "https://www.youtube.com/shorts/ZZJzYMZwn-U",
+      "pubDate": "2026-12-15T15:55:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZZJzYMZwn-U/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "SKf5EOMTKRk",
+      "title": "🎙️ Mikrofon Tugay Kosova’da! Levi Colwill’in, kendi kalesine attığı golü yeniden hatırlıyoruz...",
+      "link": "https://www.youtube.com/shorts/SKf5EOMTKRk",
+      "pubDate": "2026-12-15T15:52:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SKf5EOMTKRk/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "pzeyWDn70IA",
       "title": "Öcalan ile devlet arasında emir-komuta ilişkisi var mı? | Ruşen Çakır yorumladı #shorts",
       "link": "https://www.youtube.com/shorts/pzeyWDn70IA",
@@ -3797,18 +3845,6 @@
       "isShort": true
     },
     {
-      "id": "WcK7YCl99uE",
-      "title": "Vlahovic ile ilgili transfer iddiaları | Fırat Günayer: ''Yalancıyı cezalandırmıyorlar.''",
-      "link": "https://www.youtube.com/shorts/WcK7YCl99uE",
-      "pubDate": "2026-12-15T07:27:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WcK7YCl99uE/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "hpl80lzVQjo",
       "title": "\"SANE'YE BİR MESAJ VERMEK İSTİYOR DERDİM\"",
       "link": "https://www.youtube.com/shorts/hpl80lzVQjo",
@@ -3829,30 +3865,6 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "RtY8Iupm4eA",
-      "title": "⚫⚪ Hyeon-gyu Oh, bir yönetmen gibi...  #shorts #beşiktaş",
-      "link": "https://www.youtube.com/shorts/RtY8Iupm4eA",
-      "pubDate": "2026-12-14T20:28:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/RtY8Iupm4eA/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "i5ii3vcGoRo",
-      "title": "🗣️ Dusan Vlahovic: Burada olmaktan dolayı çok mutluyum",
-      "link": "https://www.youtube.com/shorts/i5ii3vcGoRo",
-      "pubDate": "2026-12-14T20:21:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i5ii3vcGoRo/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -4237,18 +4249,6 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Z7TZzXy-MUk",
-      "title": "Şaban Masayı Topluyor #arzufilm #tosunpaşa #kemalsunal #adilenaşit #ayşengruda",
-      "link": "https://www.youtube.com/shorts/Z7TZzXy-MUk",
-      "pubDate": "2026-12-13T16:00:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Z7TZzXy-MUk/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
