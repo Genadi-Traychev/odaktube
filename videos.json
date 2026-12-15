@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:31:08.389325+00:00",
+  "generatedAt": "2026-12-15T17:01:12.786561+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-15T17:01:09.823146+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "I8WghjhSAKQ",
       "title": "Daktilo1984 - Canlı Yayın",
@@ -38,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "22C-UsFb_HI",
+      "title": "Özgür Özel'den Mardin Büyükşehir Belediyesi'nde Ahmet Türk'e ziyaret #CANLI",
+      "link": "https://www.youtube.com/watch?v=22C-UsFb_HI",
+      "pubDate": "2026-12-15T16:41:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/22C-UsFb_HI/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "RuR8RbG462Y",
       "title": "Trendyol 1. Lig'de 18. Haftanın Bütün Golleri | 2026/27",
@@ -239,18 +263,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "22C-UsFb_HI",
-      "title": "Özgür Özel'den Mardin Büyükşehir Belediyesi'nde Ahmet Türk'e ziyaret #CANLI",
-      "link": "https://www.youtube.com/watch?v=22C-UsFb_HI",
-      "pubDate": "2026-12-15T11:56:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/22C-UsFb_HI/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3473,6 +3485,18 @@
   ],
   "shorts": [
     {
+      "id": "eYKc3ioJC5E",
+      "title": "Favori 2000'ler filmlerimden.",
+      "link": "https://www.youtube.com/shorts/eYKc3ioJC5E",
+      "pubDate": "2026-12-15T17:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/eYKc3ioJC5E/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "jiJuFinxDxw",
       "title": "Tehlikelidir Isırabilir #arzufilm #tosunpaşa #kemalsunal #adilenaşit #ayşengruda",
       "link": "https://www.youtube.com/shorts/jiJuFinxDxw",
@@ -4441,18 +4465,6 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "shKG9QT3Hoo",
-      "title": "Şu an çayınız hazır diyen bir robot için neler vermezdim.",
-      "link": "https://www.youtube.com/shorts/shKG9QT3Hoo",
-      "pubDate": "2026-12-13T07:30:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/shKG9QT3Hoo/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
