@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T19:30:56.586810+00:00",
+  "generatedAt": "2026-12-15T20:01:11.335189+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "MhhZxbWoXBA",
-      "title": "Hilmi Hacaloğlu - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=MhhZxbWoXBA",
-      "pubDate": "2026-12-15T19:30:56.355429+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MhhZxbWoXBA/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "Ce9s8dbOnN4",
       "title": "Saha İçi - Canlı Yayın",
@@ -38,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "MhhZxbWoXBA",
+      "title": "\"Burada Liste Kesinlikle Aramayın\" Adalet Bakanı Akın Gürlek'ten Fon Vurgunu Çıkışı #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=MhhZxbWoXBA",
+      "pubDate": "2026-12-15T19:24:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MhhZxbWoXBA/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "v8PDGltis88",
       "title": "Türkiye neden yoksul? 'Köylülük' ve kalkınma çıkmazı | Mehmet Altan | Sağduyu",
@@ -1655,18 +1655,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "NVr10BIw3XY",
-      "title": "Günün Fon Sorusu: Şahap Kavcıoğlu'nun incelemesi mi önce biter Susuz Yaz'ınki mi? #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=NVr10BIw3XY",
-      "pubDate": "2026-12-08T19:55:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NVr10BIw3XY/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
