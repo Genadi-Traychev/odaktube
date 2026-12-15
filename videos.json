@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T06:30:54.724179+00:00",
+  "generatedAt": "2026-12-15T07:01:12.490105+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,21 +11,68 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
-    {
-      "id": "fuFLwUHaMK8",
-      "title": "Peki - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=fuFLwUHaMK8",
-      "pubDate": "2026-12-14T20:20:44.924444+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fuFLwUHaMK8/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    }
-  ],
+  "live": [],
   "videos": [
+    {
+      "id": "fvPa53G8a44",
+      "title": "15 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
+      "link": "https://www.youtube.com/watch?v=fvPa53G8a44",
+      "pubDate": "2026-12-15T06:34:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fvPa53G8a44/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "1-EdpL_dxRg",
+      "title": "F'onu 35 kişi mi S'oymuş 400 kişi mi?",
+      "link": "https://www.youtube.com/watch?v=1-EdpL_dxRg",
+      "pubDate": "2026-12-15T06:30:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1-EdpL_dxRg/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "czdAGmfCgIw",
+      "title": "Gaziantep FK - Beşiktaş Maçının Tartışmalı Pozisyonları | Trio",
+      "link": "https://www.youtube.com/watch?v=czdAGmfCgIw",
+      "pubDate": "2026-12-15T06:00:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/czdAGmfCgIw/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "F0UrorkvBsg",
+      "title": "Dolar Endeksi Tavanda, Avustralya Sattı, Çin Kağıt Altın Oyununa Uyandı",
+      "link": "https://www.youtube.com/watch?v=F0UrorkvBsg",
+      "pubDate": "2026-12-15T05:34:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/F0UrorkvBsg/mqdefault.jpg",
+      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
+      "channelName": "Cihat E. Çiçek",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "rprZ18UBl64",
+      "title": "Fon Yatırımlarınızı Daha Kolay Yönetin | Fon Detay Sayfası",
+      "link": "https://www.youtube.com/watch?v=rprZ18UBl64",
+      "pubDate": "2026-12-15T05:33:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/rprZ18UBl64/mqdefault.jpg",
+      "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
+      "channelName": "İYİ GELİR",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "WVCc9E0VEcE",
       "title": "Hep aynı soru: Öcalan Kürtlere ihanet mi ediyor? | Ruşen Çakır yorumluyor",
@@ -255,6 +302,18 @@
       "isShort": false
     },
     {
+      "id": "ZnXlZr-_YXk",
+      "title": "Hülleci Olacaksın - Süt Kardeşler",
+      "link": "https://www.youtube.com/watch?v=ZnXlZr-_YXk",
+      "pubDate": "2026-12-14T17:00:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZnXlZr-_YXk/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "ELSDL7puPf4",
       "title": "Siyasette transfer sezonu kapanmıyor | Diploma meselesi ve üniversitelerimiz | Türkiye'nin Gidişatı",
       "link": "https://www.youtube.com/watch?v=ELSDL7puPf4",
@@ -291,6 +350,30 @@
       "isShort": false
     },
     {
+      "id": "tR4hqNzycmw",
+      "title": "CAVALIERS'IN GELECEĞİ PARLAK MI? | Mitchell & Harden, Wolf & Nets, Embiid, Curry, Miller, Wembanyama",
+      "link": "https://www.youtube.com/watch?v=tR4hqNzycmw",
+      "pubDate": "2026-12-14T15:37:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tR4hqNzycmw/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "2-IJxGMTk1U",
+      "title": "İşçi ve emekliler zam beklerken bütçe açığından fazlası faize bakın nasıl gidiyor?",
+      "link": "https://www.youtube.com/watch?v=2-IJxGMTk1U",
+      "pubDate": "2026-12-14T15:06:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2-IJxGMTk1U/mqdefault.jpg",
+      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
+      "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "OpAlbwmBf-M",
       "title": "Enselenen Ajanlar, Sahte Türbenin Sırrı, Verilmeyen Helallik - Bize Yalan Söylediler | Mirgün Cabas",
       "link": "https://www.youtube.com/watch?v=OpAlbwmBf-M",
@@ -298,6 +381,18 @@
       "thumbnail": "https://i.ytimg.com/vi/OpAlbwmBf-M/mqdefault.jpg",
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "qY0u2w4sq7A",
+      "title": "Deniz Yavuzyılmaz Tartışması Sürüyor | Fon Hırsızları Varsa Buğday Hırsızları da Var | Asıl Mesele",
+      "link": "https://www.youtube.com/watch?v=qY0u2w4sq7A",
+      "pubDate": "2026-12-14T14:52:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qY0u2w4sq7A/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -311,6 +406,18 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "fuFLwUHaMK8",
+      "title": "2026: Yapay Zekanın Ergenlik Yılı / Prof. Dr. Sinan Alper & İlkan Dalkuç / Biz Ne Yaşıyoruz? #37",
+      "link": "https://www.youtube.com/watch?v=fuFLwUHaMK8",
+      "pubDate": "2026-12-14T12:43:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fuFLwUHaMK8/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -363,6 +470,18 @@
       "isShort": false
     },
     {
+      "id": "ML0nV_kY_RE",
+      "title": "14 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
+      "link": "https://www.youtube.com/watch?v=ML0nV_kY_RE",
+      "pubDate": "2026-12-14T07:44:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ML0nV_kY_RE/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "_yOV51n1b2s",
       "title": "Dolar 62 TL Olursa Maaş Zammından Ne Kalır? Altın, Faiz ve 2027 Hesabı",
       "link": "https://www.youtube.com/watch?v=_yOV51n1b2s",
@@ -370,6 +489,30 @@
       "thumbnail": "https://i.ytimg.com/vi/_yOV51n1b2s/mqdefault.jpg",
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "NXRU57eXbDg",
+      "title": "Buğday yok, para yok, hırsız yok ama ekonomiye etkisi sınırlı!",
+      "link": "https://www.youtube.com/watch?v=NXRU57eXbDg",
+      "pubDate": "2026-12-14T06:33:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NXRU57eXbDg/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "vooYCorb0yI",
+      "title": "Dünkü Leşber Toplantısından, instagram,face,whatsapp kapuut",
+      "link": "https://www.youtube.com/watch?v=vooYCorb0yI",
+      "pubDate": "2026-12-14T05:54:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vooYCorb0yI/mqdefault.jpg",
+      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
+      "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
@@ -471,6 +614,18 @@
       "isShort": false
     },
     {
+      "id": "CF6ILIN_Hq8",
+      "title": "Yüzüğümü Geri Verin | Çöpçüler Kralı",
+      "link": "https://www.youtube.com/watch?v=CF6ILIN_Hq8",
+      "pubDate": "2026-12-13T17:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/CF6ILIN_Hq8/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "YAqTvR-iBzk",
       "title": "Made in Europe Kapısında Kaldık: Suç Brüksel'de mi, Ankara'da mı?",
       "link": "https://www.youtube.com/watch?v=YAqTvR-iBzk",
@@ -479,6 +634,18 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "PjNGhpk-RoM",
+      "title": "KAYIPSIZ GEÇİLDİ! | EYÜPSPOR 0-4 GALATASARAY | DAKİKA DAKİKA ANALİZ",
+      "link": "https://www.youtube.com/watch?v=PjNGhpk-RoM",
+      "pubDate": "2026-12-13T14:30:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PjNGhpk-RoM/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -526,6 +693,18 @@
       "thumbnail": "https://i.ytimg.com/vi/qdSyI038bHA/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "4x-1Eaw7NE8",
+      "title": "İfadesi Hala Alınmayan Şahap Kavcıoğlu Hakkında 4 Milyarlık Yeni Suçlama | Asıl Mesele-Canlı",
+      "link": "https://www.youtube.com/watch?v=4x-1Eaw7NE8",
+      "pubDate": "2026-12-13T08:50:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4x-1Eaw7NE8/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -591,6 +770,18 @@
       "isShort": false
     },
     {
+      "id": "wC5ba3gVXww",
+      "title": "İstanbul Avrupa Leşber Toplantısı,Aşçı yok aşçı,Bavulla Para Gerek",
+      "link": "https://www.youtube.com/watch?v=wC5ba3gVXww",
+      "pubDate": "2026-12-13T05:39:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wC5ba3gVXww/mqdefault.jpg",
+      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
+      "channelName": "Cihat E. Çiçek",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "v8EpYWVEngc",
       "title": "GALATASARAY DOLUDİZGİN | Fenerbahçe - Trabzonspor; Eyüpspor Galibiyeti, Gaziantep FK - Beşiktaş",
       "link": "https://www.youtube.com/watch?v=v8EpYWVEngc",
@@ -598,6 +789,18 @@
       "thumbnail": "https://i.ytimg.com/vi/v8EpYWVEngc/mqdefault.jpg",
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "dFutfNRi-_s",
+      "title": "EYÜPSPOR - GALATASARAY MAÇ SONU CANLI YAYIN I ORHAN ULUCA",
+      "link": "https://www.youtube.com/watch?v=dFutfNRi-_s",
+      "pubDate": "2026-12-12T19:44:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dFutfNRi-_s/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -622,6 +825,18 @@
       "thumbnail": "https://i.ytimg.com/vi/GGORx7B5t24/mqdefault.jpg",
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Z1SMbkVyCbs",
+      "title": "EYÜPSPOR - GALATASARAY DEVRE ARASI CANLI YAYIN I ORHAN ULUCA",
+      "link": "https://www.youtube.com/watch?v=Z1SMbkVyCbs",
+      "pubDate": "2026-12-12T18:53:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Z1SMbkVyCbs/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -683,6 +898,18 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "qwJQO2bcHnM",
+      "title": "WEMBY YİNE FİNALDE KAYIP! | Takasın Kazananı, Paul George, Jayson Tatum, Sürpriz Adaylar, Pistons",
+      "link": "https://www.youtube.com/watch?v=qwJQO2bcHnM",
+      "pubDate": "2026-12-12T12:42:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qwJQO2bcHnM/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -795,6 +1022,18 @@
       "isShort": false
     },
     {
+      "id": "NOxIgy8isDU",
+      "title": "Altın Gram 6210 TL,  Siber Risk Beyaz Saray Kilitledi, Trump Küba Liderini Türkiyeye Sürmek İstiyor",
+      "link": "https://www.youtube.com/watch?v=NOxIgy8isDU",
+      "pubDate": "2026-12-12T05:37:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NOxIgy8isDU/mqdefault.jpg",
+      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
+      "channelName": "Cihat E. Çiçek",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "iI4eCzd6g3g",
       "title": "SÜPER LİG'DE KRİTİK HAFTA! | Eyüp - GS, FB - TS, ANTEP- BJK MAÇ ÖNÜ!",
       "link": "https://www.youtube.com/watch?v=iI4eCzd6g3g",
@@ -855,6 +1094,30 @@
       "isShort": false
     },
     {
+      "id": "xjoJzAKQ8t4",
+      "title": "TAKASIN KAZANANI KİM? | Kupa Sahibini Buluyor, Alperen'den Bir Triple-Double Daha, Brunson, KAT",
+      "link": "https://www.youtube.com/watch?v=xjoJzAKQ8t4",
+      "pubDate": "2026-12-11T15:00:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xjoJzAKQ8t4/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Eq9R0qsSBg8",
+      "title": "Deniz Yavuzyılmaz Neden İstifa Etti? Ahmet Türk Yeniden Mardin Belediye Başkanı | Asıl Mesele",
+      "link": "https://www.youtube.com/watch?v=Eq9R0qsSBg8",
+      "pubDate": "2026-12-11T14:53:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Eq9R0qsSBg8/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "SxrfefVq-uw",
       "title": "Haftaya Bakış (344): Deniz Yavuzyılmaz'ın istifası  | Gözler Manisa'da | Kayyımlara veda mı?",
       "link": "https://www.youtube.com/watch?v=SxrfefVq-uw",
@@ -862,6 +1125,18 @@
       "thumbnail": "https://i.ytimg.com/vi/SxrfefVq-uw/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "y4oRcbvgUFI",
+      "title": "Netanyahu nihayet gitti. S400’ler de gidecek mi? | Murat Yetkin",
+      "link": "https://www.youtube.com/watch?v=y4oRcbvgUFI",
+      "pubDate": "2026-12-11T14:35:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/y4oRcbvgUFI/mqdefault.jpg",
+      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
+      "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -887,6 +1162,18 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "SO6sTJS5fuU",
+      "title": "#COP31'de İstanbul Politikalar Merkezi",
+      "link": "https://www.youtube.com/watch?v=SO6sTJS5fuU",
+      "pubDate": "2026-12-11T13:34:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SO6sTJS5fuU/mqdefault.jpg",
+      "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
+      "channelName": "Istanbul Policy Center",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -927,6 +1214,30 @@
       "isShort": false
     },
     {
+      "id": "W4Xc6YEVWZs",
+      "title": "Yapay Zeka ve Toplum - Yönetişim ve Toplumsal Güven",
+      "link": "https://www.youtube.com/watch?v=W4Xc6YEVWZs",
+      "pubDate": "2026-12-11T10:37:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/W4Xc6YEVWZs/mqdefault.jpg",
+      "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
+      "channelName": "Istanbul Policy Center",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "rWpFd672gDc",
+      "title": "Beyond Disarmament: The Political and Social Challenges of Making Peace",
+      "link": "https://www.youtube.com/watch?v=rWpFd672gDc",
+      "pubDate": "2026-12-11T10:37:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/rWpFd672gDc/mqdefault.jpg",
+      "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
+      "channelName": "Istanbul Policy Center",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "BNiEsSuKUrE",
       "title": "Deniz Yavuzyılmaz neden istifa etti? #VerManşeti",
       "link": "https://www.youtube.com/watch?v=BNiEsSuKUrE",
@@ -959,6 +1270,18 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "1y_4c0Oi_pE",
+      "title": "Tüm Piyasalarda Düşüş, Arjantin Yasaya Bağladı , ABD de Senato ile Meclis Uzlaşamıyor İran Savaşı",
+      "link": "https://www.youtube.com/watch?v=1y_4c0Oi_pE",
+      "pubDate": "2026-12-11T06:01:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1y_4c0Oi_pE/mqdefault.jpg",
+      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
+      "channelName": "Cihat E. Çiçek",
+      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -999,6 +1322,30 @@
       "isShort": false
     },
     {
+      "id": "xr8d_ZyUj94",
+      "title": "Dervişoğlu: listeler çok kişinin elinde Özel: isimlerin peşindeyiz | Murat Yetkin",
+      "link": "https://www.youtube.com/watch?v=xr8d_ZyUj94",
+      "pubDate": "2026-12-10T14:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xr8d_ZyUj94/mqdefault.jpg",
+      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
+      "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "vK4mT3RLl3Y",
+      "title": "ZİRVEDEKİ İSİMLER KİMLER? | MVP Yarışında Son Durum, Alperen & Giannis, Wembanyama-Daniels Düellosu",
+      "link": "https://www.youtube.com/watch?v=vK4mT3RLl3Y",
+      "pubDate": "2026-12-10T13:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vK4mT3RLl3Y/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "HKJIS9JSDn0",
       "title": "Faiz %36'da Kaldı: Bahara Kadar İndirim Yok! | Atilla Yeşilada",
       "link": "https://www.youtube.com/watch?v=HKJIS9JSDn0",
@@ -1023,6 +1370,18 @@
       "isShort": false
     },
     {
+      "id": "aPUPWSEXKxQ",
+      "title": "Türkiye’de Çocuklarda Eşitsizlikler: Temel Göstergeler ve Sosyal Politika Önerileri",
+      "link": "https://www.youtube.com/watch?v=aPUPWSEXKxQ",
+      "pubDate": "2026-12-10T10:15:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/aPUPWSEXKxQ/mqdefault.jpg",
+      "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
+      "channelName": "Istanbul Policy Center",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "jidpGQg4vNo",
       "title": "Onlar TV bizim, Fon Vurguncuları kimin? Ferdi Zeyrek Olmak mı Besim Dutlulu Olmak mı?  #VerManşeti",
       "link": "https://www.youtube.com/watch?v=jidpGQg4vNo",
@@ -1043,6 +1402,18 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "N7RRZE4_hRo",
+      "title": "Altın Gram 6300 Gümüş 82 TL, Federaller Şahin Görünümünü Ne Kadar Sürdürebilir Siber Korku Yayılıyor",
+      "link": "https://www.youtube.com/watch?v=N7RRZE4_hRo",
+      "pubDate": "2026-12-10T05:59:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/N7RRZE4_hRo/mqdefault.jpg",
+      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
+      "channelName": "Cihat E. Çiçek",
+      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -1095,6 +1466,18 @@
       "isShort": false
     },
     {
+      "id": "wHLLOQ9f_H4",
+      "title": "Onlar TV’ye yasak, mutlak butlana onay. Sırada ne var? | Murat Yetkin",
+      "link": "https://www.youtube.com/watch?v=wHLLOQ9f_H4",
+      "pubDate": "2026-12-09T14:45:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wHLLOQ9f_H4/mqdefault.jpg",
+      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
+      "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "qnWjYAJLFAM",
       "title": "Mehmet Şimşek'in Yeni Planı! Sıcak Para Gelmesin Mi? & Maaş Zamları | Erdal Sağlam & Semih Sakallı",
       "link": "https://www.youtube.com/watch?v=qnWjYAJLFAM",
@@ -1143,6 +1526,18 @@
       "isShort": false
     },
     {
+      "id": "90sF-JfGv90",
+      "title": "YAPAY ZEKA İLE İLANLARDAN YATIRIMLIK EV İNCELEME EĞİTİMİ",
+      "link": "https://www.youtube.com/watch?v=90sF-JfGv90",
+      "pubDate": "2026-12-09T09:09:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/90sF-JfGv90/mqdefault.jpg",
+      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
+      "channelName": "Cihat E. Çiçek",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "RGoBc-EZK6w",
       "title": "Fon Vurgunundan Kaç milletvekili Yararlandı? Asgari Ücret Açlık Sınırını Aşacak mı? #VerManşeti",
       "link": "https://www.youtube.com/watch?v=RGoBc-EZK6w",
@@ -1151,6 +1546,18 @@
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "kLF1XhCJ4KY",
+      "title": "Altın Gram 6250 TL Gümüş 81 Dolares 51, Gece Yarısı  Ekspresi Yolda, Siber Elma Houthi Riyad'ı Vurdu",
+      "link": "https://www.youtube.com/watch?v=kLF1XhCJ4KY",
+      "pubDate": "2026-12-09T06:08:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kLF1XhCJ4KY/mqdefault.jpg",
+      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
+      "channelName": "Cihat E. Çiçek",
+      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -1211,6 +1618,18 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "MVnXYifogx4",
+      "title": "YENİ KRAL KİM? | Alperen Parlıyor, Curry & Haliburton, Barnes Alev Aldı, Jokic Bildiğimiz Gibi",
+      "link": "https://www.youtube.com/watch?v=MVnXYifogx4",
+      "pubDate": "2026-12-08T15:12:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MVnXYifogx4/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1527,6 +1946,30 @@
       "isShort": false
     },
     {
+      "id": "6wvUETyUuPc",
+      "title": "Ağırlık Merkezi | Geometrik Merkez | Konu Anlatım | Statik",
+      "link": "https://www.youtube.com/watch?v=6wvUETyUuPc",
+      "pubDate": "2026-12-01T09:40:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6wvUETyUuPc/mqdefault.jpg",
+      "channelId": "UCTk5CQ6u178dlZPZ4S18JqA",
+      "channelName": "Malzeme Bilimi ve Mekanik Şeyler",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "63jwsPSSQAg",
+      "title": "100.000$ ile En İyi Yatırım Hangisi? 10 Temettü Hissesi mi, 1 ETF mi?",
+      "link": "https://www.youtube.com/watch?v=63jwsPSSQAg",
+      "pubDate": "2026-11-30T19:08:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/63jwsPSSQAg/mqdefault.jpg",
+      "channelId": "UCDXjfL7ABWPaF9PHlOnbZxQ",
+      "channelName": "Finansal Özgürlük Yolcusu",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "Xto5hLI-qcM",
       "title": "kader !",
       "link": "https://www.youtube.com/watch?v=Xto5hLI-qcM",
@@ -1535,6 +1978,18 @@
       "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
       "channelName": "Bilgin Gökberk",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "m63JoWEmRm0",
+      "title": "Heavy Dodge Challenger Repair: Frame & Welding / Тяжелый ремонт Dodge Challenger: стапель и сварка",
+      "link": "https://www.youtube.com/watch?v=m63JoWEmRm0",
+      "pubDate": "2026-11-29T17:00:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/m63JoWEmRm0/mqdefault.jpg",
+      "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
+      "channelName": "Arthur tussik",
+      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -1659,6 +2114,18 @@
       "isShort": false
     },
     {
+      "id": "WXNYD5hSi0k",
+      "title": "BES Getirinizi Nasıl Artırırsınız? En Çok Yapılan Hatalar ve Kazandıran Stratejiler!",
+      "link": "https://www.youtube.com/watch?v=WXNYD5hSi0k",
+      "pubDate": "2026-11-22T07:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WXNYD5hSi0k/mqdefault.jpg",
+      "channelId": "UCDXjfL7ABWPaF9PHlOnbZxQ",
+      "channelName": "Finansal Özgürlük Yolcusu",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "uy2JLqwiZpU",
       "title": "7 Passive Income Ideas for 2027 (Up to $1,000/Day)",
       "link": "https://www.youtube.com/watch?v=uy2JLqwiZpU",
@@ -1707,6 +2174,18 @@
       "isShort": false
     },
     {
+      "id": "qYx817cCNpY",
+      "title": "Burkulma ve Kolonlar | Soru Çözüm-1 | Mukavemet",
+      "link": "https://www.youtube.com/watch?v=qYx817cCNpY",
+      "pubDate": "2026-11-20T11:50:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qYx817cCNpY/mqdefault.jpg",
+      "channelId": "UCTk5CQ6u178dlZPZ4S18JqA",
+      "channelName": "Malzeme Bilimi ve Mekanik Şeyler",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "oFX2XEpjw-8",
       "title": "her gün ruhunu vereceğine, 1 gün köşeni ver kurtul !",
       "link": "https://www.youtube.com/watch?v=oFX2XEpjw-8",
@@ -1719,14 +2198,14 @@
       "isShort": false
     },
     {
-      "id": "Q9zVcy3i7zg",
-      "title": "Tek Bir Fonla Birden Fazla Piyasaya Yatırım Yapmak Mümkün Mü?",
-      "link": "https://www.youtube.com/watch?v=Q9zVcy3i7zg",
-      "pubDate": "2026-11-19T16:30:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Q9zVcy3i7zg/mqdefault.jpg",
-      "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
-      "channelName": "İYİ GELİR",
-      "category": "Kişisel Gelişim",
+      "id": "WwHm5pYBQWs",
+      "title": "Bukulma ve Stabilite Konu Anlatım | Euler ve Tetmajer Eğrileri | Mukavemet",
+      "link": "https://www.youtube.com/watch?v=WwHm5pYBQWs",
+      "pubDate": "2026-11-19T13:45:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WwHm5pYBQWs/mqdefault.jpg",
+      "channelId": "UCTk5CQ6u178dlZPZ4S18JqA",
+      "channelName": "Malzeme Bilimi ve Mekanik Şeyler",
+      "category": "Kaynak Teknolojileri",
       "isLive": false,
       "isShort": false
     },
@@ -1839,6 +2318,18 @@
       "isShort": false
     },
     {
+      "id": "kPWx_eqk4iE",
+      "title": "Serbest Enerji Denklemleri | Termodinamiğin 3. Kanunu ve 4 Temel Denklemi | Metalurji Termodinamiği",
+      "link": "https://www.youtube.com/watch?v=kPWx_eqk4iE",
+      "pubDate": "2026-11-03T11:50:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kPWx_eqk4iE/mqdefault.jpg",
+      "channelId": "UCTk5CQ6u178dlZPZ4S18JqA",
+      "channelName": "Malzeme Bilimi ve Mekanik Şeyler",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "s6G2q4zNDuk",
       "title": "Dub, Dancehall & Lovers Rock with Vanilla",
       "link": "https://www.youtube.com/watch?v=s6G2q4zNDuk",
@@ -1847,6 +2338,18 @@
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "4lsu1xWK1do",
+      "title": "İlk 100.000$ Neden Bu Kadar Önemli? 0'dan 100.000$'a 5 Adımlı Plan",
+      "link": "https://www.youtube.com/watch?v=4lsu1xWK1do",
+      "pubDate": "2026-10-31T16:05:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4lsu1xWK1do/mqdefault.jpg",
+      "channelId": "UCDXjfL7ABWPaF9PHlOnbZxQ",
+      "channelName": "Finansal Özgürlük Yolcusu",
+      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -1863,6 +2366,42 @@
       "isShort": false
     },
     {
+      "id": "e520BcvXFZY",
+      "title": "Termodinamiğin 2. Yasası: Entropi ve Reaksiyonlarda Entropi Analizi | Metalurji Termodinamiği",
+      "link": "https://www.youtube.com/watch?v=e520BcvXFZY",
+      "pubDate": "2026-10-30T11:05:54+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/e520BcvXFZY/mqdefault.jpg",
+      "channelId": "UCTk5CQ6u178dlZPZ4S18JqA",
+      "channelName": "Malzeme Bilimi ve Mekanik Şeyler",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "aP4OhPBvQBo",
+      "title": "Termodinamiğin 2. Kanunu: Carnot Çevrimi | Malzeme Termodinamiği",
+      "link": "https://www.youtube.com/watch?v=aP4OhPBvQBo",
+      "pubDate": "2026-10-28T16:01:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/aP4OhPBvQBo/mqdefault.jpg",
+      "channelId": "UCTk5CQ6u178dlZPZ4S18JqA",
+      "channelName": "Malzeme Bilimi ve Mekanik Şeyler",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "N5VaXfg_V_Q",
+      "title": "Dolarla Pasif Gelir: Geleceğin Temettü Kralları Olacak 50 Hisse! Dividend Contenders",
+      "link": "https://www.youtube.com/watch?v=N5VaXfg_V_Q",
+      "pubDate": "2026-10-25T11:34:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/N5VaXfg_V_Q/mqdefault.jpg",
+      "channelId": "UCDXjfL7ABWPaF9PHlOnbZxQ",
+      "channelName": "Finansal Özgürlük Yolcusu",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "_QcW2UT2QKs",
       "title": "My Autumn Soundtrack with John Henriksson (Piano Piano)",
       "link": "https://www.youtube.com/watch?v=_QcW2UT2QKs",
@@ -1871,6 +2410,18 @@
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "TVoYlBeZeco",
+      "title": "Termodinamiğin 1. Kanunu | Soru Çözüm | Malzeme Termodinamiği",
+      "link": "https://www.youtube.com/watch?v=TVoYlBeZeco",
+      "pubDate": "2026-10-23T20:02:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TVoYlBeZeco/mqdefault.jpg",
+      "channelId": "UCTk5CQ6u178dlZPZ4S18JqA",
+      "channelName": "Malzeme Bilimi ve Mekanik Şeyler",
+      "category": "Kaynak Teknolojileri",
       "isLive": false,
       "isShort": false
     },
@@ -1895,6 +2446,18 @@
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "sjzrxlRH81k",
+      "title": "Clausius Clapeyron Eşitliğinin Yoğun Fazlara Uygulanması | Konu Anlatım ve Soru Çözüm | Termodinamik",
+      "link": "https://www.youtube.com/watch?v=sjzrxlRH81k",
+      "pubDate": "2026-10-17T10:42:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sjzrxlRH81k/mqdefault.jpg",
+      "channelId": "UCTk5CQ6u178dlZPZ4S18JqA",
+      "channelName": "Malzeme Bilimi ve Mekanik Şeyler",
+      "category": "Kaynak Teknolojileri",
       "isLive": false,
       "isShort": false
     },
@@ -1931,6 +2494,54 @@
       "channelId": "UComX9z3m4mZB48qDOm3Rqrg",
       "channelName": "Ömer Balık",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "hOJPgv-j_4E",
+      "title": "Paranızı Boşa Eritmeyin! BES ve OKS Arasındaki Büyük Fark",
+      "link": "https://www.youtube.com/watch?v=hOJPgv-j_4E",
+      "pubDate": "2026-09-12T13:04:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hOJPgv-j_4E/mqdefault.jpg",
+      "channelId": "UCDXjfL7ABWPaF9PHlOnbZxQ",
+      "channelName": "Finansal Özgürlük Yolcusu",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "UrnGH0mtFMY",
+      "title": "Yılda 6.000 Dolar Temettü Kazanmak İçin Ne Kadar Yatırım Yapmalıyız? (Dolarla Pasif Gelir)",
+      "link": "https://www.youtube.com/watch?v=UrnGH0mtFMY",
+      "pubDate": "2026-08-31T18:46:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UrnGH0mtFMY/mqdefault.jpg",
+      "channelId": "UCDXjfL7ABWPaF9PHlOnbZxQ",
+      "channelName": "Finansal Özgürlük Yolcusu",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "zsdt0gNK7e0",
+      "title": "BES ile Dolar Bazlı Yatırım Yapılır mı? Abd Borsa, Eurobond, Altın, Gümüş",
+      "link": "https://www.youtube.com/watch?v=zsdt0gNK7e0",
+      "pubDate": "2026-08-09T08:38:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/zsdt0gNK7e0/mqdefault.jpg",
+      "channelId": "UCDXjfL7ABWPaF9PHlOnbZxQ",
+      "channelName": "Finansal Özgürlük Yolcusu",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "t7OEuS1OSJc",
+      "title": "Ev Alırken Çıkan Ekstra Giderler Neler? +500.000TL Tapu, Konut Kredisi ve Diğer Masraflar 2026",
+      "link": "https://www.youtube.com/watch?v=t7OEuS1OSJc",
+      "pubDate": "2026-08-02T07:00:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/t7OEuS1OSJc/mqdefault.jpg",
+      "channelId": "UCDXjfL7ABWPaF9PHlOnbZxQ",
+      "channelName": "Finansal Özgürlük Yolcusu",
+      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -2485,9 +3096,129 @@
       "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
+    },
+    {
+      "id": "7j10uGAfCYA",
+      "title": "Ultrafast laser applications",
+      "link": "https://www.youtube.com/watch?v=7j10uGAfCYA",
+      "pubDate": "2018-01-15T03:27:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7j10uGAfCYA/mqdefault.jpg",
+      "channelId": "UCbF8OzRwKmnzMZXeSzuoing",
+      "channelName": "Lehrstuhl für Lasertechnik LLT",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "oCbSkMoxfE4",
+      "title": "Laser additive manufacturing",
+      "link": "https://www.youtube.com/watch?v=oCbSkMoxfE4",
+      "pubDate": "2018-01-15T03:16:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/oCbSkMoxfE4/mqdefault.jpg",
+      "channelId": "UCbF8OzRwKmnzMZXeSzuoing",
+      "channelName": "Lehrstuhl für Lasertechnik LLT",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Vwht5lG3Q3E",
+      "title": "Laser cutting",
+      "link": "https://www.youtube.com/watch?v=Vwht5lG3Q3E",
+      "pubDate": "2017-12-22T05:26:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Vwht5lG3Q3E/mqdefault.jpg",
+      "channelId": "UCbF8OzRwKmnzMZXeSzuoing",
+      "channelName": "Lehrstuhl für Lasertechnik LLT",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "dkcCv0fklJE",
+      "title": "Laser joining",
+      "link": "https://www.youtube.com/watch?v=dkcCv0fklJE",
+      "pubDate": "2017-12-22T05:26:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dkcCv0fklJE/mqdefault.jpg",
+      "channelId": "UCbF8OzRwKmnzMZXeSzuoing",
+      "channelName": "Lehrstuhl für Lasertechnik LLT",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "1TeOCLO0gPU",
+      "title": "Laser measurement technology",
+      "link": "https://www.youtube.com/watch?v=1TeOCLO0gPU",
+      "pubDate": "2017-12-22T05:26:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1TeOCLO0gPU/mqdefault.jpg",
+      "channelId": "UCbF8OzRwKmnzMZXeSzuoing",
+      "channelName": "Lehrstuhl für Lasertechnik LLT",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ZHnm7t1NZPg",
+      "title": "Laser ablation and drilling",
+      "link": "https://www.youtube.com/watch?v=ZHnm7t1NZPg",
+      "pubDate": "2017-12-22T02:10:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZHnm7t1NZPg/mqdefault.jpg",
+      "channelId": "UCbF8OzRwKmnzMZXeSzuoing",
+      "channelName": "Lehrstuhl für Lasertechnik LLT",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Q8y2pBdyz0k",
+      "title": "Introduction to laser application",
+      "link": "https://www.youtube.com/watch?v=Q8y2pBdyz0k",
+      "pubDate": "2017-12-21T04:58:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Q8y2pBdyz0k/mqdefault.jpg",
+      "channelId": "UCbF8OzRwKmnzMZXeSzuoing",
+      "channelName": "Lehrstuhl für Lasertechnik LLT",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ABT84eKhWnI",
+      "title": "Frequency conversion",
+      "link": "https://www.youtube.com/watch?v=ABT84eKhWnI",
+      "pubDate": "2017-02-16T17:18:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ABT84eKhWnI/mqdefault.jpg",
+      "channelId": "UCbF8OzRwKmnzMZXeSzuoing",
+      "channelName": "Lehrstuhl für Lasertechnik LLT",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
     }
   ],
   "shorts": [
+    {
+      "id": "hpl80lzVQjo",
+      "title": "\"SANE'YE BİR MESAJ VERMEK İSTİYOR DERDİM\"",
+      "link": "https://www.youtube.com/shorts/hpl80lzVQjo",
+      "pubDate": "2026-12-15T06:00:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hpl80lzVQjo/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Atskxw_veY0",
+      "title": "Siyasi partiler ne kadar hazine yardımı alacak?",
+      "link": "https://www.youtube.com/shorts/Atskxw_veY0",
+      "pubDate": "2026-12-15T04:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Atskxw_veY0/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "RtY8Iupm4eA",
       "title": "⚫⚪ Hyeon-gyu Oh, bir yönetmen gibi...  #shorts #beşiktaş",
@@ -2518,18 +3249,6 @@
       "link": "https://www.youtube.com/shorts/bquXc2dDdRA",
       "pubDate": "2026-12-14T20:19:35+00:00",
       "thumbnail": "https://i.ytimg.com/vi/bquXc2dDdRA/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "lg7ayOI_ZAg",
-      "title": "⚽ @mislicom ile maçın golü! ⚫⚪ Hyeon-gyu Oh, takipçiliğini konuşturuyor!",
-      "link": "https://www.youtube.com/shorts/lg7ayOI_ZAg",
-      "pubDate": "2026-12-14T19:57:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lg7ayOI_ZAg/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -2597,6 +3316,18 @@
       "isShort": true
     },
     {
+      "id": "bueb5PjDQMQ",
+      "title": "500 Bin doları 2 Mercedes'i taşımak için harcamışlar",
+      "link": "https://www.youtube.com/shorts/bueb5PjDQMQ",
+      "pubDate": "2026-12-14T16:52:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bueb5PjDQMQ/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "OXIQY0EwW3Y",
       "title": "Ruşen Çakır: \"Şamil Tayyar'a ne oldu? İktidarla ilişkinin sonu hüsran\" #shorts",
       "link": "https://www.youtube.com/shorts/OXIQY0EwW3Y",
@@ -2605,6 +3336,18 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "NGMISzASXXc",
+      "title": "Bu da Karıştırmaya Başladı Beni #arzufilm #tosunpaşa #kemalsunal #adilenaşit #ayşengruda",
+      "link": "https://www.youtube.com/shorts/NGMISzASXXc",
+      "pubDate": "2026-12-14T16:00:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NGMISzASXXc/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -2669,6 +3412,18 @@
       "isShort": true
     },
     {
+      "id": "AGIawJQbzgc",
+      "title": "Al Canım Kaymak Gibi #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
+      "link": "https://www.youtube.com/shorts/AGIawJQbzgc",
+      "pubDate": "2026-12-14T14:00:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/AGIawJQbzgc/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "4Oe14eyWycI",
       "title": "Bu Soruyu Soran Kim? #shorts #kuklakabare #dayı",
       "link": "https://www.youtube.com/shorts/4Oe14eyWycI",
@@ -2729,6 +3484,18 @@
       "isShort": true
     },
     {
+      "id": "0M6njbttmP4",
+      "title": "\"FİNAL PASLARINI VE KOŞULARI DA DÜZELTTİĞİNDE SKOR SAYISINI %50 ARTIRABİLİR\"",
+      "link": "https://www.youtube.com/shorts/0M6njbttmP4",
+      "pubDate": "2026-12-14T13:00:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0M6njbttmP4/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "IUTHrT4DA4c",
       "title": "Fon mağdurları isyanda! | Deniz Zeyrek",
       "link": "https://www.youtube.com/shorts/IUTHrT4DA4c",
@@ -2737,6 +3504,18 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Ce71KLLyeJM",
+      "title": "Ama İçine Düşer #shorts #sütkardeşler #kemalsunal #halitakçatepe #şenerşen",
+      "link": "https://www.youtube.com/shorts/Ce71KLLyeJM",
+      "pubDate": "2026-12-14T12:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ce71KLLyeJM/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -2789,6 +3568,18 @@
       "isShort": true
     },
     {
+      "id": "HxgUmn58r2o",
+      "title": "Fon krizi bir sis perdesi arkasına saklanmak isteniyor | Murat Yetkin",
+      "link": "https://www.youtube.com/shorts/HxgUmn58r2o",
+      "pubDate": "2026-12-14T10:00:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HxgUmn58r2o/mqdefault.jpg",
+      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
+      "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "8oCoRlDmL5Y",
       "title": "Berkay Tokgöz: \"Fenerbahçe'nin sahada her şeyi yapabilen bir oyuncusu var.\"",
       "link": "https://www.youtube.com/shorts/8oCoRlDmL5Y",
@@ -2797,6 +3588,18 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "2F41E-ROCF8",
+      "title": "Koca Koç, bir FatBetSayKay etmiyor!",
+      "link": "https://www.youtube.com/shorts/2F41E-ROCF8",
+      "pubDate": "2026-12-14T09:28:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2F41E-ROCF8/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -2837,6 +3640,18 @@
       "isShort": true
     },
     {
+      "id": "1xk7To6fObw",
+      "title": "Hırsızlara gün doğmuş!",
+      "link": "https://www.youtube.com/shorts/1xk7To6fObw",
+      "pubDate": "2026-12-14T08:07:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1xk7To6fObw/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "-fHvmstPdTI",
       "title": "Otomotivde 330 Bin Kişinin İşi Risk Altında mı?",
       "link": "https://www.youtube.com/shorts/-fHvmstPdTI",
@@ -2849,6 +3664,18 @@
       "isShort": true
     },
     {
+      "id": "v49ve0y6OK8",
+      "title": "Fatma Betül vakası ve siyasetle zenginleşen yeni nesil oligarşi | Murat Yetkin",
+      "link": "https://www.youtube.com/shorts/v49ve0y6OK8",
+      "pubDate": "2026-12-14T03:32:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/v49ve0y6OK8/mqdefault.jpg",
+      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
+      "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "logHB55Cm6I",
       "title": "​ @Carverjones1 covers \"Adia\" by @sarahmclachlan",
       "link": "https://www.youtube.com/shorts/logHB55Cm6I",
@@ -2857,6 +3684,18 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "VWKkdRyhvp0",
+      "title": "\"BU MAÇTA EN FAZLA, ÖZELLİKLE İLK YARIDA BATRAKOV'U BEĞENDİM\"",
+      "link": "https://www.youtube.com/shorts/VWKkdRyhvp0",
+      "pubDate": "2026-12-13T19:00:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VWKkdRyhvp0/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -2885,6 +3724,18 @@
       "isShort": true
     },
     {
+      "id": "JrCuPozYZO0",
+      "title": "Wrecked Porsche 911 GT2 Rebuilt — Full body repair\\ Разбитый Porsche 911 GT2 — полный ремонт кузова",
+      "link": "https://www.youtube.com/shorts/JrCuPozYZO0",
+      "pubDate": "2026-12-13T17:00:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/JrCuPozYZO0/mqdefault.jpg",
+      "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
+      "channelName": "Arthur tussik",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "N5pnWQMKCyQ",
       "title": "“Çoğu insan kendini Okan Hoca’ya dokunabilme hakkına sahip olduğunu hissediyor!”",
       "link": "https://www.youtube.com/shorts/N5pnWQMKCyQ",
@@ -2897,6 +3748,18 @@
       "isShort": true
     },
     {
+      "id": "Z7TZzXy-MUk",
+      "title": "Şaban Masayı Topluyor #arzufilm #tosunpaşa #kemalsunal #adilenaşit #ayşengruda",
+      "link": "https://www.youtube.com/shorts/Z7TZzXy-MUk",
+      "pubDate": "2026-12-13T16:00:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Z7TZzXy-MUk/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "j2WEx__Yf0k",
       "title": "Bahçeli’nin kayyum açıklaması | Deniz Zeyrek",
       "link": "https://www.youtube.com/shorts/j2WEx__Yf0k",
@@ -2905,6 +3768,18 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "nh5LdSQICNQ",
+      "title": "Hocam Tahta Kırılmadı #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
+      "link": "https://www.youtube.com/shorts/nh5LdSQICNQ",
+      "pubDate": "2026-12-13T14:00:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nh5LdSQICNQ/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -2957,6 +3832,30 @@
       "isShort": true
     },
     {
+      "id": "1Qs6S7Z91dY",
+      "title": "\"BİR OYUNCU FORMDAYKEN OYNATILMASI GEREKİR\"",
+      "link": "https://www.youtube.com/shorts/1Qs6S7Z91dY",
+      "pubDate": "2026-12-13T12:00:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1Qs6S7Z91dY/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "gFkGEX6liAU",
+      "title": "Ayak İzleri Arayalım #shorts #sütkardeşler #kemalsunal #halitakçatepe #şenerşen",
+      "link": "https://www.youtube.com/shorts/gFkGEX6liAU",
+      "pubDate": "2026-12-13T12:00:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gFkGEX6liAU/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "U4QbGrD2AY8",
       "title": "🎙️ “Deniz Golcülük Anlamında Kafamdaki Soru İşaretlerini Artırdı.”",
       "link": "https://www.youtube.com/shorts/U4QbGrD2AY8",
@@ -2989,6 +3888,18 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "3x2gCejE43U",
+      "title": "İlkan Gençgüven: \"Tatum'un son çeyreklerde kendini bulaması bir problem.\"",
+      "link": "https://www.youtube.com/shorts/3x2gCejE43U",
+      "pubDate": "2026-12-13T10:00:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3x2gCejE43U/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -3041,6 +3952,18 @@
       "isShort": true
     },
     {
+      "id": "iUpufys2dxU",
+      "title": "İlker Sırt: \"Wembanyama'dan korkmamak önemli.\"",
+      "link": "https://www.youtube.com/shorts/iUpufys2dxU",
+      "pubDate": "2026-12-13T08:59:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/iUpufys2dxU/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "shKG9QT3Hoo",
       "title": "Şu an çayınız hazır diyen bir robot için neler vermezdim.",
       "link": "https://www.youtube.com/shorts/shKG9QT3Hoo",
@@ -3061,6 +3984,18 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "APi4OcQDjt0",
+      "title": "\"DAHA HIZLI İLERLEMENİN EN İYİ YOLU, DOĞRU 11'İ OTURTMAK\"",
+      "link": "https://www.youtube.com/shorts/APi4OcQDjt0",
+      "pubDate": "2026-12-13T06:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/APi4OcQDjt0/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -3145,6 +4080,18 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "ARqZeVk9QCg",
+      "title": "Why Canada Sends Boston a Giant Christmas Tree 🇨🇦🤯 Halifax to Boston 🇺🇸",
+      "link": "https://www.youtube.com/shorts/ARqZeVk9QCg",
+      "pubDate": "2026-12-12T13:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ARqZeVk9QCg/mqdefault.jpg",
+      "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
+      "channelName": "GeoGlobeTales",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -3245,6 +4192,18 @@
       "isShort": true
     },
     {
+      "id": "I0Eltd0oQIw",
+      "title": "Özgür Özel'in Erdoğan'dan ricası",
+      "link": "https://www.youtube.com/shorts/I0Eltd0oQIw",
+      "pubDate": "2026-12-12T07:59:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/I0Eltd0oQIw/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "tG5Ho9bVpKA",
       "title": "Nightflyer & Memory Design - Frequency Separation / Out now. Link in bio",
       "link": "https://www.youtube.com/shorts/tG5Ho9bVpKA",
@@ -3289,6 +4248,18 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "BxDPzHmsKLw",
+      "title": "Deniz Yavuzyılmaz foncular raporuna hazırlanıyordu",
+      "link": "https://www.youtube.com/shorts/BxDPzHmsKLw",
+      "pubDate": "2026-12-11T16:42:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/BxDPzHmsKLw/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -3353,6 +4324,30 @@
       "isShort": true
     },
     {
+      "id": "jRrurD3Igx8",
+      "title": "Yoksulluğun nereye vardığını anlatan haber!",
+      "link": "https://www.youtube.com/shorts/jRrurD3Igx8",
+      "pubDate": "2026-12-11T11:33:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jRrurD3Igx8/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "VQbJLnzpgBI",
+      "title": "Bu kadar küçüldük mü biz?",
+      "link": "https://www.youtube.com/shorts/VQbJLnzpgBI",
+      "pubDate": "2026-12-11T11:24:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VQbJLnzpgBI/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "tdcoiBggm6c",
       "title": "Keşke önceden kendi aranızda anlaşsaydınız.",
       "link": "https://www.youtube.com/shorts/tdcoiBggm6c",
@@ -3361,6 +4356,18 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "X52PODqfeZs",
+      "title": "Cengiz Uygur: \"Doncic'in ilk 10-12 maç yaptıkları uzaylı performansıydı.\"",
+      "link": "https://www.youtube.com/shorts/X52PODqfeZs",
+      "pubDate": "2026-12-11T10:23:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/X52PODqfeZs/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -3473,6 +4480,18 @@
       "isShort": true
     },
     {
+      "id": "YKopVeTmpoM",
+      "title": "Yargıtay mutlak butlanı onayladı, Özgür Özel’in fotoğrafı CHP Genel Merkezinden indiriliyor.",
+      "link": "https://www.youtube.com/shorts/YKopVeTmpoM",
+      "pubDate": "2026-12-10T15:00:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YKopVeTmpoM/mqdefault.jpg",
+      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
+      "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "7_-WnEwpW5I",
       "title": "Legal de Olur! #shorts #kuklakabare #dayı",
       "link": "https://www.youtube.com/shorts/7_-WnEwpW5I",
@@ -3533,6 +4552,30 @@
       "isShort": true
     },
     {
+      "id": "HtnDBsoiFts",
+      "title": "Onlar TV'ye erişim engeli",
+      "link": "https://www.youtube.com/shorts/HtnDBsoiFts",
+      "pubDate": "2026-12-09T16:08:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HtnDBsoiFts/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "T0xnKRpu_z0",
+      "title": "Onlar TV’ye de yasak. Halkın haber alma hakkı giderek kısıtlanıyor. | Murat Yetkin",
+      "link": "https://www.youtube.com/shorts/T0xnKRpu_z0",
+      "pubDate": "2026-12-09T15:30:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/T0xnKRpu_z0/mqdefault.jpg",
+      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
+      "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "ibDqstUDCBI",
       "title": "🤔 Peki siz kokoreçi nasıl seviyorsunuz? İzmir usulü mü, İstanbul mu?",
       "link": "https://www.youtube.com/shorts/ibDqstUDCBI",
@@ -3564,6 +4607,18 @@
       "thumbnail": "https://i.ytimg.com/vi/cJ5FMyiaJ7E/mqdefault.jpg",
       "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
       "channelName": "Learn German",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "F-iNqQEVnK8",
+      "title": "Smashed BMW 2 Series Rear End Rebuilt \\ Разбитый зад BMW 2 Series — полное восстановление",
+      "link": "https://www.youtube.com/shorts/F-iNqQEVnK8",
+      "pubDate": "2026-12-08T21:38:50+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/F-iNqQEVnK8/mqdefault.jpg",
+      "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
+      "channelName": "Arthur tussik",
       "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
@@ -3713,6 +4768,30 @@
       "isShort": true
     },
     {
+      "id": "KIP2WsRTFyA",
+      "title": "Cutting Out a Wrecked Quarter Panel & Welding In a New One | Вырезал разбитое крыло и вварил новое",
+      "link": "https://www.youtube.com/shorts/KIP2WsRTFyA",
+      "pubDate": "2026-12-05T18:22:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KIP2WsRTFyA/mqdefault.jpg",
+      "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
+      "channelName": "Arthur tussik",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "epxsqQ65mHU",
+      "title": "How the US Got Florida 🇺🇸🤯 The Deal Spain Couldn't Refuse 🇪🇸",
+      "link": "https://www.youtube.com/shorts/epxsqQ65mHU",
+      "pubDate": "2026-12-05T15:58:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/epxsqQ65mHU/mqdefault.jpg",
+      "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
+      "channelName": "GeoGlobeTales",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "gDZUW-FS0zs",
       "title": "KKTC'de iktidar değişimi kapısı açılıyor mu?",
       "link": "https://www.youtube.com/shorts/gDZUW-FS0zs",
@@ -3737,6 +4816,18 @@
       "isShort": true
     },
     {
+      "id": "g8Gt0EN3yxs",
+      "title": "What do small island states and the least developed countries expect from #COP31? | Farhana Yamin",
+      "link": "https://www.youtube.com/shorts/g8Gt0EN3yxs",
+      "pubDate": "2026-12-04T12:34:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/g8Gt0EN3yxs/mqdefault.jpg",
+      "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
+      "channelName": "Istanbul Policy Center",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "xw8zq1c3Da4",
       "title": "A Warning to ALL NETFLIX USERS",
       "link": "https://www.youtube.com/shorts/xw8zq1c3Da4",
@@ -3745,6 +4836,30 @@
       "channelId": "UCxgAuX3XZROujMmGphN_scA",
       "channelName": "Mark Tilbury",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "4bVqoOjuyOM",
+      "title": "COP31'de başkanlıklar sivil toplumla nasıl çalıştı? | Ümit Şahin",
+      "link": "https://www.youtube.com/shorts/4bVqoOjuyOM",
+      "pubDate": "2026-12-03T14:37:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4bVqoOjuyOM/mqdefault.jpg",
+      "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
+      "channelName": "Istanbul Policy Center",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "8iJ5mo756FY",
+      "title": "Who else comes to the #COP? | Farhana Yamin & Ümit Şahin",
+      "link": "https://www.youtube.com/shorts/8iJ5mo756FY",
+      "pubDate": "2026-12-02T15:13:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8iJ5mo756FY/mqdefault.jpg",
+      "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
+      "channelName": "Istanbul Policy Center",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -3773,6 +4888,18 @@
       "isShort": true
     },
     {
+      "id": "4zPR6mkJOVE",
+      "title": "#COP31'in kapanışındaki salon terkini nasıl okumalıyız?",
+      "link": "https://www.youtube.com/shorts/4zPR6mkJOVE",
+      "pubDate": "2026-11-30T14:58:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4zPR6mkJOVE/mqdefault.jpg",
+      "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
+      "channelName": "Istanbul Policy Center",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "UAdL0bwfhbA",
       "title": "Repeat Any Excel Action With One Key",
       "link": "https://www.youtube.com/shorts/UAdL0bwfhbA",
@@ -3792,6 +4919,18 @@
       "thumbnail": "https://i.ytimg.com/vi/sPZHMfWFAMI/mqdefault.jpg",
       "channelId": "UCxgAuX3XZROujMmGphN_scA",
       "channelName": "Mark Tilbury",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "DkCg-2UBkVg",
+      "title": "I'm home! Out of hospital, new video soon. Я дома! Выписали из больницы, скоро новое видео.",
+      "link": "https://www.youtube.com/shorts/DkCg-2UBkVg",
+      "pubDate": "2026-11-27T13:00:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DkCg-2UBkVg/mqdefault.jpg",
+      "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
+      "channelName": "Arthur tussik",
       "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
@@ -3833,6 +4972,30 @@
       "isShort": true
     },
     {
+      "id": "Vsu8zrQh6mQ",
+      "title": "Treatment takes longer: hospital update. Лечение затягивается: новости из больницы.",
+      "link": "https://www.youtube.com/shorts/Vsu8zrQh6mQ",
+      "pubDate": "2026-11-23T10:43:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Vsu8zrQh6mQ/mqdefault.jpg",
+      "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
+      "channelName": "Arthur tussik",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "jW0QR07SykY",
+      "title": "How a Tiny Island Got Richer Than the USA 🇺🇸🤯 🇳🇷Nauru Island",
+      "link": "https://www.youtube.com/shorts/jW0QR07SykY",
+      "pubDate": "2026-11-21T15:49:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jW0QR07SykY/mqdefault.jpg",
+      "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
+      "channelName": "GeoGlobeTales",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "KjVuIT0eBBg",
       "title": "Asking My Boss For The Day Off To Play GTA 6",
       "link": "https://www.youtube.com/shorts/KjVuIT0eBBg",
@@ -3857,6 +5020,18 @@
       "isShort": true
     },
     {
+      "id": "Sry6i50AHzs",
+      "title": "BMW. 3 hours and no problem. 3 часа и проблемы нет.",
+      "link": "https://www.youtube.com/shorts/Sry6i50AHzs",
+      "pubDate": "2026-11-15T17:00:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Sry6i50AHzs/mqdefault.jpg",
+      "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
+      "channelName": "Arthur tussik",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "K2atMPgZxw4",
       "title": "Why You Should NEVER Use A Credit Card (at an ATM)",
       "link": "https://www.youtube.com/shorts/K2atMPgZxw4",
@@ -3869,6 +5044,66 @@
       "isShort": true
     },
     {
+      "id": "X4xOSvcREyI",
+      "title": "Is the UK a Country? 🇬🇧🤯 How England, Scotland, Wales & Ireland United",
+      "link": "https://www.youtube.com/shorts/X4xOSvcREyI",
+      "pubDate": "2026-11-12T21:41:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/X4xOSvcREyI/mqdefault.jpg",
+      "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
+      "channelName": "GeoGlobeTales",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Is0ZrNjldSc",
+      "title": "Going into surgery. Be back soon! /Иду на операцию. Скоро вернусь!",
+      "link": "https://www.youtube.com/shorts/Is0ZrNjldSc",
+      "pubDate": "2026-11-10T12:06:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Is0ZrNjldSc/mqdefault.jpg",
+      "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
+      "channelName": "Arthur tussik",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "ZwZo-3ZLbA4",
+      "title": "The Difference Between the House and Senate 🇺🇸🤯 U.S. Congressmen vs Senators",
+      "link": "https://www.youtube.com/shorts/ZwZo-3ZLbA4",
+      "pubDate": "2026-11-05T01:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZwZo-3ZLbA4/mqdefault.jpg",
+      "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
+      "channelName": "GeoGlobeTales",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "v2SCcxmWckI",
+      "title": "Why Time Zones Got So Weird 🇨🇦🇺🇸 Canada vs USA 🕒",
+      "link": "https://www.youtube.com/shorts/v2SCcxmWckI",
+      "pubDate": "2026-11-01T15:19:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/v2SCcxmWckI/mqdefault.jpg",
+      "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
+      "channelName": "GeoGlobeTales",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "fkAESEp1ZiA",
+      "title": "The Difference Between Asia’s Regions 🤯🌏 Middle East, South & Central Asia",
+      "link": "https://www.youtube.com/shorts/fkAESEp1ZiA",
+      "pubDate": "2026-10-28T21:02:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fkAESEp1ZiA/mqdefault.jpg",
+      "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
+      "channelName": "GeoGlobeTales",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "jDAgZ8FNcoc",
       "title": "Vaya - Koziruvash ili hvarchish; #shorts",
       "link": "https://www.youtube.com/shorts/jDAgZ8FNcoc",
@@ -3877,6 +5112,18 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "iZS0b9U9UPs",
+      "title": "The World’s Longest Fence 🤯🇦🇺 Australia’s Dingo Fence 🐕",
+      "link": "https://www.youtube.com/shorts/iZS0b9U9UPs",
+      "pubDate": "2026-10-25T21:56:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/iZS0b9U9UPs/mqdefault.jpg",
+      "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
+      "channelName": "GeoGlobeTales",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
