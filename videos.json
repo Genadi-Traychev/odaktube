@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:31:01.995159+00:00",
+  "generatedAt": "2026-12-15T13:01:21.274029+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "fuxBT1qPsH4",
+      "title": "İnan Demirel - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=fuxBT1qPsH4",
+      "pubDate": "2026-12-15T13:01:20.210716+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fuxBT1qPsH4/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "Ce9s8dbOnN4",
       "title": "Saha İçi - Canlı Yayın",
@@ -26,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "pgrymZuktJk",
+      "title": "Narnia: Büyücünün Yeğeni | Yeni Resmi Fragman | Netflix",
+      "link": "https://www.youtube.com/watch?v=pgrymZuktJk",
+      "pubDate": "2026-12-15T13:00:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pgrymZuktJk/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "Ou3permDqn0",
       "title": "Erzurumspor - Kasımpaşa | 15. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
@@ -47,6 +71,18 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "22C-UsFb_HI",
+      "title": "Özgür Özel'den Mardin Büyükşehir Belediyesi'nde Ahmet Türk'e ziyaret #CANLI",
+      "link": "https://www.youtube.com/watch?v=22C-UsFb_HI",
+      "pubDate": "2026-12-15T11:56:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/22C-UsFb_HI/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -358,18 +394,6 @@
       "thumbnail": "https://i.ytimg.com/vi/a8dYwRUOIPg/mqdefault.jpg",
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "gj2dXiUZAvE",
-      "title": "Barışın demokratik zemini kimin ellerinde? | İş yerlerindeki seri katil: Denetimsizlik  | 8. Gün",
-      "link": "https://www.youtube.com/watch?v=gj2dXiUZAvE",
-      "pubDate": "2026-12-14T18:00:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gj2dXiUZAvE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1175,18 +1199,6 @@
       "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
       "channelName": "Kendine Milyoner",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "pWNnW7D3wTg",
-      "title": "Greta Gerwig ile Narnia'ya Adım Atın | Narnia: Büyücünün Yeğeni | Netflix",
-      "link": "https://www.youtube.com/watch?v=pWNnW7D3wTg",
-      "pubDate": "2026-12-11T14:00:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pWNnW7D3wTg/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3485,6 +3497,18 @@
   ],
   "shorts": [
     {
+      "id": "be4NZE6xynY",
+      "title": "Kalbime iyi gelen filmler listeme ekledim.",
+      "link": "https://www.youtube.com/shorts/be4NZE6xynY",
+      "pubDate": "2026-12-15T13:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/be4NZE6xynY/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "g-NuRw85b2g",
       "title": "Fung Hu #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
       "link": "https://www.youtube.com/shorts/g-NuRw85b2g",
@@ -4697,18 +4721,6 @@
       "isShort": true
     },
     {
-      "id": "I8ySGIO6OT4",
-      "title": "Bugün sakin geçecek dediğim günleri kayda almışlar sanki.",
-      "link": "https://www.youtube.com/shorts/I8ySGIO6OT4",
-      "pubDate": "2026-12-11T16:17:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/I8ySGIO6OT4/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "OxHnXOfZeo8",
       "title": "🦁 Barış Alper'in maçın önüne geçen hareketi! #işbirliği",
       "link": "https://www.youtube.com/shorts/OxHnXOfZeo8",
@@ -4956,18 +4968,6 @@
       "thumbnail": "https://i.ytimg.com/vi/jiKcDwG1U4Y/mqdefault.jpg",
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "HtnDBsoiFts",
-      "title": "Onlar TV'ye erişim engeli",
-      "link": "https://www.youtube.com/shorts/HtnDBsoiFts",
-      "pubDate": "2026-12-09T16:08:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HtnDBsoiFts/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
