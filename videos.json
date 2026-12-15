@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:31:06.528431+00:00",
+  "generatedAt": "2026-12-15T15:01:13.759740+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "fuxBT1qPsH4",
+      "title": "FBSK İddianamede Nasıl Yer Alacak? Ahmet Şık'tan Yeni Fon Vurgunu İddiaları  | Asıl Mesele-Canlı",
+      "link": "https://www.youtube.com/watch?v=fuxBT1qPsH4",
+      "pubDate": "2026-12-15T14:50:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fuxBT1qPsH4/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "JlxHoRd33fY",
       "title": "Jasmin - Avtogol * Жасмин - Автогол | Official video 2026",
@@ -83,18 +95,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "fuxBT1qPsH4",
-      "title": "FBSK İddianamede Nasıl Yer Alacak? Ahmet Şık'tan Yeni Fon Vurgunu İddiaları  | Asıl Mesele-Canlı",
-      "link": "https://www.youtube.com/watch?v=fuxBT1qPsH4",
-      "pubDate": "2026-12-15T12:32:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fuxBT1qPsH4/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -275,18 +275,6 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "WVCc9E0VEcE",
-      "title": "Hep aynı soru: Öcalan Kürtlere ihanet mi ediyor? | Ruşen Çakır yorumluyor",
-      "link": "https://www.youtube.com/watch?v=WVCc9E0VEcE",
-      "pubDate": "2026-12-15T04:30:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WVCc9E0VEcE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3472,6 +3460,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "n_aLcpXN_n8",
+      "title": "Erdoğan’ın G20 Liderler Zirvesi'nde çay içip kuruyemiş yediği anlar gündem oldu #shorts",
+      "link": "https://www.youtube.com/shorts/n_aLcpXN_n8",
+      "pubDate": "2026-12-15T14:50:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/n_aLcpXN_n8/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "GJB4Jzo0wjk",
       "title": "🏀 EuroLeague’de haftanın maçları! | #shorts",
