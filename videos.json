@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:30:56.659872+00:00",
+  "generatedAt": "2026-12-15T10:01:07.780951+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -82,6 +82,18 @@
       "thumbnail": "https://i.ytimg.com/vi/fvPa53G8a44/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "DBzUrqW5HOE",
+      "title": "Türkiye’de üniversiteler dünyadan nasıl ayrışıyor? Rektör ataması, YÖK, akademik özerklik | Netizen",
+      "link": "https://www.youtube.com/watch?v=DBzUrqW5HOE",
+      "pubDate": "2026-12-15T07:41:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DBzUrqW5HOE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -491,18 +503,6 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "xMkOqFKXERE",
-      "title": "''İNŞALLAH BARCELONA’YA GİTMEZ'' | Fenerbahçe 3-1 Trabzonspor, Mücadele & Oyun Gücü, Belözoğlu Farkı",
-      "link": "https://www.youtube.com/watch?v=xMkOqFKXERE",
-      "pubDate": "2026-12-14T11:17:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xMkOqFKXERE/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1523,18 +1523,6 @@
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "sLd5LkL_gRM",
-      "title": "Kimse benden daha hipster değil! | Mınçıka #13",
-      "link": "https://www.youtube.com/watch?v=sLd5LkL_gRM",
-      "pubDate": "2026-12-09T15:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/sLd5LkL_gRM/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3545,6 +3533,30 @@
   ],
   "shorts": [
     {
+      "id": "Ex9DrK0cOE8",
+      "title": "Buraya Nasıl Geldik?'in bu bölümünde futbolun en ikonik forma numarasının tarihini konuşuyoruz.",
+      "link": "https://www.youtube.com/shorts/Ex9DrK0cOE8",
+      "pubDate": "2026-12-15T09:44:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ex9DrK0cOE8/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "nuUluXFs7nc",
+      "title": "Beşiktaş'ın devre arasında yapacağı transferlerin önemi | Bora Beyzade",
+      "link": "https://www.youtube.com/shorts/nuUluXFs7nc",
+      "pubDate": "2026-12-15T09:30:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nuUluXFs7nc/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "lPcLcSlsIhU",
       "title": "Gülmezsek delireceğiz!",
       "link": "https://www.youtube.com/shorts/lPcLcSlsIhU",
@@ -3768,18 +3780,6 @@
       "thumbnail": "https://i.ytimg.com/vi/bueb5PjDQMQ/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "OXIQY0EwW3Y",
-      "title": "Ruşen Çakır: \"Şamil Tayyar'a ne oldu? İktidarla ilişkinin sonu hüsran\" #shorts",
-      "link": "https://www.youtube.com/shorts/OXIQY0EwW3Y",
-      "pubDate": "2026-12-14T16:15:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OXIQY0EwW3Y/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
