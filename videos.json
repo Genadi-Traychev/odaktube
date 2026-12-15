@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:01:07.780951+00:00",
+  "generatedAt": "2026-12-15T10:31:12.337022+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,66 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "-xbkaForF3o",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=-xbkaForF3o",
+      "pubDate": "2026-12-15T10:31:12.336237+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-xbkaForF3o/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-15T10:31:10.361820+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-15T10:31:10.076820+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "t8JFA_6x1T0",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=t8JFA_6x1T0",
+      "pubDate": "2026-12-15T10:31:09.751473+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/t8JFA_6x1T0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-15T10:31:09.733805+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "Ce9s8dbOnN4",
       "title": "Saha İçi - Canlı Yayın",
@@ -56,18 +116,6 @@
       "link": "https://www.youtube.com/watch?v=9DY_1OOvf-s",
       "pubDate": "2026-12-15T08:04:02+00:00",
       "thumbnail": "https://i.ytimg.com/vi/9DY_1OOvf-s/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "t8JFA_6x1T0",
-      "title": "Adalet Bakanlığı ile Gençlik ve Spor Bakanlığı bütçeleri | TBMM'de bütçe görüşmeleri sürüyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=t8JFA_6x1T0",
-      "pubDate": "2026-12-15T07:54:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/t8JFA_6x1T0/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -1775,18 +1823,6 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "-xbkaForF3o",
-      "title": "The Kind of Music That Makes You Want to Code — Live 24/7",
-      "link": "https://www.youtube.com/watch?v=-xbkaForF3o",
-      "pubDate": "2026-12-07T13:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-xbkaForF3o/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3533,6 +3569,30 @@
   ],
   "shorts": [
     {
+      "id": "BIVrztTk48A",
+      "title": "🤔 Peki siz burçlara inanıyor musunuz?",
+      "link": "https://www.youtube.com/shorts/BIVrztTk48A",
+      "pubDate": "2026-12-15T10:00:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/BIVrztTk48A/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "w-I1519mPvM",
+      "title": "Alp Eralp | Okan Buruk'un açıklamaları üzerine | ''Özrü kabahatinden büyük gibi bir durum olmuş...''",
+      "link": "https://www.youtube.com/shorts/w-I1519mPvM",
+      "pubDate": "2026-12-15T10:00:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/w-I1519mPvM/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "Ex9DrK0cOE8",
       "title": "Buraya Nasıl Geldik?'in bu bölümünde futbolun en ikonik forma numarasının tarihini konuşuyoruz.",
       "link": "https://www.youtube.com/shorts/Ex9DrK0cOE8",
@@ -3805,18 +3865,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "qqM-_Nb6zc4",
-      "title": "Greenwood size de Alex'i hatırlatıyor mu? | Murat Zorlu",
-      "link": "https://www.youtube.com/shorts/qqM-_Nb6zc4",
-      "pubDate": "2026-12-14T15:14:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qqM-_Nb6zc4/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -4969,18 +5017,6 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "ibDqstUDCBI",
-      "title": "🤔 Peki siz kokoreçi nasıl seviyorsunuz? İzmir usulü mü, İstanbul mu?",
-      "link": "https://www.youtube.com/shorts/ibDqstUDCBI",
-      "pubDate": "2026-12-09T15:10:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ibDqstUDCBI/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
