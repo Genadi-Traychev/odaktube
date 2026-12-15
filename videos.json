@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:01:06.865191+00:00",
+  "generatedAt": "2026-12-15T14:31:06.528431+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "fuxBT1qPsH4",
-      "title": "İnan Demirel - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=fuxBT1qPsH4",
-      "pubDate": "2026-12-15T13:01:20.210716+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fuxBT1qPsH4/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "Ce9s8dbOnN4",
       "title": "Saha İçi - Canlı Yayın",
@@ -38,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "JlxHoRd33fY",
+      "title": "Jasmin - Avtogol * Жасмин - Автогол | Official video 2026",
+      "link": "https://www.youtube.com/watch?v=JlxHoRd33fY",
+      "pubDate": "2026-12-15T14:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/JlxHoRd33fY/mqdefault.jpg",
+      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
+      "channelName": "PlanetaOfficial",
+      "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "hWpGtetv49M",
       "title": "Özgür Özel, Mardin Artuklu 1. Cadde'de esnafı ziyaret ediyor #CANLI",
@@ -87,6 +87,18 @@
       "isShort": false
     },
     {
+      "id": "fuxBT1qPsH4",
+      "title": "FBSK İddianamede Nasıl Yer Alacak? Ahmet Şık'tan Yeni Fon Vurgunu İddiaları  | Asıl Mesele-Canlı",
+      "link": "https://www.youtube.com/watch?v=fuxBT1qPsH4",
+      "pubDate": "2026-12-15T12:32:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fuxBT1qPsH4/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "Ou3permDqn0",
       "title": "Erzurumspor - Kasımpaşa | 15. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
       "link": "https://www.youtube.com/watch?v=Ou3permDqn0",
@@ -116,6 +128,18 @@
       "link": "https://www.youtube.com/watch?v=22C-UsFb_HI",
       "pubDate": "2026-12-15T11:56:11+00:00",
       "thumbnail": "https://i.ytimg.com/vi/22C-UsFb_HI/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "8iKCR2LfsfM",
+      "title": "AKP'ye geçme sırası Bakırköy'de mi? Belediye Başkanı Ayşegül Ovalıoğlu ilk kez konuştu",
+      "link": "https://www.youtube.com/watch?v=8iKCR2LfsfM",
+      "pubDate": "2026-12-15T11:16:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8iKCR2LfsfM/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -311,18 +335,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "t-pxtATl66w",
-      "title": "TBMM'de bütçe görüşmeleri sürüyor: Çevre ve Tarım Bakanlıklarının 2027 bütçesi görüşülüyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=t-pxtATl66w",
-      "pubDate": "2026-12-14T22:04:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/t-pxtATl66w/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -935,18 +947,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "a_xOnSay4nI",
-      "title": "Kuzguncuk FK, Samsunspor, Köln Hennes'i Seçmeleri, Dikine Tiran, Dart Şampiyonası | Gol Yağmuru #13",
-      "link": "https://www.youtube.com/watch?v=a_xOnSay4nI",
-      "pubDate": "2026-12-12T16:08:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/a_xOnSay4nI/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -2571,18 +2571,6 @@
       "isShort": false
     },
     {
-      "id": "R8Sz8Ys8XP4",
-      "title": "Valia - Opasen navik * Валя - Опасен навик I Official video 2026",
-      "link": "https://www.youtube.com/watch?v=R8Sz8Ys8XP4",
-      "pubDate": "2026-10-16T13:00:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/R8Sz8Ys8XP4/mqdefault.jpg",
-      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
-      "channelName": "PlanetaOfficial",
-      "category": "Diğer",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "I7S0Et47JUA",
       "title": "Which laser is best for welding? CO2, YAG, Diode, Disk, or Fiber",
       "link": "https://www.youtube.com/watch?v=I7S0Et47JUA",
@@ -3485,6 +3473,42 @@
   ],
   "shorts": [
     {
+      "id": "GJB4Jzo0wjk",
+      "title": "🏀 EuroLeague’de haftanın maçları! | #shorts",
+      "link": "https://www.youtube.com/shorts/GJB4Jzo0wjk",
+      "pubDate": "2026-12-15T14:07:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GJB4Jzo0wjk/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "imzfr6H_M20",
+      "title": "Particilik Dayı'nın İşi! #shorts #kuklakabare #dayı",
+      "link": "https://www.youtube.com/shorts/imzfr6H_M20",
+      "pubDate": "2026-12-15T14:00:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/imzfr6H_M20/mqdefault.jpg",
+      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
+      "channelName": "Kukla Kabare",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "27EAlbsW3a8",
+      "title": "Ben Sizi Öğretmen Sanıyordum #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
+      "link": "https://www.youtube.com/shorts/27EAlbsW3a8",
+      "pubDate": "2026-12-15T14:00:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/27EAlbsW3a8/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "be4NZE6xynY",
       "title": "Kalbime iyi gelen filmler listeme ekledim.",
       "link": "https://www.youtube.com/shorts/be4NZE6xynY",
@@ -4213,18 +4237,6 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "nh5LdSQICNQ",
-      "title": "Hocam Tahta Kırılmadı #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
-      "link": "https://www.youtube.com/shorts/nh5LdSQICNQ",
-      "pubDate": "2026-12-13T14:00:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nh5LdSQICNQ/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -5149,18 +5161,6 @@
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "aUhppChKGmc",
-      "title": "İzmir'i İzmirlilere Anlattık! #shorts #kuklakabare #dayı",
-      "link": "https://www.youtube.com/shorts/aUhppChKGmc",
-      "pubDate": "2026-12-06T15:00:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/aUhppChKGmc/mqdefault.jpg",
-      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
-      "channelName": "Kukla Kabare",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
