@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:01:13.759740+00:00",
+  "generatedAt": "2026-12-15T15:31:12.102601+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,78 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "vvp9Cudv1pQ",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
+      "pubDate": "2026-12-15T15:31:11.912951+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "I8WghjhSAKQ",
+      "title": "Daktilo1984 - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=I8WghjhSAKQ",
+      "pubDate": "2026-12-15T15:31:10.533129+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/I8WghjhSAKQ/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-15T15:31:10.526427+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-15T15:31:10.286119+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "t8JFA_6x1T0",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=t8JFA_6x1T0",
+      "pubDate": "2026-12-15T15:31:10.174049+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/t8JFA_6x1T0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-15T15:31:09.724697+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "Ce9s8dbOnN4",
       "title": "Saha İçi - Canlı Yayın",
@@ -26,6 +98,54 @@
     }
   ],
   "videos": [
+    {
+      "id": "1xU8g-PdpyU",
+      "title": "Emekli Zammı Ocak 2027: Refah Payı Herkese Aynı Gelmeyecek",
+      "link": "https://www.youtube.com/watch?v=1xU8g-PdpyU",
+      "pubDate": "2026-12-15T15:30:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1xU8g-PdpyU/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "1UfM0Hc57o4",
+      "title": "S-400 muamması: nereye gönderilecek? Gönderince F-35’ler gelecek mi? | Murat Yetkin",
+      "link": "https://www.youtube.com/watch?v=1UfM0Hc57o4",
+      "pubDate": "2026-12-15T15:15:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1UfM0Hc57o4/mqdefault.jpg",
+      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
+      "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "QdNEsVpuxgE",
+      "title": "Alanyaspor - Samsunspor | 15. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=QdNEsVpuxgE",
+      "pubDate": "2026-12-15T15:00:40+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QdNEsVpuxgE/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "RqW4Xb2l9ww",
+      "title": "Dolarda Yeni Plan Ne? & Ocak'ta Faiz İner Mi? | Ömer Gencal & Murat Aysan",
+      "link": "https://www.youtube.com/watch?v=RqW4Xb2l9ww",
+      "pubDate": "2026-12-15T14:52:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/RqW4Xb2l9ww/mqdefault.jpg",
+      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
+      "channelName": "Mesele Ekonomi",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "fuxBT1qPsH4",
       "title": "FBSK İddianamede Nasıl Yer Alacak? Ahmet Şık'tan Yeni Fon Vurgunu İddiaları  | Asıl Mesele-Canlı",
@@ -71,18 +191,6 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "vvp9Cudv1pQ",
-      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Radio",
-      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
-      "pubDate": "2026-12-15T13:13:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -188,18 +296,6 @@
       "link": "https://www.youtube.com/watch?v=9DY_1OOvf-s",
       "pubDate": "2026-12-15T08:04:02+00:00",
       "thumbnail": "https://i.ytimg.com/vi/9DY_1OOvf-s/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "t8JFA_6x1T0",
-      "title": "Adalet Bakanlığı ile Gençlik ve Spor Bakanlığı bütçeleri | TBMM'de bütçe görüşmeleri sürüyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=t8JFA_6x1T0",
-      "pubDate": "2026-12-15T07:54:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/t8JFA_6x1T0/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -1503,18 +1599,6 @@
       "isShort": false
     },
     {
-      "id": "wHLLOQ9f_H4",
-      "title": "Onlar TV’ye yasak, mutlak butlana onay. Sırada ne var? | Murat Yetkin",
-      "link": "https://www.youtube.com/watch?v=wHLLOQ9f_H4",
-      "pubDate": "2026-12-09T14:45:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wHLLOQ9f_H4/mqdefault.jpg",
-      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
-      "channelName": "Murat Yetkin",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "qnWjYAJLFAM",
       "title": "Mehmet Şimşek'in Yeni Planı! Sıcak Para Gelmesin Mi? & Maaş Zamları | Erdal Sağlam & Semih Sakallı",
       "link": "https://www.youtube.com/watch?v=qnWjYAJLFAM",
@@ -1703,18 +1787,6 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "kCbRf3bCxZc",
-      "title": "Merkez Bankası Ve Fed Faizi Ne Yapacak? & Kur Yeni Siyasi Krizleri Kaldırmaz! | Atilla Yeşilada",
-      "link": "https://www.youtube.com/watch?v=kCbRf3bCxZc",
-      "pubDate": "2026-12-07T14:38:48+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/kCbRf3bCxZc/mqdefault.jpg",
-      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
-      "channelName": "Mesele Ekonomi",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -1943,18 +2015,6 @@
       "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
       "channelName": "RIKODISCO",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "jWiOG3xhdwc",
-      "title": "Yine, Yeniden İmamoğlu | Çavuşesku'nun Termometresi #332",
-      "link": "https://www.youtube.com/watch?v=jWiOG3xhdwc",
-      "pubDate": "2026-12-01T20:21:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jWiOG3xhdwc/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3821,18 +3881,6 @@
       "isShort": true
     },
     {
-      "id": "bquXc2dDdRA",
-      "title": "🇹🇷 Hyeon-gyu Oh, Türkçe derslerine doludizgin devam ediyor...",
-      "link": "https://www.youtube.com/shorts/bquXc2dDdRA",
-      "pubDate": "2026-12-14T20:19:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bquXc2dDdRA/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "WFXEg7Vl6D8",
       "title": "Sedat Peker ifşaları engellenmedi mi?",
       "link": "https://www.youtube.com/shorts/WFXEg7Vl6D8",
@@ -4429,18 +4477,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Art0xevJLRI",
-      "title": "Kapitalizm Hep Var mıydı? Marx’ın Cevabı #shorts  #ekonomi",
-      "link": "https://www.youtube.com/shorts/Art0xevJLRI",
-      "pubDate": "2026-12-13T06:00:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Art0xevJLRI/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
