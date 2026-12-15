@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:30:59.286936+00:00",
+  "generatedAt": "2026-12-15T18:01:14.966029+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "8iKCR2LfsfM",
+      "title": "AKP'ye geçme sırası Bakırköy'de mi? Belediye Başkanı Ayşegül Ovalıoğlu ilk kez konuştu",
+      "link": "https://www.youtube.com/watch?v=8iKCR2LfsfM",
+      "pubDate": "2026-12-15T18:00:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8iKCR2LfsfM/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "l27FOi-Kimc",
+      "title": "Almanya Başbakanı Merz:Yeni Finans Krizi Gelecek! I 15 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=l27FOi-Kimc",
+      "pubDate": "2026-12-15T18:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/l27FOi-Kimc/mqdefault.jpg",
+      "channelId": "UCMPlontdgRVRzTp47rOef2g",
+      "channelName": "Oktan Erdikmen",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "HxoTTU38lw0",
       "title": "BOOKER TARİHE GEÇTİ! | Curry & Coward Düellosu, Flagg MVP Yolunda, Pacers - Pistons Kavgası, LaMelo",
@@ -287,18 +311,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "8iKCR2LfsfM",
-      "title": "AKP'ye geçme sırası Bakırköy'de mi? Belediye Başkanı Ayşegül Ovalıoğlu ilk kez konuştu",
-      "link": "https://www.youtube.com/watch?v=8iKCR2LfsfM",
-      "pubDate": "2026-12-15T11:16:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8iKCR2LfsfM/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3449,6 +3461,18 @@
   ],
   "shorts": [
     {
+      "id": "AUsjXJcCXMg",
+      "title": "Emekliye %10 zam, cebe 0 TL… Bu nasıl olur?",
+      "link": "https://www.youtube.com/shorts/AUsjXJcCXMg",
+      "pubDate": "2026-12-15T17:45:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/AUsjXJcCXMg/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "ESmG8J4U_xw",
       "title": "Fon Krizinin Dokunulmazları | Deniz Zeyrek",
       "link": "https://www.youtube.com/shorts/ESmG8J4U_xw",
@@ -4313,18 +4337,6 @@
       "isShort": true
     },
     {
-      "id": "j4PzgbaTLZU",
-      "title": "İktisat Fizik Gibi mi İşler? #shorts",
-      "link": "https://www.youtube.com/shorts/j4PzgbaTLZU",
-      "pubDate": "2026-12-13T12:57:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/j4PzgbaTLZU/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "1Qs6S7Z91dY",
       "title": "\"BİR OYUNCU FORMDAYKEN OYNATILMASI GEREKİR\"",
       "link": "https://www.youtube.com/shorts/1Qs6S7Z91dY",
@@ -4897,18 +4909,6 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "wqspjVlnJLw",
-      "title": "Erfurt'ta görme engelli bir adama saldırıp parasını gasp ettiler",
-      "link": "https://www.youtube.com/shorts/wqspjVlnJLw",
-      "pubDate": "2026-12-10T15:00:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wqspjVlnJLw/mqdefault.jpg",
-      "channelId": "UCMPlontdgRVRzTp47rOef2g",
-      "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
