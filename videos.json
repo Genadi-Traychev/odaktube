@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:31:12.102601+00:00",
+  "generatedAt": "2026-12-15T16:01:08.476340+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,18 +13,6 @@
   ],
   "live": [
     {
-      "id": "vvp9Cudv1pQ",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
-      "pubDate": "2026-12-15T15:31:11.912951+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
       "id": "I8WghjhSAKQ",
       "title": "Daktilo1984 - Canlı Yayın",
       "link": "https://www.youtube.com/watch?v=I8WghjhSAKQ",
@@ -33,54 +21,6 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "GQ6t0cq2n2c",
-      "title": "ARZU FİLM - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
-      "pubDate": "2026-12-15T15:31:10.526427+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "i7UpPgxfZZ8",
-      "title": "beIN SPORTS Türkiye - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
-      "pubDate": "2026-12-15T15:31:10.286119+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "t8JFA_6x1T0",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=t8JFA_6x1T0",
-      "pubDate": "2026-12-15T15:31:10.174049+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/t8JFA_6x1T0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "qlxf_LuCQxU",
-      "title": "NOTE. - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
-      "pubDate": "2026-12-15T15:31:09.724697+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
       "isLive": true,
       "isShort": false
     },
@@ -98,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "m7LEigHhg7M",
+      "title": "The Sticks | Resmi Fragman | Netflix",
+      "link": "https://www.youtube.com/watch?v=m7LEigHhg7M",
+      "pubDate": "2026-12-15T16:00:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/m7LEigHhg7M/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "1xU8g-PdpyU",
       "title": "Emekli Zammı Ocak 2027: Refah Payı Herkese Aynı Gelmeyecek",
@@ -191,6 +143,18 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "vvp9Cudv1pQ",
+      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Radio",
+      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
+      "pubDate": "2026-12-15T13:13:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -303,6 +267,18 @@
       "isShort": false
     },
     {
+      "id": "t8JFA_6x1T0",
+      "title": "Adalet Bakanlığı ile Gençlik ve Spor Bakanlığı bütçeleri | TBMM'de bütçe görüşmeleri sürüyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=t8JFA_6x1T0",
+      "pubDate": "2026-12-15T07:54:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/t8JFA_6x1T0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "fvPa53G8a44",
       "title": "15 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
       "link": "https://www.youtube.com/watch?v=fvPa53G8a44",
@@ -310,18 +286,6 @@
       "thumbnail": "https://i.ytimg.com/vi/fvPa53G8a44/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "DBzUrqW5HOE",
-      "title": "Türkiye’de üniversiteler dünyadan nasıl ayrışıyor? Rektör ataması, YÖK, akademik özerklik | Netizen",
-      "link": "https://www.youtube.com/watch?v=DBzUrqW5HOE",
-      "pubDate": "2026-12-15T07:41:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DBzUrqW5HOE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1235,18 +1199,6 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Eq9R0qsSBg8",
-      "title": "Deniz Yavuzyılmaz Neden İstifa Etti? Ahmet Türk Yeniden Mardin Belediye Başkanı | Asıl Mesele",
-      "link": "https://www.youtube.com/watch?v=Eq9R0qsSBg8",
-      "pubDate": "2026-12-11T14:53:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Eq9R0qsSBg8/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3521,6 +3473,30 @@
   ],
   "shorts": [
     {
+      "id": "pzeyWDn70IA",
+      "title": "Öcalan ile devlet arasında emir-komuta ilişkisi var mı? | Ruşen Çakır yorumladı #shorts",
+      "link": "https://www.youtube.com/shorts/pzeyWDn70IA",
+      "pubDate": "2026-12-15T15:45:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pzeyWDn70IA/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "0n-lZapAwM0",
+      "title": "Erdoğan efsaneleri ve gerçekler",
+      "link": "https://www.youtube.com/shorts/0n-lZapAwM0",
+      "pubDate": "2026-12-15T15:36:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0n-lZapAwM0/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "n_aLcpXN_n8",
       "title": "Erdoğan’ın G20 Liderler Zirvesi'nde çay içip kuruyemiş yediği anlar gündem oldu #shorts",
       "link": "https://www.youtube.com/shorts/n_aLcpXN_n8",
@@ -4585,18 +4561,6 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "EX14_i_J1PA",
-      "title": "Bu sahneyi hem gülerek hem de ağlayarak izlemem hakkında konuşmak isterim.",
-      "link": "https://www.youtube.com/shorts/EX14_i_J1PA",
-      "pubDate": "2026-12-12T12:00:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EX14_i_J1PA/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
