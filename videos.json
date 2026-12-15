@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:01:12.786561+00:00",
+  "generatedAt": "2026-12-15T17:30:59.286936+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "GQ6t0cq2n2c",
-      "title": "ARZU FİLM - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
-      "pubDate": "2026-12-15T17:01:09.823146+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "I8WghjhSAKQ",
       "title": "Daktilo1984 - Canlı Yayın",
@@ -50,6 +38,54 @@
     }
   ],
   "videos": [
+    {
+      "id": "HxoTTU38lw0",
+      "title": "BOOKER TARİHE GEÇTİ! | Curry & Coward Düellosu, Flagg MVP Yolunda, Pacers - Pistons Kavgası, LaMelo",
+      "link": "https://www.youtube.com/watch?v=HxoTTU38lw0",
+      "pubDate": "2026-12-15T17:22:58+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HxoTTU38lw0/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "-pNKV5JE3ic",
+      "title": "Eyüpspor - Galatasaray | 15. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=-pNKV5JE3ic",
+      "pubDate": "2026-12-15T17:00:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-pNKV5JE3ic/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "OtgWPrzYiQk",
+      "title": "Buranın Yeni Ağası Benim | Hababam Sınıfı Dokuz Doğuruyor",
+      "link": "https://www.youtube.com/watch?v=OtgWPrzYiQk",
+      "pubDate": "2026-12-15T17:00:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/OtgWPrzYiQk/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "DBzUrqW5HOE",
+      "title": "Türkiye’de üniversiteler dünyadan nasıl ayrışıyor? Rektör ataması, YÖK, akademik özerklik | Netizen",
+      "link": "https://www.youtube.com/watch?v=DBzUrqW5HOE",
+      "pubDate": "2026-12-15T17:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DBzUrqW5HOE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "22C-UsFb_HI",
       "title": "Özgür Özel'den Mardin Büyükşehir Belediyesi'nde Ahmet Türk'e ziyaret #CANLI",
@@ -243,18 +279,6 @@
       "isShort": false
     },
     {
-      "id": "Ou3permDqn0",
-      "title": "Erzurumspor - Kasımpaşa | 15. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=Ou3permDqn0",
-      "pubDate": "2026-12-15T12:09:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ou3permDqn0/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "QePi9mZkyg4",
       "title": "Eczacıbaşı 0-3 VakıfBank, MVP Markova, En Verimli Transfer, Antropova Nerede? | Voleybol Nesli #10",
       "link": "https://www.youtube.com/watch?v=QePi9mZkyg4",
@@ -320,18 +344,6 @@
       "link": "https://www.youtube.com/watch?v=9DY_1OOvf-s",
       "pubDate": "2026-12-15T08:04:02+00:00",
       "thumbnail": "https://i.ytimg.com/vi/9DY_1OOvf-s/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "t8JFA_6x1T0",
-      "title": "Adalet Bakanlığı ile Gençlik ve Spor Bakanlığı bütçeleri | TBMM'de bütçe görüşmeleri sürüyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=t8JFA_6x1T0",
-      "pubDate": "2026-12-15T07:54:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/t8JFA_6x1T0/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -783,18 +795,6 @@
       "isShort": false
     },
     {
-      "id": "CF6ILIN_Hq8",
-      "title": "Yüzüğümü Geri Verin | Çöpçüler Kralı",
-      "link": "https://www.youtube.com/watch?v=CF6ILIN_Hq8",
-      "pubDate": "2026-12-13T17:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CF6ILIN_Hq8/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "YAqTvR-iBzk",
       "title": "Made in Europe Kapısında Kaldık: Suç Brüksel'de mi, Ankara'da mı?",
       "link": "https://www.youtube.com/watch?v=YAqTvR-iBzk",
@@ -911,18 +911,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ybrsl3yBzhs",
-      "title": "Yavuzyılmaz Neden İstifa Etti? Bahçeli'den Özgür Özel Çıkışı! | Deniz Zeyrek",
-      "link": "https://www.youtube.com/watch?v=ybrsl3yBzhs",
-      "pubDate": "2026-12-13T06:00:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ybrsl3yBzhs/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1539,18 +1527,6 @@
       "isShort": false
     },
     {
-      "id": "zmotILvdpxw",
-      "title": "“I feel like a more complete artist; I can get a song from a blank project to streaming.\" – Piri",
-      "link": "https://www.youtube.com/watch?v=zmotILvdpxw",
-      "pubDate": "2026-12-09T17:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/zmotILvdpxw/mqdefault.jpg",
-      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
-      "channelName": "Sofar Sounds",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "YnYaqrCs_X0",
       "title": "Bir Tercih Yaptık Sonuçlarını Yaşıyoruz - Orada Rahat Mısın? REDD",
       "link": "https://www.youtube.com/watch?v=YnYaqrCs_X0",
@@ -1691,18 +1667,6 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "MVnXYifogx4",
-      "title": "YENİ KRAL KİM? | Alperen Parlıyor, Curry & Haliburton, Barnes Alev Aldı, Jokic Bildiğimiz Gibi",
-      "link": "https://www.youtube.com/watch?v=MVnXYifogx4",
-      "pubDate": "2026-12-08T15:12:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MVnXYifogx4/mqdefault.jpg",
-      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
-      "channelName": "NBA Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3484,6 +3448,30 @@
     }
   ],
   "shorts": [
+    {
+      "id": "ESmG8J4U_xw",
+      "title": "Fon Krizinin Dokunulmazları | Deniz Zeyrek",
+      "link": "https://www.youtube.com/shorts/ESmG8J4U_xw",
+      "pubDate": "2026-12-15T17:19:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ESmG8J4U_xw/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "wr3LLoaUOcM",
+      "title": "@piri-io says that her ambition now is just to have a good time.",
+      "link": "https://www.youtube.com/shorts/wr3LLoaUOcM",
+      "pubDate": "2026-12-15T17:00:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wr3LLoaUOcM/mqdefault.jpg",
+      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
+      "channelName": "Sofar Sounds",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "eYKc3ioJC5E",
       "title": "Favori 2000'ler filmlerimden.",
