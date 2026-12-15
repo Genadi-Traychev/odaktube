@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:01:12.490105+00:00",
+  "generatedAt": "2026-12-15T08:01:10.300988+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,16 +11,41 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "t8JFA_6x1T0",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=t8JFA_6x1T0",
+      "pubDate": "2026-12-15T08:01:08.712924+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/t8JFA_6x1T0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
     {
       "id": "fvPa53G8a44",
       "title": "15 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
       "link": "https://www.youtube.com/watch?v=fvPa53G8a44",
-      "pubDate": "2026-12-15T06:34:41+00:00",
+      "pubDate": "2026-12-15T07:47:12+00:00",
       "thumbnail": "https://i.ytimg.com/vi/fvPa53G8a44/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "9DY_1OOvf-s",
+      "title": "Tülay Hatimoğulları ve Tuncer Bakırhan, Ahmet Türk’ü ziyaret ediyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=9DY_1OOvf-s",
+      "pubDate": "2026-12-15T07:43:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9DY_1OOvf-s/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -370,6 +395,18 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "3SU5xSwsgMA",
+      "title": "My Top Picks of 2026 – Lasers, Software, UV Printer, Tools & More!",
+      "link": "https://www.youtube.com/watch?v=3SU5xSwsgMA",
+      "pubDate": "2026-12-14T15:02:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3SU5xSwsgMA/mqdefault.jpg",
+      "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
+      "channelName": "Laser Engraving 911",
+      "category": "Kaynak Teknolojileri",
       "isLive": false,
       "isShort": false
     },
@@ -1178,6 +1215,18 @@
       "isShort": false
     },
     {
+      "id": "Xlz5PK_6a7I",
+      "title": "BİRDENBİRE / ALL OF A SUDDEN | 12 ŞUBAT'TA SİNEMALARDA!",
+      "link": "https://www.youtube.com/watch?v=Xlz5PK_6a7I",
+      "pubDate": "2026-12-11T12:56:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Xlz5PK_6a7I/mqdefault.jpg",
+      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
+      "channelName": "Başka Sinema",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "V5VLrUTkURU",
       "title": "BENDING GRID - PARALLAX (Special Edition) FULL ALBUM STREAM | Last chance to get it on Vinyl!",
       "link": "https://www.youtube.com/watch?v=V5VLrUTkURU",
@@ -1185,6 +1234,18 @@
       "thumbnail": "https://i.ytimg.com/vi/V5VLrUTkURU/mqdefault.jpg",
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "U1kJGgzxejQ",
+      "title": "VAHŞİ ORMAN / WILDWOOD | 8 OCAK'TA SİNEMALARDA!",
+      "link": "https://www.youtube.com/watch?v=U1kJGgzxejQ",
+      "pubDate": "2026-12-11T11:20:58+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/U1kJGgzxejQ/mqdefault.jpg",
+      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
+      "channelName": "Başka Sinema",
       "category": "Müzik",
       "isLive": false,
       "isShort": false
@@ -1694,6 +1755,18 @@
       "isShort": false
     },
     {
+      "id": "iTcdAGw6eu0",
+      "title": "NAZİK CANAVAR / GENTLE MONSTER | 1 OCAK'TA SİNEMALARDA!",
+      "link": "https://www.youtube.com/watch?v=iTcdAGw6eu0",
+      "pubDate": "2026-12-07T14:16:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/iTcdAGw6eu0/mqdefault.jpg",
+      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
+      "channelName": "Başka Sinema",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "RbivpP2gIy8",
       "title": "Maria & Magdalena - 100 prichini * Мария и Магдалена - 100 причини I Official video 2026",
       "link": "https://www.youtube.com/watch?v=RbivpP2gIy8",
@@ -1862,6 +1935,18 @@
       "isShort": false
     },
     {
+      "id": "hjz0FVSlTSw",
+      "title": "NARMÖ x Mabbi x BØXEN - On My Mind (Official Music Video)",
+      "link": "https://www.youtube.com/watch?v=hjz0FVSlTSw",
+      "pubDate": "2026-12-03T21:00:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hjz0FVSlTSw/mqdefault.jpg",
+      "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
+      "channelName": "RIKODISCO",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "3TKRXoYyS3Q",
       "title": "Fon Yöneticisi Ne Yaptı? Fonunuzdaki Değişimleri Yapay Zekâyla İnceleyin",
       "link": "https://www.youtube.com/watch?v=3TKRXoYyS3Q",
@@ -1917,6 +2002,18 @@
       "thumbnail": "https://i.ytimg.com/vi/iFmQxeSgSTc/mqdefault.jpg",
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "xt_Vo4cs3qY",
+      "title": "Elif Atabek | Groovy Indie Dance DJ Set | Izmir",
+      "link": "https://www.youtube.com/watch?v=xt_Vo4cs3qY",
+      "pubDate": "2026-12-02T12:00:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xt_Vo4cs3qY/mqdefault.jpg",
+      "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
+      "channelName": "RIKODISCO",
       "category": "Müzik",
       "isLive": false,
       "isShort": false
@@ -2086,6 +2183,30 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Ib948nIMlUU",
+      "title": "The Secret to AMAZING Crystal Engravings! - Full Tutorial",
+      "link": "https://www.youtube.com/watch?v=Ib948nIMlUU",
+      "pubDate": "2026-11-23T15:01:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ib948nIMlUU/mqdefault.jpg",
+      "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
+      "channelName": "Laser Engraving 911",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "T0Wa2x33x4E",
+      "title": "BİR ARADA YALNIZ | 4 ARALIK'TA SİNEMALARDA!",
+      "link": "https://www.youtube.com/watch?v=T0Wa2x33x4E",
+      "pubDate": "2026-11-23T09:42:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/T0Wa2x33x4E/mqdefault.jpg",
+      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
+      "channelName": "Başka Sinema",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -2306,6 +2427,18 @@
       "isShort": false
     },
     {
+      "id": "6bxGXNfqsYc",
+      "title": "The Secret to DARKER Metal Engravings (It’s Not Just Settings)",
+      "link": "https://www.youtube.com/watch?v=6bxGXNfqsYc",
+      "pubDate": "2026-11-09T15:00:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6bxGXNfqsYc/mqdefault.jpg",
+      "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
+      "channelName": "Laser Engraving 911",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "s5BUbXFAcNA",
       "title": "Finansman Şirketleri mi Banka Kredisi mi Kazançlı? İşte Güncel Oranlar",
       "link": "https://www.youtube.com/watch?v=s5BUbXFAcNA",
@@ -2378,6 +2511,18 @@
       "isShort": false
     },
     {
+      "id": "wDNLoW7KVVs",
+      "title": "I Tested ALL 4 Lasers! | xTool X1 Full Review and Deep Dive",
+      "link": "https://www.youtube.com/watch?v=wDNLoW7KVVs",
+      "pubDate": "2026-10-29T01:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wDNLoW7KVVs/mqdefault.jpg",
+      "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
+      "channelName": "Laser Engraving 911",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "aP4OhPBvQBo",
       "title": "Termodinamiğin 2. Kanunu: Carnot Çevrimi | Malzeme Termodinamiği",
       "link": "https://www.youtube.com/watch?v=aP4OhPBvQBo",
@@ -2385,6 +2530,30 @@
       "thumbnail": "https://i.ytimg.com/vi/aP4OhPBvQBo/mqdefault.jpg",
       "channelId": "UCTk5CQ6u178dlZPZ4S18JqA",
       "channelName": "Malzeme Bilimi ve Mekanik Şeyler",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "EmNDnQu2aNU",
+      "title": "How Much Faster Is It REALLY? | EufyMake E1 Bidirectional Printing Tested!",
+      "link": "https://www.youtube.com/watch?v=EmNDnQu2aNU",
+      "pubDate": "2026-10-27T14:02:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EmNDnQu2aNU/mqdefault.jpg",
+      "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
+      "channelName": "Laser Engraving 911",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "UYrLvolFEQA",
+      "title": "Solid State Welding: Joining Metals Without Melting",
+      "link": "https://www.youtube.com/watch?v=UYrLvolFEQA",
+      "pubDate": "2026-10-25T21:34:47+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UYrLvolFEQA/mqdefault.jpg",
+      "channelId": "UCChJiYKTFcDXsPqk0Bu7zrA",
+      "channelName": "The Weld Nugget",
       "category": "Kaynak Teknolojileri",
       "isLive": false,
       "isShort": false
@@ -2474,6 +2643,18 @@
       "isShort": false
     },
     {
+      "id": "I7S0Et47JUA",
+      "title": "Which laser is best for welding? CO2, YAG, Diode, Disk, or Fiber",
+      "link": "https://www.youtube.com/watch?v=I7S0Et47JUA",
+      "pubDate": "2026-10-14T17:34:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/I7S0Et47JUA/mqdefault.jpg",
+      "channelId": "UCChJiYKTFcDXsPqk0Bu7zrA",
+      "channelName": "The Weld Nugget",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "7oa2SAt8_TA",
       "title": "A Soulful Cosmic Ride with Peppe Moffa",
       "link": "https://www.youtube.com/watch?v=7oa2SAt8_TA",
@@ -2498,6 +2679,30 @@
       "isShort": false
     },
     {
+      "id": "WbsqSJ-K6aY",
+      "title": "Arc Welding Fundamentals: Power, Polarity, and Shielding Gas",
+      "link": "https://www.youtube.com/watch?v=WbsqSJ-K6aY",
+      "pubDate": "2026-10-01T01:16:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WbsqSJ-K6aY/mqdefault.jpg",
+      "channelId": "UCChJiYKTFcDXsPqk0Bu7zrA",
+      "channelName": "The Weld Nugget",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "sYQLBEYzc10",
+      "title": "Fe-C Iron Carbon Phase Diagram (Part 2 of 2)",
+      "link": "https://www.youtube.com/watch?v=sYQLBEYzc10",
+      "pubDate": "2026-09-20T18:54:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sYQLBEYzc10/mqdefault.jpg",
+      "channelId": "UCChJiYKTFcDXsPqk0Bu7zrA",
+      "channelName": "The Weld Nugget",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "hOJPgv-j_4E",
       "title": "Paranızı Boşa Eritmeyin! BES ve OKS Arasındaki Büyük Fark",
       "link": "https://www.youtube.com/watch?v=hOJPgv-j_4E",
@@ -2510,6 +2715,42 @@
       "isShort": false
     },
     {
+      "id": "wOYc97_3MiQ",
+      "title": "Fe-C Iron-Carbon Phase Diagram (Part 1 of 2)",
+      "link": "https://www.youtube.com/watch?v=wOYc97_3MiQ",
+      "pubDate": "2026-09-11T15:20:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wOYc97_3MiQ/mqdefault.jpg",
+      "channelId": "UCChJiYKTFcDXsPqk0Bu7zrA",
+      "channelName": "The Weld Nugget",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "UvV2CH5il3Q",
+      "title": "Micro-Fabrication with a Fiber Tip – A Low-Cost 3D Micro Printing Method",
+      "link": "https://www.youtube.com/watch?v=UvV2CH5il3Q",
+      "pubDate": "2026-09-05T08:16:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UvV2CH5il3Q/mqdefault.jpg",
+      "channelId": "UCune493q6fu9nLH_JkwOUhw",
+      "channelName": "Diffraction Limited",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "o-xVBylH-2g",
+      "title": "Soldering of Brass with Tin Lead Solder",
+      "link": "https://www.youtube.com/watch?v=o-xVBylH-2g",
+      "pubDate": "2026-09-02T15:11:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/o-xVBylH-2g/mqdefault.jpg",
+      "channelId": "UCChJiYKTFcDXsPqk0Bu7zrA",
+      "channelName": "The Weld Nugget",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "UrnGH0mtFMY",
       "title": "Yılda 6.000 Dolar Temettü Kazanmak İçin Ne Kadar Yatırım Yapmalıyız? (Dolarla Pasif Gelir)",
       "link": "https://www.youtube.com/watch?v=UrnGH0mtFMY",
@@ -2518,6 +2759,30 @@
       "channelId": "UCDXjfL7ABWPaF9PHlOnbZxQ",
       "channelName": "Finansal Özgürlük Yolcusu",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Ujs0vlQHUTI",
+      "title": "Phase Diagrams: How to Use the Lever Rule",
+      "link": "https://www.youtube.com/watch?v=Ujs0vlQHUTI",
+      "pubDate": "2026-08-31T14:41:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ujs0vlQHUTI/mqdefault.jpg",
+      "channelId": "UCChJiYKTFcDXsPqk0Bu7zrA",
+      "channelName": "The Weld Nugget",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "YKNYD9MdMec",
+      "title": "Isomorphous Phase Diagrams",
+      "link": "https://www.youtube.com/watch?v=YKNYD9MdMec",
+      "pubDate": "2026-08-27T09:03:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YKNYD9MdMec/mqdefault.jpg",
+      "channelId": "UCChJiYKTFcDXsPqk0Bu7zrA",
+      "channelName": "The Weld Nugget",
+      "category": "Kaynak Teknolojileri",
       "isLive": false,
       "isShort": false
     },
@@ -2590,6 +2855,18 @@
       "channelId": "UCO-_F5ZEUhy0oKrSa69DLMw",
       "channelName": "140journos",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "l26sCJn0sB4",
+      "title": "Building Fiber Coupled Laser Modules",
+      "link": "https://www.youtube.com/watch?v=l26sCJn0sB4",
+      "pubDate": "2026-06-20T10:40:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/l26sCJn0sB4/mqdefault.jpg",
+      "channelId": "UCune493q6fu9nLH_JkwOUhw",
+      "channelName": "Diffraction Limited",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -2714,6 +2991,18 @@
       "isShort": false
     },
     {
+      "id": "NM2KXvRGmpg",
+      "title": "Better Ball Joints - For the Open Micro-Manipulator",
+      "link": "https://www.youtube.com/watch?v=NM2KXvRGmpg",
+      "pubDate": "2026-02-23T04:40:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NM2KXvRGmpg/mqdefault.jpg",
+      "channelId": "UCune493q6fu9nLH_JkwOUhw",
+      "channelName": "Diffraction Limited",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "wrm4cgBy-kg",
       "title": "miras davası",
       "link": "https://www.youtube.com/watch?v=wrm4cgBy-kg",
@@ -2822,6 +3111,18 @@
       "isShort": false
     },
     {
+      "id": "MgQbPdiuUTw",
+      "title": "An Open Source Motorized XYZ Micro-Manipulator - Affordable sub µm Motion Control",
+      "link": "https://www.youtube.com/watch?v=MgQbPdiuUTw",
+      "pubDate": "2025-08-30T06:45:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MgQbPdiuUTw/mqdefault.jpg",
+      "channelId": "UCune493q6fu9nLH_JkwOUhw",
+      "channelName": "Diffraction Limited",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "M3VyzuU8tKk",
       "title": "Roma'da İlk Gün - Büyük İtalya Turu Bölüm #1 Maceramız Başlıyor",
       "link": "https://www.youtube.com/watch?v=M3VyzuU8tKk",
@@ -2882,6 +3183,42 @@
       "isShort": false
     },
     {
+      "id": "-mgqq0qdDRM",
+      "title": "A 3D-Printed Compliant Micro-Manipulator - XYZ Positioning down to 1µm",
+      "link": "https://www.youtube.com/watch?v=-mgqq0qdDRM",
+      "pubDate": "2025-06-13T14:37:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-mgqq0qdDRM/mqdefault.jpg",
+      "channelId": "UCune493q6fu9nLH_JkwOUhw",
+      "channelName": "Diffraction Limited",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "5nHnRYjYQMY",
+      "title": "Curvature Flow Displacement Maps #2",
+      "link": "https://www.youtube.com/watch?v=5nHnRYjYQMY",
+      "pubDate": "2025-05-19T16:18:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5nHnRYjYQMY/mqdefault.jpg",
+      "channelId": "UCune493q6fu9nLH_JkwOUhw",
+      "channelName": "Diffraction Limited",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "KWQ5ZjJ8wp4",
+      "title": "Curvature Flow Displacement Maps #1",
+      "link": "https://www.youtube.com/watch?v=KWQ5ZjJ8wp4",
+      "pubDate": "2025-05-19T06:43:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KWQ5ZjJ8wp4/mqdefault.jpg",
+      "channelId": "UCune493q6fu9nLH_JkwOUhw",
+      "channelName": "Diffraction Limited",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "aepLFK6Hxmk",
       "title": "uzakdoğu sorunu",
       "link": "https://www.youtube.com/watch?v=aepLFK6Hxmk",
@@ -2902,6 +3239,18 @@
       "channelId": "UC7ewdyLtsAhq18R3M5cNESw",
       "channelName": "FluentU German",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "t9rJ3EzahMI",
+      "title": "Laser Interferometer - Part 5: Wavelength Stabilization of Laser Diodes",
+      "link": "https://www.youtube.com/watch?v=t9rJ3EzahMI",
+      "pubDate": "2025-04-12T18:22:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/t9rJ3EzahMI/mqdefault.jpg",
+      "channelId": "UCune493q6fu9nLH_JkwOUhw",
+      "channelName": "Diffraction Limited",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -3196,6 +3545,30 @@
   ],
   "shorts": [
     {
+      "id": "2lUXOMLlvWI",
+      "title": "Asgari Ücret Tespit Komisyonu niye toplanır?",
+      "link": "https://www.youtube.com/shorts/2lUXOMLlvWI",
+      "pubDate": "2026-12-15T08:00:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2lUXOMLlvWI/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "WcK7YCl99uE",
+      "title": "Vlahovic ile ilgili transfer iddiaları | Fırat Günayer: ''Yalancıyı cezalandırmıyorlar.''",
+      "link": "https://www.youtube.com/shorts/WcK7YCl99uE",
+      "pubDate": "2026-12-15T07:27:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WcK7YCl99uE/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "hpl80lzVQjo",
       "title": "\"SANE'YE BİR MESAJ VERMEK İSTİYOR DERDİM\"",
       "link": "https://www.youtube.com/shorts/hpl80lzVQjo",
@@ -3292,18 +3665,6 @@
       "isShort": true
     },
     {
-      "id": "o_Uu8APuRJY",
-      "title": "Fiyat Aynı, Paket 1 Kilodan 790 Grama Düştü! Zam Yüzde Kaç?",
-      "link": "https://www.youtube.com/shorts/o_Uu8APuRJY",
-      "pubDate": "2026-12-14T17:40:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/o_Uu8APuRJY/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "0IK5BFmAheA",
       "title": "@piri-io gets vulnerable about how her relationship ended and what it meant for their music.",
       "link": "https://www.youtube.com/shorts/0IK5BFmAheA",
@@ -3353,25 +3714,13 @@
     },
     {
       "id": "BWKq7DH9D_U",
-      "title": "Asgari Ücrete %25 Zam Gelirse Alım Gücü Sadece 201 TL mi Artar?",
+      "title": "Fiyat Aynı, Paket 1 Kilodan 790 Grama Düştü! Zam Yüzde Kaç?",
       "link": "https://www.youtube.com/shorts/BWKq7DH9D_U",
       "pubDate": "2026-12-14T15:30:35+00:00",
       "thumbnail": "https://i.ytimg.com/vi/BWKq7DH9D_U/mqdefault.jpg",
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "5OqW1m1HdSo",
-      "title": "Furkan Karabay: “Sulh ceza hâkimlikleriyle devlet yönetmeye çalışıyorlar” #shorts",
-      "link": "https://www.youtube.com/shorts/5OqW1m1HdSo",
-      "pubDate": "2026-12-14T15:15:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5OqW1m1HdSo/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -3395,18 +3744,6 @@
       "thumbnail": "https://i.ytimg.com/vi/eoTAvtAY4Wg/mqdefault.jpg",
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "yaaeYnOxQTM",
-      "title": "Lapid: \"Gazze'deki insani durum bir insanlık trajedisi\" #shorts",
-      "link": "https://www.youtube.com/shorts/yaaeYnOxQTM",
-      "pubDate": "2026-12-14T14:33:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/yaaeYnOxQTM/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
@@ -3621,18 +3958,6 @@
       "link": "https://www.youtube.com/shorts/n1mt9fGa6Dw",
       "pubDate": "2026-12-14T09:00:06+00:00",
       "thumbnail": "https://i.ytimg.com/vi/n1mt9fGa6Dw/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "mTh-cAgs0ZU",
-      "title": "Murat Aşık: \"Kante, aldığı parayı anasının ak sütü gibi hak ediyor.\"",
-      "link": "https://www.youtube.com/shorts/mTh-cAgs0ZU",
-      "pubDate": "2026-12-14T08:25:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mTh-cAgs0ZU/mqdefault.jpg",
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
@@ -3904,6 +4229,18 @@
       "isShort": true
     },
     {
+      "id": "N0voh8NZ2m8",
+      "title": "Oops.",
+      "link": "https://www.youtube.com/shorts/N0voh8NZ2m8",
+      "pubDate": "2026-12-13T09:46:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/N0voh8NZ2m8/mqdefault.jpg",
+      "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
+      "channelName": "RIKODISCO",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "aq2LkzvX1nM",
       "title": "🧐 Galatasaray’da Sane Çıkmazı.",
       "link": "https://www.youtube.com/shorts/aq2LkzvX1nM",
@@ -4024,6 +4361,18 @@
       "isShort": true
     },
     {
+      "id": "0DlR4VGPHaE",
+      "title": "Yapay Zekâyla Alıştırmada %48 Önde, Sınavda %17 Geride!",
+      "link": "https://www.youtube.com/shorts/0DlR4VGPHaE",
+      "pubDate": "2026-12-12T17:00:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0DlR4VGPHaE/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "fKPjCD7IOBo",
       "title": "In a way, @piri-io accidentally made an album.",
       "link": "https://www.youtube.com/shorts/fKPjCD7IOBo",
@@ -4115,6 +4464,18 @@
       "thumbnail": "https://i.ytimg.com/vi/EX14_i_J1PA/mqdefault.jpg",
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "uTRDCh2nRpE",
+      "title": "f*cking snakes.",
+      "link": "https://www.youtube.com/shorts/uTRDCh2nRpE",
+      "pubDate": "2026-12-12T10:27:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uTRDCh2nRpE/mqdefault.jpg",
+      "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
+      "channelName": "RIKODISCO",
       "category": "Müzik",
       "isLive": false,
       "isShort": true
@@ -4240,6 +4601,18 @@
       "isShort": true
     },
     {
+      "id": "-5gtpsA7ba8",
+      "title": "absolutely.",
+      "link": "https://www.youtube.com/shorts/-5gtpsA7ba8",
+      "pubDate": "2026-12-11T19:09:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-5gtpsA7ba8/mqdefault.jpg",
+      "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
+      "channelName": "RIKODISCO",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "2cNJeJ5qFBo",
       "title": "\"You don't need expensive studios, blah blah blah.\" – @piri-io",
       "link": "https://www.youtube.com/shorts/2cNJeJ5qFBo",
@@ -4329,18 +4702,6 @@
       "link": "https://www.youtube.com/shorts/jRrurD3Igx8",
       "pubDate": "2026-12-11T11:33:31+00:00",
       "thumbnail": "https://i.ytimg.com/vi/jRrurD3Igx8/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "VQbJLnzpgBI",
-      "title": "Bu kadar küçüldük mü biz?",
-      "link": "https://www.youtube.com/shorts/VQbJLnzpgBI",
-      "pubDate": "2026-12-11T11:24:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VQbJLnzpgBI/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
@@ -4452,6 +4813,18 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "L1ye-CYDbh4",
+      "title": "just drive.",
+      "link": "https://www.youtube.com/shorts/L1ye-CYDbh4",
+      "pubDate": "2026-12-10T17:26:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/L1ye-CYDbh4/mqdefault.jpg",
+      "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
+      "channelName": "RIKODISCO",
+      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
@@ -4600,6 +4973,18 @@
       "isShort": true
     },
     {
+      "id": "1WgjGy9VTwc",
+      "title": "we drive west. #rikodisco",
+      "link": "https://www.youtube.com/shorts/1WgjGy9VTwc",
+      "pubDate": "2026-12-09T09:38:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1WgjGy9VTwc/mqdefault.jpg",
+      "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
+      "channelName": "RIKODISCO",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "cJ5FMyiaJ7E",
       "title": "Türchen 9: Plätzchen backen | Learn German",
       "link": "https://www.youtube.com/shorts/cJ5FMyiaJ7E",
@@ -4631,6 +5016,18 @@
       "thumbnail": "https://i.ytimg.com/vi/F75o-T4wPR0/mqdefault.jpg",
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "zyiEDLM2uK0",
+      "title": "what a long night.",
+      "link": "https://www.youtube.com/shorts/zyiEDLM2uK0",
+      "pubDate": "2026-12-08T11:08:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/zyiEDLM2uK0/mqdefault.jpg",
+      "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
+      "channelName": "RIKODISCO",
       "category": "Müzik",
       "isLive": false,
       "isShort": true
@@ -4864,6 +5261,18 @@
       "isShort": true
     },
     {
+      "id": "3Ut63Iq0mFM",
+      "title": "Jet-Black METAL ENGRAVING With a Diode Laser? YES!",
+      "link": "https://www.youtube.com/shorts/3Ut63Iq0mFM",
+      "pubDate": "2026-12-02T14:19:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3Ut63Iq0mFM/mqdefault.jpg",
+      "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
+      "channelName": "Laser Engraving 911",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "ZfZNydlPGz4",
       "title": "ya bizim yanımızda olun,ya da kaderinize razı olun !",
       "link": "https://www.youtube.com/shorts/ZfZNydlPGz4",
@@ -4908,6 +5317,30 @@
       "channelId": "UCJtUOos_MwJa_Ewii-R3cJA",
       "channelName": "Leila Gharani",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "ebhk10oPw6E",
+      "title": "HAYALET ŞARKISI / GHOST SONG | 11 ARALIK'TA SİNEMALARDA!",
+      "link": "https://www.youtube.com/shorts/ebhk10oPw6E",
+      "pubDate": "2026-11-30T08:31:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ebhk10oPw6E/mqdefault.jpg",
+      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
+      "channelName": "Başka Sinema",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "nofM6TOFY9M",
+      "title": "HAYALET ŞARKISI / GHOST SONG | 11 ARALIK'TA SİNEMALARDA!",
+      "link": "https://www.youtube.com/shorts/nofM6TOFY9M",
+      "pubDate": "2026-11-30T08:29:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nofM6TOFY9M/mqdefault.jpg",
+      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
+      "channelName": "Başka Sinema",
+      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
@@ -5020,6 +5453,30 @@
       "isShort": true
     },
     {
+      "id": "g7UVYTgdwLA",
+      "title": "KAĞITTAN KAPLAN / PAPER TIGER | 27 KASIM'DA SİNEMALARDA!",
+      "link": "https://www.youtube.com/shorts/g7UVYTgdwLA",
+      "pubDate": "2026-11-17T08:48:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/g7UVYTgdwLA/mqdefault.jpg",
+      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
+      "channelName": "Başka Sinema",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "MP5u_6FpGH8",
+      "title": "KAĞITTAN KAPLAN / PAPER TIGER | 27 KASIM'DA SİNEMALARDA!",
+      "link": "https://www.youtube.com/shorts/MP5u_6FpGH8",
+      "pubDate": "2026-11-17T08:46:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MP5u_6FpGH8/mqdefault.jpg",
+      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
+      "channelName": "Başka Sinema",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "Sry6i50AHzs",
       "title": "BMW. 3 hours and no problem. 3 часа и проблемы нет.",
       "link": "https://www.youtube.com/shorts/Sry6i50AHzs",
@@ -5064,6 +5521,30 @@
       "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
       "channelName": "Arthur tussik",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "NuuEI7khAMQ",
+      "title": "Is the xTool X1 the ULTIMATE engraving laser!?",
+      "link": "https://www.youtube.com/shorts/NuuEI7khAMQ",
+      "pubDate": "2026-11-07T16:22:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NuuEI7khAMQ/mqdefault.jpg",
+      "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
+      "channelName": "Laser Engraving 911",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Cli9iDaVxu8",
+      "title": "Our Biggest Mobile Engraving Session - How We Did It",
+      "link": "https://www.youtube.com/shorts/Cli9iDaVxu8",
+      "pubDate": "2026-11-05T14:23:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Cli9iDaVxu8/mqdefault.jpg",
+      "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
+      "channelName": "Laser Engraving 911",
+      "category": "Kaynak Teknolojileri",
       "isLive": false,
       "isShort": true
     },
