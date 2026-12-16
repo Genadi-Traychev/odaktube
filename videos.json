@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:31:02.433101+00:00",
+  "generatedAt": "2026-12-16T16:01:22.440851+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "z7HYnRhCopE",
+      "title": "NETLEŞEN 11, ARTAN OYUN! | KASIMPAŞA - FENERBAHÇE | MAÇA DOĞRU",
+      "link": "https://www.youtube.com/watch?v=z7HYnRhCopE",
+      "pubDate": "2026-12-16T15:45:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/z7HYnRhCopE/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "cYkEreyt-Pw",
+      "title": "İngiltere Premier League'de 15. Haftanın Bütün Golleri | 2026/27",
+      "link": "https://www.youtube.com/watch?v=cYkEreyt-Pw",
+      "pubDate": "2026-12-16T15:27:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/cYkEreyt-Pw/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "OJOP8umg-H0",
       "title": "ONUACHU AYRILACAK MI? Fenerbahçe 3-1 Trabzonspor, İlk 8 İhtimali, Salah Ne Zaman Dönecek? | Fırtına",
@@ -500,18 +524,6 @@
       "link": "https://www.youtube.com/watch?v=RuR8RbG462Y",
       "pubDate": "2026-12-15T16:15:16+00:00",
       "thumbnail": "https://i.ytimg.com/vi/RuR8RbG462Y/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "wCC5-0LUGzg",
-      "title": "Portekiz Süper Lig'inde 14. Haftanın Bütün Golleri | 2026/27",
-      "link": "https://www.youtube.com/watch?v=wCC5-0LUGzg",
-      "pubDate": "2026-12-15T16:12:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wCC5-0LUGzg/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -1198,18 +1210,6 @@
       "thumbnail": "https://i.ytimg.com/vi/GGORx7B5t24/mqdefault.jpg",
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Z1SMbkVyCbs",
-      "title": "EYÜPSPOR - GALATASARAY DEVRE ARASI CANLI YAYIN I ORHAN ULUCA",
-      "link": "https://www.youtube.com/watch?v=Z1SMbkVyCbs",
-      "pubDate": "2026-12-12T18:53:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Z1SMbkVyCbs/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -2439,18 +2439,6 @@
       "isShort": false
     },
     {
-      "id": "mUz_tHYLhUs",
-      "title": "I Tried Shopify Dropshipping For 7 Days (Realistic Results)",
-      "link": "https://www.youtube.com/watch?v=mUz_tHYLhUs",
-      "pubDate": "2026-11-03T19:45:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mUz_tHYLhUs/mqdefault.jpg",
-      "channelId": "UCxgAuX3XZROujMmGphN_scA",
-      "channelName": "Mark Tilbury",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "kPWx_eqk4iE",
       "title": "Serbest Enerji Denklemleri | Termodinamiğin 3. Kanunu ve 4 Temel Denklemi | Metalurji Termodinamiği",
       "link": "https://www.youtube.com/watch?v=kPWx_eqk4iE",
@@ -3532,6 +3520,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "-hSm-KckbDo",
+      "title": "Millionaire Secretly Gives Away $1,000",
+      "link": "https://www.youtube.com/shorts/-hSm-KckbDo",
+      "pubDate": "2026-12-16T15:45:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-hSm-KckbDo/mqdefault.jpg",
+      "channelId": "UCxgAuX3XZROujMmGphN_scA",
+      "channelName": "Mark Tilbury",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "T0svmIRihVM",
       "title": "Evin Değeri 10 Milyondan 8 Milyona Düşerse 2 Milyon TL Kime Gider?",
