@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:31:04.816636+00:00",
+  "generatedAt": "2026-12-16T09:01:15.423085+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "pozCdY09y_c",
+      "title": "Maçtayız - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=pozCdY09y_c",
+      "pubDate": "2026-12-16T09:01:13.151105+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pozCdY09y_c/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "BshbY6gS6HY",
       "title": "Rusen Cakir medyascope - Canlı Yayın",
@@ -38,6 +50,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "529N7ABPjFs",
+      "title": "SLAYGROUND | 29 OCAK'TA SİNEMALARDA!",
+      "link": "https://www.youtube.com/watch?v=529N7ABPjFs",
+      "pubDate": "2026-12-16T09:00:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/529N7ABPjFs/mqdefault.jpg",
+      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
+      "channelName": "Başka Sinema",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ohp2jqxePtw",
+      "title": "Ekonomi Ne Durumda? 2027 Nasıl Olacak? | Şunu Bana Bir Anlat: Uğur Gürses",
+      "link": "https://www.youtube.com/watch?v=ohp2jqxePtw",
+      "pubDate": "2026-12-16T08:44:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ohp2jqxePtw/mqdefault.jpg",
+      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
+      "channelName": "Mirgün Cabas",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "clb5yaStoEY",
       "title": "Erling Haaland, ManU Düşer Mi, Kaptan Odegaard, Doğum Saati | Premier Express #14",
@@ -68,6 +104,18 @@
       "link": "https://www.youtube.com/watch?v=60vKYAabFx4",
       "pubDate": "2026-12-16T08:00:51+00:00",
       "thumbnail": "https://i.ytimg.com/vi/60vKYAabFx4/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ZmlEugWJ_tU",
+      "title": "Netanyahusuz İsrail | F-35'ler bu sefer geliyor mu? | Transatlantik #CANLI",
+      "link": "https://www.youtube.com/watch?v=ZmlEugWJ_tU",
+      "pubDate": "2026-12-16T07:52:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZmlEugWJ_tU/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -107,18 +155,6 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ohp2jqxePtw",
-      "title": "Ekonomi Ne Durumda? 2027 Nasıl Olacak? | Şunu Bana Bir Anlat: Uğur Gürses",
-      "link": "https://www.youtube.com/watch?v=ohp2jqxePtw",
-      "pubDate": "2026-12-16T06:57:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ohp2jqxePtw/mqdefault.jpg",
-      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
-      "channelName": "Mirgün Cabas",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -219,6 +255,18 @@
       "isShort": false
     },
     {
+      "id": "t8JFA_6x1T0",
+      "title": "Adalet Bakanlığı ile Gençlik ve Spor Bakanlığı bütçeleri | TBMM'de bütçe görüşmeleri sürüyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=t8JFA_6x1T0",
+      "pubDate": "2026-12-15T22:57:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/t8JFA_6x1T0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "Ce9s8dbOnN4",
       "title": "İLK DEVRENİN ENLERİ! | Süper Lig'de Öne Çıkanlar, Oyuncu Performansları",
       "link": "https://www.youtube.com/watch?v=Ce9s8dbOnN4",
@@ -315,18 +363,6 @@
       "isShort": false
     },
     {
-      "id": "8iKCR2LfsfM",
-      "title": "AKP'ye geçme sırası Bakırköy'de mi? Belediye Başkanı Ayşegül Ovalıoğlu ilk kez konuştu",
-      "link": "https://www.youtube.com/watch?v=8iKCR2LfsfM",
-      "pubDate": "2026-12-15T18:00:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8iKCR2LfsfM/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "l27FOi-Kimc",
       "title": "Almanya Başbakanı Merz:Yeni Finans Krizi Gelecek! I 15 Aralık 2026",
       "link": "https://www.youtube.com/watch?v=l27FOi-Kimc",
@@ -371,18 +407,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "DBzUrqW5HOE",
-      "title": "Türkiye’de üniversiteler dünyadan nasıl ayrışıyor? Rektör ataması, YÖK, akademik özerklik | Netizen",
-      "link": "https://www.youtube.com/watch?v=DBzUrqW5HOE",
-      "pubDate": "2026-12-15T17:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DBzUrqW5HOE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -471,18 +495,6 @@
       "isShort": false
     },
     {
-      "id": "QdNEsVpuxgE",
-      "title": "Alanyaspor - Samsunspor | 15. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=QdNEsVpuxgE",
-      "pubDate": "2026-12-15T15:00:40+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QdNEsVpuxgE/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "RqW4Xb2l9ww",
       "title": "Merkez Bankası’nın Son Kurşunu Ne? | Dolar Ve Faizde Yeni Plan | Ömer Gencal & Murat Aysan",
       "link": "https://www.youtube.com/watch?v=RqW4Xb2l9ww",
@@ -532,7 +544,7 @@
     },
     {
       "id": "vvp9Cudv1pQ",
-      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Radio",
+      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Music",
       "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
       "pubDate": "2026-12-15T13:13:02+00:00",
       "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
@@ -3533,6 +3545,42 @@
   ],
   "shorts": [
     {
+      "id": "dwMHDNzHaps",
+      "title": "🤩 Alex Albon ve Carlos Sainz, N’Golo Kante’ye hayran… #shorts #kante",
+      "link": "https://www.youtube.com/shorts/dwMHDNzHaps",
+      "pubDate": "2026-12-16T08:55:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dwMHDNzHaps/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "3onfyzAn4fU",
+      "title": "Gol sevincinde şöyle olmak…🥰 Hayaldir mesela... #shorts",
+      "link": "https://www.youtube.com/shorts/3onfyzAn4fU",
+      "pubDate": "2026-12-16T08:53:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3onfyzAn4fU/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "p2MK1odw4ZU",
+      "title": "Liste Neden Açıklanmıyor? - Deniz Zeyrek",
+      "link": "https://www.youtube.com/shorts/p2MK1odw4ZU",
+      "pubDate": "2026-12-16T08:48:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/p2MK1odw4ZU/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "abKh81NANCo",
       "title": "Bizim yerli malımız yok ki Yerli Malı Haftası kutlayalım!",
       "link": "https://www.youtube.com/shorts/abKh81NANCo",
@@ -3694,18 +3742,6 @@
       "link": "https://www.youtube.com/shorts/ZZJzYMZwn-U",
       "pubDate": "2026-12-15T15:55:15+00:00",
       "thumbnail": "https://i.ytimg.com/vi/ZZJzYMZwn-U/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "SKf5EOMTKRk",
-      "title": "🎙️ Mikrofon Tugay Kosova’da! Levi Colwill’in, kendi kalesine attığı golü yeniden hatırlıyoruz...",
-      "link": "https://www.youtube.com/shorts/SKf5EOMTKRk",
-      "pubDate": "2026-12-15T15:52:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/SKf5EOMTKRk/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -4349,18 +4385,6 @@
       "isShort": true
     },
     {
-      "id": "j2WEx__Yf0k",
-      "title": "Bahçeli’nin kayyum açıklaması | Deniz Zeyrek",
-      "link": "https://www.youtube.com/shorts/j2WEx__Yf0k",
-      "pubDate": "2026-12-13T14:55:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/j2WEx__Yf0k/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "zx3dBh5m_Ao",
       "title": "Arkamda oluşan sıradan ben sorumlu değilim.",
       "link": "https://www.youtube.com/shorts/zx3dBh5m_Ao",
@@ -4572,18 +4596,6 @@
       "thumbnail": "https://i.ytimg.com/vi/JPVt9IPYdyk/mqdefault.jpg",
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "7-vZ6ej93nc",
-      "title": "👀 Berat Kunt’un En Sinirlendiği Maçlar.",
-      "link": "https://www.youtube.com/shorts/7-vZ6ej93nc",
-      "pubDate": "2026-12-12T13:16:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/7-vZ6ej93nc/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
       "category": "Spor",
       "isLive": false,
       "isShort": true
@@ -5458,18 +5470,6 @@
       "link": "https://www.youtube.com/shorts/g7UVYTgdwLA",
       "pubDate": "2026-11-17T08:48:53+00:00",
       "thumbnail": "https://i.ytimg.com/vi/g7UVYTgdwLA/mqdefault.jpg",
-      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
-      "channelName": "Başka Sinema",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "MP5u_6FpGH8",
-      "title": "KAĞITTAN KAPLAN / PAPER TIGER | 27 KASIM'DA SİNEMALARDA!",
-      "link": "https://www.youtube.com/shorts/MP5u_6FpGH8",
-      "pubDate": "2026-11-17T08:46:48+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MP5u_6FpGH8/mqdefault.jpg",
       "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
       "channelName": "Başka Sinema",
       "category": "Müzik",
