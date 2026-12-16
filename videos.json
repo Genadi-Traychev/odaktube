@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:01:15.423085+00:00",
+  "generatedAt": "2026-12-16T09:31:10.029954+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,14 +13,62 @@
   ],
   "live": [
     {
-      "id": "pozCdY09y_c",
-      "title": "Maçtayız - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=pozCdY09y_c",
-      "pubDate": "2026-12-16T09:01:13.151105+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pozCdY09y_c/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
+      "id": "vvp9Cudv1pQ",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
+      "pubDate": "2026-12-16T09:31:10.029187+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-16T09:31:08.780450+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-16T09:31:08.753709+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "PEKOZ25Edt0",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=PEKOZ25Edt0",
+      "pubDate": "2026-12-16T09:31:08.455813+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PEKOZ25Edt0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-16T09:31:08.189575+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
       "isLive": true,
       "isShort": false
     },
@@ -50,6 +98,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "8SsmYf6IBzs",
+      "title": "SANE GİDECEK Mİ? Eyüpspor 0-4 Galatasaray, Osimhen'in Açıklamaları, Dursun Özbek | Parçalı",
+      "link": "https://www.youtube.com/watch?v=8SsmYf6IBzs",
+      "pubDate": "2026-12-16T09:00:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8SsmYf6IBzs/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "529N7ABPjFs",
       "title": "SLAYGROUND | 29 OCAK'TA SİNEMALARDA!",
@@ -83,18 +143,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "PEKOZ25Edt0",
-      "title": "Hrant Dink'in ailesi ve avukatları açıklama yapıyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=PEKOZ25Edt0",
-      "pubDate": "2026-12-16T08:04:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PEKOZ25Edt0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -539,18 +587,6 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "vvp9Cudv1pQ",
-      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Music",
-      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
-      "pubDate": "2026-12-15T13:13:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3545,6 +3581,30 @@
   ],
   "shorts": [
     {
+      "id": "Ba2sHsr9W_I",
+      "title": "Mazotta 241 TL Nereye Gitti? 50 Litrelik Depo Hesabı",
+      "link": "https://www.youtube.com/shorts/Ba2sHsr9W_I",
+      "pubDate": "2026-12-16T09:15:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ba2sHsr9W_I/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Cqs-4GSB-Vw",
+      "title": "Türchen 16: Der Weihnachtsbaum | Learn German",
+      "link": "https://www.youtube.com/shorts/Cqs-4GSB-Vw",
+      "pubDate": "2026-12-16T09:00:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Cqs-4GSB-Vw/mqdefault.jpg",
+      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
+      "channelName": "Learn German",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "dwMHDNzHaps",
       "title": "🤩 Alex Albon ve Carlos Sainz, N’Golo Kante’ye hayran… #shorts #kante",
       "link": "https://www.youtube.com/shorts/dwMHDNzHaps",
@@ -4296,18 +4356,6 @@
       "thumbnail": "https://i.ytimg.com/vi/1wONinhMtGQ/mqdefault.jpg",
       "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
       "channelName": "Learn German",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "-fHvmstPdTI",
-      "title": "Otomotivde 330 Bin Kişinin İşi Risk Altında mı?",
-      "link": "https://www.youtube.com/shorts/-fHvmstPdTI",
-      "pubDate": "2026-12-14T05:15:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-fHvmstPdTI/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
@@ -5101,18 +5149,6 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Xiycbmn-UQs",
-      "title": "Türchen 8: Glühwein und Punsch | Learn German",
-      "link": "https://www.youtube.com/shorts/Xiycbmn-UQs",
-      "pubDate": "2026-12-08T09:00:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Xiycbmn-UQs/mqdefault.jpg",
-      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
-      "channelName": "Learn German",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
