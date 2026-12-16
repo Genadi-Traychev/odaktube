@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:01:09.161099+00:00",
+  "generatedAt": "2026-12-16T20:31:02.118979+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "ATwnTZwRZ9A",
+      "title": "Fon Vurgunu Bitmeden Yeni Kriz: Ya Made in Europe Türkiye'yi dışlarsa? #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=ATwnTZwRZ9A",
+      "pubDate": "2026-12-16T20:09:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ATwnTZwRZ9A/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "ZmlEugWJ_tU",
       "title": "Netanyahusuz İsrail | F-35'ler bu sefer geliyor mu? | Transatlantik #CANLI",
@@ -94,18 +106,6 @@
       "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
       "channelName": "Learn German",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ATwnTZwRZ9A",
-      "title": "Fon Vurgunu Bitmeden Yeni Kriz: Ya Made in Europe Türkiye'yi dışlarsa? #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=ATwnTZwRZ9A",
-      "pubDate": "2026-12-16T18:19:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ATwnTZwRZ9A/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
