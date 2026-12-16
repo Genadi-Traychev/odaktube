@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:01:04.657043+00:00",
+  "generatedAt": "2026-12-16T02:01:05.694580+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "hWpGtetv49M",
+      "title": "Özgür Özel, Mardin Artuklu 1. Cadde'de esnafı ziyaret ediyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=hWpGtetv49M",
+      "pubDate": "2026-12-16T01:56:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hWpGtetv49M/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "fYwJFsC8CDM",
       "title": "NEW RELEASE RADAR #45 | Best New Synthwave, Synth-Pop & Electronic Music",
@@ -3611,18 +3623,6 @@
       "thumbnail": "https://i.ytimg.com/vi/0n-lZapAwM0/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "n_aLcpXN_n8",
-      "title": "Erdoğan’ın G20 Liderler Zirvesi'nde çay içip kuruyemiş yediği anlar gündem oldu #shorts",
-      "link": "https://www.youtube.com/shorts/n_aLcpXN_n8",
-      "pubDate": "2026-12-15T14:50:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/n_aLcpXN_n8/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
