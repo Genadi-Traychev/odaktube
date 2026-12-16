@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:01:27.653183+00:00",
+  "generatedAt": "2026-12-16T17:31:02.087037+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "TPeAz0PKTwA",
+      "title": "GALATASARAY - ALANYASPOR MAÇI NE OLUR? | Kusursuz Kapanış İçin! | Maç Önü",
+      "link": "https://www.youtube.com/watch?v=TPeAz0PKTwA",
+      "pubDate": "2026-12-16T17:22:58+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TPeAz0PKTwA/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "xXMi44V62rU",
+      "title": "Seni Unutabilir Miyim Şaban? - Süt Kardeşler",
+      "link": "https://www.youtube.com/watch?v=xXMi44V62rU",
+      "pubDate": "2026-12-16T17:00:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xXMi44V62rU/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "Hf7qhJKpe5k",
       "title": "AKP nasıl rayından çıktı? Hüseyin Kocabıyık Erdoğan’a yazdığı 3 mektubu anlattı | Dünya Alem",
@@ -867,18 +891,6 @@
       "isShort": false
     },
     {
-      "id": "ZnXlZr-_YXk",
-      "title": "Hülleci Olacaksın - Süt Kardeşler",
-      "link": "https://www.youtube.com/watch?v=ZnXlZr-_YXk",
-      "pubDate": "2026-12-14T17:00:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ZnXlZr-_YXk/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "7tAdPK3cWyo",
       "title": "Türkiye'nin Gidişatı: Siyasette transfer sezonu kapanmıyor | Diploma meselesi ve üniversitelerimiz",
       "link": "https://www.youtube.com/watch?v=7tAdPK3cWyo",
@@ -1391,18 +1403,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "5Vu8wBGDYME",
-      "title": "PERA'DAN ATİNA'YA | AVRUPA'DA GALATASARAY'IN PEŞİNDE",
-      "link": "https://www.youtube.com/watch?v=5Vu8wBGDYME",
-      "pubDate": "2026-12-11T17:00:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5Vu8wBGDYME/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3521,6 +3521,30 @@
   ],
   "shorts": [
     {
+      "id": "zYJxI6hLbzQ",
+      "title": "🤔 Güney Kore'deki \"rüya satın alma\" batıl inancını biliyor muydunuz?",
+      "link": "https://www.youtube.com/shorts/zYJxI6hLbzQ",
+      "pubDate": "2026-12-16T17:05:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/zYJxI6hLbzQ/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "QJ90ZzjanbE",
+      "title": "@piri-io describes what it was like for one of her early songs to go viral on TikTok.",
+      "link": "https://www.youtube.com/shorts/QJ90ZzjanbE",
+      "pubDate": "2026-12-16T17:00:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QJ90ZzjanbE/mqdefault.jpg",
+      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
+      "channelName": "Sofar Sounds",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "vO45gpGGSpM",
       "title": "CHP-DEM Parti ittifakında belirleyici aktör Öcalan mı olacak? #shorts",
       "link": "https://www.youtube.com/shorts/vO45gpGGSpM",
@@ -4841,18 +4865,6 @@
       "isShort": true
     },
     {
-      "id": "2cNJeJ5qFBo",
-      "title": "\"You don't need expensive studios, blah blah blah.\" – @piri-io",
-      "link": "https://www.youtube.com/shorts/2cNJeJ5qFBo",
-      "pubDate": "2026-12-11T17:00:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2cNJeJ5qFBo/mqdefault.jpg",
-      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
-      "channelName": "Sofar Sounds",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "OxHnXOfZeo8",
       "title": "🦁 Barış Alper'in maçın önüne geçen hareketi! #işbirliği",
       "link": "https://www.youtube.com/shorts/OxHnXOfZeo8",
@@ -4873,18 +4885,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "aHMvPvioEI8",
-      "title": "Karşıdan top yerine bir canavar gelirse....",
-      "link": "https://www.youtube.com/shorts/aHMvPvioEI8",
-      "pubDate": "2026-12-11T13:37:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/aHMvPvioEI8/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
