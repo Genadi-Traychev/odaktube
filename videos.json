@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:31:02.118979+00:00",
+  "generatedAt": "2026-12-16T21:00:36.114287+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "HyhPgXHZ9L4",
+      "title": "Özel'in Mardin Ziyareti, İmamoğlu'nun Röportajı | 16 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=HyhPgXHZ9L4",
+      "pubDate": "2026-12-16T20:58:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HyhPgXHZ9L4/mqdefault.jpg",
+      "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
+      "channelName": "Onur Alp Yılmaz",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "ATwnTZwRZ9A",
       "title": "Fon Vurgunu Bitmeden Yeni Kriz: Ya Made in Europe Türkiye'yi dışlarsa? #VerManşeti",
@@ -466,18 +478,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "HyhPgXHZ9L4",
-      "title": "Özel'in Mardin Ziyareti, İmamoğlu'nun Röportajı | 16 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=HyhPgXHZ9L4",
-      "pubDate": "2026-12-16T05:04:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HyhPgXHZ9L4/mqdefault.jpg",
-      "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
-      "channelName": "Onur Alp Yılmaz",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
