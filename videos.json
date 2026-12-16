@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:01:05.743631+00:00",
+  "generatedAt": "2026-12-16T19:30:57.718433+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,21 +11,68 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
-    {
-      "id": "ATwnTZwRZ9A",
-      "title": "Hilmi Hacaloğlu - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=ATwnTZwRZ9A",
-      "pubDate": "2026-12-16T18:30:57.102837+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ATwnTZwRZ9A/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    }
-  ],
+  "live": [],
   "videos": [
+    {
+      "id": "9xfmMke-uyo",
+      "title": "Taraftar Bu Hafta Fenerbahçe - Trabzonspor Maçında | Taraftar 2026/2027 #20",
+      "link": "https://www.youtube.com/watch?v=9xfmMke-uyo",
+      "pubDate": "2026-12-16T19:05:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9xfmMke-uyo/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "_Yh44A6RVAw",
+      "title": "Netanyahu sonrası İran savaşının kaderi | Reza Talebi anlatıyor",
+      "link": "https://www.youtube.com/watch?v=_Yh44A6RVAw",
+      "pubDate": "2026-12-16T19:00:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_Yh44A6RVAw/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "aPTVghB8ex4",
+      "title": "Netanyahu sonrası İran savaşının kaderi | Reza Talebi ile söyleşi",
+      "link": "https://www.youtube.com/watch?v=aPTVghB8ex4",
+      "pubDate": "2026-12-16T19:00:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/aPTVghB8ex4/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "FJNHDTpzjW8",
+      "title": "Paris Saint-Germain - Mamelodi Sundowns | MAÇ ÖZETİ | FIFA Intercontinental Cup",
+      "link": "https://www.youtube.com/watch?v=FJNHDTpzjW8",
+      "pubDate": "2026-12-16T18:57:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/FJNHDTpzjW8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "2N_ypOaV0sg",
+      "title": "Antonelli Tarihe Geçti, Ferrari'de İç Savaş, 2027'de Neler Değişiyor | F1 Sezon Sonu Değerlendirmesi",
+      "link": "https://www.youtube.com/watch?v=2N_ypOaV0sg",
+      "pubDate": "2026-12-16T18:56:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2N_ypOaV0sg/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "XmpX8-y_wsw",
       "title": "Meetings auf Deutsch: sicher auftreten & mitreden | (B2–C1) | Folge 13",
@@ -35,6 +82,18 @@
       "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
       "channelName": "Learn German",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ATwnTZwRZ9A",
+      "title": "Fon Vurgunu Bitmeden Yeni Kriz: Ya Made in Europe Türkiye'yi dışlarsa? #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=ATwnTZwRZ9A",
+      "pubDate": "2026-12-16T18:19:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ATwnTZwRZ9A/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -171,30 +230,6 @@
       "isShort": false
     },
     {
-      "id": "ULH1FCKseJ8",
-      "title": "Casa Pia - Nacional | 14. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
-      "link": "https://www.youtube.com/watch?v=ULH1FCKseJ8",
-      "pubDate": "2026-12-16T16:13:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ULH1FCKseJ8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "eTX-i9zehWM",
-      "title": "Guimaraes - Alverca | 14. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
-      "link": "https://www.youtube.com/watch?v=eTX-i9zehWM",
-      "pubDate": "2026-12-16T16:10:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/eTX-i9zehWM/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "dfoj8qHKb1U",
       "title": "Fenerbahçe Seriyi Bitirdi, Transfer Gündemi, Arda Güler Resitali, Şampiyon Celtics | Oyna Devam #17",
       "link": "https://www.youtube.com/watch?v=dfoj8qHKb1U",
@@ -262,18 +297,6 @@
       "thumbnail": "https://i.ytimg.com/vi/S2cxurkI9Uc/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "yQz4_GKpZxQ",
-      "title": "S-400 ve F-35'ler konusunda kafası karışıklar için kılavuz | Sinan Ülgen anlatıyor",
-      "link": "https://www.youtube.com/watch?v=yQz4_GKpZxQ",
-      "pubDate": "2026-12-16T14:00:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/yQz4_GKpZxQ/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -731,18 +754,6 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "9pdl62W1qdA",
-      "title": "Beşiktaş Deplasmanda Güldü, Dominant Galatasaray, Bağlantı: Ayberk Karapo, Lutin | Adrese Teslim #15",
-      "link": "https://www.youtube.com/watch?v=9pdl62W1qdA",
-      "pubDate": "2026-12-15T09:06:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9pdl62W1qdA/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1271,18 +1282,6 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "EcI6-lXs5a8",
-      "title": "Mümtaz'er Türköne ile söyleşi: Türkiye'ye demokrasiyi Devlet Bahçeli mi getirecek?",
-      "link": "https://www.youtube.com/watch?v=EcI6-lXs5a8",
-      "pubDate": "2026-12-12T13:00:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EcI6-lXs5a8/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3485,6 +3484,18 @@
   ],
   "shorts": [
     {
+      "id": "rVeEWTMuYpY",
+      "title": "Aslı Tunç’tan Gülse Birsel’e yönelik eleştirilere yanıt: “Bunlar çok absürt eleştiriler” #shorts",
+      "link": "https://www.youtube.com/shorts/rVeEWTMuYpY",
+      "pubDate": "2026-12-16T19:15:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/rVeEWTMuYpY/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "hgQbkHAHmGA",
       "title": "\"BAŞARISIZLIKLARI İLLA Kİ BİR DIŞ FAKTÖRE BAĞLIYORLAR VE BU KONUDA BAŞARILILAR\"",
       "link": "https://www.youtube.com/shorts/hgQbkHAHmGA",
@@ -3708,18 +3719,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Nt0AMqp1LEs/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "BW0aO9drdOA",
-      "title": "Bakırköy Belediye Başkanı Ayşegül Ovalıoğlu AKP’ye geçecek mi? #shorts",
-      "link": "https://www.youtube.com/shorts/BW0aO9drdOA",
-      "pubDate": "2026-12-16T12:46:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BW0aO9drdOA/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
