@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:30:57.338785+00:00",
+  "generatedAt": "2026-12-16T19:01:05.743631+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "XmpX8-y_wsw",
+      "title": "Meetings auf Deutsch: sicher auftreten & mitreden | (B2–C1) | Folge 13",
+      "link": "https://www.youtube.com/watch?v=XmpX8-y_wsw",
+      "pubDate": "2026-12-16T18:40:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XmpX8-y_wsw/mqdefault.jpg",
+      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
+      "channelName": "Learn German",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "ttdfuE087oo",
       "title": "Almanya'da AfD Farkı Açıyor! Anketlerde Birinci Parti... I 16 Aralık 2026",
@@ -1215,18 +1227,6 @@
       "isShort": false
     },
     {
-      "id": "dFutfNRi-_s",
-      "title": "EYÜPSPOR - GALATASARAY MAÇ SONU CANLI YAYIN I ORHAN ULUCA",
-      "link": "https://www.youtube.com/watch?v=dFutfNRi-_s",
-      "pubDate": "2026-12-12T19:44:51+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dFutfNRi-_s/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Fkppl6C2Co8",
       "title": "CİMBOM GOL OLDU YAĞDI | Eyüpspor vs Galatasaray Maç Sonu | Eski Açık",
       "link": "https://www.youtube.com/watch?v=Fkppl6C2Co8",
@@ -1252,7 +1252,7 @@
     },
     {
       "id": "v1TKott1mhw",
-      "title": "Synthwave Hangout with STATE OF SYNTH - Ep. 106 - 12/12/2026 - Memory Design and Woren",
+      "title": "Wacky Submission Wednesday's with Dan | Electronic Music Submissions | RetroSynth Radio 12/16/2026",
       "link": "https://www.youtube.com/watch?v=v1TKott1mhw",
       "pubDate": "2026-12-12T18:13:42+00:00",
       "thumbnail": "https://i.ytimg.com/vi/v1TKott1mhw/mqdefault.jpg",
@@ -3485,6 +3485,18 @@
   ],
   "shorts": [
     {
+      "id": "hgQbkHAHmGA",
+      "title": "\"BAŞARISIZLIKLARI İLLA Kİ BİR DIŞ FAKTÖRE BAĞLIYORLAR VE BU KONUDA BAŞARILILAR\"",
+      "link": "https://www.youtube.com/shorts/hgQbkHAHmGA",
+      "pubDate": "2026-12-16T19:00:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hgQbkHAHmGA/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "1EkEtg4I0f8",
       "title": "⚽ Quentin Ndjantou'nun skoru belirleyen harika golü! #shorts #parissaintgermain",
       "link": "https://www.youtube.com/shorts/1EkEtg4I0f8",
@@ -5065,18 +5077,6 @@
       "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
       "channelName": "RIKODISCO",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "cJ5FMyiaJ7E",
-      "title": "Türchen 9: Plätzchen backen | Learn German",
-      "link": "https://www.youtube.com/shorts/cJ5FMyiaJ7E",
-      "pubDate": "2026-12-09T09:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/cJ5FMyiaJ7E/mqdefault.jpg",
-      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
-      "channelName": "Learn German",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
