@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:31:03.386767+00:00",
+  "generatedAt": "2026-12-16T01:01:04.657043+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "fYwJFsC8CDM",
+      "title": "NEW RELEASE RADAR #45 | Best New Synthwave, Synth-Pop & Electronic Music",
+      "link": "https://www.youtube.com/watch?v=fYwJFsC8CDM",
+      "pubDate": "2026-12-16T00:24:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fYwJFsC8CDM/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "t8JFA_6x1T0",
       "title": "Adalet Bakanlığı ile Gençlik ve Spor Bakanlığı bütçeleri | TBMM'de bütçe görüşmeleri sürüyor #CANLI",
@@ -1293,18 +1305,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Xlz5PK_6a7I/mqdefault.jpg",
       "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
       "channelName": "Başka Sinema",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "V5VLrUTkURU",
-      "title": "BENDING GRID - PARALLAX (Special Edition) FULL ALBUM STREAM | Last chance to get it on Vinyl!",
-      "link": "https://www.youtube.com/watch?v=V5VLrUTkURU",
-      "pubDate": "2026-12-11T11:31:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/V5VLrUTkURU/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
       "category": "Müzik",
       "isLive": false,
       "isShort": false
@@ -3448,6 +3448,18 @@
   ],
   "shorts": [
     {
+      "id": "EwhXPmMuOME",
+      "title": "What's your guilty pleasure song?! We won't tell anyone 🤫😂",
+      "link": "https://www.youtube.com/shorts/EwhXPmMuOME",
+      "pubDate": "2026-12-16T00:43:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EwhXPmMuOME/mqdefault.jpg",
+      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
+      "channelName": "Sofar Sounds",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "Ui-SdjcXFgY",
       "title": "ABD Kübalıları Türkiye'ye mi gönderecek?",
       "link": "https://www.youtube.com/shorts/Ui-SdjcXFgY",
@@ -4860,18 +4872,6 @@
       "channelId": "UCxgAuX3XZROujMmGphN_scA",
       "channelName": "Mark Tilbury",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "JZ52xJ65DN0",
-      "title": "For @piri-io, a career in chemistry wasn't going to be as lucrative as a career in music.",
-      "link": "https://www.youtube.com/shorts/JZ52xJ65DN0",
-      "pubDate": "2026-12-10T19:01:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/JZ52xJ65DN0/mqdefault.jpg",
-      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
-      "channelName": "Sofar Sounds",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
