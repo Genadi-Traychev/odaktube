@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:01:17.591924+00:00",
+  "generatedAt": "2026-12-16T14:31:03.053648+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,78 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "S2cxurkI9Uc",
-      "title": "İnan Demirel - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=S2cxurkI9Uc",
-      "pubDate": "2026-12-16T13:31:06.374901+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/S2cxurkI9Uc/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "vvp9Cudv1pQ",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
-      "pubDate": "2026-12-16T13:01:26.872940+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "GQ6t0cq2n2c",
-      "title": "ARZU FİLM - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
-      "pubDate": "2026-12-16T13:01:25.428880+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "i7UpPgxfZZ8",
-      "title": "beIN SPORTS Türkiye - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
-      "pubDate": "2026-12-16T13:01:25.212250+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "60vKYAabFx4",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=60vKYAabFx4",
-      "pubDate": "2026-12-16T13:01:24.899171+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/60vKYAabFx4/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "qlxf_LuCQxU",
-      "title": "NOTE. - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
-      "pubDate": "2026-12-16T13:01:24.688857+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "BshbY6gS6HY",
       "title": "Rusen Cakir medyascope - Canlı Yayın",
@@ -98,6 +26,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "yQz4_GKpZxQ",
+      "title": "S-400 ve F-35'ler konusunda kafası karışıklar için kılavuz | Sinan Ülgen anlatıyor",
+      "link": "https://www.youtube.com/watch?v=yQz4_GKpZxQ",
+      "pubDate": "2026-12-16T14:00:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/yQz4_GKpZxQ/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "vvK3K8O963A",
+      "title": "S-400 ve F-35'ler konusunda kafası karışıklar için kılavuz | Sinan Ülgen ile söyleşi",
+      "link": "https://www.youtube.com/watch?v=vvK3K8O963A",
+      "pubDate": "2026-12-16T14:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vvK3K8O963A/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "S2cxurkI9Uc",
+      "title": "Dink Cinayeti Sil Baştan mı? | Akın Gürlek Fon Listesini Kapattı | İmamoğlu Özgür Özel'le Aynı Yerde",
+      "link": "https://www.youtube.com/watch?v=S2cxurkI9Uc",
+      "pubDate": "2026-12-16T13:04:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/S2cxurkI9Uc/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "0YN89bxSzHQ",
       "title": "Hırant Dink cinayetinde 20 yıl sonra yeni iddialar. Soruşturma yeniden açılmalı. | Murat Yetkin",
@@ -159,18 +123,6 @@
       "isShort": false
     },
     {
-      "id": "yQz4_GKpZxQ",
-      "title": "S-400 ve F-35'ler konusunda kafası karışıklar için kılavuz | Sinan Ülgen anlatıyor",
-      "link": "https://www.youtube.com/watch?v=yQz4_GKpZxQ",
-      "pubDate": "2026-12-16T09:19:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/yQz4_GKpZxQ/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "8SsmYf6IBzs",
       "title": "SANE GİDECEK Mİ? Eyüpspor 0-4 Galatasaray, Osimhen'in Açıklamaları, Dursun Özbek | Parçalı",
       "link": "https://www.youtube.com/watch?v=8SsmYf6IBzs",
@@ -224,6 +176,18 @@
       "link": "https://www.youtube.com/watch?v=PEKOZ25Edt0",
       "pubDate": "2026-12-16T08:04:15+00:00",
       "thumbnail": "https://i.ytimg.com/vi/PEKOZ25Edt0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "60vKYAabFx4",
+      "title": "TBMM'de kritik bütçe mesaisi: Cumhurbaşkanlığı ve Çalışma Bakanlığı bütçesi görüşülüyor! #CANLI",
+      "link": "https://www.youtube.com/watch?v=60vKYAabFx4",
+      "pubDate": "2026-12-16T08:00:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/60vKYAabFx4/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -358,18 +322,6 @@
       "thumbnail": "https://i.ytimg.com/vi/76jopa0tD_c/mqdefault.jpg",
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "hWpGtetv49M",
-      "title": "Özgür Özel, Mardin Artuklu 1. Cadde'de esnafı ziyaret ediyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=hWpGtetv49M",
-      "pubDate": "2026-12-16T01:56:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hWpGtetv49M/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -627,14 +579,14 @@
       "isShort": false
     },
     {
-      "id": "6mO1QCl4zPI",
-      "title": "‘’YERDE YUVARLANAN HOCAYI DEĞİL…’’ | Değişen Fenerbahçe, Belözoğlu, Okan Buruk, Osimhen, Beşiktaş",
-      "link": "https://www.youtube.com/watch?v=6mO1QCl4zPI",
-      "pubDate": "2026-12-15T13:17:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6mO1QCl4zPI/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
+      "id": "vvp9Cudv1pQ",
+      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Music",
+      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
+      "pubDate": "2026-12-15T13:13:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -1307,18 +1259,6 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "L_kbXdwzt28",
-      "title": "Metropoll'ün Kasım 2026 raporunu Suat Kınıklıoğlu anlatıyor",
-      "link": "https://www.youtube.com/watch?v=L_kbXdwzt28",
-      "pubDate": "2026-12-12T11:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/L_kbXdwzt28/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3592,6 +3532,30 @@
     }
   ],
   "shorts": [
+    {
+      "id": "l5S53J2wGZY",
+      "title": "Şansal Büyüka: ''Kante'nin yaşından ve maaşından vazgeçin.''",
+      "link": "https://www.youtube.com/shorts/l5S53J2wGZY",
+      "pubDate": "2026-12-16T14:15:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/l5S53J2wGZY/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "-JQo2H_vy9M",
+      "title": "Bahçeli demokrasi getirecek mi?  Mümtazer Türköne yanıtlıyor #shorts",
+      "link": "https://www.youtube.com/shorts/-JQo2H_vy9M",
+      "pubDate": "2026-12-16T14:15:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-JQo2H_vy9M/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "hBs_niTHTbc",
       "title": "Sevdalanmak Bizim Ne Haddimize #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
