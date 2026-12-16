@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T22:01:32.123940+00:00",
+  "generatedAt": "2026-12-16T23:01:10.182909+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,57 +11,32 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
-    {
-      "id": "vvp9Cudv1pQ",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
-      "pubDate": "2026-12-16T22:01:32.123307+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "GQ6t0cq2n2c",
-      "title": "ARZU FİLM - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
-      "pubDate": "2026-12-16T22:01:31.016564+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "i7UpPgxfZZ8",
-      "title": "beIN SPORTS Türkiye - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
-      "pubDate": "2026-12-16T22:01:30.659248+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "qlxf_LuCQxU",
-      "title": "NOTE. - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
-      "pubDate": "2026-12-16T22:01:30.231661+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    }
-  ],
+  "live": [],
   "videos": [
+    {
+      "id": "fYwJFsC8CDM",
+      "title": "NEW RELEASE RADAR #45 | Best New Synthwave, Synth-Pop & Electronic Music",
+      "link": "https://www.youtube.com/watch?v=fYwJFsC8CDM",
+      "pubDate": "2026-12-16T23:00:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fYwJFsC8CDM/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "PEKOZ25Edt0",
+      "title": "Hrant Dink cinayetinde 20 yıl sonra iki yeni rapor: Dink ailesi ve avukatı açıklama yapıyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=PEKOZ25Edt0",
+      "pubDate": "2026-12-16T22:58:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PEKOZ25Edt0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "un0pRCbgkis",
       "title": "Wacky Submission Wednesday's with Dan | Electronic Music Submissions | RetroSynth Radio 12/16/2026",
@@ -327,18 +302,6 @@
       "isShort": false
     },
     {
-      "id": "0zHk1gxldks",
-      "title": "Erdoğan, Trump’tan istediğini aldı mı? G20 Zirvesi’nin iç siyasete etkisi | 5 Soru 10 Cevap",
-      "link": "https://www.youtube.com/watch?v=0zHk1gxldks",
-      "pubDate": "2026-12-16T16:00:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0zHk1gxldks/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "z7HYnRhCopE",
       "title": "NETLEŞEN 11, ARTAN OYUN! | KASIMPAŞA - FENERBAHÇE | MAÇA DOĞRU",
       "link": "https://www.youtube.com/watch?v=z7HYnRhCopE",
@@ -579,18 +542,6 @@
       "isShort": false
     },
     {
-      "id": "fYwJFsC8CDM",
-      "title": "NEW RELEASE RADAR #45 | Best New Synthwave, Synth-Pop & Electronic Music",
-      "link": "https://www.youtube.com/watch?v=fYwJFsC8CDM",
-      "pubDate": "2026-12-16T00:24:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fYwJFsC8CDM/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Ce9s8dbOnN4",
       "title": "İLK DEVRENİN ENLERİ! | Süper Lig'de Öne Çıkanlar, Oyuncu Performansları",
       "link": "https://www.youtube.com/watch?v=Ce9s8dbOnN4",
@@ -779,6 +730,18 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "vvp9Cudv1pQ",
+      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Music",
+      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
+      "pubDate": "2026-12-15T13:13:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
