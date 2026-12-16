@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T11:01:10.252095+00:00",
+  "generatedAt": "2026-12-16T11:31:02.134902+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -20,18 +20,6 @@
       "thumbnail": "https://i.ytimg.com/vi/BshbY6gS6HY/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "fhjnQooELmg",
-      "title": "Peki - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=fhjnQooELmg",
-      "pubDate": "2026-12-16T06:30:58.733438+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fhjnQooELmg/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
       "category": "Siyaset/Gündem",
       "isLive": true,
       "isShort": false
@@ -112,7 +100,7 @@
     },
     {
       "id": "PEKOZ25Edt0",
-      "title": "Hrant Dink'in ailesi ve avukatları açıklama yapıyor #CANLI",
+      "title": "Hrant Dink cinayetinde 20 yıl sonra iki yeni rapor: Dink ailesi ve avukatı açıklama yapıyor #CANLI",
       "link": "https://www.youtube.com/watch?v=PEKOZ25Edt0",
       "pubDate": "2026-12-16T08:04:15+00:00",
       "thumbnail": "https://i.ytimg.com/vi/PEKOZ25Edt0/mqdefault.jpg",
@@ -190,6 +178,18 @@
       "thumbnail": "https://i.ytimg.com/vi/ONeTJFV41wU/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "fhjnQooELmg",
+      "title": "Cem Onat Kat & Yağmur Tüm & Ali Tüm / Tattoo Studio Live #13",
+      "link": "https://www.youtube.com/watch?v=fhjnQooELmg",
+      "pubDate": "2026-12-16T06:22:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fhjnQooELmg/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3545,6 +3545,18 @@
   ],
   "shorts": [
     {
+      "id": "MpB22Fk7-yw",
+      "title": "Şansal Büyüka: ''Bu isyanı yıllardır görmedim.''",
+      "link": "https://www.youtube.com/shorts/MpB22Fk7-yw",
+      "pubDate": "2026-12-16T11:14:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MpB22Fk7-yw/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "YYP-yTiS2q8",
       "title": "Murat Aşık: ''Fenerbahçe tarihinin en iyi 3 stoperinden biri.''",
       "link": "https://www.youtube.com/shorts/YYP-yTiS2q8",
@@ -3985,18 +3997,6 @@
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "uGR9Q0GBD1o",
-      "title": "Murat Zorlu: ''Keşke sezon başında gelseymiş...'' dedirteceğine inanıyorum.",
-      "link": "https://www.youtube.com/shorts/uGR9Q0GBD1o",
-      "pubDate": "2026-12-15T09:00:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uGR9Q0GBD1o/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
