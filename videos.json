@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:01:10.182909+00:00",
+  "generatedAt": "2026-12-16T23:30:50.976381+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "60vKYAabFx4",
+      "title": "TBMM'de kritik bütçe mesaisi: Cumhurbaşkanlığı ve Çalışma Bakanlığı bütçeleri kabul edildi! #CANLI",
+      "link": "https://www.youtube.com/watch?v=60vKYAabFx4",
+      "pubDate": "2026-12-16T23:21:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/60vKYAabFx4/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "fYwJFsC8CDM",
       "title": "NEW RELEASE RADAR #45 | Best New Synthwave, Synth-Pop & Electronic Music",
@@ -429,18 +441,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ohp2jqxePtw/mqdefault.jpg",
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "60vKYAabFx4",
-      "title": "TBMM'de kritik bütçe mesaisi: Cumhurbaşkanlığı ve Çalışma Bakanlığı bütçeleri kabul edildi! #CANLI",
-      "link": "https://www.youtube.com/watch?v=60vKYAabFx4",
-      "pubDate": "2026-12-16T08:00:51+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/60vKYAabFx4/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
