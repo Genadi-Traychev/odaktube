@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:30:59.672531+00:00",
+  "generatedAt": "2026-12-16T13:01:26.873851+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,78 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "vvp9Cudv1pQ",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
+      "pubDate": "2026-12-16T13:01:26.872940+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "fhjnQooELmg",
+      "title": "Peki - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=fhjnQooELmg",
+      "pubDate": "2026-12-16T13:01:26.402836+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fhjnQooELmg/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-16T13:01:25.428880+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-16T13:01:25.212250+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "60vKYAabFx4",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=60vKYAabFx4",
+      "pubDate": "2026-12-16T13:01:24.899171+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/60vKYAabFx4/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-16T13:01:24.688857+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "BshbY6gS6HY",
       "title": "Rusen Cakir medyascope - Canlı Yayın",
@@ -147,18 +219,6 @@
       "isShort": false
     },
     {
-      "id": "60vKYAabFx4",
-      "title": "TBMM'de kritik bütçe mesaisi: Cumhurbaşkanlığı ve Çalışma Bakanlığı bütçesi görüşülüyor! #CANLI",
-      "link": "https://www.youtube.com/watch?v=60vKYAabFx4",
-      "pubDate": "2026-12-16T08:00:51+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/60vKYAabFx4/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "ZmlEugWJ_tU",
       "title": "Netanyahusuz İsrail | F-35'ler bu sefer geliyor mu? | Transatlantik #CANLI",
       "link": "https://www.youtube.com/watch?v=ZmlEugWJ_tU",
@@ -214,18 +274,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ONeTJFV41wU/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "fhjnQooELmg",
-      "title": "Cem Onat Kat & Yağmur Tüm & Ali Tüm / Tattoo Studio Live #13",
-      "link": "https://www.youtube.com/watch?v=fhjnQooELmg",
-      "pubDate": "2026-12-16T06:22:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fhjnQooELmg/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -311,18 +359,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "t8JFA_6x1T0",
-      "title": "Adalet Bakanlığı ile Gençlik ve Spor Bakanlığı bütçeleri | TBMM'de bütçe görüşmeleri sürüyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=t8JFA_6x1T0",
-      "pubDate": "2026-12-15T22:57:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/t8JFA_6x1T0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -579,18 +615,6 @@
       "isShort": false
     },
     {
-      "id": "vvp9Cudv1pQ",
-      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Music",
-      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
-      "pubDate": "2026-12-15T13:13:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "pgrymZuktJk",
       "title": "Narnia: Büyücünün Yeğeni | Yeni Resmi Fragman | Netflix",
       "link": "https://www.youtube.com/watch?v=pgrymZuktJk",
@@ -656,18 +680,6 @@
       "link": "https://www.youtube.com/watch?v=fvPa53G8a44",
       "pubDate": "2026-12-15T07:47:12+00:00",
       "thumbnail": "https://i.ytimg.com/vi/fvPa53G8a44/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "1-EdpL_dxRg",
-      "title": "F'onu 35 kişi mi S'oymuş 400 kişi mi?",
-      "link": "https://www.youtube.com/watch?v=1-EdpL_dxRg",
-      "pubDate": "2026-12-15T06:30:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1-EdpL_dxRg/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
@@ -2463,6 +2475,18 @@
       "isShort": false
     },
     {
+      "id": "mUz_tHYLhUs",
+      "title": "I Tried Shopify Dropshipping For 7 Days (Realistic Results)",
+      "link": "https://www.youtube.com/watch?v=mUz_tHYLhUs",
+      "pubDate": "2026-11-03T19:45:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/mUz_tHYLhUs/mqdefault.jpg",
+      "channelId": "UCxgAuX3XZROujMmGphN_scA",
+      "channelName": "Mark Tilbury",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "kPWx_eqk4iE",
       "title": "Serbest Enerji Denklemleri | Termodinamiğin 3. Kanunu ve 4 Temel Denklemi | Metalurji Termodinamiği",
       "link": "https://www.youtube.com/watch?v=kPWx_eqk4iE",
@@ -3545,6 +3569,42 @@
   ],
   "shorts": [
     {
+      "id": "Nt0AMqp1LEs",
+      "title": "As bayrakları F-35 geliyor!",
+      "link": "https://www.youtube.com/shorts/Nt0AMqp1LEs",
+      "pubDate": "2026-12-16T12:59:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Nt0AMqp1LEs/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "BW0aO9drdOA",
+      "title": "Bakırköy Belediye Başkanı Ayşegül Ovalıoğlu AKP’ye geçecek mi? #shorts",
+      "link": "https://www.youtube.com/shorts/BW0aO9drdOA",
+      "pubDate": "2026-12-16T12:46:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/BW0aO9drdOA/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "0K46msVE_wE",
+      "title": "Şansal Büyüka: ''Osimhen hiçbir yere gitmiyor''",
+      "link": "https://www.youtube.com/shorts/0K46msVE_wE",
+      "pubDate": "2026-12-16T12:45:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0K46msVE_wE/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "fn2B9bAGJjQ",
       "title": "Hafize Ananın Zayıf Yanı #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
       "link": "https://www.youtube.com/shorts/fn2B9bAGJjQ",
@@ -3960,18 +4020,6 @@
       "thumbnail": "https://i.ytimg.com/vi/BIVrztTk48A/mqdefault.jpg",
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "w-I1519mPvM",
-      "title": "Alp Eralp | Okan Buruk'un açıklamaları üzerine | ''Özrü kabahatinden büyük gibi bir durum olmuş...''",
-      "link": "https://www.youtube.com/shorts/w-I1519mPvM",
-      "pubDate": "2026-12-15T10:00:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/w-I1519mPvM/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": true
@@ -4913,18 +4961,6 @@
       "isShort": true
     },
     {
-      "id": "hAEItR7UaPQ",
-      "title": "How Much Did GTA 6 ACTUALLY Make?",
-      "link": "https://www.youtube.com/shorts/hAEItR7UaPQ",
-      "pubDate": "2026-12-10T19:19:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hAEItR7UaPQ/mqdefault.jpg",
-      "channelId": "UCxgAuX3XZROujMmGphN_scA",
-      "channelName": "Mark Tilbury",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "L1ye-CYDbh4",
       "title": "just drive.",
       "link": "https://www.youtube.com/shorts/L1ye-CYDbh4",
@@ -5237,18 +5273,6 @@
       "isShort": true
     },
     {
-      "id": "xw8zq1c3Da4",
-      "title": "A Warning to ALL NETFLIX USERS",
-      "link": "https://www.youtube.com/shorts/xw8zq1c3Da4",
-      "pubDate": "2026-12-03T19:36:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xw8zq1c3Da4/mqdefault.jpg",
-      "channelId": "UCxgAuX3XZROujMmGphN_scA",
-      "channelName": "Mark Tilbury",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "4bVqoOjuyOM",
       "title": "COP31'de başkanlıklar sivil toplumla nasıl çalıştı? | Ümit Şahin",
       "link": "https://www.youtube.com/shorts/4bVqoOjuyOM",
@@ -5533,6 +5557,18 @@
       "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
       "channelName": "Laser Engraving 911",
       "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "bGqZcHv_1M0",
+      "title": "Kid Tries To Trick Millionaire Dad",
+      "link": "https://www.youtube.com/shorts/bGqZcHv_1M0",
+      "pubDate": "2026-11-05T14:37:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bGqZcHv_1M0/mqdefault.jpg",
+      "channelId": "UCxgAuX3XZROujMmGphN_scA",
+      "channelName": "Mark Tilbury",
+      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
