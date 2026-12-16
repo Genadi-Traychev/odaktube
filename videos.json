@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T07:01:05.149827+00:00",
+  "generatedAt": "2026-12-16T08:01:07.789649+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,13 +13,25 @@
   ],
   "live": [
     {
-      "id": "ohp2jqxePtw",
-      "title": "Mirgün Cabas - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=ohp2jqxePtw",
-      "pubDate": "2026-12-16T07:01:02.970117+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ohp2jqxePtw/mqdefault.jpg",
-      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
-      "channelName": "Mirgün Cabas",
+      "id": "BshbY6gS6HY",
+      "title": "Rusen Cakir medyascope - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=BshbY6gS6HY",
+      "pubDate": "2026-12-16T08:01:07.075066+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/BshbY6gS6HY/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "60vKYAabFx4",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=60vKYAabFx4",
+      "pubDate": "2026-12-16T08:01:06.379719+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/60vKYAabFx4/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": true,
       "isShort": false
@@ -38,6 +50,66 @@
     }
   ],
   "videos": [
+    {
+      "id": "ZUvObimA2Ys",
+      "title": "16 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
+      "link": "https://www.youtube.com/watch?v=ZUvObimA2Ys",
+      "pubDate": "2026-12-16T07:33:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZUvObimA2Ys/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "lDJkjfth-yI",
+      "title": "Petrol Düştü, Mazot Ucuzlamadı! 241 TL Nereye Gitti? Dolar, Altın ve 2027 Hesabı",
+      "link": "https://www.youtube.com/watch?v=lDJkjfth-yI",
+      "pubDate": "2026-12-16T07:01:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lDJkjfth-yI/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "E0l4PrEr4vQ",
+      "title": "''PROTESTO DEĞİLSE NEYDİ?'' | Trabzonspor Galibiyeti, Greenwood Performansı, Archie Brown, Kerem A.",
+      "link": "https://www.youtube.com/watch?v=E0l4PrEr4vQ",
+      "pubDate": "2026-12-16T07:00:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/E0l4PrEr4vQ/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ohp2jqxePtw",
+      "title": "Ekonomi Ne Durumda? 2027 Nasıl Olacak? | Şunu Bana Bir Anlat: Uğur Gürses",
+      "link": "https://www.youtube.com/watch?v=ohp2jqxePtw",
+      "pubDate": "2026-12-16T06:57:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ohp2jqxePtw/mqdefault.jpg",
+      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
+      "channelName": "Mirgün Cabas",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ONeTJFV41wU",
+      "title": "F-35 uçar, sen uçan parayı hatırla!",
+      "link": "https://www.youtube.com/watch?v=ONeTJFV41wU",
+      "pubDate": "2026-12-16T06:38:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ONeTJFV41wU/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "cubH4ZTcT9o",
       "title": "Altın 3700 USD, Borsalar sıfır, ÖTV su yok size, KANADA PANİK, İstanbul Anadolu",
@@ -119,18 +191,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "t8JFA_6x1T0",
-      "title": "Adalet Bakanlığı ile Gençlik ve Spor Bakanlığı bütçeleri | TBMM'de bütçe görüşmeleri sürüyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=t8JFA_6x1T0",
-      "pubDate": "2026-12-15T22:57:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/t8JFA_6x1T0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -412,7 +472,7 @@
     },
     {
       "id": "RqW4Xb2l9ww",
-      "title": "Dolarda Yeni Plan Ne? & Ocak'ta Faiz İner Mi? | Ömer Gencal & Murat Aysan",
+      "title": "Merkez Bankası’nın Son Kurşunu Ne? | Dolar Ve Faizde Yeni Plan | Ömer Gencal & Murat Aysan",
       "link": "https://www.youtube.com/watch?v=RqW4Xb2l9ww",
       "pubDate": "2026-12-15T14:52:33+00:00",
       "thumbnail": "https://i.ytimg.com/vi/RqW4Xb2l9ww/mqdefault.jpg",
@@ -772,7 +832,7 @@
     },
     {
       "id": "pXB2BW4yhp4",
-      "title": "Borsa ne zaman kazandıracak? Altın dibi gördü mü? & Faiz inidirimi ne zaman? | Atilla Yeşilada",
+      "title": "Borsa Ne Zaman Kazandıracak? Altın Dibi Gördü Mü? & Faiz İndirimi Ne Zaman? | Atilla Yeşilada",
       "link": "https://www.youtube.com/watch?v=pXB2BW4yhp4",
       "pubDate": "2026-12-14T14:51:25+00:00",
       "thumbnail": "https://i.ytimg.com/vi/pXB2BW4yhp4/mqdefault.jpg",
@@ -814,18 +874,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ZXpX_ybFTZI/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ML0nV_kY_RE",
-      "title": "14 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
-      "link": "https://www.youtube.com/watch?v=ML0nV_kY_RE",
-      "pubDate": "2026-12-14T07:44:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ML0nV_kY_RE/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1239,18 +1287,6 @@
       "isShort": false
     },
     {
-      "id": "sQAWji5fzUk",
-      "title": "YENİ Parti ile Kürt hareketi arasında buzlar eriyecek mi?",
-      "link": "https://www.youtube.com/watch?v=sQAWji5fzUk",
-      "pubDate": "2026-12-12T09:00:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/sQAWji5fzUk/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "NOxIgy8isDU",
       "title": "Altın Gram 6210 TL,  Siber Risk Beyaz Saray Kilitledi, Trump Küba Liderini Türkiyeye Sürmek İstiyor",
       "link": "https://www.youtube.com/watch?v=NOxIgy8isDU",
@@ -1595,18 +1631,6 @@
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "W9KeH-8d3GQ",
-      "title": "Bir Slavia maçı, bir bu maç çok aranacak! #fenerbahçe",
-      "link": "https://www.youtube.com/watch?v=W9KeH-8d3GQ",
-      "pubDate": "2026-12-10T06:00:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/W9KeH-8d3GQ/mqdefault.jpg",
-      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
-      "channelName": "Mert Aydın Spor TV",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3497,6 +3521,18 @@
   ],
   "shorts": [
     {
+      "id": "UXnB9w01dkg",
+      "title": "Italiano temposu yoktu sahada. #shorts",
+      "link": "https://www.youtube.com/shorts/UXnB9w01dkg",
+      "pubDate": "2026-12-16T08:00:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UXnB9w01dkg/mqdefault.jpg",
+      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
+      "channelName": "Mert Aydın Spor TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "gbMsiahQ8kg",
       "title": "3.600 ve 7.200 gün prim ödeyenler aynı zammı mı almalı?",
       "link": "https://www.youtube.com/shorts/gbMsiahQ8kg",
@@ -3649,6 +3685,18 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "pzeyWDn70IA",
+      "title": "Öcalan ile devlet arasında emir-komuta ilişkisi var mı? | Ruşen Çakır yorumladı #shorts",
+      "link": "https://www.youtube.com/shorts/pzeyWDn70IA",
+      "pubDate": "2026-12-15T15:45:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pzeyWDn70IA/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -3910,18 +3958,6 @@
       "link": "https://www.youtube.com/shorts/cLspgBLqq94",
       "pubDate": "2026-12-15T08:30:31+00:00",
       "thumbnail": "https://i.ytimg.com/vi/cLspgBLqq94/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "-s9xei5zQjY",
-      "title": "Alp Eralp: ''Futbolculara yönelik protestoların bize bir yararı yok. Buna son vermemiz gerekiyor''",
-      "link": "https://www.youtube.com/shorts/-s9xei5zQjY",
-      "pubDate": "2026-12-15T08:00:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-s9xei5zQjY/mqdefault.jpg",
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
@@ -4241,18 +4277,6 @@
       "isShort": true
     },
     {
-      "id": "1xk7To6fObw",
-      "title": "Hırsızlara gün doğmuş!",
-      "link": "https://www.youtube.com/shorts/1xk7To6fObw",
-      "pubDate": "2026-12-14T08:07:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1xk7To6fObw/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "-fHvmstPdTI",
       "title": "Otomotivde 330 Bin Kişinin İşi Risk Altında mı?",
       "link": "https://www.youtube.com/shorts/-fHvmstPdTI",
@@ -4309,18 +4333,6 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "coMEJWQ0No0",
-      "title": "Japon Vidası Neden Türk Vidasından Daha Avrupalı?",
-      "link": "https://www.youtube.com/shorts/coMEJWQ0No0",
-      "pubDate": "2026-12-13T17:30:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/coMEJWQ0No0/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
@@ -5077,18 +5089,6 @@
       "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
       "channelName": "RIKODISCO",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "E0qKgJlIfyo",
-      "title": "Saç Çıkaran Tarağın Sırrı #MirgünCabas #Teyit #Shorts",
-      "link": "https://www.youtube.com/shorts/E0qKgJlIfyo",
-      "pubDate": "2026-12-08T10:18:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/E0qKgJlIfyo/mqdefault.jpg",
-      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
-      "channelName": "Mirgün Cabas",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
