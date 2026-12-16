@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:01:26.873851+00:00",
+  "generatedAt": "2026-12-16T13:31:07.478152+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [
     {
+      "id": "S2cxurkI9Uc",
+      "title": "İnan Demirel - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=S2cxurkI9Uc",
+      "pubDate": "2026-12-16T13:31:06.374901+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/S2cxurkI9Uc/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
       "id": "vvp9Cudv1pQ",
       "title": "Chill Music Lab - Canlı Yayın",
       "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
@@ -21,18 +33,6 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "fhjnQooELmg",
-      "title": "Peki - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=fhjnQooELmg",
-      "pubDate": "2026-12-16T13:01:26.402836+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fhjnQooELmg/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
       "isLive": true,
       "isShort": false
     },
@@ -98,6 +98,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "0YN89bxSzHQ",
+      "title": "Hırant Dink cinayetinde 20 yıl sonra yeni iddialar. Soruşturma yeniden açılmalı. | Murat Yetkin",
+      "link": "https://www.youtube.com/watch?v=0YN89bxSzHQ",
+      "pubDate": "2026-12-16T13:02:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0YN89bxSzHQ/mqdefault.jpg",
+      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
+      "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "1Kl0kO13cY0",
       "title": "Escape | Beautiful Chill Music for Slowing Down",
@@ -274,6 +286,18 @@
       "thumbnail": "https://i.ytimg.com/vi/ONeTJFV41wU/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "fhjnQooELmg",
+      "title": "Cem Onat Kat & Yağmur Tüm & Ali Tüm / Tattoo Studio Live #13",
+      "link": "https://www.youtube.com/watch?v=fhjnQooELmg",
+      "pubDate": "2026-12-16T06:22:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fhjnQooELmg/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3569,6 +3593,18 @@
   ],
   "shorts": [
     {
+      "id": "sCeZ9ziABl8",
+      "title": "Yaptığım en ufak işte ben de yöneticimden böyle bir tepki bekliyorum.",
+      "link": "https://www.youtube.com/shorts/sCeZ9ziABl8",
+      "pubDate": "2026-12-16T13:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sCeZ9ziABl8/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "Nt0AMqp1LEs",
       "title": "As bayrakları F-35 geliyor!",
       "link": "https://www.youtube.com/shorts/Nt0AMqp1LEs",
@@ -4445,18 +4481,6 @@
       "isShort": true
     },
     {
-      "id": "zx3dBh5m_Ao",
-      "title": "Arkamda oluşan sıradan ben sorumlu değilim.",
-      "link": "https://www.youtube.com/shorts/zx3dBh5m_Ao",
-      "pubDate": "2026-12-13T14:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/zx3dBh5m_Ao/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "0iq-LYgPeVg",
       "title": "Tag Heuer tarihine geçen iki ikon!",
       "link": "https://www.youtube.com/shorts/0iq-LYgPeVg",
@@ -4781,18 +4805,6 @@
       "isShort": true
     },
     {
-      "id": "I0Eltd0oQIw",
-      "title": "Özgür Özel'in Erdoğan'dan ricası",
-      "link": "https://www.youtube.com/shorts/I0Eltd0oQIw",
-      "pubDate": "2026-12-12T07:59:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/I0Eltd0oQIw/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "tG5Ho9bVpKA",
       "title": "Nightflyer & Memory Design - Frequency Separation / Out now. Link in bio",
       "link": "https://www.youtube.com/shorts/tG5Ho9bVpKA",
@@ -5052,18 +5064,6 @@
       "thumbnail": "https://i.ytimg.com/vi/jiKcDwG1U4Y/mqdefault.jpg",
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "T0xnKRpu_z0",
-      "title": "Onlar TV’ye de yasak. Halkın haber alma hakkı giderek kısıtlanıyor. | Murat Yetkin",
-      "link": "https://www.youtube.com/shorts/T0xnKRpu_z0",
-      "pubDate": "2026-12-09T15:30:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/T0xnKRpu_z0/mqdefault.jpg",
-      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
-      "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
