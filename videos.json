@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:01:12.384888+00:00",
+  "generatedAt": "2026-12-16T18:30:57.338785+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,8 +11,45 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "ATwnTZwRZ9A",
+      "title": "Hilmi Hacaloğlu - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=ATwnTZwRZ9A",
+      "pubDate": "2026-12-16T18:30:57.102837+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ATwnTZwRZ9A/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
+    {
+      "id": "ttdfuE087oo",
+      "title": "Almanya'da AfD Farkı Açıyor! Anketlerde Birinci Parti... I 16 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=ttdfuE087oo",
+      "pubDate": "2026-12-16T18:15:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ttdfuE087oo/mqdefault.jpg",
+      "channelId": "UCMPlontdgRVRzTp47rOef2g",
+      "channelName": "Oktan Erdikmen",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Vyytf_Nw8gM",
+      "title": "Türkiye ne izliyor? Haberleri nereden alıyor? İki farklı Türkiye | KONDA araştırması | Yeni Arayış",
+      "link": "https://www.youtube.com/watch?v=Vyytf_Nw8gM",
+      "pubDate": "2026-12-16T18:00:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Vyytf_Nw8gM/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "TPeAz0PKTwA",
       "title": "GALATASARAY - ALANYASPOR MAÇI NE OLUR? | Kusursuz Kapanış İçin! | Maç Önü",
@@ -158,18 +195,6 @@
       "isShort": false
     },
     {
-      "id": "s3XtTu0SwPQ",
-      "title": "Göztepe - Konyaspor | 15. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=s3XtTu0SwPQ",
-      "pubDate": "2026-12-16T16:00:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/s3XtTu0SwPQ/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "0zHk1gxldks",
       "title": "Erdoğan, Trump’tan istediğini aldı mı? G20 Zirvesi’nin iç siyasete etkisi | 5 Soru 10 Cevap",
       "link": "https://www.youtube.com/watch?v=0zHk1gxldks",
@@ -194,18 +219,6 @@
       "isShort": false
     },
     {
-      "id": "cYkEreyt-Pw",
-      "title": "İngiltere Premier League'de 15. Haftanın Bütün Golleri | 2026/27",
-      "link": "https://www.youtube.com/watch?v=cYkEreyt-Pw",
-      "pubDate": "2026-12-16T15:27:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/cYkEreyt-Pw/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "OJOP8umg-H0",
       "title": "ONUACHU AYRILACAK MI? Fenerbahçe 3-1 Trabzonspor, İlk 8 İhtimali, Salah Ne Zaman Dönecek? | Fırtına",
       "link": "https://www.youtube.com/watch?v=OJOP8umg-H0",
@@ -225,18 +238,6 @@
       "thumbnail": "https://i.ytimg.com/vi/UXPuZZul-tM/mqdefault.jpg",
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "xX5kBwaFVWw",
-      "title": "Çaykur Rizespor - Başakşehir | 15. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=xX5kBwaFVWw",
-      "pubDate": "2026-12-16T15:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xX5kBwaFVWw/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -345,18 +346,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ohp2jqxePtw/mqdefault.jpg",
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "PEKOZ25Edt0",
-      "title": "Hrant Dink cinayetinde 20 yıl sonra iki yeni rapor: Dink ailesi ve avukatı açıklama yapıyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=PEKOZ25Edt0",
-      "pubDate": "2026-12-16T08:04:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PEKOZ25Edt0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1610,18 +1599,6 @@
       "isShort": false
     },
     {
-      "id": "WSOnTBOaXVU",
-      "title": "Almanya'da Artık Herkes Organ Bağışçısı!  10 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=WSOnTBOaXVU",
-      "pubDate": "2026-12-10T17:46:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WSOnTBOaXVU/mqdefault.jpg",
-      "channelId": "UCMPlontdgRVRzTp47rOef2g",
-      "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "xr8d_ZyUj94",
       "title": "Dervişoğlu: listeler çok kişinin elinde Özel: isimlerin peşindeyiz | Murat Yetkin",
       "link": "https://www.youtube.com/watch?v=xr8d_ZyUj94",
@@ -1774,18 +1751,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "RGoBc-EZK6w",
-      "title": "Fon Vurgunundan Kaç milletvekili Yararlandı? Asgari Ücret Açlık Sınırını Aşacak mı? #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=RGoBc-EZK6w",
-      "pubDate": "2026-12-09T08:22:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/RGoBc-EZK6w/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3519,6 +3484,42 @@
     }
   ],
   "shorts": [
+    {
+      "id": "1EkEtg4I0f8",
+      "title": "⚽ Quentin Ndjantou'nun skoru belirleyen harika golü! #shorts #parissaintgermain",
+      "link": "https://www.youtube.com/shorts/1EkEtg4I0f8",
+      "pubDate": "2026-12-16T18:19:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1EkEtg4I0f8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "AgGGstGRhn8",
+      "title": "Samet Akaydin: \"İlk hedefimiz ilk 8'in içerisinde yer almak. Bunun için sahaya çıkacağız\" #shorts",
+      "link": "https://www.youtube.com/shorts/AgGGstGRhn8",
+      "pubDate": "2026-12-16T18:15:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/AgGGstGRhn8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "yw864WPjAck",
+      "title": "Thomas Reis: \"Yarın belki ilk kez Salah olmadan oynayacağız\" #shorts #trabzonspor #salah",
+      "link": "https://www.youtube.com/shorts/yw864WPjAck",
+      "pubDate": "2026-12-16T18:14:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/yw864WPjAck/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "zYJxI6hLbzQ",
       "title": "🤔 Güney Kore'deki \"rüya satın alma\" batıl inancını biliyor muydunuz?",
