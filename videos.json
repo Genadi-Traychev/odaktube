@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:31:00.444321+00:00",
+  "generatedAt": "2026-12-16T17:01:27.653183+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "Hf7qhJKpe5k",
+      "title": "AKP nasıl rayından çıktı? Hüseyin Kocabıyık Erdoğan’a yazdığı 3 mektubu anlattı | Dünya Alem",
+      "link": "https://www.youtube.com/watch?v=Hf7qhJKpe5k",
+      "pubDate": "2026-12-16T17:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Hf7qhJKpe5k/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "BshbY6gS6HY",
+      "title": "Transatlantik: Netanyahusuz İsrail | F-35'ler bu sefer geliyor mu?",
+      "link": "https://www.youtube.com/watch?v=BshbY6gS6HY",
+      "pubDate": "2026-12-16T16:32:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/BshbY6gS6HY/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "zr-7CEllpVo",
       "title": "Made in Europe! 30 Yıllık Ortaklık Bitiyor mu? & Otomobil Sektörü Ölecek Mi? | Hakan Doğu",
@@ -243,18 +267,6 @@
       "isShort": false
     },
     {
-      "id": "Hf7qhJKpe5k",
-      "title": "AKP nasıl rayından çıktı? Hüseyin Kocabıyık Erdoğan’a yazdığı 3 mektubu anlattı | Dünya Alem",
-      "link": "https://www.youtube.com/watch?v=Hf7qhJKpe5k",
-      "pubDate": "2026-12-16T12:18:40+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Hf7qhJKpe5k/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "1Kl0kO13cY0",
       "title": "Escape | Beautiful Chill Music for Slowing Down",
       "link": "https://www.youtube.com/watch?v=1Kl0kO13cY0",
@@ -322,18 +334,6 @@
       "thumbnail": "https://i.ytimg.com/vi/PEKOZ25Edt0/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "BshbY6gS6HY",
-      "title": "Transatlantik: Netanyahusuz İsrail | F-35'ler bu sefer geliyor mu?",
-      "link": "https://www.youtube.com/watch?v=BshbY6gS6HY",
-      "pubDate": "2026-12-16T07:57:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BshbY6gS6HY/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
