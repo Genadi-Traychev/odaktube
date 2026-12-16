@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:30:57.718433+00:00",
+  "generatedAt": "2026-12-16T20:01:09.161099+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "ZmlEugWJ_tU",
+      "title": "Netanyahusuz İsrail | F-35'ler bu sefer geliyor mu? | Transatlantik #CANLI",
+      "link": "https://www.youtube.com/watch?v=ZmlEugWJ_tU",
+      "pubDate": "2026-12-16T19:44:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZmlEugWJ_tU/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "9xfmMke-uyo",
       "title": "Taraftar Bu Hafta Fenerbahçe - Trabzonspor Maçında | Taraftar 2026/2027 #20",
@@ -381,18 +393,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ohp2jqxePtw/mqdefault.jpg",
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ZmlEugWJ_tU",
-      "title": "Netanyahusuz İsrail | F-35'ler bu sefer geliyor mu? | Transatlantik #CANLI",
-      "link": "https://www.youtube.com/watch?v=ZmlEugWJ_tU",
-      "pubDate": "2026-12-16T07:52:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ZmlEugWJ_tU/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3484,6 +3484,18 @@
   ],
   "shorts": [
     {
+      "id": "d5230gn78JY",
+      "title": "Some advice from one of our own ❤️",
+      "link": "https://www.youtube.com/shorts/d5230gn78JY",
+      "pubDate": "2026-12-16T20:00:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/d5230gn78JY/mqdefault.jpg",
+      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
+      "channelName": "Sofar Sounds",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "rVeEWTMuYpY",
       "title": "Aslı Tunç’tan Gülse Birsel’e yönelik eleştirilere yanıt: “Bunlar çok absürt eleştiriler” #shorts",
       "link": "https://www.youtube.com/shorts/rVeEWTMuYpY",
@@ -4847,18 +4859,6 @@
       "thumbnail": "https://i.ytimg.com/vi/pZhSPqmOmiQ/mqdefault.jpg",
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "tfUZRro-rOI",
-      "title": "@katiegregson-macleod6245 describes what it was like to reach early streaming success",
-      "link": "https://www.youtube.com/shorts/tfUZRro-rOI",
-      "pubDate": "2026-12-11T23:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tfUZRro-rOI/mqdefault.jpg",
-      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
-      "channelName": "Sofar Sounds",
       "category": "Müzik",
       "isLive": false,
       "isShort": true
