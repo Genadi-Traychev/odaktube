@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:01:07.789649+00:00",
+  "generatedAt": "2026-12-16T08:31:04.816636+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -25,18 +25,6 @@
       "isShort": false
     },
     {
-      "id": "60vKYAabFx4",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=60vKYAabFx4",
-      "pubDate": "2026-12-16T08:01:06.379719+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/60vKYAabFx4/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
       "id": "fhjnQooELmg",
       "title": "Peki - Canlı Yayın",
       "link": "https://www.youtube.com/watch?v=fhjnQooELmg",
@@ -50,6 +38,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "clb5yaStoEY",
+      "title": "Erling Haaland, ManU Düşer Mi, Kaptan Odegaard, Doğum Saati | Premier Express #14",
+      "link": "https://www.youtube.com/watch?v=clb5yaStoEY",
+      "pubDate": "2026-12-16T08:26:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/clb5yaStoEY/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "PEKOZ25Edt0",
+      "title": "Hrant Dink'in ailesi ve avukatları açıklama yapıyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=PEKOZ25Edt0",
+      "pubDate": "2026-12-16T08:04:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PEKOZ25Edt0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "60vKYAabFx4",
+      "title": "TBMM'de kritik bütçe mesaisi: Cumhurbaşkanlığı ve Çalışma Bakanlığı bütçesi görüşülüyor! #CANLI",
+      "link": "https://www.youtube.com/watch?v=60vKYAabFx4",
+      "pubDate": "2026-12-16T08:00:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/60vKYAabFx4/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "ZUvObimA2Ys",
       "title": "16 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
@@ -356,18 +380,6 @@
       "link": "https://www.youtube.com/watch?v=DBzUrqW5HOE",
       "pubDate": "2026-12-15T17:00:10+00:00",
       "thumbnail": "https://i.ytimg.com/vi/DBzUrqW5HOE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "22C-UsFb_HI",
-      "title": "Özgür Özel'den Mardin Büyükşehir Belediyesi'nde Ahmet Türk'e ziyaret #CANLI",
-      "link": "https://www.youtube.com/watch?v=22C-UsFb_HI",
-      "pubDate": "2026-12-15T16:41:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/22C-UsFb_HI/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -3521,6 +3533,18 @@
   ],
   "shorts": [
     {
+      "id": "abKh81NANCo",
+      "title": "Bizim yerli malımız yok ki Yerli Malı Haftası kutlayalım!",
+      "link": "https://www.youtube.com/shorts/abKh81NANCo",
+      "pubDate": "2026-12-16T08:04:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/abKh81NANCo/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "UXnB9w01dkg",
       "title": "Italiano temposu yoktu sahada. #shorts",
       "link": "https://www.youtube.com/shorts/UXnB9w01dkg",
@@ -3689,18 +3713,6 @@
       "isShort": true
     },
     {
-      "id": "pzeyWDn70IA",
-      "title": "Öcalan ile devlet arasında emir-komuta ilişkisi var mı? | Ruşen Çakır yorumladı #shorts",
-      "link": "https://www.youtube.com/shorts/pzeyWDn70IA",
-      "pubDate": "2026-12-15T15:45:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pzeyWDn70IA/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "0n-lZapAwM0",
       "title": "Erdoğan efsaneleri ve gerçekler",
       "link": "https://www.youtube.com/shorts/0n-lZapAwM0",
@@ -3757,18 +3769,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "ANerx2CVrMQ",
-      "title": "🔴🔵 Mohamed Salah'ın golü #shorts #beinteknik",
-      "link": "https://www.youtube.com/shorts/ANerx2CVrMQ",
-      "pubDate": "2026-12-15T12:59:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ANerx2CVrMQ/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -4248,18 +4248,6 @@
       "thumbnail": "https://i.ytimg.com/vi/HxgUmn58r2o/mqdefault.jpg",
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "2F41E-ROCF8",
-      "title": "Koca Koç, bir FatBetSayKay etmiyor!",
-      "link": "https://www.youtube.com/shorts/2F41E-ROCF8",
-      "pubDate": "2026-12-14T09:28:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2F41E-ROCF8/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
