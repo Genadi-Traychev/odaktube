@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:30:59.105410+00:00",
+  "generatedAt": "2026-12-16T07:01:05.149827+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "ohp2jqxePtw",
+      "title": "Mirgün Cabas - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=ohp2jqxePtw",
+      "pubDate": "2026-12-16T07:01:02.970117+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ohp2jqxePtw/mqdefault.jpg",
+      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
+      "channelName": "Mirgün Cabas",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "fhjnQooELmg",
       "title": "Peki - Canlı Yayın",
