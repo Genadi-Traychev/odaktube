@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:01:12.375452+00:00",
+  "generatedAt": "2026-12-16T12:30:59.672531+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "1Kl0kO13cY0",
+      "title": "Escape | Beautiful Chill Music for Slowing Down",
+      "link": "https://www.youtube.com/watch?v=1Kl0kO13cY0",
+      "pubDate": "2026-12-16T12:00:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1Kl0kO13cY0/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "Iv1N1W5IZ0A",
       "title": "Kocaelispor - Gençlerbirliği | 15. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
@@ -56,6 +68,18 @@
       "link": "https://www.youtube.com/watch?v=AIUyphjnKZQ",
       "pubDate": "2026-12-16T10:00:15+00:00",
       "thumbnail": "https://i.ytimg.com/vi/AIUyphjnKZQ/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "yQz4_GKpZxQ",
+      "title": "S-400 ve F-35'ler konusunda kafası karışıklar için kılavuz | Sinan Ülgen anlatıyor",
+      "link": "https://www.youtube.com/watch?v=yQz4_GKpZxQ",
+      "pubDate": "2026-12-16T09:19:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/yQz4_GKpZxQ/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -346,18 +370,6 @@
       "thumbnail": "https://i.ytimg.com/vi/I8WghjhSAKQ/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "v8PDGltis88",
-      "title": "Türkiye neden yoksul? 'Köylülük' ve kalkınma çıkmazı | Mehmet Altan | Sağduyu",
-      "link": "https://www.youtube.com/watch?v=v8PDGltis88",
-      "pubDate": "2026-12-15T19:00:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/v8PDGltis88/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1420,7 +1432,7 @@
     },
     {
       "id": "HXQunylHinQ",
-      "title": "2027'de Nasıl Daha Çok Para Kazanabiliriz? Sıfırdan Başlayanlar İçin 8 İş Modeli",
+      "title": "Mevcut İşinizi Bırakmadan Yeni Gelir Oluşturmanın 8 Yolu!",
       "link": "https://www.youtube.com/watch?v=HXQunylHinQ",
       "pubDate": "2026-12-11T14:30:05+00:00",
       "thumbnail": "https://i.ytimg.com/vi/HXQunylHinQ/mqdefault.jpg",
@@ -1967,18 +1979,6 @@
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "BSKq-1Trkos",
-      "title": "music that will get you to flowstate. | pomodoro 50/10 focus session",
-      "link": "https://www.youtube.com/watch?v=BSKq-1Trkos",
-      "pubDate": "2026-12-04T15:14:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BSKq-1Trkos/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3545,6 +3545,30 @@
   ],
   "shorts": [
     {
+      "id": "fn2B9bAGJjQ",
+      "title": "Hafize Ananın Zayıf Yanı #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
+      "link": "https://www.youtube.com/shorts/fn2B9bAGJjQ",
+      "pubDate": "2026-12-16T12:00:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fn2B9bAGJjQ/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "4BiD6uyMvY4",
+      "title": "Murat Aşık: ''Kerem neden içeri gitti?''",
+      "link": "https://www.youtube.com/shorts/4BiD6uyMvY4",
+      "pubDate": "2026-12-16T12:00:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4BiD6uyMvY4/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "OrdhcHebcvo",
       "title": "13 bin ton buğday nerede? | Deniz Zeyrek",
       "link": "https://www.youtube.com/shorts/OrdhcHebcvo",
@@ -3965,18 +3989,6 @@
       "isShort": true
     },
     {
-      "id": "nuUluXFs7nc",
-      "title": "Beşiktaş'ın devre arasında yapacağı transferlerin önemi | Bora Beyzade",
-      "link": "https://www.youtube.com/shorts/nuUluXFs7nc",
-      "pubDate": "2026-12-15T09:30:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nuUluXFs7nc/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "lPcLcSlsIhU",
       "title": "Gülmezsek delireceğiz!",
       "link": "https://www.youtube.com/shorts/lPcLcSlsIhU",
@@ -4249,18 +4261,6 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Ce71KLLyeJM",
-      "title": "Ama İçine Düşer #shorts #sütkardeşler #kemalsunal #halitakçatepe #şenerşen",
-      "link": "https://www.youtube.com/shorts/Ce71KLLyeJM",
-      "pubDate": "2026-12-14T12:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ce71KLLyeJM/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
