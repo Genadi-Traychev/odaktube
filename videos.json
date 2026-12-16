@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:31:02.087037+00:00",
+  "generatedAt": "2026-12-16T18:01:12.384888+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,20 +11,7 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
-    {
-      "id": "pt-aWDknWuU",
-      "title": "Daktilo1984 - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=pt-aWDknWuU",
-      "pubDate": "2026-12-16T16:30:58.995413+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pt-aWDknWuU/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    }
-  ],
+  "live": [],
   "videos": [
     {
       "id": "TPeAz0PKTwA",
@@ -119,6 +106,18 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "pt-aWDknWuU",
+      "title": "Elektronik Oy Tartışmaları | Şule Özsoy Boyunsuz | Özel Yayın",
+      "link": "https://www.youtube.com/watch?v=pt-aWDknWuU",
+      "pubDate": "2026-12-16T16:14:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pt-aWDknWuU/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
