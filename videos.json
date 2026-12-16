@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:30:55.188957+00:00",
+  "generatedAt": "2026-12-16T05:30:59.261839+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,8 +11,57 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "HyhPgXHZ9L4",
+      "title": "Onur Alp Yılmaz - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=HyhPgXHZ9L4",
+      "pubDate": "2026-12-16T05:30:59.260982+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HyhPgXHZ9L4/mqdefault.jpg",
+      "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
+      "channelName": "Onur Alp Yılmaz",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
+    {
+      "id": "cubH4ZTcT9o",
+      "title": "Altın 3700 USD, Borsalar sıfır, ÖTV su yok size, KANADA PANİK, İstanbul Anadolu",
+      "link": "https://www.youtube.com/watch?v=cubH4ZTcT9o",
+      "pubDate": "2026-12-16T05:15:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/cubH4ZTcT9o/mqdefault.jpg",
+      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
+      "channelName": "Cihat E. Çiçek",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "4tl5mggKso0",
+      "title": "DEM Parti-CHP ittifakı spekülasyonları | Ruşen Çakır yorumluyor",
+      "link": "https://www.youtube.com/watch?v=4tl5mggKso0",
+      "pubDate": "2026-12-16T04:30:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4tl5mggKso0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Ep9F0MhawLA",
+      "title": "DEM Parti-CHP ittifakı spekülasyonları",
+      "link": "https://www.youtube.com/watch?v=Ep9F0MhawLA",
+      "pubDate": "2026-12-16T04:30:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ep9F0MhawLA/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "76jopa0tD_c",
       "title": "Fon krizi: 678 şüpheli, MHP’li Yıldız’ın çağrısı! Kayıp buğday, asgari ücret ve faiz | Deniz Zeyrek",
@@ -382,6 +431,18 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "vvp9Cudv1pQ",
+      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Radio",
+      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
+      "pubDate": "2026-12-15T13:13:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -866,18 +927,6 @@
       "isShort": false
     },
     {
-      "id": "YAqTvR-iBzk",
-      "title": "Made in Europe Kapısında Kaldık: Suç Brüksel'de mi, Ankara'da mı?",
-      "link": "https://www.youtube.com/watch?v=YAqTvR-iBzk",
-      "pubDate": "2026-12-13T15:16:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/YAqTvR-iBzk/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "PjNGhpk-RoM",
       "title": "KAYIPSIZ GEÇİLDİ! | EYÜPSPOR 0-4 GALATASARAY | DAKİKA DAKİKA ANALİZ",
       "link": "https://www.youtube.com/watch?v=PjNGhpk-RoM",
@@ -1258,18 +1307,6 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "SxrfefVq-uw",
-      "title": "Haftaya Bakış (344): Deniz Yavuzyılmaz'ın istifası  | Gözler Manisa'da | Kayyımlara veda mı?",
-      "link": "https://www.youtube.com/watch?v=SxrfefVq-uw",
-      "pubDate": "2026-12-11T14:38:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/SxrfefVq-uw/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1658,18 +1695,6 @@
       "isShort": false
     },
     {
-      "id": "kLF1XhCJ4KY",
-      "title": "Altın Gram 6250 TL Gümüş 81 Dolares 51, Gece Yarısı  Ekspresi Yolda, Siber Elma Houthi Riyad'ı Vurdu",
-      "link": "https://www.youtube.com/watch?v=kLF1XhCJ4KY",
-      "pubDate": "2026-12-09T06:08:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/kLF1XhCJ4KY/mqdefault.jpg",
-      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
-      "channelName": "Cihat E. Çiçek",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "heVTX-ri2mE",
       "title": "Dış Politikanın Muhasebesi | Çavuşesku'nun Termometresi #333",
       "link": "https://www.youtube.com/watch?v=heVTX-ri2mE",
@@ -1941,18 +1966,6 @@
       "thumbnail": "https://i.ytimg.com/vi/V8BxmFLDKtU/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "NiAkcWCDjao",
-      "title": "Trump'ın S-400 açıklaması, İmamoğlu'nun diploması | 2 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=NiAkcWCDjao",
-      "pubDate": "2026-12-02T18:23:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NiAkcWCDjao/mqdefault.jpg",
-      "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
-      "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3460,6 +3473,18 @@
   ],
   "shorts": [
     {
+      "id": "gbMsiahQ8kg",
+      "title": "3.600 ve 7.200 gün prim ödeyenler aynı zammı mı almalı?",
+      "link": "https://www.youtube.com/shorts/gbMsiahQ8kg",
+      "pubDate": "2026-12-16T05:00:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gbMsiahQ8kg/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "EwhXPmMuOME",
       "title": "What's your guilty pleasure song?! We won't tell anyone 🤫😂",
       "link": "https://www.youtube.com/shorts/EwhXPmMuOME",
@@ -3600,18 +3625,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "pzeyWDn70IA",
-      "title": "Öcalan ile devlet arasında emir-komuta ilişkisi var mı? | Ruşen Çakır yorumladı #shorts",
-      "link": "https://www.youtube.com/shorts/pzeyWDn70IA",
-      "pubDate": "2026-12-15T15:45:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pzeyWDn70IA/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
