@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:31:01.620659+00:00",
+  "generatedAt": "2026-12-17T17:01:06.393520+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -47,21 +47,69 @@
       "category": "Spor",
       "isLive": true,
       "isShort": false
-    },
-    {
-      "id": "KfOKc4IxtcE",
-      "title": "Eski Açık - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=KfOKc4IxtcE",
-      "pubDate": "2026-12-17T07:31:00.743860+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KfOKc4IxtcE/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "YfzLEoOi_3g",
+      "title": "Ben Nişanlıyım Abi - Yalancı Yarim",
+      "link": "https://www.youtube.com/watch?v=YfzLEoOi_3g",
+      "pubDate": "2026-12-17T17:00:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YfzLEoOi_3g/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "As0r9Y4kG8s",
+      "title": "DEM Parti kilit aktöre mi dönüştü, hareket alanı mı daraldı? | Açık Oturum",
+      "link": "https://www.youtube.com/watch?v=As0r9Y4kG8s",
+      "pubDate": "2026-12-17T17:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/As0r9Y4kG8s/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "I3UryO25WMU",
+      "title": "Irak ve İsrail'deki gelişmeler Kürtleri ve Türkiye'deki süreci nasıl etkileyebilir? | Ceng Sağnıç",
+      "link": "https://www.youtube.com/watch?v=I3UryO25WMU",
+      "pubDate": "2026-12-17T16:42:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/I3UryO25WMU/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "73MAuOYstQA",
+      "title": "Hull City Rüyası, Burak Yılmaz, Avengers: Doomsday Yorumu, Trent & Dumfries | Atıf Bey Sokak #16",
+      "link": "https://www.youtube.com/watch?v=73MAuOYstQA",
+      "pubDate": "2026-12-17T16:40:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/73MAuOYstQA/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "YO62YIqewkI",
+      "title": "Mardin 1969 Spor - Sarıyer | 17. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=YO62YIqewkI",
+      "pubDate": "2026-12-17T16:34:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YO62YIqewkI/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "lg345YHJWok",
       "title": "37 dk'da Mukavemet Hazırlık Sorularıyla Finale Hazırlan",
@@ -88,7 +136,7 @@
     },
     {
       "id": "rhfBobFBf-Q",
-      "title": "2027 Zam Stratejisi Belli Oldu! Asgari Ücret, Doğalgaz Tarifesi ve Buğday Vurgunu | Erdal Sağlam",
+      "title": "Ekonomi Çorbaya Döndü! | Erken Zamlar, Doğalgaz Tarifesi, Asgari Ücret | Erdal Sağlam, Semih Sakallı",
       "link": "https://www.youtube.com/watch?v=rhfBobFBf-Q",
       "pubDate": "2026-12-17T16:09:33+00:00",
       "thumbnail": "https://i.ytimg.com/vi/rhfBobFBf-Q/mqdefault.jpg",
@@ -219,18 +267,6 @@
       "isShort": false
     },
     {
-      "id": "As0r9Y4kG8s",
-      "title": "DEM Parti kilit aktöre mi dönüştü, hareket alanı mı daraldı? | Açık Oturum",
-      "link": "https://www.youtube.com/watch?v=As0r9Y4kG8s",
-      "pubDate": "2026-12-17T11:50:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/As0r9Y4kG8s/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Y1O0pQdaw-4",
       "title": "Soft Snowfall | Refined Chill House for Deep Work & Coding",
       "link": "https://www.youtube.com/watch?v=Y1O0pQdaw-4",
@@ -303,14 +339,14 @@
       "isShort": false
     },
     {
-      "id": "HcPLi8iGMc0",
-      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=HcPLi8iGMc0",
-      "pubDate": "2026-12-17T07:35:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HcPLi8iGMc0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
+      "id": "KfOKc4IxtcE",
+      "title": "SANE HULL CITY'E Mİ GİDİYOR, SOL STOPER GELECEK Mİ? | Galatasaray vs Alanyaspor Maça Doğru",
+      "link": "https://www.youtube.com/watch?v=KfOKc4IxtcE",
+      "pubDate": "2026-12-17T07:26:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KfOKc4IxtcE/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -855,18 +891,6 @@
       "isShort": false
     },
     {
-      "id": "h9LCWUgGZJY",
-      "title": "Roma Derbisi İncelemesi: Lazio 2-1 Roma, Birebir Baskı, Zaccagni, Namağlup Lider | MasterClass #08",
-      "link": "https://www.youtube.com/watch?v=h9LCWUgGZJY",
-      "pubDate": "2026-12-15T18:00:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/h9LCWUgGZJY/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "l27FOi-Kimc",
       "title": "Almanya Başbakanı Merz:Yeni Finans Krizi Gelecek! I 15 Aralık 2026",
       "link": "https://www.youtube.com/watch?v=l27FOi-Kimc",
@@ -886,30 +910,6 @@
       "thumbnail": "https://i.ytimg.com/vi/HxoTTU38lw0/mqdefault.jpg",
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "OtgWPrzYiQk",
-      "title": "Buranın Yeni Ağası Benim | Hababam Sınıfı Dokuz Doğuruyor",
-      "link": "https://www.youtube.com/watch?v=OtgWPrzYiQk",
-      "pubDate": "2026-12-15T17:00:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OtgWPrzYiQk/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "xDDG7BEsDCw",
-      "title": "Boston-San Antonio Finali, Wembanyama, Curry, Cedric Coward I Amerikan Mutfak #23",
-      "link": "https://www.youtube.com/watch?v=xDDG7BEsDCw",
-      "pubDate": "2026-12-15T16:00:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xDDG7BEsDCw/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -994,18 +994,6 @@
       "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "pgrymZuktJk",
-      "title": "Narnia: Büyücünün Yeğeni | Yeni Resmi Fragman | Netflix",
-      "link": "https://www.youtube.com/watch?v=pgrymZuktJk",
-      "pubDate": "2026-12-15T13:00:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pgrymZuktJk/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
       "category": "Müzik",
       "isLive": false,
       "isShort": false
@@ -1535,18 +1523,6 @@
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "zp0HeUXCb5k",
-      "title": "Almanya'da Büyük Değişiklikler! Eş Sigortası Kalkıyor... I 11 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=zp0HeUXCb5k",
-      "pubDate": "2026-12-11T18:14:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/zp0HeUXCb5k/mqdefault.jpg",
-      "channelId": "UCMPlontdgRVRzTp47rOef2g",
-      "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3509,6 +3485,54 @@
   ],
   "shorts": [
     {
+      "id": "QimFuCtSB0E",
+      "title": "Gitarın girişinden itibaren beni ayağa kaldıran bir sahne.",
+      "link": "https://www.youtube.com/shorts/QimFuCtSB0E",
+      "pubDate": "2026-12-17T17:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QimFuCtSB0E/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "2IyBquZ3RRk",
+      "title": "Japonya var, Bursa neden yok? AB’nin %75 hesabı",
+      "link": "https://www.youtube.com/shorts/2IyBquZ3RRk",
+      "pubDate": "2026-12-17T16:45:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2IyBquZ3RRk/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "pQ4Y-YdBWJg",
+      "title": "Almanya'da temizlik bezinin bile kuralı var",
+      "link": "https://www.youtube.com/shorts/pQ4Y-YdBWJg",
+      "pubDate": "2026-12-17T16:40:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pQ4Y-YdBWJg/mqdefault.jpg",
+      "channelId": "UCMPlontdgRVRzTp47rOef2g",
+      "channelName": "Oktan Erdikmen",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "WiOC2mmTBfs",
+      "title": "🏀 Çift maç haftasında ikinci perde! | #shorts",
+      "link": "https://www.youtube.com/shorts/WiOC2mmTBfs",
+      "pubDate": "2026-12-17T16:38:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WiOC2mmTBfs/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "Y_WOmg3pHe4",
       "title": "Hrant Dink’i kim(ler) öldürdü? Ogün Samast tek tetikçi değil miydi? #shorts",
       "link": "https://www.youtube.com/shorts/Y_WOmg3pHe4",
@@ -3862,18 +3886,6 @@
       "link": "https://www.youtube.com/shorts/AgGGstGRhn8",
       "pubDate": "2026-12-16T18:15:59+00:00",
       "thumbnail": "https://i.ytimg.com/vi/AgGGstGRhn8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "yw864WPjAck",
-      "title": "Thomas Reis: \"Yarın belki ilk kez Salah olmadan oynayacağız\" #shorts #trabzonspor #salah",
-      "link": "https://www.youtube.com/shorts/yw864WPjAck",
-      "pubDate": "2026-12-16T18:14:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/yw864WPjAck/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -4273,18 +4285,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "9BpBF85x5MM",
-      "title": "Asgari Ücrete %25 Zam Gelirse Alım Gücü Sadece 200 TL mi Artar?",
-      "link": "https://www.youtube.com/shorts/9BpBF85x5MM",
-      "pubDate": "2026-12-15T12:00:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9BpBF85x5MM/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
