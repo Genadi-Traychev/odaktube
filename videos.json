@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:01:10.981140+00:00",
+  "generatedAt": "2026-12-17T10:31:01.637998+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -39,6 +39,18 @@
   ],
   "videos": [
     {
+      "id": "VOhpNItQWao",
+      "title": "Meclis'te \"Millet aç aç\" Sesleri: Seçim Yılı mı Geliyor? #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=VOhpNItQWao",
+      "pubDate": "2026-12-17T10:22:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VOhpNItQWao/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "jfGLZKjUznk",
       "title": "BUENDIA ARANAN PROFİL Mİ? | Fenerbahçe 3-1 Trabzonspor, Greenwood & Archie Brown, Emre Belözoğlu",
       "link": "https://www.youtube.com/watch?v=jfGLZKjUznk",
@@ -47,18 +59,6 @@
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "VOhpNItQWao",
-      "title": "Meclis'te \"Millet aç aç\" Sesleri: Seçim Yılı mı Geliyor? #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=VOhpNItQWao",
-      "pubDate": "2026-12-17T08:44:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VOhpNItQWao/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
