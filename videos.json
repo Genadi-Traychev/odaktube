@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:31:03.928093+00:00",
+  "generatedAt": "2026-12-17T10:01:10.981140+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "VOhpNItQWao",
-      "title": "Hilmi Hacaloğlu - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=VOhpNItQWao",
-      "pubDate": "2026-12-17T09:01:06.839777+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VOhpNItQWao/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "kdw6orFm-RM",
       "title": "Sports Digitale - Canlı Yayın",
@@ -59,6 +47,18 @@
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "VOhpNItQWao",
+      "title": "Meclis'te \"Millet aç aç\" Sesleri: Seçim Yılı mı Geliyor? #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=VOhpNItQWao",
+      "pubDate": "2026-12-17T08:44:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VOhpNItQWao/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3557,6 +3557,18 @@
   ],
   "shorts": [
     {
+      "id": "I-MWvhO_li0",
+      "title": "Ekrem İmamoğlu’nun diploma mücadelesi seçmende karşılık buluyor mu?",
+      "link": "https://www.youtube.com/shorts/I-MWvhO_li0",
+      "pubDate": "2026-12-17T10:00:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/I-MWvhO_li0/mqdefault.jpg",
+      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
+      "channelName": "Stüdyo Recap",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "rng7aN81ado",
       "title": "İktidarın ve Fon Mağdurlarının Hesabı Neden Tutmuyor? - Uğur Gürses #shorts  #ekonomi #uğurgürses",
       "link": "https://www.youtube.com/shorts/rng7aN81ado",
@@ -5197,18 +5209,6 @@
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "gDZUW-FS0zs",
-      "title": "KKTC'de iktidar değişimi kapısı açılıyor mu?",
-      "link": "https://www.youtube.com/shorts/gDZUW-FS0zs",
-      "pubDate": "2026-12-05T10:26:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gDZUW-FS0zs/mqdefault.jpg",
-      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
-      "channelName": "Stüdyo Recap",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
