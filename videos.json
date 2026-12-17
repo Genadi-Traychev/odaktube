@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:01:06.393520+00:00",
+  "generatedAt": "2026-12-17T17:31:00.847590+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "icbDY-nypQo",
+      "title": "Maçtayız - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=icbDY-nypQo",
+      "pubDate": "2026-12-17T17:30:58.242941+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/icbDY-nypQo/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "KKLcm7xO1X0",
       "title": "Socrates Dergi - Canlı Yayın",
@@ -70,6 +82,30 @@
       "thumbnail": "https://i.ytimg.com/vi/As0r9Y4kG8s/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Y0THacKL1t0",
+      "title": "Gaziantep FK - Beşiktaş | 15. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=Y0THacKL1t0",
+      "pubDate": "2026-12-17T17:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Y0THacKL1t0/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "UCIFq9KKOv0",
+      "title": "Irak ve İsrail'deki gelişmeler Kürtleri ve Türkiye'deki süreci nasıl etkileyebilir?",
+      "link": "https://www.youtube.com/watch?v=UCIFq9KKOv0",
+      "pubDate": "2026-12-17T16:53:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UCIFq9KKOv0/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -676,7 +712,7 @@
     },
     {
       "id": "kdw6orFm-RM",
-      "title": "SÜPER LİG'DE İLK YARI PERDESİ KAPANIYOR! | Kaya Çilingiroğlu, Aydın Cingöz",
+      "title": "\"RAFA SILVA TARZI OYUNCU ŞART!\" | Ara Transfer Dönemi, Osimhen Nerede?, Beşiktaş Transfer, Greenwood",
       "link": "https://www.youtube.com/watch?v=kdw6orFm-RM",
       "pubDate": "2026-12-16T13:05:29+00:00",
       "thumbnail": "https://i.ytimg.com/vi/kdw6orFm-RM/mqdefault.jpg",
@@ -1247,18 +1283,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "zeRLRDeDJw0",
-      "title": "Sahi Şamil Tayyar'a ne oldu?",
-      "link": "https://www.youtube.com/watch?v=zeRLRDeDJw0",
-      "pubDate": "2026-12-14T04:30:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/zeRLRDeDJw0/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3485,6 +3509,18 @@
   ],
   "shorts": [
     {
+      "id": "3lUYARcHmzQ",
+      "title": "@piri-io was building a career in chemistry until her songs performed better than expected.",
+      "link": "https://www.youtube.com/shorts/3lUYARcHmzQ",
+      "pubDate": "2026-12-17T17:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3lUYARcHmzQ/mqdefault.jpg",
+      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
+      "channelName": "Sofar Sounds",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "QimFuCtSB0E",
       "title": "Gitarın girişinden itibaren beni ayağa kaldıran bir sahne.",
       "link": "https://www.youtube.com/shorts/QimFuCtSB0E",
@@ -3874,18 +3910,6 @@
       "link": "https://www.youtube.com/shorts/1EkEtg4I0f8",
       "pubDate": "2026-12-16T18:19:01+00:00",
       "thumbnail": "https://i.ytimg.com/vi/1EkEtg4I0f8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "AgGGstGRhn8",
-      "title": "Samet Akaydin: \"İlk hedefimiz ilk 8'in içerisinde yer almak. Bunun için sahaya çıkacağız\" #shorts",
-      "link": "https://www.youtube.com/shorts/AgGGstGRhn8",
-      "pubDate": "2026-12-16T18:15:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/AgGGstGRhn8/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -4649,18 +4673,6 @@
       "isShort": true
     },
     {
-      "id": "U4QbGrD2AY8",
-      "title": "🎙️ “Deniz Golcülük Anlamında Kafamdaki Soru İşaretlerini Artırdı.”",
-      "link": "https://www.youtube.com/shorts/U4QbGrD2AY8",
-      "pubDate": "2026-12-13T11:28:44+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/U4QbGrD2AY8/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "QOY_mf4jxkI",
       "title": "Fast food ilişkiler",
       "link": "https://www.youtube.com/shorts/QOY_mf4jxkI",
@@ -4765,18 +4777,6 @@
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "fKPjCD7IOBo",
-      "title": "In a way, @piri-io accidentally made an album.",
-      "link": "https://www.youtube.com/shorts/fKPjCD7IOBo",
-      "pubDate": "2026-12-12T17:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fKPjCD7IOBo/mqdefault.jpg",
-      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
-      "channelName": "Sofar Sounds",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
