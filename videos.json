@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:31:02.336971+00:00",
+  "generatedAt": "2026-12-17T12:01:11.005136+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "jhiIBQChPYQ",
+      "title": "Daktilo1984 - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=jhiIBQChPYQ",
+      "pubDate": "2026-12-17T12:01:09.764282+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jhiIBQChPYQ/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "0YFWtHZYZjU",
       "title": "Saha İçi - Canlı Yayın",
@@ -1811,18 +1823,6 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "8UxIhK_i-5U",
-      "title": "KÖTÜ SON! | AEK - Galatasaray Maç Sonu Analizi!",
-      "link": "https://www.youtube.com/watch?v=8UxIhK_i-5U",
-      "pubDate": "2026-12-09T11:54:41+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8UxIhK_i-5U/mqdefault.jpg",
-      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
-      "channelName": "Saha İçi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
