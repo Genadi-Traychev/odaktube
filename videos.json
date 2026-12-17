@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:31:01.637998+00:00",
+  "generatedAt": "2026-12-17T11:01:05.415032+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "Y1O0pQdaw-4",
+      "title": "Soft Snowfall | Refined Chill House for Deep Work & Coding",
+      "link": "https://www.youtube.com/watch?v=Y1O0pQdaw-4",
+      "pubDate": "2026-12-17T11:00:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Y1O0pQdaw-4/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "v1TKott1mhw",
+      "title": "Wacky Submission Wednesday's with Dan | Electronic Music Submissions | RetroSynth Radio 12/16/2026",
+      "link": "https://www.youtube.com/watch?v=v1TKott1mhw",
+      "pubDate": "2026-12-17T10:55:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/v1TKott1mhw/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "VOhpNItQWao",
       "title": "Meclis'te \"Millet aç aç\" Sesleri: Seçim Yılı mı Geliyor? #VerManşeti",
@@ -1383,30 +1407,6 @@
       "isShort": false
     },
     {
-      "id": "v1TKott1mhw",
-      "title": "Wacky Submission Wednesday's with Dan | Electronic Music Submissions | RetroSynth Radio 12/16/2026",
-      "link": "https://www.youtube.com/watch?v=v1TKott1mhw",
-      "pubDate": "2026-12-12T18:13:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/v1TKott1mhw/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "fEliNykDRNc",
-      "title": "EYÜPSPOR vs GALATASARAY MAÇ ÖNÜ | Eski Açık",
-      "link": "https://www.youtube.com/watch?v=fEliNykDRNc",
-      "pubDate": "2026-12-12T16:00:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fEliNykDRNc/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "qwJQO2bcHnM",
       "title": "WEMBY YİNE FİNALDE KAYIP! | Takasın Kazananı, Paul George, Jayson Tatum, Sürpriz Adaylar, Pistons",
       "link": "https://www.youtube.com/watch?v=qwJQO2bcHnM",
@@ -1930,18 +1930,6 @@
       "thumbnail": "https://i.ytimg.com/vi/-xbkaForF3o/mqdefault.jpg",
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "0Axhs_FvtYA",
-      "title": "Winter Spice | Refined Chill House for a Calm & Productive Day",
-      "link": "https://www.youtube.com/watch?v=0Axhs_FvtYA",
-      "pubDate": "2026-12-07T11:00:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0Axhs_FvtYA/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
       "category": "Müzik",
       "isLive": false,
       "isShort": false
@@ -3557,6 +3545,42 @@
   ],
   "shorts": [
     {
+      "id": "Qz6M3hd8AxY",
+      "title": "\"Alanyaspor maçının game changer’ı Uğurcan Çakır!\"",
+      "link": "https://www.youtube.com/shorts/Qz6M3hd8AxY",
+      "pubDate": "2026-12-17T11:00:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Qz6M3hd8AxY/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "MlW2ltd73Uo",
+      "title": "🤩Hakan Çalhanoğlu'ndan Arda Güler'e Ballon d'Or Övgüsü!",
+      "link": "https://www.youtube.com/shorts/MlW2ltd73Uo",
+      "pubDate": "2026-12-17T10:48:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MlW2ltd73Uo/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "mYhJsAyym14",
+      "title": "SIRÇA KÖŞKTE YAŞAYAN BAKAN | Deniz Zeyrek",
+      "link": "https://www.youtube.com/shorts/mYhJsAyym14",
+      "pubDate": "2026-12-17T10:25:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/mYhJsAyym14/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "I-MWvhO_li0",
       "title": "Ekrem İmamoğlu’nun diploma mücadelesi seçmende karşılık buluyor mu?",
       "link": "https://www.youtube.com/shorts/I-MWvhO_li0",
@@ -3910,18 +3934,6 @@
       "link": "https://www.youtube.com/shorts/MpB22Fk7-yw",
       "pubDate": "2026-12-16T11:14:01+00:00",
       "thumbnail": "https://i.ytimg.com/vi/MpB22Fk7-yw/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "YYP-yTiS2q8",
-      "title": "Murat Aşık: ''Fenerbahçe tarihinin en iyi 3 stoperinden biri.''",
-      "link": "https://www.youtube.com/shorts/YYP-yTiS2q8",
-      "pubDate": "2026-12-16T10:12:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/YYP-yTiS2q8/mqdefault.jpg",
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
@@ -4369,18 +4381,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "eoTAvtAY4Wg",
-      "title": "LÜTUF MU? YASAL HAK MI? | Deniz Zeyrek",
-      "link": "https://www.youtube.com/shorts/eoTAvtAY4Wg",
-      "pubDate": "2026-12-14T14:43:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/eoTAvtAY4Wg/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
