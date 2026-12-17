@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:30:58.693622+00:00",
+  "generatedAt": "2026-12-17T09:01:07.201702+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "VOhpNItQWao",
+      "title": "Hilmi Hacaloğlu - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=VOhpNItQWao",
+      "pubDate": "2026-12-17T09:01:06.839777+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VOhpNItQWao/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "kdw6orFm-RM",
       "title": "Sports Digitale - Canlı Yayın",
@@ -1755,18 +1767,6 @@
       "isShort": false
     },
     {
-      "id": "jidpGQg4vNo",
-      "title": "Onlar TV bizim, Fon Vurguncuları kimin? Ferdi Zeyrek Olmak mı Besim Dutlulu Olmak mı?  #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=jidpGQg4vNo",
-      "pubDate": "2026-12-10T07:53:47+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jidpGQg4vNo/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "N7RRZE4_hRo",
       "title": "Altın Gram 6300 Gümüş 82 TL, Federaller Şahin Görünümünü Ne Kadar Sürdürebilir Siber Korku Yayılıyor",
       "link": "https://www.youtube.com/watch?v=N7RRZE4_hRo",
@@ -1786,18 +1786,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Fyj477srO60/mqdefault.jpg",
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "YnYaqrCs_X0",
-      "title": "Bir Tercih Yaptık Sonuçlarını Yaşıyoruz - Orada Rahat Mısın? REDD",
-      "link": "https://www.youtube.com/watch?v=YnYaqrCs_X0",
-      "pubDate": "2026-12-09T15:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/YnYaqrCs_X0/mqdefault.jpg",
-      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
-      "channelName": "Mirgün Cabas",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3569,6 +3557,30 @@
   ],
   "shorts": [
     {
+      "id": "rng7aN81ado",
+      "title": "İktidarın ve Fon Mağdurlarının Hesabı Neden Tutmuyor? - Uğur Gürses #shorts  #ekonomi #uğurgürses",
+      "link": "https://www.youtube.com/shorts/rng7aN81ado",
+      "pubDate": "2026-12-17T09:00:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/rng7aN81ado/mqdefault.jpg",
+      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
+      "channelName": "Mirgün Cabas",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "tm09SJwyilU",
+      "title": "Erken Seçim Ne Zaman Olur? - Uğur Gürses #shorts #erkenseçim #ekonomi #mirgüncabas #uğurgürses",
+      "link": "https://www.youtube.com/shorts/tm09SJwyilU",
+      "pubDate": "2026-12-17T09:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tm09SJwyilU/mqdefault.jpg",
+      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
+      "channelName": "Mirgün Cabas",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "RH_ljmCXQHM",
       "title": "F-35 ama 34,5'tan 35 sanki...",
       "link": "https://www.youtube.com/shorts/RH_ljmCXQHM",
@@ -4786,18 +4798,6 @@
       "link": "https://www.youtube.com/shorts/BDgFWp3miYc",
       "pubDate": "2026-12-12T09:55:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/BDgFWp3miYc/mqdefault.jpg",
-      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
-      "channelName": "Mirgün Cabas",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "86JroHp5BTQ",
-      "title": "Beni Güneş'le Karıştırıp Rezil Etti - REDD #REDD #OradaRahatMısın #Shorts #mirgüncabas",
-      "link": "https://www.youtube.com/shorts/86JroHp5BTQ",
-      "pubDate": "2026-12-12T09:55:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/86JroHp5BTQ/mqdefault.jpg",
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
       "category": "Siyaset/Gündem",
