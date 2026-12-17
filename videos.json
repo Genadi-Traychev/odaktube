@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:01:20.834995+00:00",
+  "generatedAt": "2026-12-17T15:22:51.577543+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -63,6 +63,18 @@
   ],
   "videos": [
     {
+      "id": "uOR5LW8gDzU",
+      "title": "YILDIZ ADAYI: BATRAKOV | Greenwood’un Rolü, Italiano ve Reis'in Kararı, Barış Alper, Vlahovic",
+      "link": "https://www.youtube.com/watch?v=uOR5LW8gDzU",
+      "pubDate": "2026-12-17T15:14:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uOR5LW8gDzU/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "uvdg8bTgADc",
       "title": "Erdoğan S-400 Dönüşünde Zorlanıyor | Şahap Kavcıoğlu Koruma Altında mı? | Asıl Mesele-Canlı",
       "link": "https://www.youtube.com/watch?v=uvdg8bTgADc",
@@ -70,6 +82,18 @@
       "thumbnail": "https://i.ytimg.com/vi/uvdg8bTgADc/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "LipaZQe6_ZE",
+      "title": "Hrant Dink’i kim öldürdü? Samast dışında biri daha mı ateş etti? Delal Dink olay yerinde anlattı",
+      "link": "https://www.youtube.com/watch?v=LipaZQe6_ZE",
+      "pubDate": "2026-12-17T14:41:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/LipaZQe6_ZE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -119,6 +143,18 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "f-L8qkPP8r4",
+      "title": "\"İmamoğlu'nun diploma hamlesini görünce 'Helal olsun' dedim\" | Şaban Sevinç | Konuşmazsak Olmaz",
+      "link": "https://www.youtube.com/watch?v=f-L8qkPP8r4",
+      "pubDate": "2026-12-17T13:33:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/f-L8qkPP8r4/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -351,18 +387,6 @@
       "isShort": false
     },
     {
-      "id": "PEKOZ25Edt0",
-      "title": "Hrant Dink cinayetinde 20 yıl sonra iki yeni rapor: Dink ailesi ve avukatı açıklama yapıyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=PEKOZ25Edt0",
-      "pubDate": "2026-12-16T22:58:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PEKOZ25Edt0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "un0pRCbgkis",
       "title": "Wacky Submission Wednesday's with Dan | Electronic Music Submissions | RetroSynth Radio 12/16/2026",
       "link": "https://www.youtube.com/watch?v=un0pRCbgkis",
@@ -394,18 +418,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ATwnTZwRZ9A/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ZmlEugWJ_tU",
-      "title": "Netanyahusuz İsrail | F-35'ler bu sefer geliyor mu? | Transatlantik #CANLI",
-      "link": "https://www.youtube.com/watch?v=ZmlEugWJ_tU",
-      "pubDate": "2026-12-16T19:44:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ZmlEugWJ_tU/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -971,18 +983,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "QePi9mZkyg4",
-      "title": "Eczacıbaşı 0-3 VakıfBank, MVP Markova, En Verimli Transfer, Antropova Nerede? | Voleybol Nesli #10",
-      "link": "https://www.youtube.com/watch?v=QePi9mZkyg4",
-      "pubDate": "2026-12-15T12:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QePi9mZkyg4/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3521,6 +3521,18 @@
   ],
   "shorts": [
     {
+      "id": "5PFxfduE1AU",
+      "title": "✨ Boskovic’in 2027’den dileği | #shorts",
+      "link": "https://www.youtube.com/shorts/5PFxfduE1AU",
+      "pubDate": "2026-12-17T15:08:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5PFxfduE1AU/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "3nw8uu4gdWA",
       "title": "👀 Sarunas Jasikevicius'un hücum sistemi #shorts #fenerbahçetarfin",
       "link": "https://www.youtube.com/shorts/3nw8uu4gdWA",
@@ -4681,18 +4693,6 @@
       "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
       "channelName": "RIKODISCO",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "aq2LkzvX1nM",
-      "title": "🧐 Galatasaray’da Sane Çıkmazı.",
-      "link": "https://www.youtube.com/shorts/aq2LkzvX1nM",
-      "pubDate": "2026-12-13T09:04:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/aq2LkzvX1nM/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
