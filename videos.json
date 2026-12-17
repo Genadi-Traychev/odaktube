@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:01:07.865218+00:00",
+  "generatedAt": "2026-12-17T08:24:11.608314+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "kdw6orFm-RM",
+      "title": "Sports Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=kdw6orFm-RM",
+      "pubDate": "2026-12-17T08:24:11.045344+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kdw6orFm-RM/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "KfOKc4IxtcE",
       "title": "Eski Açık - Canlı Yayın",
@@ -26,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "amjsyLwJ8bg",
+      "title": "Sonra Gözler Görür | Şimdi Yayında | Netflix",
+      "link": "https://www.youtube.com/watch?v=amjsyLwJ8bg",
+      "pubDate": "2026-12-17T08:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/amjsyLwJ8bg/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "uaBpr0B8u-Q",
       "title": "17 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
@@ -4273,18 +4297,6 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "YLgBvwLjGpw",
-      "title": "İzlemeye karar vermem için 25 saniye yetti.",
-      "link": "https://www.youtube.com/shorts/YLgBvwLjGpw",
-      "pubDate": "2026-12-14T18:33:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/YLgBvwLjGpw/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
