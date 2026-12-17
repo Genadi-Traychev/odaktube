@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:31:03.684828+00:00",
+  "generatedAt": "2026-12-17T13:01:16.717940+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "uvdg8bTgADc",
+      "title": "İnan Demirel - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=uvdg8bTgADc",
+      "pubDate": "2026-12-17T13:01:15.642279+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uvdg8bTgADc/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "jhiIBQChPYQ",
       "title": "Daktilo1984 - Canlı Yayın",
@@ -62,6 +74,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "As0r9Y4kG8s",
+      "title": "DEM Parti kilit aktöre mi dönüştü, hareket alanı mı daraldı? | Açık Oturum",
+      "link": "https://www.youtube.com/watch?v=As0r9Y4kG8s",
+      "pubDate": "2026-12-17T11:50:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/As0r9Y4kG8s/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "Y1O0pQdaw-4",
       "title": "Soft Snowfall | Refined Chill House for Deep Work & Coding",
@@ -347,18 +371,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "_Yh44A6RVAw",
-      "title": "Netanyahu sonrası İran savaşının kaderi | Reza Talebi anlatıyor",
-      "link": "https://www.youtube.com/watch?v=_Yh44A6RVAw",
-      "pubDate": "2026-12-16T19:00:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_Yh44A6RVAw/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1342,18 +1354,6 @@
       "thumbnail": "https://i.ytimg.com/vi/kuo1xwwkL6g/mqdefault.jpg",
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "4x-1Eaw7NE8",
-      "title": "İfadesi Hala Alınmayan Şahap Kavcıoğlu Hakkında 4 Milyarlık Yeni Suçlama | Asıl Mesele-Canlı",
-      "link": "https://www.youtube.com/watch?v=4x-1Eaw7NE8",
-      "pubDate": "2026-12-13T08:50:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4x-1Eaw7NE8/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3545,6 +3545,18 @@
   ],
   "shorts": [
     {
+      "id": "Muv-ePaswiU",
+      "title": "Ruşen Çakır yorumluyor: İmamoğlu ve Özel'in Kürtleri kaybetmeme çabaları #shorts",
+      "link": "https://www.youtube.com/shorts/Muv-ePaswiU",
+      "pubDate": "2026-12-17T12:53:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Muv-ePaswiU/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "3iu3YPXt08M",
       "title": "Oğulcan Akçe: ''Şu an ligde en iyi bilen teknik adam.''",
       "link": "https://www.youtube.com/shorts/3iu3YPXt08M",
@@ -3685,18 +3697,6 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "rVeEWTMuYpY",
-      "title": "Aslı Tunç’tan Gülse Birsel’e yönelik eleştirilere yanıt: “Bunlar çok absürt eleştiriler” #shorts",
-      "link": "https://www.youtube.com/shorts/rVeEWTMuYpY",
-      "pubDate": "2026-12-16T19:15:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/rVeEWTMuYpY/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
