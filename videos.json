@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:31:00.847590+00:00",
+  "generatedAt": "2026-12-17T18:01:22.985606+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -62,6 +62,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "kdw6orFm-RM",
+      "title": "\"RAFA SILVA TARZI OYUNCU ŞART!\" | Ara Transfer Dönemi, Osimhen Nerede?, Beşiktaş Transfer, Greenwood",
+      "link": "https://www.youtube.com/watch?v=kdw6orFm-RM",
+      "pubDate": "2026-12-17T17:32:50+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kdw6orFm-RM/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "YfzLEoOi_3g",
       "title": "Ben Nişanlıyım Abi - Yalancı Yarim",
@@ -707,18 +719,6 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "kdw6orFm-RM",
-      "title": "\"RAFA SILVA TARZI OYUNCU ŞART!\" | Ara Transfer Dönemi, Osimhen Nerede?, Beşiktaş Transfer, Greenwood",
-      "link": "https://www.youtube.com/watch?v=kdw6orFm-RM",
-      "pubDate": "2026-12-16T13:05:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/kdw6orFm-RM/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
