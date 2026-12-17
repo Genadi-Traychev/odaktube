@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:01:05.415032+00:00",
+  "generatedAt": "2026-12-17T11:31:02.336971+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "0YFWtHZYZjU",
+      "title": "Saha İçi - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=0YFWtHZYZjU",
+      "pubDate": "2026-12-17T11:31:01.657515+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0YFWtHZYZjU/mqdefault.jpg",
+      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
+      "channelName": "Saha İçi",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "kdw6orFm-RM",
       "title": "Sports Digitale - Canlı Yayın",
