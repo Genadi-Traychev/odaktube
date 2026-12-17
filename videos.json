@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:31:03.677583+00:00",
+  "generatedAt": "2026-12-17T19:01:05.504048+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "42_S2L8_Asc",
-      "title": "Hilmi Hacaloğlu - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=42_S2L8_Asc",
-      "pubDate": "2026-12-17T18:31:03.627623+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/42_S2L8_Asc/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "icbDY-nypQo",
       "title": "Maçtayız - Canlı Yayın",
@@ -75,6 +63,66 @@
   ],
   "videos": [
     {
+      "id": "UCIFq9KKOv0",
+      "title": "Irak ve İsrail'deki gelişmeler Kürtleri ve Türkiye'deki süreci nasıl etkileyebilir?",
+      "link": "https://www.youtube.com/watch?v=UCIFq9KKOv0",
+      "pubDate": "2026-12-17T19:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UCIFq9KKOv0/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "I3UryO25WMU",
+      "title": "Irak ve İsrail'deki gelişmeler Kürtleri ve Türkiye'deki süreci nasıl etkileyebilir? | Ceng Sağnıç",
+      "link": "https://www.youtube.com/watch?v=I3UryO25WMU",
+      "pubDate": "2026-12-17T19:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/I3UryO25WMU/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "KfOKc4IxtcE",
+      "title": "SANE HULL CITY'E Mİ GİDİYOR, SOL STOPER GELECEK Mİ? | Galatasaray vs Alanyaspor Maça Doğru",
+      "link": "https://www.youtube.com/watch?v=KfOKc4IxtcE",
+      "pubDate": "2026-12-17T18:39:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KfOKc4IxtcE/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "92ThjDDYxDU",
+      "title": "Trendyol Süper Lig'de 15. Haftanın Bütün Golleri | 2026/27",
+      "link": "https://www.youtube.com/watch?v=92ThjDDYxDU",
+      "pubDate": "2026-12-17T18:30:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/92ThjDDYxDU/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "42_S2L8_Asc",
+      "title": "Fonda Yolun Sonu mu? Seçim yılı mı kriz yılı mı? Bahadır Özgür anlatıyor #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=42_S2L8_Asc",
+      "pubDate": "2026-12-17T18:26:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/42_S2L8_Asc/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "kdw6orFm-RM",
       "title": "\"RAFA SILVA TARZI OYUNCU ŞART!\" | Ara Transfer Dönemi, Osimhen Nerede?, Beşiktaş Transfer, Greenwood",
       "link": "https://www.youtube.com/watch?v=kdw6orFm-RM",
@@ -119,30 +167,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "UCIFq9KKOv0",
-      "title": "Irak ve İsrail'deki gelişmeler Kürtleri ve Türkiye'deki süreci nasıl etkileyebilir?",
-      "link": "https://www.youtube.com/watch?v=UCIFq9KKOv0",
-      "pubDate": "2026-12-17T16:53:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UCIFq9KKOv0/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "I3UryO25WMU",
-      "title": "Irak ve İsrail'deki gelişmeler Kürtleri ve Türkiye'deki süreci nasıl etkileyebilir? | Ceng Sağnıç",
-      "link": "https://www.youtube.com/watch?v=I3UryO25WMU",
-      "pubDate": "2026-12-17T16:42:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/I3UryO25WMU/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -395,18 +419,6 @@
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "KfOKc4IxtcE",
-      "title": "SANE HULL CITY'E Mİ GİDİYOR, SOL STOPER GELECEK Mİ? | Galatasaray vs Alanyaspor Maça Doğru",
-      "link": "https://www.youtube.com/watch?v=KfOKc4IxtcE",
-      "pubDate": "2026-12-17T07:26:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KfOKc4IxtcE/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1215,18 +1227,6 @@
       "isShort": false
     },
     {
-      "id": "qY0u2w4sq7A",
-      "title": "Deniz Yavuzyılmaz Tartışması Sürüyor | Fon Hırsızları Varsa Buğday Hırsızları da Var | Asıl Mesele",
-      "link": "https://www.youtube.com/watch?v=qY0u2w4sq7A",
-      "pubDate": "2026-12-14T14:52:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qY0u2w4sq7A/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "pXB2BW4yhp4",
       "title": "Borsa Ne Zaman Kazandıracak? Altın Dibi Gördü Mü? & Faiz İndirimi Ne Zaman? | Atilla Yeşilada",
       "link": "https://www.youtube.com/watch?v=pXB2BW4yhp4",
@@ -1678,18 +1678,6 @@
       "thumbnail": "https://i.ytimg.com/vi/rWpFd672gDc/mqdefault.jpg",
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "BNiEsSuKUrE",
-      "title": "Deniz Yavuzyılmaz neden istifa etti? #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=BNiEsSuKUrE",
-      "pubDate": "2026-12-11T07:47:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BNiEsSuKUrE/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3509,6 +3497,18 @@
   ],
   "shorts": [
     {
+      "id": "oF7M1da56qo",
+      "title": "Beni aradı ve \"Ekrem sakın gitme\" dedi",
+      "link": "https://www.youtube.com/shorts/oF7M1da56qo",
+      "pubDate": "2026-12-17T18:53:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/oF7M1da56qo/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "YKAdbURDX4E",
       "title": "Etiket Türkiye, fiyat İsviçre mi? Tekstilde ne oldu?",
       "link": "https://www.youtube.com/shorts/YKAdbURDX4E",
@@ -3912,18 +3912,6 @@
       "thumbnail": "https://i.ytimg.com/vi/hgQbkHAHmGA/mqdefault.jpg",
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "1EkEtg4I0f8",
-      "title": "⚽ Quentin Ndjantou'nun skoru belirleyen harika golü! #shorts #parissaintgermain",
-      "link": "https://www.youtube.com/shorts/1EkEtg4I0f8",
-      "pubDate": "2026-12-16T18:19:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1EkEtg4I0f8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": true
