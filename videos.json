@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:01:22.985606+00:00",
+  "generatedAt": "2026-12-17T18:31:03.677583+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "42_S2L8_Asc",
+      "title": "Hilmi Hacaloğlu - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=42_S2L8_Asc",
+      "pubDate": "2026-12-17T18:31:03.627623+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/42_S2L8_Asc/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "icbDY-nypQo",
       "title": "Maçtayız - Canlı Yayın",
@@ -959,18 +971,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "1xU8g-PdpyU",
-      "title": "Refah Payı Kime Ne Kadar? Prim Günü Formülünün Kazananı ve Kaybedeni",
-      "link": "https://www.youtube.com/watch?v=1xU8g-PdpyU",
-      "pubDate": "2026-12-15T15:30:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1xU8g-PdpyU/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -3508,6 +3508,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "YKAdbURDX4E",
+      "title": "Etiket Türkiye, fiyat İsviçre mi? Tekstilde ne oldu?",
+      "link": "https://www.youtube.com/shorts/YKAdbURDX4E",
+      "pubDate": "2026-12-17T18:30:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YKAdbURDX4E/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "3lUYARcHmzQ",
       "title": "@piri-io was building a career in chemistry until her songs performed better than expected.",
