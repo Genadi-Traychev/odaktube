@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:01:10.521243+00:00",
+  "generatedAt": "2026-12-17T05:30:56.695279+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,30 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "BxqcMSUZZN0",
+      "title": "İmamoğlu ve Özel'in Kürtleri kaybetmeme çabaları",
+      "link": "https://www.youtube.com/watch?v=BxqcMSUZZN0",
+      "pubDate": "2026-12-17T04:30:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/BxqcMSUZZN0/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "XavgQLZSylE",
+      "title": "İmamoğlu ve Özel'in Kürtleri kaybetmeme çabaları | Ruşen Çakır yorumluyor",
+      "link": "https://www.youtube.com/watch?v=XavgQLZSylE",
+      "pubDate": "2026-12-17T04:30:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XavgQLZSylE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "v87bdNfcqwI",
       "title": "Gürlek fon soruşturması ve Fatma Betül Kaya’dan bahsederken “O şahıs” dedi. | Deniz Zeyrek",
@@ -1185,18 +1209,6 @@
       "thumbnail": "https://i.ytimg.com/vi/kuo1xwwkL6g/mqdefault.jpg",
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "qdSyI038bHA",
-      "title": "Galiba bir tek \"foncu\" biz kaldık!",
-      "link": "https://www.youtube.com/watch?v=qdSyI038bHA",
-      "pubDate": "2026-12-13T09:00:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qdSyI038bHA/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3600,18 +3612,6 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "vO45gpGGSpM",
-      "title": "CHP-DEM Parti ittifakında belirleyici aktör Öcalan mı olacak? #shorts",
-      "link": "https://www.youtube.com/shorts/vO45gpGGSpM",
-      "pubDate": "2026-12-16T16:15:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vO45gpGGSpM/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
