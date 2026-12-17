@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:31:09.166610+00:00",
+  "generatedAt": "2026-12-17T15:01:20.834995+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -63,6 +63,18 @@
   ],
   "videos": [
     {
+      "id": "uvdg8bTgADc",
+      "title": "Erdoğan S-400 Dönüşünde Zorlanıyor | Şahap Kavcıoğlu Koruma Altında mı? | Asıl Mesele-Canlı",
+      "link": "https://www.youtube.com/watch?v=uvdg8bTgADc",
+      "pubDate": "2026-12-17T14:53:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uvdg8bTgADc/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "G3gsptVgnUY",
       "title": "Türkiye ekonomisi çıkmazda mı? İşsizlik, enflasyon ve Made in Europe | Ağır Ekonomi",
       "link": "https://www.youtube.com/watch?v=G3gsptVgnUY",
@@ -119,18 +131,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "uvdg8bTgADc",
-      "title": "Erdoğan S-400 Dönüşünde Zorlanıyor | Şahap Kavcıoğlu Koruma Altında mı? | Asıl Mesele-Canlı",
-      "link": "https://www.youtube.com/watch?v=uvdg8bTgADc",
-      "pubDate": "2026-12-17T12:37:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uvdg8bTgADc/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -536,30 +536,6 @@
       "link": "https://www.youtube.com/watch?v=Z0YQ64-aslg",
       "pubDate": "2026-12-16T16:20:32+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Z0YQ64-aslg/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "VsLiy0gaK_0",
-      "title": "Estoril - Santa Clara | 14. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
-      "link": "https://www.youtube.com/watch?v=VsLiy0gaK_0",
-      "pubDate": "2026-12-16T16:17:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VsLiy0gaK_0/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "QT_cRilTD78",
-      "title": "Maritimo - Rio Ave | 14. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
-      "link": "https://www.youtube.com/watch?v=QT_cRilTD78",
-      "pubDate": "2026-12-16T16:15:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QT_cRilTD78/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -3544,6 +3520,30 @@
     }
   ],
   "shorts": [
+    {
+      "id": "3nw8uu4gdWA",
+      "title": "👀 Sarunas Jasikevicius'un hücum sistemi #shorts #fenerbahçetarfin",
+      "link": "https://www.youtube.com/shorts/3nw8uu4gdWA",
+      "pubDate": "2026-12-17T14:32:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3nw8uu4gdWA/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "ujXmyYCmh_o",
+      "title": "🟠 Hull City'nin Premier League'deki Performansı #shors #pl",
+      "link": "https://www.youtube.com/shorts/ujXmyYCmh_o",
+      "pubDate": "2026-12-17T14:30:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ujXmyYCmh_o/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "vR7QD-_opOU",
       "title": "Eski Bakan Artık ‘O Şahıs’ | Deniz Zeyrek",
