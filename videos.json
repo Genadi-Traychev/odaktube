@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:46:32.979525+00:00",
+  "generatedAt": "2026-12-17T04:01:10.521243+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "v87bdNfcqwI",
+      "title": "Gürlek fon soruşturması ve Fatma Betül Kaya’dan bahsederken “O şahıs” dedi. | Deniz Zeyrek",
+      "link": "https://www.youtube.com/watch?v=v87bdNfcqwI",
+      "pubDate": "2026-12-17T04:00:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/v87bdNfcqwI/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "fhjnQooELmg",
       "title": "Cem Onat Kat & Yağmur Tüm & Ali Tüm / Tattoo Studio Live #13",
@@ -4368,18 +4380,6 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "IUTHrT4DA4c",
-      "title": "Fon mağdurları isyanda! | Deniz Zeyrek",
-      "link": "https://www.youtube.com/shorts/IUTHrT4DA4c",
-      "pubDate": "2026-12-14T12:26:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/IUTHrT4DA4c/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
