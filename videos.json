@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:30:54.555370+00:00",
+  "generatedAt": "2026-12-17T07:31:02.094517+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,8 +11,57 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "KfOKc4IxtcE",
+      "title": "Eski Açık - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=KfOKc4IxtcE",
+      "pubDate": "2026-12-17T07:31:00.743860+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KfOKc4IxtcE/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
+    {
+      "id": "pt-aWDknWuU",
+      "title": "Elektronik Oy Tartışmaları | Şule Özsoy Boyunsuz | Özel Yayın",
+      "link": "https://www.youtube.com/watch?v=pt-aWDknWuU",
+      "pubDate": "2026-12-17T07:19:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pt-aWDknWuU/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "xWyIbKHYgsE",
+      "title": "''EN İYİ O TANIYOR'' | Kasımpaşa - Fenerbahçe Analiz, A. Schreuder, Skriniar & Kerem, Transfer",
+      "link": "https://www.youtube.com/watch?v=xWyIbKHYgsE",
+      "pubDate": "2026-12-17T07:00:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xWyIbKHYgsE/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "2RUFrnQ6fWA",
+      "title": "Gram 6160 TL, Kule Tanımlanamayan Bir Dev Obje Çarpacaktı, Hürmüz Malum, Türkiye AB Misilleme Vakti",
+      "link": "https://www.youtube.com/watch?v=2RUFrnQ6fWA",
+      "pubDate": "2026-12-17T06:11:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2RUFrnQ6fWA/mqdefault.jpg",
+      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
+      "channelName": "Cihat E. Çiçek",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "BxqcMSUZZN0",
       "title": "İmamoğlu ve Özel'in Kürtleri kaybetmeme çabaları",
@@ -334,18 +383,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "pt-aWDknWuU",
-      "title": "Elektronik Oy Tartışmaları | Şule Özsoy Boyunsuz | Özel Yayın",
-      "link": "https://www.youtube.com/watch?v=pt-aWDknWuU",
-      "pubDate": "2026-12-16T16:14:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pt-aWDknWuU/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1774,18 +1811,6 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "90sF-JfGv90",
-      "title": "YAPAY ZEKA İLE İLANLARDAN YATIRIMLIK EV İNCELEME EĞİTİMİ",
-      "link": "https://www.youtube.com/watch?v=90sF-JfGv90",
-      "pubDate": "2026-12-09T09:09:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/90sF-JfGv90/mqdefault.jpg",
-      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
-      "channelName": "Cihat E. Çiçek",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -3520,6 +3545,18 @@
   ],
   "shorts": [
     {
+      "id": "0l14VSLXoZs",
+      "title": "\"PERFORMANS VEREBİLMESİ İÇİN BİRBİRILERİNİ TANIYAN OYUNCULARI SAHAYA SÜRMEK GEREKİR\"",
+      "link": "https://www.youtube.com/shorts/0l14VSLXoZs",
+      "pubDate": "2026-12-17T06:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0l14VSLXoZs/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "d5230gn78JY",
       "title": "Some advice from one of our own ❤️",
       "link": "https://www.youtube.com/shorts/d5230gn78JY",
@@ -3996,18 +4033,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "hluVAqOV9Zw",
-      "title": "Şansal Büyüka: Galatasaraylı, yerde yuvarlanan değil ayakta aslan gibi duran hocasını tercih eder.",
-      "link": "https://www.youtube.com/shorts/hluVAqOV9Zw",
-      "pubDate": "2026-12-15T16:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hluVAqOV9Zw/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -4660,18 +4685,6 @@
       "isShort": true
     },
     {
-      "id": "APi4OcQDjt0",
-      "title": "\"DAHA HIZLI İLERLEMENİN EN İYİ YOLU, DOĞRU 11'İ OTURTMAK\"",
-      "link": "https://www.youtube.com/shorts/APi4OcQDjt0",
-      "pubDate": "2026-12-13T06:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/APi4OcQDjt0/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "8PMAtk6HZM0",
       "title": "\"İmamoğlu'nu bitirecek hamle\"",
       "link": "https://www.youtube.com/shorts/8PMAtk6HZM0",
@@ -4715,18 +4728,6 @@
       "thumbnail": "https://i.ytimg.com/vi/JPVt9IPYdyk/mqdefault.jpg",
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "ZGEWVIYqsQI",
-      "title": "\"Eyüpspor maçının game changer’ı Aleksey Batrakov!\"",
-      "link": "https://www.youtube.com/shorts/ZGEWVIYqsQI",
-      "pubDate": "2026-12-12T13:00:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ZGEWVIYqsQI/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
       "category": "Spor",
       "isLive": false,
       "isShort": true
