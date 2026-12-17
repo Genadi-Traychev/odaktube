@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:31:05.499617+00:00",
+  "generatedAt": "2026-12-17T22:01:03.079899+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,11 +13,11 @@
   ],
   "live": [
     {
-      "id": "gLCQzooJqp4",
+      "id": "s2cJoIyqP9w",
       "title": "Sports Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=gLCQzooJqp4",
-      "pubDate": "2026-12-17T21:31:04.787715+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gLCQzooJqp4/mqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=s2cJoIyqP9w",
+      "pubDate": "2026-12-17T22:01:02.609335+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/s2cJoIyqP9w/mqdefault.jpg",
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
@@ -35,21 +35,21 @@
       "category": "Spor",
       "isLive": true,
       "isShort": false
-    },
-    {
-      "id": "KKLcm7xO1X0",
-      "title": "Socrates Dergi - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=KKLcm7xO1X0",
-      "pubDate": "2026-12-17T16:01:16.058707+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KKLcm7xO1X0/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "HcPLi8iGMc0",
+      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=HcPLi8iGMc0",
+      "pubDate": "2026-12-17T21:39:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HcPLi8iGMc0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "42_S2L8_Asc",
       "title": "Fonda Yolun Sonu mu? Seçim yılı mı kriz yılı mı? Bahadır Özgür anlatıyor #VerManşeti",
@@ -279,6 +279,18 @@
       "isShort": false
     },
     {
+      "id": "KKLcm7xO1X0",
+      "title": "🔴 CANLI | Kızılyıldız 2 - 1 Trabzonspor Maç Sonu, Avrupa'da Yola Devam, Onuachu | Avrupa Lokali #07",
+      "link": "https://www.youtube.com/watch?v=KKLcm7xO1X0",
+      "pubDate": "2026-12-17T15:49:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KKLcm7xO1X0/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "uOR5LW8gDzU",
       "title": "YILDIZ ADAYI: BATRAKOV | Greenwood’un Rolü, Italiano ve Reis'in Kararı, Barış Alper, Vlahovic",
       "link": "https://www.youtube.com/watch?v=uOR5LW8gDzU",
@@ -359,6 +371,18 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "gLCQzooJqp4",
+      "title": "KASIMPAŞA - FENERBAHÇE DEVRE ARASI CANLI | Murat Aşık, Berkay Tokgöz",
+      "link": "https://www.youtube.com/watch?v=gLCQzooJqp4",
+      "pubDate": "2026-12-17T13:22:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gLCQzooJqp4/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -466,18 +490,6 @@
       "thumbnail": "https://i.ytimg.com/vi/uaBpr0B8u-Q/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "HcPLi8iGMc0",
-      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=HcPLi8iGMc0",
-      "pubDate": "2026-12-17T07:35:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HcPLi8iGMc0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -4045,18 +4057,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "l5S53J2wGZY",
-      "title": "Şansal Büyüka: ''Kante'nin yaşından ve maaşından vazgeçin.''",
-      "link": "https://www.youtube.com/shorts/l5S53J2wGZY",
-      "pubDate": "2026-12-16T14:15:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/l5S53J2wGZY/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
