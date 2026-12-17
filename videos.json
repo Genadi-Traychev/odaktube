@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:30:50.976381+00:00",
+  "generatedAt": "2026-12-17T01:46:32.979525+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "fhjnQooELmg",
+      "title": "Cem Onat Kat & Yağmur Tüm & Ali Tüm / Tattoo Studio Live #13",
+      "link": "https://www.youtube.com/watch?v=fhjnQooELmg",
+      "pubDate": "2026-12-17T01:34:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fhjnQooELmg/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "60vKYAabFx4",
       "title": "TBMM'de kritik bütçe mesaisi: Cumhurbaşkanlığı ve Çalışma Bakanlığı bütçeleri kabul edildi! #CANLI",
@@ -489,18 +501,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ONeTJFV41wU/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "fhjnQooELmg",
-      "title": "Cem Onat Kat & Yağmur Tüm & Ali Tüm / Tattoo Studio Live #13",
-      "link": "https://www.youtube.com/watch?v=fhjnQooELmg",
-      "pubDate": "2026-12-16T06:22:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fhjnQooELmg/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
