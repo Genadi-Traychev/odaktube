@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:58:14.917632+00:00",
+  "generatedAt": "2026-12-17T20:31:06.329029+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -37,18 +37,6 @@
       "isShort": false
     },
     {
-      "id": "jhiIBQChPYQ",
-      "title": "Daktilo1984 - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=jhiIBQChPYQ",
-      "pubDate": "2026-12-17T12:01:09.764282+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jhiIBQChPYQ/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
       "id": "0YFWtHZYZjU",
       "title": "Saha İçi - Canlı Yayın",
       "link": "https://www.youtube.com/watch?v=0YFWtHZYZjU",
@@ -62,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "42_S2L8_Asc",
+      "title": "Fonda Yolun Sonu mu? Seçim yılı mı kriz yılı mı? Bahadır Özgür anlatıyor #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=42_S2L8_Asc",
+      "pubDate": "2026-12-17T20:28:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/42_S2L8_Asc/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "hs1kuniiyKY",
       "title": "Almanya Vergi Kaçırana Savaş Açtı! Yeni Merkez Kuruldu - Cezalar Artıyor... I 17 Aralık 2026",
@@ -143,18 +143,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "42_S2L8_Asc",
-      "title": "Fonda Yolun Sonu mu? Seçim yılı mı kriz yılı mı? Bahadır Özgür anlatıyor #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=42_S2L8_Asc",
-      "pubDate": "2026-12-17T18:26:48+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/42_S2L8_Asc/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1991,6 +1979,18 @@
       "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
       "channelName": "Kendine Milyoner",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "NtuiXPyNUts",
+      "title": "COP31 ve Sonrası | Ümit Şahin, Berkan Özyer | Özel Yayın",
+      "link": "https://www.youtube.com/watch?v=NtuiXPyNUts",
+      "pubDate": "2026-12-04T08:30:40+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NtuiXPyNUts/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
