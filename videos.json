@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:24:11.608314+00:00",
+  "generatedAt": "2026-12-17T08:30:58.693622+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -599,18 +599,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "E0l4PrEr4vQ",
-      "title": "''PROTESTO DEĞİLSE NEYDİ?'' | Trabzonspor Galibiyeti, Greenwood Performansı, Archie Brown, Kerem A.",
-      "link": "https://www.youtube.com/watch?v=E0l4PrEr4vQ",
-      "pubDate": "2026-12-16T07:00:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/E0l4PrEr4vQ/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3581,6 +3569,18 @@
   ],
   "shorts": [
     {
+      "id": "RH_ljmCXQHM",
+      "title": "F-35 ama 34,5'tan 35 sanki...",
+      "link": "https://www.youtube.com/shorts/RH_ljmCXQHM",
+      "pubDate": "2026-12-17T08:25:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/RH_ljmCXQHM/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "0l14VSLXoZs",
       "title": "\"PERFORMANS VEREBİLMESİ İÇİN BİRBİRILERİNİ TANIYAN OYUNCULARI SAHAYA SÜRMEK GEREKİR\"",
       "link": "https://www.youtube.com/shorts/0l14VSLXoZs",
@@ -4222,18 +4222,6 @@
       "link": "https://www.youtube.com/shorts/lPcLcSlsIhU",
       "pubDate": "2026-12-15T09:11:40+00:00",
       "thumbnail": "https://i.ytimg.com/vi/lPcLcSlsIhU/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "1JcUIONiCeY",
-      "title": "Kim bu yakışıklı? Aaa, benmişim!",
-      "link": "https://www.youtube.com/shorts/1JcUIONiCeY",
-      "pubDate": "2026-12-15T09:06:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1JcUIONiCeY/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
