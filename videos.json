@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:01:16.139792+00:00",
+  "generatedAt": "2026-12-17T16:31:01.620659+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -62,6 +62,66 @@
     }
   ],
   "videos": [
+    {
+      "id": "lg345YHJWok",
+      "title": "37 dk'da Mukavemet Hazırlık Sorularıyla Finale Hazırlan",
+      "link": "https://www.youtube.com/watch?v=lg345YHJWok",
+      "pubDate": "2026-12-17T16:30:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lg345YHJWok/mqdefault.jpg",
+      "channelId": "UCTk5CQ6u178dlZPZ4S18JqA",
+      "channelName": "Malzeme Bilimi ve Mekanik Şeyler",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "QRcFGpp_v7A",
+      "title": "NUGGETS'TAN TAKAS HAMLESİ! | Alperen'in İlk 5 İhtimali, Nikola Jokic, LeBron James, Luka Doncic",
+      "link": "https://www.youtube.com/watch?v=QRcFGpp_v7A",
+      "pubDate": "2026-12-17T16:30:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QRcFGpp_v7A/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "rhfBobFBf-Q",
+      "title": "2027 Zam Stratejisi Belli Oldu! Asgari Ücret, Doğalgaz Tarifesi ve Buğday Vurgunu | Erdal Sağlam",
+      "link": "https://www.youtube.com/watch?v=rhfBobFBf-Q",
+      "pubDate": "2026-12-17T16:09:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/rhfBobFBf-Q/mqdefault.jpg",
+      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
+      "channelName": "Mesele Ekonomi",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "n2_leXSq1ik",
+      "title": "OSIMHEN MESELESİ! | GALATASARAY - ALANYASPOR | MAÇA DOĞRU",
+      "link": "https://www.youtube.com/watch?v=n2_leXSq1ik",
+      "pubDate": "2026-12-17T16:00:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/n2_leXSq1ik/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "f-L8qkPP8r4",
+      "title": "\"İmamoğlu'nun diploma hamlesini görünce 'Helal olsun' dedim\" | Şaban Sevinç | Konuşmazsak Olmaz",
+      "link": "https://www.youtube.com/watch?v=f-L8qkPP8r4",
+      "pubDate": "2026-12-17T16:00:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/f-L8qkPP8r4/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "uOR5LW8gDzU",
       "title": "YILDIZ ADAYI: BATRAKOV | Greenwood’un Rolü, Italiano ve Reis'in Kararı, Barış Alper, Vlahovic",
@@ -143,18 +203,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "f-L8qkPP8r4",
-      "title": "\"İmamoğlu'nun diploma hamlesini görünce 'Helal olsun' dedim\" | Şaban Sevinç | Konuşmazsak Olmaz",
-      "link": "https://www.youtube.com/watch?v=f-L8qkPP8r4",
-      "pubDate": "2026-12-17T13:33:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/f-L8qkPP8r4/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -322,18 +370,6 @@
       "thumbnail": "https://i.ytimg.com/vi/BxqcMSUZZN0/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "XavgQLZSylE",
-      "title": "İmamoğlu ve Özel'in Kürtleri kaybetmeme çabaları | Ruşen Çakır yorumluyor",
-      "link": "https://www.youtube.com/watch?v=XavgQLZSylE",
-      "pubDate": "2026-12-17T04:30:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XavgQLZSylE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1719,30 +1755,6 @@
       "isShort": false
     },
     {
-      "id": "vK4mT3RLl3Y",
-      "title": "ZİRVEDEKİ İSİMLER KİMLER? | MVP Yarışında Son Durum, Alperen & Giannis, Wembanyama-Daniels Düellosu",
-      "link": "https://www.youtube.com/watch?v=vK4mT3RLl3Y",
-      "pubDate": "2026-12-10T13:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vK4mT3RLl3Y/mqdefault.jpg",
-      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
-      "channelName": "NBA Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "HKJIS9JSDn0",
-      "title": "Faiz %36'da Kaldı: Bahara Kadar İndirim Yok! | Atilla Yeşilada",
-      "link": "https://www.youtube.com/watch?v=HKJIS9JSDn0",
-      "pubDate": "2026-12-10T11:23:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HKJIS9JSDn0/mqdefault.jpg",
-      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
-      "channelName": "Mesele Ekonomi",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "6jvffV4O-Ow",
       "title": "Blue Serenity | Refined Chill House for Relaxing & Unwinding",
       "link": "https://www.youtube.com/watch?v=6jvffV4O-Ow",
@@ -2591,18 +2603,6 @@
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "sjzrxlRH81k",
-      "title": "Clausius Clapeyron Eşitliğinin Yoğun Fazlara Uygulanması | Konu Anlatım ve Soru Çözüm | Termodinamik",
-      "link": "https://www.youtube.com/watch?v=sjzrxlRH81k",
-      "pubDate": "2026-10-17T10:42:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/sjzrxlRH81k/mqdefault.jpg",
-      "channelId": "UCTk5CQ6u178dlZPZ4S18JqA",
-      "channelName": "Malzeme Bilimi ve Mekanik Şeyler",
-      "category": "Kaynak Teknolojileri",
       "isLive": false,
       "isShort": false
     },
@@ -3508,6 +3508,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "Y_WOmg3pHe4",
+      "title": "Hrant Dink’i kim(ler) öldürdü? Ogün Samast tek tetikçi değil miydi? #shorts",
+      "link": "https://www.youtube.com/shorts/Y_WOmg3pHe4",
+      "pubDate": "2026-12-17T16:15:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Y_WOmg3pHe4/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "verYg8xaJHg",
       "title": "Yavru Kurtlarım Nerede? #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
@@ -4633,18 +4645,6 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "1Qs6S7Z91dY",
-      "title": "\"BİR OYUNCU FORMDAYKEN OYNATILMASI GEREKİR\"",
-      "link": "https://www.youtube.com/shorts/1Qs6S7Z91dY",
-      "pubDate": "2026-12-13T12:00:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1Qs6S7Z91dY/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
