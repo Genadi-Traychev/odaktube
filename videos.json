@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:22:51.577543+00:00",
+  "generatedAt": "2026-12-17T15:30:55.093764+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -76,7 +76,7 @@
     },
     {
       "id": "uvdg8bTgADc",
-      "title": "Erdoğan S-400 Dönüşünde Zorlanıyor | Şahap Kavcıoğlu Koruma Altında mı? | Asıl Mesele-Canlı",
+      "title": "Tera'cılar Fatma Betül'le Hido'yu Ayırmamışlar | Şahap Kavcıoğlu Koruma Altında mı? Asıl Mesele",
       "link": "https://www.youtube.com/watch?v=uvdg8bTgADc",
       "pubDate": "2026-12-17T14:53:46+00:00",
       "thumbnail": "https://i.ytimg.com/vi/uvdg8bTgADc/mqdefault.jpg",
@@ -358,18 +358,6 @@
       "thumbnail": "https://i.ytimg.com/vi/fhjnQooELmg/mqdefault.jpg",
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "60vKYAabFx4",
-      "title": "TBMM'de kritik bütçe mesaisi: Cumhurbaşkanlığı ve Çalışma Bakanlığı bütçeleri kabul edildi! #CANLI",
-      "link": "https://www.youtube.com/watch?v=60vKYAabFx4",
-      "pubDate": "2026-12-16T23:21:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/60vKYAabFx4/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3520,6 +3508,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "y1t-KuVPm1s",
+      "title": "Mümtaz'er Türköne: “Erdoğan'ın otokratik iktidar araçları çöktü” #shorts",
+      "link": "https://www.youtube.com/shorts/y1t-KuVPm1s",
+      "pubDate": "2026-12-17T15:18:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/y1t-KuVPm1s/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "5PFxfduE1AU",
       "title": "✨ Boskovic’in 2027’den dileği | #shorts",
