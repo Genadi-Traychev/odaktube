@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:01:03.079899+00:00",
+  "generatedAt": "2026-12-17T23:01:09.413008+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "KKLcm7xO1X0",
+      "title": "Kızılyıldız 2 - 1 Trabzonspor Maç Sonu, Konferans Ligi'nde Yola Devam, Onuachu | Avrupa Lokali #07",
+      "link": "https://www.youtube.com/watch?v=KKLcm7xO1X0",
+      "pubDate": "2026-12-17T23:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KKLcm7xO1X0/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "0YFWtHZYZjU",
+      "title": "DEVRE ARASINDAN ÖNCEKİ KRİTİK HAFTA! | GS - Alanya, Paşa - FB, BJK - Rize, TS - Kocaeli Maç Önü",
+      "link": "https://www.youtube.com/watch?v=0YFWtHZYZjU",
+      "pubDate": "2026-12-17T22:44:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0YFWtHZYZjU/mqdefault.jpg",
+      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
+      "channelName": "Saha İçi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "HcPLi8iGMc0",
       "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
@@ -279,18 +303,6 @@
       "isShort": false
     },
     {
-      "id": "KKLcm7xO1X0",
-      "title": "🔴 CANLI | Kızılyıldız 2 - 1 Trabzonspor Maç Sonu, Avrupa'da Yola Devam, Onuachu | Avrupa Lokali #07",
-      "link": "https://www.youtube.com/watch?v=KKLcm7xO1X0",
-      "pubDate": "2026-12-17T15:49:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KKLcm7xO1X0/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "uOR5LW8gDzU",
       "title": "YILDIZ ADAYI: BATRAKOV | Greenwood’un Rolü, Italiano ve Reis'in Kararı, Barış Alper, Vlahovic",
       "link": "https://www.youtube.com/watch?v=uOR5LW8gDzU",
@@ -406,18 +418,6 @@
       "thumbnail": "https://i.ytimg.com/vi/o9AT9qO8BL8/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "0YFWtHZYZjU",
-      "title": "DEVRE ARASINDAN ÖNCEKİ KRİTİK HAFTA! | GS - Alanya, Paşa - FB, BJK - Rize, TS - Kocaeli Maç Önü",
-      "link": "https://www.youtube.com/watch?v=0YFWtHZYZjU",
-      "pubDate": "2026-12-17T11:26:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0YFWtHZYZjU/mqdefault.jpg",
-      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
-      "channelName": "Saha İçi",
       "category": "Spor",
       "isLive": false,
       "isShort": false
