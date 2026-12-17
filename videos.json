@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:30:55.093764+00:00",
+  "generatedAt": "2026-12-17T16:01:16.139792+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "KKLcm7xO1X0",
+      "title": "Socrates Dergi - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=KKLcm7xO1X0",
+      "pubDate": "2026-12-17T16:01:16.058707+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KKLcm7xO1X0/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "jhiIBQChPYQ",
       "title": "Daktilo1984 - Canlı Yayın",
@@ -32,18 +44,6 @@
       "thumbnail": "https://i.ytimg.com/vi/0YFWtHZYZjU/mqdefault.jpg",
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "kdw6orFm-RM",
-      "title": "Sports Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=kdw6orFm-RM",
-      "pubDate": "2026-12-17T08:24:11.045344+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/kdw6orFm-RM/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": true,
       "isShort": false
@@ -531,18 +531,6 @@
       "isShort": false
     },
     {
-      "id": "Z0YQ64-aslg",
-      "title": "Fenerbahçe - Trabzonspor | 15. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=Z0YQ64-aslg",
-      "pubDate": "2026-12-16T16:20:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Z0YQ64-aslg/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "dfoj8qHKb1U",
       "title": "Fenerbahçe Seriyi Bitirdi, Transfer Gündemi, Arda Güler Resitali, Şampiyon Celtics | Oyna Devam #17",
       "link": "https://www.youtube.com/watch?v=dfoj8qHKb1U",
@@ -611,6 +599,18 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "kdw6orFm-RM",
+      "title": "SÜPER LİG'DE İLK YARI PERDESİ KAPANIYOR! | Kaya Çilingiroğlu, Aydın Cingöz",
+      "link": "https://www.youtube.com/watch?v=kdw6orFm-RM",
+      "pubDate": "2026-12-16T13:05:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kdw6orFm-RM/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3509,6 +3509,30 @@
   ],
   "shorts": [
     {
+      "id": "verYg8xaJHg",
+      "title": "Yavru Kurtlarım Nerede? #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
+      "link": "https://www.youtube.com/shorts/verYg8xaJHg",
+      "pubDate": "2026-12-17T16:00:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/verYg8xaJHg/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "_tTRqSBsyOs",
+      "title": "👀 Mardin 1969 Spor, bir dakika arayla önce penaltıdan faydalanamadı, ardından skoru eşitledi!",
+      "link": "https://www.youtube.com/shorts/_tTRqSBsyOs",
+      "pubDate": "2026-12-17T15:31:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_tTRqSBsyOs/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "y1t-KuVPm1s",
       "title": "Mümtaz'er Türköne: “Erdoğan'ın otokratik iktidar araçları çöktü” #shorts",
       "link": "https://www.youtube.com/shorts/y1t-KuVPm1s",
@@ -4205,18 +4229,6 @@
       "isShort": true
     },
     {
-      "id": "jiJuFinxDxw",
-      "title": "Tehlikelidir Isırabilir #arzufilm #tosunpaşa #kemalsunal #adilenaşit #ayşengruda",
-      "link": "https://www.youtube.com/shorts/jiJuFinxDxw",
-      "pubDate": "2026-12-15T16:00:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jiJuFinxDxw/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "0n-lZapAwM0",
       "title": "Erdoğan efsaneleri ve gerçekler",
       "link": "https://www.youtube.com/shorts/0n-lZapAwM0",
@@ -4225,18 +4237,6 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "GJB4Jzo0wjk",
-      "title": "🏀 EuroLeague’de haftanın maçları! | #shorts",
-      "link": "https://www.youtube.com/shorts/GJB4Jzo0wjk",
-      "pubDate": "2026-12-15T14:07:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GJB4Jzo0wjk/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
