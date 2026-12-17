@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:01:12.389323+00:00",
+  "generatedAt": "2026-12-17T21:31:05.499617+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "gLCQzooJqp4",
+      "title": "Sports Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=gLCQzooJqp4",
+      "pubDate": "2026-12-17T21:31:04.787715+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gLCQzooJqp4/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "icbDY-nypQo",
       "title": "Maçtayız - Canlı Yayın",
@@ -347,6 +359,18 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ZR7gS4mIq4I",
+      "title": "KASIMPAŞA - FENERBAHÇE MAÇ SONU CANLI | Murat Aşık, Berkay Tokgöz, Oğulcan Akçe",
+      "link": "https://www.youtube.com/watch?v=ZR7gS4mIq4I",
+      "pubDate": "2026-12-17T13:20:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZR7gS4mIq4I/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3521,6 +3545,18 @@
   ],
   "shorts": [
     {
+      "id": "XqPWwCyNVIw",
+      "title": "Cost vs Price: MrBeast Chocolate 🤨",
+      "link": "https://www.youtube.com/shorts/XqPWwCyNVIw",
+      "pubDate": "2026-12-17T21:21:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XqPWwCyNVIw/mqdefault.jpg",
+      "channelId": "UCxgAuX3XZROujMmGphN_scA",
+      "channelName": "Mark Tilbury",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "oF7M1da56qo",
       "title": "Beni aradı ve \"Ekrem sakın gitme\" dedi",
       "link": "https://www.youtube.com/shorts/oF7M1da56qo",
@@ -4049,18 +4085,6 @@
       "isShort": true
     },
     {
-      "id": "tPWcuOx1ue4",
-      "title": "Murat Aşık: ''23 milyona gidiyor.''",
-      "link": "https://www.youtube.com/shorts/tPWcuOx1ue4",
-      "pubDate": "2026-12-16T13:30:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tPWcuOx1ue4/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "sCeZ9ziABl8",
       "title": "Yaptığım en ufak işte ben de yöneticimden böyle bir tepki bekliyorum.",
       "link": "https://www.youtube.com/shorts/sCeZ9ziABl8",
@@ -4081,18 +4105,6 @@
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "0K46msVE_wE",
-      "title": "Şansal Büyüka: ''Osimhen hiçbir yere gitmiyor''",
-      "link": "https://www.youtube.com/shorts/0K46msVE_wE",
-      "pubDate": "2026-12-16T12:45:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0K46msVE_wE/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -5521,18 +5533,6 @@
       "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
       "channelName": "Laser Engraving 911",
       "category": "Kaynak Teknolojileri",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "bGqZcHv_1M0",
-      "title": "Kid Tries To Trick Millionaire Dad",
-      "link": "https://www.youtube.com/shorts/bGqZcHv_1M0",
-      "pubDate": "2026-11-05T14:37:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bGqZcHv_1M0/mqdefault.jpg",
-      "channelId": "UCxgAuX3XZROujMmGphN_scA",
-      "channelName": "Mark Tilbury",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
