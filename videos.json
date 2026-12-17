@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:31:02.094517+00:00",
+  "generatedAt": "2026-12-17T08:01:07.865218+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -27,6 +27,30 @@
   ],
   "videos": [
     {
+      "id": "uaBpr0B8u-Q",
+      "title": "17 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
+      "link": "https://www.youtube.com/watch?v=uaBpr0B8u-Q",
+      "pubDate": "2026-12-17T07:56:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uaBpr0B8u-Q/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "HcPLi8iGMc0",
+      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=HcPLi8iGMc0",
+      "pubDate": "2026-12-17T07:35:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HcPLi8iGMc0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "pt-aWDknWuU",
       "title": "Elektronik Oy Tartışmaları | Şule Özsoy Boyunsuz | Özel Yayın",
       "link": "https://www.youtube.com/watch?v=pt-aWDknWuU",
@@ -47,6 +71,18 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "2zJQ_3cfsG8",
+      "title": "Uçak geliyo geliyo geliyoooo...",
+      "link": "https://www.youtube.com/watch?v=2zJQ_3cfsG8",
+      "pubDate": "2026-12-17T06:31:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2zJQ_3cfsG8/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -311,18 +347,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Hf7qhJKpe5k",
-      "title": "AKP nasıl rayından çıktı? Hüseyin Kocabıyık Erdoğan’a yazdığı 3 mektubu anlattı | Dünya Alem",
-      "link": "https://www.youtube.com/watch?v=Hf7qhJKpe5k",
-      "pubDate": "2026-12-16T17:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Hf7qhJKpe5k/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -863,18 +887,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "fvPa53G8a44",
-      "title": "15 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
-      "link": "https://www.youtube.com/watch?v=fvPa53G8a44",
-      "pubDate": "2026-12-15T07:47:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fvPa53G8a44/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -4224,18 +4236,6 @@
       "thumbnail": "https://i.ytimg.com/vi/CyJWxeSpOHQ/mqdefault.jpg",
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "2lUXOMLlvWI",
-      "title": "Asgari Ücret Tespit Komisyonu niye toplanır?",
-      "link": "https://www.youtube.com/shorts/2lUXOMLlvWI",
-      "pubDate": "2026-12-15T08:00:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2lUXOMLlvWI/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
