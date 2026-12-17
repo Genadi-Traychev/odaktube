@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:31:06.329029+00:00",
+  "generatedAt": "2026-12-17T21:01:12.389323+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -32,18 +32,6 @@
       "thumbnail": "https://i.ytimg.com/vi/KKLcm7xO1X0/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "0YFWtHZYZjU",
-      "title": "Saha İçi - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=0YFWtHZYZjU",
-      "pubDate": "2026-12-17T11:31:01.657515+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0YFWtHZYZjU/mqdefault.jpg",
-      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
-      "channelName": "Saha İçi",
       "category": "Spor",
       "isLive": true,
       "isShort": false
@@ -304,7 +292,7 @@
     },
     {
       "id": "LipaZQe6_ZE",
-      "title": "Hrant Dink’i kim öldürdü? Samast dışında biri daha mı ateş etti? Delal Dink olay yerinde anlattı",
+      "title": "Hrant Dink’i kim öldürdü? Samast dışında biri daha mı ateş etti? Bulguları olay yerinde anlattılar",
       "link": "https://www.youtube.com/watch?v=LipaZQe6_ZE",
       "pubDate": "2026-12-17T14:41:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/LipaZQe6_ZE/mqdefault.jpg",
@@ -370,6 +358,18 @@
       "thumbnail": "https://i.ytimg.com/vi/o9AT9qO8BL8/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "0YFWtHZYZjU",
+      "title": "DEVRE ARASINDAN ÖNCEKİ KRİTİK HAFTA! | GS - Alanya, Paşa - FB, BJK - Rize, TS - Kocaeli Maç Önü",
+      "link": "https://www.youtube.com/watch?v=0YFWtHZYZjU",
+      "pubDate": "2026-12-17T11:26:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0YFWtHZYZjU/mqdefault.jpg",
+      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
+      "channelName": "Saha İçi",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -442,6 +442,18 @@
       "thumbnail": "https://i.ytimg.com/vi/uaBpr0B8u-Q/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "HcPLi8iGMc0",
+      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=HcPLi8iGMc0",
+      "pubDate": "2026-12-17T07:35:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HcPLi8iGMc0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3756,18 +3768,6 @@
       "thumbnail": "https://i.ytimg.com/vi/wBRPM6S1jxc/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Muv-ePaswiU",
-      "title": "Ruşen Çakır yorumluyor: İmamoğlu ve Özel'in Kürtleri kaybetmeme çabaları #shorts",
-      "link": "https://www.youtube.com/shorts/Muv-ePaswiU",
-      "pubDate": "2026-12-17T12:53:41+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Muv-ePaswiU/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
