@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:01:07.201702+00:00",
+  "generatedAt": "2026-12-17T09:31:03.928093+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "jfGLZKjUznk",
+      "title": "BUENDIA ARANAN PROFİL Mİ? | Fenerbahçe 3-1 Trabzonspor, Greenwood & Archie Brown, Emre Belözoğlu",
+      "link": "https://www.youtube.com/watch?v=jfGLZKjUznk",
+      "pubDate": "2026-12-17T09:00:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jfGLZKjUznk/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "amjsyLwJ8bg",
       "title": "Sonra Gözler Görür | Şimdi Yayında | Netflix",
@@ -1343,18 +1355,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "v8EpYWVEngc",
-      "title": "GALATASARAY DOLUDİZGİN | Fenerbahçe - Trabzonspor; Eyüpspor Galibiyeti, Gaziantep FK - Beşiktaş",
-      "link": "https://www.youtube.com/watch?v=v8EpYWVEngc",
-      "pubDate": "2026-12-12T21:28:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/v8EpYWVEngc/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3569,6 +3569,18 @@
       "isShort": true
     },
     {
+      "id": "l9Hy0gnVgNY",
+      "title": "Türchen 17: Heiligabend | Learn German",
+      "link": "https://www.youtube.com/shorts/l9Hy0gnVgNY",
+      "pubDate": "2026-12-17T09:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/l9Hy0gnVgNY/mqdefault.jpg",
+      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
+      "channelName": "Learn German",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "tm09SJwyilU",
       "title": "Erken Seçim Ne Zaman Olur? - Uğur Gürses #shorts #erkenseçim #ekonomi #mirgüncabas #uğurgürses",
       "link": "https://www.youtube.com/shorts/tm09SJwyilU",
@@ -5029,18 +5041,6 @@
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "c1zf7LMYUoM",
-      "title": "Türchen 10: Stollen und Lebkuchen | Learn German",
-      "link": "https://www.youtube.com/shorts/c1zf7LMYUoM",
-      "pubDate": "2026-12-10T09:00:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/c1zf7LMYUoM/mqdefault.jpg",
-      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
-      "channelName": "Learn German",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
