@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:30:58.234032+00:00",
+  "generatedAt": "2026-12-17T14:01:11.192677+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -75,6 +75,42 @@
   ],
   "videos": [
     {
+      "id": "G3gsptVgnUY",
+      "title": "Türkiye ekonomisi çıkmazda mı? İşsizlik, enflasyon ve Made in Europe | Ağır Ekonomi",
+      "link": "https://www.youtube.com/watch?v=G3gsptVgnUY",
+      "pubDate": "2026-12-17T14:00:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/G3gsptVgnUY/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "NDlez2Vnq1o",
+      "title": "ALMANYA'DA HEDEF 2'DE 2! | Anadolu Efes Nefes Aldı, Beşiktaş Sonunu Getiremedi, Obradovic, Nunn",
+      "link": "https://www.youtube.com/watch?v=NDlez2Vnq1o",
+      "pubDate": "2026-12-17T14:00:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NDlez2Vnq1o/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "j8pMvPG8xwg",
+      "title": "Japon Parçası Avrupalı, Bursa'daki Değil! Made in Europe Hangi Fabrikaları Vuracak?",
+      "link": "https://www.youtube.com/watch?v=j8pMvPG8xwg",
+      "pubDate": "2026-12-17T13:57:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/j8pMvPG8xwg/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "o9AT9qO8BL8",
       "title": "Orkun'un GTA Keşfi, Sonuncu Kaan Kural, Socrates Koşuyor, Back-to-Back Gece | Haftalık Fantezi #03",
       "link": "https://www.youtube.com/watch?v=o9AT9qO8BL8",
@@ -130,18 +166,6 @@
       "thumbnail": "https://i.ytimg.com/vi/VOhpNItQWao/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "G3gsptVgnUY",
-      "title": "Türkiye ekonomisi çıkmazda mı? İşsizlik, enflasyon ve Made in Europe | Ağır Ekonomi",
-      "link": "https://www.youtube.com/watch?v=G3gsptVgnUY",
-      "pubDate": "2026-12-17T09:38:40+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/G3gsptVgnUY/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3545,6 +3569,42 @@
   ],
   "shorts": [
     {
+      "id": "GV8ycTUtOfY",
+      "title": "Dayıcık! #shorts #kuklakabare #dayı",
+      "link": "https://www.youtube.com/shorts/GV8ycTUtOfY",
+      "pubDate": "2026-12-17T14:00:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GV8ycTUtOfY/mqdefault.jpg",
+      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
+      "channelName": "Kukla Kabare",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "jjgVKTNjoH4",
+      "title": "Salako Halvetin Ortasına Düştü #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
+      "link": "https://www.youtube.com/shorts/jjgVKTNjoH4",
+      "pubDate": "2026-12-17T14:00:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jjgVKTNjoH4/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "OETKam77YO0",
+      "title": "ATİAD Come2gether",
+      "link": "https://www.youtube.com/shorts/OETKam77YO0",
+      "pubDate": "2026-12-17T13:55:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/OETKam77YO0/mqdefault.jpg",
+      "channelId": "UCMPlontdgRVRzTp47rOef2g",
+      "channelName": "Oktan Erdikmen",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "Gofx7yIoSrg",
       "title": "Mendilsiz izlenmeyecek filmler listemin başında.",
       "link": "https://www.youtube.com/shorts/Gofx7yIoSrg",
@@ -3953,18 +4013,6 @@
       "isShort": true
     },
     {
-      "id": "4BiD6uyMvY4",
-      "title": "Murat Aşık: ''Kerem neden içeri gitti?''",
-      "link": "https://www.youtube.com/shorts/4BiD6uyMvY4",
-      "pubDate": "2026-12-16T12:00:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4BiD6uyMvY4/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "OrdhcHebcvo",
       "title": "13 bin ton buğday nerede? | Deniz Zeyrek",
       "link": "https://www.youtube.com/shorts/OrdhcHebcvo",
@@ -4193,18 +4241,6 @@
       "isShort": true
     },
     {
-      "id": "27EAlbsW3a8",
-      "title": "Ben Sizi Öğretmen Sanıyordum #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
-      "link": "https://www.youtube.com/shorts/27EAlbsW3a8",
-      "pubDate": "2026-12-15T14:00:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/27EAlbsW3a8/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "be4NZE6xynY",
       "title": "Kalbime iyi gelen filmler listeme ekledim.",
       "link": "https://www.youtube.com/shorts/be4NZE6xynY",
@@ -4369,18 +4405,6 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "BWKq7DH9D_U",
-      "title": "Fiyat Aynı, Paket 1 Kilodan 790 Grama Düştü! Zam Yüzde Kaç?",
-      "link": "https://www.youtube.com/shorts/BWKq7DH9D_U",
-      "pubDate": "2026-12-14T15:30:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BWKq7DH9D_U/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
@@ -4985,18 +5009,6 @@
       "isShort": true
     },
     {
-      "id": "XnPJQy0Gz0I",
-      "title": "Uelzen'de Noel hediyesi almakta zorlanan vatandaşlara alışveriş danışmanı veriliyor",
-      "link": "https://www.youtube.com/shorts/XnPJQy0Gz0I",
-      "pubDate": "2026-12-11T08:00:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XnPJQy0Gz0I/mqdefault.jpg",
-      "channelId": "UCMPlontdgRVRzTp47rOef2g",
-      "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "L1ye-CYDbh4",
       "title": "just drive.",
       "link": "https://www.youtube.com/shorts/L1ye-CYDbh4",
@@ -5101,18 +5113,6 @@
       "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
       "channelName": "Arthur tussik",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "F75o-T4wPR0",
-      "title": "Dolandırıcılık Zirve Çağını Yaşıyor! #shorts #kuklakabare #dayı",
-      "link": "https://www.youtube.com/shorts/F75o-T4wPR0",
-      "pubDate": "2026-12-08T14:00:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/F75o-T4wPR0/mqdefault.jpg",
-      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
-      "channelName": "Kukla Kabare",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
