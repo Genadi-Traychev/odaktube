@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:01:16.717940+00:00",
+  "generatedAt": "2026-12-17T13:30:58.234032+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -74,6 +74,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "o9AT9qO8BL8",
+      "title": "Orkun'un GTA Keşfi, Sonuncu Kaan Kural, Socrates Koşuyor, Back-to-Back Gece | Haftalık Fantezi #03",
+      "link": "https://www.youtube.com/watch?v=o9AT9qO8BL8",
+      "pubDate": "2026-12-17T13:09:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/o9AT9qO8BL8/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "As0r9Y4kG8s",
       "title": "DEM Parti kilit aktöre mi dönüştü, hareket alanı mı daraldı? | Açık Oturum",
@@ -970,18 +982,6 @@
       "thumbnail": "https://i.ytimg.com/vi/m3qm4kSoB1E/mqdefault.jpg",
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "KTbVS9BuZY0",
-      "title": "Tantara | Kamera Arkası | Netflix",
-      "link": "https://www.youtube.com/watch?v=KTbVS9BuZY0",
-      "pubDate": "2026-12-15T09:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KTbVS9BuZY0/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
       "category": "Müzik",
       "isLive": false,
       "isShort": false
@@ -3545,6 +3545,30 @@
   ],
   "shorts": [
     {
+      "id": "Gofx7yIoSrg",
+      "title": "Mendilsiz izlenmeyecek filmler listemin başında.",
+      "link": "https://www.youtube.com/shorts/Gofx7yIoSrg",
+      "pubDate": "2026-12-17T13:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Gofx7yIoSrg/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "wBRPM6S1jxc",
+      "title": "Erdoğan şu an siyaseten zor durumda!",
+      "link": "https://www.youtube.com/shorts/wBRPM6S1jxc",
+      "pubDate": "2026-12-17T12:59:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wBRPM6S1jxc/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "Muv-ePaswiU",
       "title": "Ruşen Çakır yorumluyor: İmamoğlu ve Özel'in Kürtleri kaybetmeme çabaları #shorts",
       "link": "https://www.youtube.com/shorts/Muv-ePaswiU",
@@ -4205,18 +4229,6 @@
       "isShort": true
     },
     {
-      "id": "0QGfHjXQnVM",
-      "title": "🗯️ “Bu takım, Alperen’in takımı.” | #shorts",
-      "link": "https://www.youtube.com/shorts/0QGfHjXQnVM",
-      "pubDate": "2026-12-15T11:34:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0QGfHjXQnVM/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "oRowFm5QsRo",
       "title": "Kıvılcımı Kante yaktı. #shorts",
       "link": "https://www.youtube.com/shorts/oRowFm5QsRo",
@@ -4261,18 +4273,6 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "lPcLcSlsIhU",
-      "title": "Gülmezsek delireceğiz!",
-      "link": "https://www.youtube.com/shorts/lPcLcSlsIhU",
-      "pubDate": "2026-12-15T09:11:40+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lPcLcSlsIhU/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
