@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:01:05.504048+00:00",
+  "generatedAt": "2026-12-17T19:30:55.386542+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -62,6 +62,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "hs1kuniiyKY",
+      "title": "Almanya Vergi Kaçırana Savaş Açtı! Yeni Merkez Kuruldu - Cezalar Artıyor... I 17 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=hs1kuniiyKY",
+      "pubDate": "2026-12-17T19:04:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hs1kuniiyKY/mqdefault.jpg",
+      "channelId": "UCMPlontdgRVRzTp47rOef2g",
+      "channelName": "Oktan Erdikmen",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "TNAFZG6v_p4",
+      "title": "Geçmişten Günümüze Kasımpaşa - Fenerbahçe Maçlarının Golleri | Trendyol Süper Lig",
+      "link": "https://www.youtube.com/watch?v=TNAFZG6v_p4",
+      "pubDate": "2026-12-17T19:00:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TNAFZG6v_p4/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "f-GccpT0joU",
+      "title": "Volkswagen Caddy İncelemesi | beIN GARAJ",
+      "link": "https://www.youtube.com/watch?v=f-GccpT0joU",
+      "pubDate": "2026-12-17T19:00:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/f-GccpT0joU/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "UCIFq9KKOv0",
       "title": "Irak ve İsrail'deki gelişmeler Kürtleri ve Türkiye'deki süreci nasıl etkileyebilir?",
@@ -555,18 +591,6 @@
       "isShort": false
     },
     {
-      "id": "9xfmMke-uyo",
-      "title": "Taraftar Bu Hafta Fenerbahçe - Trabzonspor Maçında | Taraftar 2026/2027 #20",
-      "link": "https://www.youtube.com/watch?v=9xfmMke-uyo",
-      "pubDate": "2026-12-16T19:05:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9xfmMke-uyo/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "aPTVghB8ex4",
       "title": "Netanyahu sonrası İran savaşının kaderi | Reza Talebi ile söyleşi",
       "link": "https://www.youtube.com/watch?v=aPTVghB8ex4",
@@ -575,18 +599,6 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "FJNHDTpzjW8",
-      "title": "Paris Saint-Germain - Mamelodi Sundowns | MAÇ ÖZETİ | FIFA Intercontinental Cup",
-      "link": "https://www.youtube.com/watch?v=FJNHDTpzjW8",
-      "pubDate": "2026-12-16T18:57:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/FJNHDTpzjW8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -4873,18 +4885,6 @@
       "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
       "channelName": "Learn German",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "TD03FPn1P2E",
-      "title": "AfD, Saksonya-Anhalt’ta ne yapmak istiyor?",
-      "link": "https://www.youtube.com/shorts/TD03FPn1P2E",
-      "pubDate": "2026-12-12T08:00:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TD03FPn1P2E/mqdefault.jpg",
-      "channelId": "UCMPlontdgRVRzTp47rOef2g",
-      "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
