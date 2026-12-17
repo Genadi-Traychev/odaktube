@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:01:11.005136+00:00",
+  "generatedAt": "2026-12-17T12:31:03.684828+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -94,6 +94,18 @@
       "thumbnail": "https://i.ytimg.com/vi/VOhpNItQWao/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "G3gsptVgnUY",
+      "title": "Türkiye ekonomisi çıkmazda mı? İşsizlik, enflasyon ve Made in Europe | Ağır Ekonomi",
+      "link": "https://www.youtube.com/watch?v=G3gsptVgnUY",
+      "pubDate": "2026-12-17T09:38:40+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/G3gsptVgnUY/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -406,18 +418,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ttdfuE087oo/mqdefault.jpg",
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Vyytf_Nw8gM",
-      "title": "Türkiye ne izliyor? Haberleri nereden alıyor? İki farklı Türkiye | KONDA araştırması | Yeni Arayış",
-      "link": "https://www.youtube.com/watch?v=Vyytf_Nw8gM",
-      "pubDate": "2026-12-16T18:00:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Vyytf_Nw8gM/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -2019,18 +2019,6 @@
       "isShort": false
     },
     {
-      "id": "NtuiXPyNUts",
-      "title": "COP31 ve Sonrası | Ümit Şahin, Berkan Özyer | Özel Yayın",
-      "link": "https://www.youtube.com/watch?v=NtuiXPyNUts",
-      "pubDate": "2026-12-04T08:30:40+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NtuiXPyNUts/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "hjz0FVSlTSw",
       "title": "NARMÖ x Mabbi x BØXEN - On My Mind (Official Music Video)",
       "link": "https://www.youtube.com/watch?v=hjz0FVSlTSw",
@@ -3557,6 +3545,30 @@
   ],
   "shorts": [
     {
+      "id": "3iu3YPXt08M",
+      "title": "Oğulcan Akçe: ''Şu an ligde en iyi bilen teknik adam.''",
+      "link": "https://www.youtube.com/shorts/3iu3YPXt08M",
+      "pubDate": "2026-12-17T12:00:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3iu3YPXt08M/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "nrwDGgLDTSw",
+      "title": "Sen Bu İşin Sonunu Düşünmedin mi? #hababamsınıfıtatilde #kemalsunal #münirözkul #şenerşen",
+      "link": "https://www.youtube.com/shorts/nrwDGgLDTSw",
+      "pubDate": "2026-12-17T12:00:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nrwDGgLDTSw/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "Qz6M3hd8AxY",
       "title": "\"Alanyaspor maçının game changer’ı Uğurcan Çakır!\"",
       "link": "https://www.youtube.com/shorts/Qz6M3hd8AxY",
@@ -3941,18 +3953,6 @@
       "isShort": true
     },
     {
-      "id": "MpB22Fk7-yw",
-      "title": "Şansal Büyüka: ''Bu isyanı yıllardır görmedim.''",
-      "link": "https://www.youtube.com/shorts/MpB22Fk7-yw",
-      "pubDate": "2026-12-16T11:14:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MpB22Fk7-yw/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "Ba2sHsr9W_I",
       "title": "Mazotta 241 TL Nereye Gitti? 50 Litrelik Depo Hesabı",
       "link": "https://www.youtube.com/shorts/Ba2sHsr9W_I",
@@ -4189,18 +4189,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "g-NuRw85b2g",
-      "title": "Fung Hu #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
-      "link": "https://www.youtube.com/shorts/g-NuRw85b2g",
-      "pubDate": "2026-12-15T12:00:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/g-NuRw85b2g/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
