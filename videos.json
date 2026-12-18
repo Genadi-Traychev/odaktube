@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:31:04.453600+00:00",
+  "generatedAt": "2026-12-18T22:01:09.492654+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -51,6 +51,30 @@
   ],
   "videos": [
     {
+      "id": "y3A4lBa8uo8",
+      "title": "Nice - Toulouse | MAÇ ÖZETİ | Fransa Kupası Son 32 Turu - 2026/2027",
+      "link": "https://www.youtube.com/watch?v=y3A4lBa8uo8",
+      "pubDate": "2026-12-18T21:31:58+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/y3A4lBa8uo8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "HCpsTfv2Am0",
+      "title": "@katielynnesharbaugh covers \"Closing Time\" by @Semisonicband",
+      "link": "https://www.youtube.com/watch?v=HCpsTfv2Am0",
+      "pubDate": "2026-12-18T21:25:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HCpsTfv2Am0/mqdefault.jpg",
+      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
+      "channelName": "Sofar Sounds",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "BsTo6LYaDHQ",
       "title": "Aile Dayanışma Ağı’nın 54. buluşması | Bakırköy Özgürlük Meydanı | #CANLI",
       "link": "https://www.youtube.com/watch?v=BsTo6LYaDHQ",
@@ -64,7 +88,7 @@
     },
     {
       "id": "uWHLj8sjDmI",
-      "title": "Kasımpaşa 0-0 Fenerbahçe l Canlı l Niko Yenibayrak, Berat Kunt, Sinan Yılmaz, Koray Koç",
+      "title": "Fenerbahçe'de Tekrar Eden Problemler | Kasımpaşa 0-0 Fenerbahçe, Emre Belözoğlu, Skriniar, Greenwood",
       "link": "https://www.youtube.com/watch?v=uWHLj8sjDmI",
       "pubDate": "2026-12-18T21:10:51+00:00",
       "thumbnail": "https://i.ytimg.com/vi/uWHLj8sjDmI/mqdefault.jpg",
@@ -176,18 +200,6 @@
       "link": "https://www.youtube.com/watch?v=kE0dlXBwRls",
       "pubDate": "2026-12-18T20:08:12+00:00",
       "thumbnail": "https://i.ytimg.com/vi/kE0dlXBwRls/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "IBnIGIx-2NQ",
-      "title": "ÖZET | Trabzonspor - Galatasaray MCT Technic | Türkiye Sigorta Basketbol Süper Ligi",
-      "link": "https://www.youtube.com/watch?v=IBnIGIx-2NQ",
-      "pubDate": "2026-12-18T18:59:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/IBnIGIx-2NQ/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -1499,18 +1511,6 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "o0LfRLiiA78",
-      "title": "@Carverjones1 covers \"Adia\" by @sarahmclachlan",
-      "link": "https://www.youtube.com/watch?v=o0LfRLiiA78",
-      "pubDate": "2026-12-13T20:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/o0LfRLiiA78/mqdefault.jpg",
-      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
-      "channelName": "Sofar Sounds",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
