@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:31:15.823819+00:00",
+  "generatedAt": "2026-12-18T19:01:15.056369+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "ZR7gS4mIq4I",
-      "title": "Sports Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=ZR7gS4mIq4I",
-      "pubDate": "2026-12-18T18:01:14.708459+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ZR7gS4mIq4I/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "wi8yFSSaibE",
       "title": "NBA Digitale - Canlı Yayın",
@@ -50,6 +38,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "Ie0wJo68_RQ",
+      "title": "Dia Saba'nın Müthiş Frikik Golü | Amed SF - Göztepe | Trendyol Süper Lig",
+      "link": "https://www.youtube.com/watch?v=Ie0wJo68_RQ",
+      "pubDate": "2026-12-18T18:55:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ie0wJo68_RQ/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "un0pRCbgkis",
+      "title": "Feedback Thursdays show with Alex Lightspeed & Deformaty - 12/17/26 - RetroSynth #feedback",
+      "link": "https://www.youtube.com/watch?v=un0pRCbgkis",
+      "pubDate": "2026-12-18T18:31:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/un0pRCbgkis/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "gLCQzooJqp4",
       "title": "\"DAHA İYİ OYUN ŞART YOKSA...\" | Kasımpaşa 0-0 Fenerbahçe İlk Yarı Sonucu, Greenwood, Oğuz Aydın",
@@ -243,18 +255,6 @@
       "isShort": false
     },
     {
-      "id": "fWIPm7YSzC4",
-      "title": "Maç Öncesinden Son Düdüğe: Fenerbahçe - Trabzonspor Derbi VLOG | Derbi Günü #1",
-      "link": "https://www.youtube.com/watch?v=fWIPm7YSzC4",
-      "pubDate": "2026-12-18T11:32:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fWIPm7YSzC4/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "b5zsW7ikvtQ",
       "title": "Slow Morning | Refined Chill House Grooves for Focus, Coding & Flow",
       "link": "https://www.youtube.com/watch?v=b5zsW7ikvtQ",
@@ -275,18 +275,6 @@
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "3oTlqzsIC-c",
-      "title": "Geçmişten Günümüze Trabzonspor - Kocaelispor Maçlarının Golleri | Trendyol Süper Lig",
-      "link": "https://www.youtube.com/watch?v=3oTlqzsIC-c",
-      "pubDate": "2026-12-18T10:00:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3oTlqzsIC-c/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -788,18 +776,6 @@
       "link": "https://www.youtube.com/watch?v=fYwJFsC8CDM",
       "pubDate": "2026-12-16T23:00:06+00:00",
       "thumbnail": "https://i.ytimg.com/vi/fYwJFsC8CDM/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "un0pRCbgkis",
-      "title": "Feedback Thursdays show with Alex Lightspeed & Deformaty - 12/17/26 - RetroSynth #feedback",
-      "link": "https://www.youtube.com/watch?v=un0pRCbgkis",
-      "pubDate": "2026-12-16T21:57:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/un0pRCbgkis/mqdefault.jpg",
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
@@ -3484,6 +3460,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "KdJk1QJqpuI",
+      "title": "👀 Kasımpaşa, üst üste şutlarla Fenerbahçe karşısında gole yaklaştı!",
+      "link": "https://www.youtube.com/shorts/KdJk1QJqpuI",
+      "pubDate": "2026-12-18T18:47:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KdJk1QJqpuI/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "afHR6Csw30I",
       "title": "Kılıçdaroğlu’nun Diyarbakır ziyaretine Tanrıkulu’ndan tepki: “Hayretler içerisindeyim” #shorts",
