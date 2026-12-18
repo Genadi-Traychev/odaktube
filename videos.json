@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:57:02.246559+00:00",
+  "generatedAt": "2026-12-18T16:01:14.187639+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "F-dhcIkY-BY",
+      "title": "Denver-Clippers Takası, Seattle Dönüyor, Las Vegas, Chicago Bulls I Amerikan Mutfak #24",
+      "link": "https://www.youtube.com/watch?v=F-dhcIkY-BY",
+      "pubDate": "2026-12-18T15:59:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/F-dhcIkY-BY/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "s5Qz9guwD0k",
       "title": "coding music that makes hours feel like minutes | synthwave mix",
@@ -526,18 +538,6 @@
       "thumbnail": "https://i.ytimg.com/vi/KfOKc4IxtcE/mqdefault.jpg",
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "92ThjDDYxDU",
-      "title": "Trendyol Süper Lig'de 15. Haftanın Bütün Golleri | 2026/27",
-      "link": "https://www.youtube.com/watch?v=92ThjDDYxDU",
-      "pubDate": "2026-12-17T18:30:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/92ThjDDYxDU/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -3569,6 +3569,18 @@
   ],
   "shorts": [
     {
+      "id": "HswVVXYPsIo",
+      "title": "⚽️ Mert Günok ve Adrian Benedyczak, zeminde #shorts #kasımpaşa #fenerbahçe",
+      "link": "https://www.youtube.com/shorts/HswVVXYPsIo",
+      "pubDate": "2026-12-18T15:53:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HswVVXYPsIo/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "mR5mm3m0JmM",
       "title": "🗯️ “Alperen, en iyi 15’e girdi!” | #shorts",
       "link": "https://www.youtube.com/shorts/mR5mm3m0JmM",
@@ -4021,18 +4033,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "5PFxfduE1AU",
-      "title": "✨ Boskovic’in 2027’den dileği | #shorts",
-      "link": "https://www.youtube.com/shorts/5PFxfduE1AU",
-      "pubDate": "2026-12-17T15:08:48+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5PFxfduE1AU/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
