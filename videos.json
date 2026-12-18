@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:01:19.775739+00:00",
+  "generatedAt": "2026-12-18T14:31:07.964043+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -49,18 +49,6 @@
       "isShort": false
     },
     {
-      "id": "Ug8cEzBXn3E",
-      "title": "Rusen Cakir medyascope - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=Ug8cEzBXn3E",
-      "pubDate": "2026-12-18T09:30:07.856826+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ug8cEzBXn3E/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
       "id": "xHMGZ0xmThk",
       "title": "Eski Açık - Canlı Yayın",
       "link": "https://www.youtube.com/watch?v=xHMGZ0xmThk",
@@ -74,6 +62,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "WWNRzpzqP_s",
+      "title": "Devletlerden Daha Güçlü Şirketler mi Var? Yeni Dünya Düzeni",
+      "link": "https://www.youtube.com/watch?v=WWNRzpzqP_s",
+      "pubDate": "2026-12-18T14:30:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WWNRzpzqP_s/mqdefault.jpg",
+      "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
+      "channelName": "Kendine Milyoner",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "5EJPkK65YjU",
       "title": "TİP Milletvekili Ahmet Şık, TBMM’de basın toplantısı düzenliyor #CANLI",
@@ -136,7 +136,7 @@
     },
     {
       "id": "fWIPm7YSzC4",
-      "title": "Zeynep Özdemir'le Fenerbahçe - Trabzonspor Derbi VLOG",
+      "title": "Maç Öncesinden Son Düdüğe: Fenerbahçe - Trabzonspor Derbi Günü | Derbi Günü #1",
       "link": "https://www.youtube.com/watch?v=fWIPm7YSzC4",
       "pubDate": "2026-12-18T11:32:05+00:00",
       "thumbnail": "https://i.ytimg.com/vi/fWIPm7YSzC4/mqdefault.jpg",
@@ -215,6 +215,18 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Ug8cEzBXn3E",
+      "title": "Haftaya Bakış (345):  Özel'den sonra Kılıçdaroğlu Güneydoğu'da | Erdoğan G20'den nasıl döndü?",
+      "link": "https://www.youtube.com/watch?v=Ug8cEzBXn3E",
+      "pubDate": "2026-12-18T09:27:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ug8cEzBXn3E/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1211,18 +1223,6 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "m7LEigHhg7M",
-      "title": "The Sticks | Resmi Fragman | Netflix",
-      "link": "https://www.youtube.com/watch?v=m7LEigHhg7M",
-      "pubDate": "2026-12-15T16:00:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/m7LEigHhg7M/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -2655,18 +2655,6 @@
       "isShort": false
     },
     {
-      "id": "ydYjYRkTO48",
-      "title": "BIST’te Tarihi Fırsat mı Var? Doğru Hisse ve Fon Nasıl Seçilir? Serkan Ünal Anlatıyor",
-      "link": "https://www.youtube.com/watch?v=ydYjYRkTO48",
-      "pubDate": "2026-10-23T14:30:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ydYjYRkTO48/mqdefault.jpg",
-      "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
-      "channelName": "Kendine Milyoner",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "elgMMFVZVyk",
       "title": "Sunday Brunch: Funk, Disco & Polyrhythms with Shaqdi",
       "link": "https://www.youtube.com/watch?v=elgMMFVZVyk",
@@ -3593,6 +3581,18 @@
       "isShort": true
     },
     {
+      "id": "sHUcafvGBj0",
+      "title": "Make progress at your own pace",
+      "link": "https://www.youtube.com/shorts/sHUcafvGBj0",
+      "pubDate": "2026-12-18T14:00:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sHUcafvGBj0/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "Y1TkF3prcNs",
       "title": "Dayı'ya İstek Şarkı Geldi! #shorts #kuklakabare #dayı",
       "link": "https://www.youtube.com/shorts/Y1TkF3prcNs",
@@ -3600,6 +3600,30 @@
       "thumbnail": "https://i.ytimg.com/vi/Y1TkF3prcNs/mqdefault.jpg",
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "OZsbP0nZRLA",
+      "title": "💎 Galatasaray'ın İki Özel Oyuncusu! #shorts",
+      "link": "https://www.youtube.com/shorts/OZsbP0nZRLA",
+      "pubDate": "2026-12-18T14:00:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/OZsbP0nZRLA/mqdefault.jpg",
+      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
+      "channelName": "Saha İçi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "BABBXdMClrI",
+      "title": "Yılda bir kez giyilen o kazakların zamanı geldi.",
+      "link": "https://www.youtube.com/shorts/BABBXdMClrI",
+      "pubDate": "2026-12-18T14:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/BABBXdMClrI/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
       "category": "Müzik",
       "isLive": false,
       "isShort": true
@@ -5093,18 +5117,6 @@
       "isShort": true
     },
     {
-      "id": "_t4RO-3szgc",
-      "title": "⚠️ Galatasaray'ın savunmadaki en büyük zaafı! #işbirliği",
-      "link": "https://www.youtube.com/shorts/_t4RO-3szgc",
-      "pubDate": "2026-12-10T10:00:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_t4RO-3szgc/mqdefault.jpg",
-      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
-      "channelName": "Saha İçi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "jiKcDwG1U4Y",
       "title": "#siyaset #PR #anket #shorts",
       "link": "https://www.youtube.com/shorts/jiKcDwG1U4Y",
@@ -5185,18 +5197,6 @@
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "qeEOoxbNFd8",
-      "title": "The best kind of overtime is your own",
-      "link": "https://www.youtube.com/shorts/qeEOoxbNFd8",
-      "pubDate": "2026-12-07T17:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qeEOoxbNFd8/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
