@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:30:11.108163+00:00",
+  "generatedAt": "2026-12-18T20:31:28.598609+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -34,6 +34,18 @@
       "thumbnail": "https://i.ytimg.com/vi/GXAh8hI02IY/mqdefault.jpg",
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "jByXlWyK4qw",
+      "title": "Kasımpaşa - Fenerbahçe Maç Sonu Teknik Direktör Alfred Schreuder'in Açıklamaları",
+      "link": "https://www.youtube.com/watch?v=jByXlWyK4qw",
+      "pubDate": "2026-12-18T20:18:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jByXlWyK4qw/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -104,18 +116,6 @@
       "link": "https://www.youtube.com/watch?v=IBnIGIx-2NQ",
       "pubDate": "2026-12-18T18:59:23+00:00",
       "thumbnail": "https://i.ytimg.com/vi/IBnIGIx-2NQ/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Ie0wJo68_RQ",
-      "title": "Dia Saba'nın Müthiş Frikik Golü | Amed SF - Göztepe | Trendyol Süper Lig",
-      "link": "https://www.youtube.com/watch?v=Ie0wJo68_RQ",
-      "pubDate": "2026-12-18T18:55:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ie0wJo68_RQ/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
