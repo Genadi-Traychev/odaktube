@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:31:10.993951+00:00",
+  "generatedAt": "2026-12-18T14:01:19.775739+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "Bslv_oZFLmM",
-      "title": "İnan Demirel - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=Bslv_oZFLmM",
-      "pubDate": "2026-12-18T13:31:09.073161+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Bslv_oZFLmM/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "uWHLj8sjDmI",
       "title": "Maçtayız - Canlı Yayın",
@@ -94,6 +82,18 @@
       "thumbnail": "https://i.ytimg.com/vi/5EJPkK65YjU/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Bslv_oZFLmM",
+      "title": "Deniz Yavuzyılmaz'a Özgür Özel de Ulaşamıyor | Belediye Başkanı da Foncu Çıktı | İnan Demirel",
+      "link": "https://www.youtube.com/watch?v=Bslv_oZFLmM",
+      "pubDate": "2026-12-18T13:08:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Bslv_oZFLmM/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3581,6 +3581,30 @@
   ],
   "shorts": [
     {
+      "id": "M1qlZx1X3gU",
+      "title": "Bir Aydır Çay İçmemiştim #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
+      "link": "https://www.youtube.com/shorts/M1qlZx1X3gU",
+      "pubDate": "2026-12-18T14:00:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/M1qlZx1X3gU/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Y1TkF3prcNs",
+      "title": "Dayı'ya İstek Şarkı Geldi! #shorts #kuklakabare #dayı",
+      "link": "https://www.youtube.com/shorts/Y1TkF3prcNs",
+      "pubDate": "2026-12-18T14:00:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Y1TkF3prcNs/mqdefault.jpg",
+      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
+      "channelName": "Kukla Kabare",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "5xV1QqncKhc",
       "title": "Transfer iddialarına net yanıt! Ayşegül Ovalıoğlu’na AKP’den teklif geldi mi? #shorts",
       "link": "https://www.youtube.com/shorts/5xV1QqncKhc",
@@ -4225,18 +4249,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "hBs_niTHTbc",
-      "title": "Sevdalanmak Bizim Ne Haddimize #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
-      "link": "https://www.youtube.com/shorts/hBs_niTHTbc",
-      "pubDate": "2026-12-16T14:00:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hBs_niTHTbc/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -5101,18 +5113,6 @@
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "fdQrNBd-Uno",
-      "title": "B12 Alıp Uzaklara Dalıyoruz! #shorts #kuklakabare #dayı",
-      "link": "https://www.youtube.com/shorts/fdQrNBd-Uno",
-      "pubDate": "2026-12-09T14:00:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fdQrNBd-Uno/mqdefault.jpg",
-      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
-      "channelName": "Kukla Kabare",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
