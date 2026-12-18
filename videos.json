@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:01:12.601199+00:00",
+  "generatedAt": "2026-12-18T20:30:11.108163+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,66 @@
     }
   ],
   "videos": [
+    {
+      "id": "GXAh8hI02IY",
+      "title": "Kral çıplak! Nafile şampiyonluk hesaplarına son! #fenerbahce",
+      "link": "https://www.youtube.com/watch?v=GXAh8hI02IY",
+      "pubDate": "2026-12-18T20:27:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GXAh8hI02IY/mqdefault.jpg",
+      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
+      "channelName": "Mert Aydın Spor TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "QcMTXxvnN9M",
+      "title": "Kasımpaşa - Fenerbahçe Maç Sonu Teknik Direktör Emre Belözoğlu'nun Açıklamaları",
+      "link": "https://www.youtube.com/watch?v=QcMTXxvnN9M",
+      "pubDate": "2026-12-18T20:16:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QcMTXxvnN9M/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "MsLs3GBdkhg",
+      "title": "Bursaspor - Ümraniyespor | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=MsLs3GBdkhg",
+      "pubDate": "2026-12-18T20:12:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MsLs3GBdkhg/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "U2YBtH6NlOM",
+      "title": "Amed SF - Göztepe - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=U2YBtH6NlOM",
+      "pubDate": "2026-12-18T20:09:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/U2YBtH6NlOM/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "kE0dlXBwRls",
+      "title": "Kasımpaşa - Fenerbahçe - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=kE0dlXBwRls",
+      "pubDate": "2026-12-18T20:08:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kE0dlXBwRls/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "nz4KgAX9bVo",
       "title": "Fon Şeytanları Bütçede Ortaya Çıkmadı: Erişah Arıcan oğluyla ilgili tartışılıyor  #PolitikSüdyo",
@@ -3521,18 +3581,6 @@
       "isShort": true
     },
     {
-      "id": "KdJk1QJqpuI",
-      "title": "👀 Kasımpaşa, üst üste şutlarla Fenerbahçe karşısında gole yaklaştı!",
-      "link": "https://www.youtube.com/shorts/KdJk1QJqpuI",
-      "pubDate": "2026-12-18T18:47:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KdJk1QJqpuI/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "afHR6Csw30I",
       "title": "Kılıçdaroğlu’nun Diyarbakır ziyaretine Tanrıkulu’ndan tepki: “Hayretler içerisindeyim” #shorts",
       "link": "https://www.youtube.com/shorts/afHR6Csw30I",
@@ -3557,18 +3605,6 @@
       "isShort": true
     },
     {
-      "id": "cWotYOvGtx4",
-      "title": "🤩 Evin balkonundan maç izleme keyfi…",
-      "link": "https://www.youtube.com/shorts/cWotYOvGtx4",
-      "pubDate": "2026-12-18T17:22:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/cWotYOvGtx4/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "X8WvrrR_moE",
       "title": "Mümtaz’er Türköne: “Selahattin Demirtaş cezaevinde kaldıkça çözüm olmaz” #shorts",
       "link": "https://www.youtube.com/shorts/X8WvrrR_moE",
@@ -3577,30 +3613,6 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "FR7422OLJEM",
-      "title": "💐 Kasımpaşa taraftarları, Emre Belözoğlu’na çiçek takdim etti #shorts",
-      "link": "https://www.youtube.com/shorts/FR7422OLJEM",
-      "pubDate": "2026-12-18T17:10:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/FR7422OLJEM/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "VDrZ41txAw0",
-      "title": "🔴🔵 Andre Onana, Trabzonspor x Galatasaray MCT Technic karşılaşmasını tribünden takip ediyor!",
-      "link": "https://www.youtube.com/shorts/VDrZ41txAw0",
-      "pubDate": "2026-12-18T17:00:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VDrZ41txAw0/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -5101,18 +5113,6 @@
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "5FWzHNBFWy8",
-      "title": "Fenerbahçe’nin başında eksi averaj belası var. #shorts",
-      "link": "https://www.youtube.com/shorts/5FWzHNBFWy8",
-      "pubDate": "2026-12-11T09:00:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5FWzHNBFWy8/mqdefault.jpg",
-      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
-      "channelName": "Mert Aydın Spor TV",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
