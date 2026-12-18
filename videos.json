@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:31:18.853079+00:00",
+  "generatedAt": "2026-12-18T09:01:13.485282+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "xHMGZ0xmThk",
+      "title": "Eski Açık - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=xHMGZ0xmThk",
+      "pubDate": "2026-12-18T09:01:12.017242+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xHMGZ0xmThk/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "s2cJoIyqP9w",
       "title": "Sports Digitale - Canlı Yayın",
@@ -26,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "icbDY-nypQo",
+      "title": "Trabzonspor İlk 8'de, Süper Lig'de 16. Hafta, Transfer Planları, Osimhen | 10 Kahvesi",
+      "link": "https://www.youtube.com/watch?v=icbDY-nypQo",
+      "pubDate": "2026-12-18T08:59:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/icbDY-nypQo/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "LxugN-qBSko",
       "title": "2027’ye Girerken Portföyünüzde Neleri Gözden Geçirmelisiniz?",
@@ -327,18 +351,6 @@
       "isShort": false
     },
     {
-      "id": "icbDY-nypQo",
-      "title": "Trabzonspor İlk 8'de, Süper Lig'de 16. Hafta, Transfer Planları, Osimhen | 10 Kahvesi",
-      "link": "https://www.youtube.com/watch?v=icbDY-nypQo",
-      "pubDate": "2026-12-17T17:18:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/icbDY-nypQo/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "YfzLEoOi_3g",
       "title": "Ben Nişanlıyım Abi - Yalancı Yarim",
       "link": "https://www.youtube.com/watch?v=YfzLEoOi_3g",
@@ -627,18 +639,6 @@
       "isShort": false
     },
     {
-      "id": "xWyIbKHYgsE",
-      "title": "''EN İYİ O TANIYOR'' | Kasımpaşa - Fenerbahçe Analiz, A. Schreuder, Skriniar & Kerem, Transfer",
-      "link": "https://www.youtube.com/watch?v=xWyIbKHYgsE",
-      "pubDate": "2026-12-17T07:00:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xWyIbKHYgsE/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "2zJQ_3cfsG8",
       "title": "Uçak geliyo geliyo geliyoooo...",
       "link": "https://www.youtube.com/watch?v=2zJQ_3cfsG8",
@@ -839,18 +839,6 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "dfoj8qHKb1U",
-      "title": "Fenerbahçe Seriyi Bitirdi, Transfer Gündemi, Arda Güler Resitali, Şampiyon Celtics | Oyna Devam #17",
-      "link": "https://www.youtube.com/watch?v=dfoj8qHKb1U",
-      "pubDate": "2026-12-16T16:09:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dfoj8qHKb1U/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1559,18 +1547,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Fkppl6C2Co8",
-      "title": "CİMBOM GOL OLDU YAĞDI | Eyüpspor vs Galatasaray Maç Sonu | Eski Açık",
-      "link": "https://www.youtube.com/watch?v=Fkppl6C2Co8",
-      "pubDate": "2026-12-12T19:26:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Fkppl6C2Co8/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3593,6 +3569,42 @@
   ],
   "shorts": [
     {
+      "id": "mdYPjpVDVQs",
+      "title": "Türchen 18: Das Weihnachtsessen | Learn German",
+      "link": "https://www.youtube.com/shorts/mdYPjpVDVQs",
+      "pubDate": "2026-12-18T09:00:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/mdYPjpVDVQs/mqdefault.jpg",
+      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
+      "channelName": "Learn German",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "OHxABbECO1I",
+      "title": "🧙‍♂️ Ayberk Karapo'nun idolü kim? | Mustafa Demirtaş & Can Önduygu | Adrese Teslim",
+      "link": "https://www.youtube.com/shorts/OHxABbECO1I",
+      "pubDate": "2026-12-18T08:36:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/OHxABbECO1I/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "IRaBX5HbWhQ",
+      "title": "Kaya Çilingiroğlu: ''Fenerbahçe'nin her şeyi.''",
+      "link": "https://www.youtube.com/shorts/IRaBX5HbWhQ",
+      "pubDate": "2026-12-18T08:33:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/IRaBX5HbWhQ/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "FtlOZT29AQ0",
       "title": "Cevdet Bey ve fotoğrafları!",
       "link": "https://www.youtube.com/shorts/FtlOZT29AQ0",
@@ -5017,18 +5029,6 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "J2jz6bTK05o",
-      "title": "Türchen 11: Räuchermännchen & Schwibbogen | Learn German",
-      "link": "https://www.youtube.com/shorts/J2jz6bTK05o",
-      "pubDate": "2026-12-11T09:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/J2jz6bTK05o/mqdefault.jpg",
-      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
-      "channelName": "Learn German",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
