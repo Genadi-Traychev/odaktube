@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:31:09.885511+00:00",
+  "generatedAt": "2026-12-18T20:01:12.601199+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,18 +13,6 @@
   ],
   "live": [
     {
-      "id": "nz4KgAX9bVo",
-      "title": "Stüdyo Recap - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=nz4KgAX9bVo",
-      "pubDate": "2026-12-18T19:31:08.881922+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nz4KgAX9bVo/mqdefault.jpg",
-      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
-      "channelName": "Stüdyo Recap",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
       "id": "wi8yFSSaibE",
       "title": "NBA Digitale - Canlı Yayın",
       "link": "https://www.youtube.com/watch?v=wi8yFSSaibE",
@@ -35,21 +23,21 @@
       "category": "Spor",
       "isLive": true,
       "isShort": false
-    },
-    {
-      "id": "uWHLj8sjDmI",
-      "title": "Maçtayız - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=uWHLj8sjDmI",
-      "pubDate": "2026-12-18T13:31:07.703678+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uWHLj8sjDmI/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "nz4KgAX9bVo",
+      "title": "Fon Şeytanları Bütçede Ortaya Çıkmadı: Erişah Arıcan oğluyla ilgili tartışılıyor  #PolitikSüdyo",
+      "link": "https://www.youtube.com/watch?v=nz4KgAX9bVo",
+      "pubDate": "2026-12-18T19:15:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nz4KgAX9bVo/mqdefault.jpg",
+      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
+      "channelName": "Stüdyo Recap",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "IBnIGIx-2NQ",
       "title": "ÖZET | Trabzonspor - Galatasaray MCT Technic | Türkiye Sigorta Basketbol Süper Ligi",
@@ -239,6 +227,18 @@
       "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
       "channelName": "Kendine Milyoner",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "uWHLj8sjDmI",
+      "title": "Kasımpaşa 0-0 Fenerbahçe l Canlı l Niko Yenibayrak, Berat Kunt, Sinan Yılmaz, Koray Koç",
+      "link": "https://www.youtube.com/watch?v=uWHLj8sjDmI",
+      "pubDate": "2026-12-18T13:29:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uWHLj8sjDmI/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3485,6 +3485,18 @@
   ],
   "shorts": [
     {
+      "id": "E6zeAHJIOzg",
+      "title": "Yapay zekanın fişini çeker misin?",
+      "link": "https://www.youtube.com/shorts/E6zeAHJIOzg",
+      "pubDate": "2026-12-18T19:44:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/E6zeAHJIOzg/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "CFJm03nCl1Y",
       "title": "👀 Maçın son anlarında Romelu Lukaku'nun şutunda Andreas Gianniotis'in yaptığı kurtarış!",
       "link": "https://www.youtube.com/shorts/CFJm03nCl1Y",
@@ -4969,18 +4981,6 @@
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "TpJsZx8r6pA",
-      "title": "Arapça dövme faciası",
-      "link": "https://www.youtube.com/shorts/TpJsZx8r6pA",
-      "pubDate": "2026-12-12T12:11:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TpJsZx8r6pA/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
