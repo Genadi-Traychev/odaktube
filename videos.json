@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:01:10.240759+00:00",
+  "generatedAt": "2026-12-18T11:31:16.984734+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,78 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "vvp9Cudv1pQ",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
+      "pubDate": "2026-12-18T11:31:16.983804+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "s2cJoIyqP9w",
+      "title": "Sports Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=s2cJoIyqP9w",
+      "pubDate": "2026-12-18T11:31:16.469064+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/s2cJoIyqP9w/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-18T11:31:15.780269+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-18T11:31:15.427580+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "svJDmGw39QI",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=svJDmGw39QI",
+      "pubDate": "2026-12-18T11:31:15.321191+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/svJDmGw39QI/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-18T11:31:15.203982+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "Ug8cEzBXn3E",
       "title": "Rusen Cakir medyascope - Canlı Yayın",
@@ -200,18 +272,6 @@
       "link": "https://www.youtube.com/watch?v=MLM6LS3Csr0",
       "pubDate": "2026-12-18T07:44:47+00:00",
       "thumbnail": "https://i.ytimg.com/vi/MLM6LS3Csr0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "svJDmGw39QI",
-      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=svJDmGw39QI",
-      "pubDate": "2026-12-18T07:24:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/svJDmGw39QI/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -634,18 +694,6 @@
       "thumbnail": "https://i.ytimg.com/vi/o9AT9qO8BL8/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "s2cJoIyqP9w",
-      "title": "ARA ÖNCESİ SON SINAV | Siyahla Beyaz | CANLI | Fırat Günayer, Sercan Dikme",
-      "link": "https://www.youtube.com/watch?v=s2cJoIyqP9w",
-      "pubDate": "2026-12-17T12:06:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/s2cJoIyqP9w/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -1247,18 +1295,6 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "vvp9Cudv1pQ",
-      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Music",
-      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
-      "pubDate": "2026-12-15T13:13:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3593,6 +3629,18 @@
   ],
   "shorts": [
     {
+      "id": "ABtvzICZ6_Q",
+      "title": "Avrupa tornavida fabrikası istemiyor #substack #shorts",
+      "link": "https://www.youtube.com/shorts/ABtvzICZ6_Q",
+      "pubDate": "2026-12-18T11:05:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ABtvzICZ6_Q/mqdefault.jpg",
+      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
+      "channelName": "Stüdyo Recap",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "-ePS2Qixl78",
       "title": "😂 Hayalinizdeki Kel Kim?",
       "link": "https://www.youtube.com/shorts/-ePS2Qixl78",
@@ -5197,18 +5245,6 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "lYJT257z3xg",
-      "title": "İncirli'den Ankara'ya karşılıklı saygı mesajı",
-      "link": "https://www.youtube.com/shorts/lYJT257z3xg",
-      "pubDate": "2026-12-07T14:44:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lYJT257z3xg/mqdefault.jpg",
-      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
-      "channelName": "Stüdyo Recap",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
