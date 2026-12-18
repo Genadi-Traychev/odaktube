@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T07:01:08.172468+00:00",
+  "generatedAt": "2026-12-18T07:30:54.539863+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,30 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "svJDmGw39QI",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=svJDmGw39QI",
+      "pubDate": "2026-12-18T07:30:53.018912+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/svJDmGw39QI/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "om6UiqtK4OY",
+      "title": "Mirgün Cabas - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=om6UiqtK4OY",
+      "pubDate": "2026-12-18T07:30:52.479728+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/om6UiqtK4OY/mqdefault.jpg",
+      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
+      "channelName": "Mirgün Cabas",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "s2cJoIyqP9w",
       "title": "Sports Digitale - Canlı Yayın",
@@ -27,14 +51,50 @@
   ],
   "videos": [
     {
+      "id": "azEkg3ibV_Y",
+      "title": "18 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
+      "link": "https://www.youtube.com/watch?v=azEkg3ibV_Y",
+      "pubDate": "2026-12-18T06:38:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/azEkg3ibV_Y/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "9PjMm246ZC0",
+      "title": "Doymuyorlar efendim... doyuramıyoruz!",
+      "link": "https://www.youtube.com/watch?v=9PjMm246ZC0",
+      "pubDate": "2026-12-18T06:33:47+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9PjMm246ZC0/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "kMK_5lUsAKA",
       "title": "Altın 6140 TL, Kredi Kart ve Borcunu Ödemeyen Bayramı,  Seçim Kokusu Kombin, Kermes, Elma Şekeri",
       "link": "https://www.youtube.com/watch?v=kMK_5lUsAKA",
-      "pubDate": "2026-12-18T05:09:05+00:00",
+      "pubDate": "2026-12-18T05:56:11+00:00",
       "thumbnail": "https://i.ytimg.com/vi/kMK_5lUsAKA/mqdefault.jpg",
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "DhXgoBed8dc",
+      "title": "NATO in Türkiye Episode 10: NATO and the Gulf States | Başar Baysal",
+      "link": "https://www.youtube.com/watch?v=DhXgoBed8dc",
+      "pubDate": "2026-12-18T05:33:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DhXgoBed8dc/mqdefault.jpg",
+      "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
+      "channelName": "Istanbul Policy Center",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -64,7 +124,7 @@
     },
     {
       "id": "qO_ErYaRNLs",
-      "title": "A101’DE HERMES ÇANTA: TÜRKİYE’NİN ÖZETİ | Deniz Zeyrek",
+      "title": "ÖZEL’İN AÇIKLADIĞI FON İDDİASI KİMDEN GELDİ? | Deniz Zeyrek",
       "link": "https://www.youtube.com/watch?v=qO_ErYaRNLs",
       "pubDate": "2026-12-18T04:00:25+00:00",
       "thumbnail": "https://i.ytimg.com/vi/qO_ErYaRNLs/mqdefault.jpg",
@@ -214,6 +274,18 @@
       "thumbnail": "https://i.ytimg.com/vi/kdw6orFm-RM/mqdefault.jpg",
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "icbDY-nypQo",
+      "title": "Trabzonspor İlk 8'de, Süper Lig'de 16. Hafta, Transfer Planları, Osimhen | 10 Kahvesi",
+      "link": "https://www.youtube.com/watch?v=icbDY-nypQo",
+      "pubDate": "2026-12-17T17:18:54+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/icbDY-nypQo/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -886,18 +958,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ohp2jqxePtw/mqdefault.jpg",
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ZUvObimA2Ys",
-      "title": "16 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
-      "link": "https://www.youtube.com/watch?v=ZUvObimA2Ys",
-      "pubDate": "2026-12-16T07:33:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ZUvObimA2Ys/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3533,6 +3593,30 @@
   ],
   "shorts": [
     {
+      "id": "sJNsF6-VSLs",
+      "title": "Yapay zeka dinleri yükleniyor",
+      "link": "https://www.youtube.com/shorts/sJNsF6-VSLs",
+      "pubDate": "2026-12-18T06:11:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sJNsF6-VSLs/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "KKEmzikNICw",
+      "title": "Fabrikanıza yeni model gelmezse ne olur?",
+      "link": "https://www.youtube.com/shorts/KKEmzikNICw",
+      "pubDate": "2026-12-18T06:00:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KKEmzikNICw/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "Yynsu4E4LoE",
       "title": "\"BUNUN CİDDİYE ALINIR BİR TARAFI YOK ZATEN\"",
       "link": "https://www.youtube.com/shorts/Yynsu4E4LoE",
@@ -4253,18 +4337,6 @@
       "isShort": true
     },
     {
-      "id": "AUsjXJcCXMg",
-      "title": "Emekliye %10 zam, cebe 0 TL… Bu nasıl olur?",
-      "link": "https://www.youtube.com/shorts/AUsjXJcCXMg",
-      "pubDate": "2026-12-15T17:45:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/AUsjXJcCXMg/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "ESmG8J4U_xw",
       "title": "Fon Krizinin Dokunulmazları | Deniz Zeyrek",
       "link": "https://www.youtube.com/shorts/ESmG8J4U_xw",
@@ -4937,18 +5009,6 @@
       "isShort": true
     },
     {
-      "id": "axsgHo3KCGo",
-      "title": "Cem Yılmaz'a askıda dövme çağrısı",
-      "link": "https://www.youtube.com/shorts/axsgHo3KCGo",
-      "pubDate": "2026-12-11T12:15:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/axsgHo3KCGo/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "X52PODqfeZs",
       "title": "Cengiz Uygur: \"Doncic'in ilk 10-12 maç yaptıkları uzaylı performansıydı.\"",
       "link": "https://www.youtube.com/shorts/X52PODqfeZs",
@@ -5281,18 +5341,6 @@
       "channelId": "UCJtUOos_MwJa_Ewii-R3cJA",
       "channelName": "Leila Gharani",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "4zPR6mkJOVE",
-      "title": "#COP31'in kapanışındaki salon terkini nasıl okumalıyız?",
-      "link": "https://www.youtube.com/shorts/4zPR6mkJOVE",
-      "pubDate": "2026-11-30T14:58:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4zPR6mkJOVE/mqdefault.jpg",
-      "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
-      "channelName": "Istanbul Policy Center",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
