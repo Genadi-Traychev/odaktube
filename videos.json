@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:01:13.485282+00:00",
+  "generatedAt": "2026-12-18T09:30:08.730691+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,78 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "vvp9Cudv1pQ",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
+      "pubDate": "2026-12-18T09:30:08.729606+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "Ug8cEzBXn3E",
+      "title": "Rusen Cakir medyascope - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=Ug8cEzBXn3E",
+      "pubDate": "2026-12-18T09:30:07.856826+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ug8cEzBXn3E/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-18T09:30:07.465630+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-18T09:30:07.248293+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "svJDmGw39QI",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=svJDmGw39QI",
+      "pubDate": "2026-12-18T09:30:06.886261+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/svJDmGw39QI/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-18T09:30:06.736627+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "xHMGZ0xmThk",
       "title": "Eski Açık - Canlı Yayın",
@@ -38,6 +110,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "aIbbHq3eXfM",
+      "title": "Geçmişten Günümüze Galatasaray - Alanyaspor Maçlarının Golleri | Trendyol Süper Lig",
+      "link": "https://www.youtube.com/watch?v=aIbbHq3eXfM",
+      "pubDate": "2026-12-18T09:00:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/aIbbHq3eXfM/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "icbDY-nypQo",
       "title": "Trabzonspor İlk 8'de, Süper Lig'de 16. Hafta, Transfer Planları, Osimhen | 10 Kahvesi",
@@ -104,18 +188,6 @@
       "link": "https://www.youtube.com/watch?v=MLM6LS3Csr0",
       "pubDate": "2026-12-18T07:44:47+00:00",
       "thumbnail": "https://i.ytimg.com/vi/MLM6LS3Csr0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "svJDmGw39QI",
-      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=svJDmGw39QI",
-      "pubDate": "2026-12-18T07:24:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/svJDmGw39QI/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -1163,18 +1235,6 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "vvp9Cudv1pQ",
-      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Music",
-      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
-      "pubDate": "2026-12-15T13:13:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3569,6 +3629,18 @@
   ],
   "shorts": [
     {
+      "id": "5ufuxRSNpHs",
+      "title": "Ucuzluk Marketinde Milyonluk Çanta! | Deniz Zeyrek",
+      "link": "https://www.youtube.com/shorts/5ufuxRSNpHs",
+      "pubDate": "2026-12-18T09:04:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5ufuxRSNpHs/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "mdYPjpVDVQs",
       "title": "Türchen 18: Das Weihnachtsessen | Learn German",
       "link": "https://www.youtube.com/shorts/mdYPjpVDVQs",
@@ -3826,18 +3898,6 @@
       "link": "https://www.youtube.com/shorts/3nw8uu4gdWA",
       "pubDate": "2026-12-17T14:32:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/3nw8uu4gdWA/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "ujXmyYCmh_o",
-      "title": "🟠 Hull City'nin Premier League'deki Performansı #shors #pl",
-      "link": "https://www.youtube.com/shorts/ujXmyYCmh_o",
-      "pubDate": "2026-12-17T14:30:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ujXmyYCmh_o/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -4333,18 +4393,6 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "ESmG8J4U_xw",
-      "title": "Fon Krizinin Dokunulmazları | Deniz Zeyrek",
-      "link": "https://www.youtube.com/shorts/ESmG8J4U_xw",
-      "pubDate": "2026-12-15T17:19:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ESmG8J4U_xw/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
