@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T06:01:09.915050+00:00",
+  "generatedAt": "2026-12-18T06:31:02.641582+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "9PjMm246ZC0",
-      "title": "Ünsal Ünlü - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=9PjMm246ZC0",
-      "pubDate": "2026-12-18T06:01:09.914330+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9PjMm246ZC0/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "s2cJoIyqP9w",
       "title": "Sports Digitale - Canlı Yayın",
