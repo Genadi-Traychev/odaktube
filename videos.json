@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:31:01.903561+00:00",
+  "generatedAt": "2026-12-18T11:01:10.240759+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -35,21 +35,33 @@
       "category": "Spor",
       "isLive": true,
       "isShort": false
-    },
-    {
-      "id": "s2cJoIyqP9w",
-      "title": "Sports Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=s2cJoIyqP9w",
-      "pubDate": "2026-12-17T22:01:02.609335+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/s2cJoIyqP9w/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "b5zsW7ikvtQ",
+      "title": "Slow Morning | Refined Chill House Grooves for Focus, Coding & Flow",
+      "link": "https://www.youtube.com/watch?v=b5zsW7ikvtQ",
+      "pubDate": "2026-12-18T11:00:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/b5zsW7ikvtQ/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "8LgJb3YOlfM",
+      "title": "Türkiye resmen Avrupa şemsiyesi dışına mı itiliyor?",
+      "link": "https://www.youtube.com/watch?v=8LgJb3YOlfM",
+      "pubDate": "2026-12-18T10:52:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8LgJb3YOlfM/mqdefault.jpg",
+      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
+      "channelName": "Stüdyo Recap",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "3oTlqzsIC-c",
       "title": "Geçmişten Günümüze Trabzonspor - Kocaelispor Maçlarının Golleri | Trendyol Süper Lig",
@@ -622,6 +634,18 @@
       "thumbnail": "https://i.ytimg.com/vi/o9AT9qO8BL8/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "s2cJoIyqP9w",
+      "title": "ARA ÖNCESİ SON SINAV | Siyahla Beyaz | CANLI | Fırat Günayer, Sercan Dikme",
+      "link": "https://www.youtube.com/watch?v=s2cJoIyqP9w",
+      "pubDate": "2026-12-17T12:06:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/s2cJoIyqP9w/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -1419,18 +1443,6 @@
       "isShort": false
     },
     {
-      "id": "DSpqea_uroU",
-      "title": "Derbide Kazanan Fenerbahçe, Galatasaray Farklı Galip, Beşiktaş Gaziantep Deplasmanında | 10 Kahvesi",
-      "link": "https://www.youtube.com/watch?v=DSpqea_uroU",
-      "pubDate": "2026-12-14T09:34:49+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DSpqea_uroU/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "ZXpX_ybFTZI",
       "title": "Savcı Sayan'ın Fon Sorularını Duyan Var mı? Pusula Katılımev Neden Konuşulmuyor? #VerManşeti",
       "link": "https://www.youtube.com/watch?v=ZXpX_ybFTZI",
@@ -1463,18 +1475,6 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Np8P5zCZYbo",
-      "title": "Zirvede Dengeler Değişti Mi? | Fenerbahçe 3-1 Trabzonspor, Greenwood & Archie, Salah, Thomas Reis",
-      "link": "https://www.youtube.com/watch?v=Np8P5zCZYbo",
-      "pubDate": "2026-12-13T20:56:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Np8P5zCZYbo/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1983,18 +1983,6 @@
       "isShort": false
     },
     {
-      "id": "hsgfvJmBVqg",
-      "title": "Cozy Delight | Elegant Chill House for a Calm & Productive Day",
-      "link": "https://www.youtube.com/watch?v=hsgfvJmBVqg",
-      "pubDate": "2026-12-08T11:00:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hsgfvJmBVqg/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "oqnZbSdHBNg",
       "title": "Büyüme, Enflasyon ve Enerji Şoku | Enes Özkan, Eser Özdil | Varsayılan Ekonomi S4 #6",
       "link": "https://www.youtube.com/watch?v=oqnZbSdHBNg",
@@ -2027,18 +2015,6 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "bmBzB5ele_k",
-      "title": "KKTC'de sol iktidar oluyor: Ankara etkisiyle iktidarda kalabilecek mi?",
-      "link": "https://www.youtube.com/watch?v=bmBzB5ele_k",
-      "pubDate": "2026-12-06T21:31:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bmBzB5ele_k/mqdefault.jpg",
-      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
-      "channelName": "Stüdyo Recap",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3616,6 +3592,30 @@
     }
   ],
   "shorts": [
+    {
+      "id": "-ePS2Qixl78",
+      "title": "😂 Hayalinizdeki Kel Kim?",
+      "link": "https://www.youtube.com/shorts/-ePS2Qixl78",
+      "pubDate": "2026-12-18T10:39:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-ePS2Qixl78/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "eQv0CPxHCP4",
+      "title": "\"Bunun Evlatçılıkla Alakası Yok.\" #reklam",
+      "link": "https://www.youtube.com/shorts/eQv0CPxHCP4",
+      "pubDate": "2026-12-18T10:31:54+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/eQv0CPxHCP4/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "kujtW7VbHF0",
       "title": "Cengiz Uygur: \"Bu ligi Nijerya'dan takip eden adam Alperen'i ilk 5'e yazmalı mı?\"",
