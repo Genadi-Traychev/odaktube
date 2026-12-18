@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:31:28.598609+00:00",
+  "generatedAt": "2026-12-18T21:01:08.369621+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "eH-GSO7fLD8",
+      "title": "Sports Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=eH-GSO7fLD8",
+      "pubDate": "2026-12-18T21:01:07.574882+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/eH-GSO7fLD8/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "wi8yFSSaibE",
       "title": "NBA Digitale - Canlı Yayın",
@@ -26,6 +38,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "nz4KgAX9bVo",
+      "title": "Fon Şeytanları Bütçede Ortaya Çıkmadı: Erişah Arıcan oğluyla ilgili tartışılıyor  #PolitikSüdyo",
+      "link": "https://www.youtube.com/watch?v=nz4KgAX9bVo",
+      "pubDate": "2026-12-18T20:52:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nz4KgAX9bVo/mqdefault.jpg",
+      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
+      "channelName": "Stüdyo Recap",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ZR7gS4mIq4I",
+      "title": "\"UMUTLANDIRIYOR AMA MUTLU ETMİYOR!\" Kasımpaşa 0-0 Fenerbahçe, Emre Belözoğlu, Greenwood, Oğuz Aydın",
+      "link": "https://www.youtube.com/watch?v=ZR7gS4mIq4I",
+      "pubDate": "2026-12-18T20:49:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZR7gS4mIq4I/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "om6UiqtK4OY",
+      "title": "2,7 Milyar Dolar Hangarda Bekliyor: F-35 Gelecek mi, S-400 Gidecek mi? | Hüseyin Fazla",
+      "link": "https://www.youtube.com/watch?v=om6UiqtK4OY",
+      "pubDate": "2026-12-18T20:44:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/om6UiqtK4OY/mqdefault.jpg",
+      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
+      "channelName": "Mirgün Cabas",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "GXAh8hI02IY",
       "title": "Kral çıplak! Nafile şampiyonluk hesaplarına son! #fenerbahce",
@@ -95,18 +143,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "nz4KgAX9bVo",
-      "title": "Fon Şeytanları Bütçede Ortaya Çıkmadı: Erişah Arıcan oğluyla ilgili tartışılıyor  #PolitikSüdyo",
-      "link": "https://www.youtube.com/watch?v=nz4KgAX9bVo",
-      "pubDate": "2026-12-18T19:15:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nz4KgAX9bVo/mqdefault.jpg",
-      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
-      "channelName": "Stüdyo Recap",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -435,18 +471,6 @@
       "isShort": false
     },
     {
-      "id": "om6UiqtK4OY",
-      "title": "2,7 Milyar Dolar Hangarda Bekliyor: F-35 Gelecek mi, S-400 Gidecek mi? | Hüseyin Fazla",
-      "link": "https://www.youtube.com/watch?v=om6UiqtK4OY",
-      "pubDate": "2026-12-18T07:20:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/om6UiqtK4OY/mqdefault.jpg",
-      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
-      "channelName": "Mirgün Cabas",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "9PjMm246ZC0",
       "title": "Doymuyorlar efendim... doyuramıyoruz!",
       "link": "https://www.youtube.com/watch?v=9PjMm246ZC0",
@@ -695,18 +719,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ZR7gS4mIq4I",
-      "title": "KASIMPAŞA - FENERBAHÇE MAÇ SONU CANLI | Murat Aşık, Berkay Tokgöz, Oğulcan Akçe",
-      "link": "https://www.youtube.com/watch?v=ZR7gS4mIq4I",
-      "pubDate": "2026-12-17T13:20:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ZR7gS4mIq4I/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1114,18 +1126,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Ep9F0MhawLA/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "76jopa0tD_c",
-      "title": "Fon krizi: 678 şüpheli, MHP’li Yıldız’ın çağrısı! Kayıp buğday, asgari ücret ve faiz | Deniz Zeyrek",
-      "link": "https://www.youtube.com/watch?v=76jopa0tD_c",
-      "pubDate": "2026-12-16T04:00:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/76jopa0tD_c/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3545,6 +3545,30 @@
   ],
   "shorts": [
     {
+      "id": "jGyZ1912VTI",
+      "title": "Hidayet Türkoğlu’nun Fon Parası | Deniz Zeyrek",
+      "link": "https://www.youtube.com/shorts/jGyZ1912VTI",
+      "pubDate": "2026-12-18T20:50:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jGyZ1912VTI/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "kTc2i03_AyY",
+      "title": "The Gliding Faces - A Spaceman Came Traveling. Out Now on RetroSynth records",
+      "link": "https://www.youtube.com/shorts/kTc2i03_AyY",
+      "pubDate": "2026-12-18T20:43:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kTc2i03_AyY/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "E6zeAHJIOzg",
       "title": "Yapay zekanın fişini çeker misin?",
       "link": "https://www.youtube.com/shorts/E6zeAHJIOzg",
@@ -3900,18 +3924,6 @@
       "thumbnail": "https://i.ytimg.com/vi/OHxABbECO1I/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "IRaBX5HbWhQ",
-      "title": "Kaya Çilingiroğlu: ''Fenerbahçe'nin her şeyi.''",
-      "link": "https://www.youtube.com/shorts/IRaBX5HbWhQ",
-      "pubDate": "2026-12-18T08:33:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/IRaBX5HbWhQ/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": true
@@ -5050,18 +5062,6 @@
       "link": "https://www.youtube.com/shorts/tG5Ho9bVpKA",
       "pubDate": "2026-12-12T00:45:22+00:00",
       "thumbnail": "https://i.ytimg.com/vi/tG5Ho9bVpKA/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "pZhSPqmOmiQ",
-      "title": "Outcraft - Feel Unreal / Links in bio or https://hypeddit.com/lnu4ru",
-      "link": "https://www.youtube.com/shorts/pZhSPqmOmiQ",
-      "pubDate": "2026-12-12T00:17:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pZhSPqmOmiQ/mqdefault.jpg",
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
