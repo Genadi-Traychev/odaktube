@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:01:20.707761+00:00",
+  "generatedAt": "2026-12-18T15:31:07.234325+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -21,18 +21,6 @@
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "lpqt968r_eE",
-      "title": "Daktilo1984 - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=lpqt968r_eE",
-      "pubDate": "2026-12-18T13:01:14.368793+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lpqt968r_eE/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
       "isLive": true,
       "isShort": false
     },
@@ -62,6 +50,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "s5Qz9guwD0k",
+      "title": "coding music that makes hours feel like minutes | synthwave mix",
+      "link": "https://www.youtube.com/watch?v=s5Qz9guwD0k",
+      "pubDate": "2026-12-18T15:16:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/s5Qz9guwD0k/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Gd4z8RaEkXI",
+      "title": "Yine Erişah Arıcan, yine sessizlik | Murat Yetkin",
+      "link": "https://www.youtube.com/watch?v=Gd4z8RaEkXI",
+      "pubDate": "2026-12-18T15:10:40+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Gd4z8RaEkXI/mqdefault.jpg",
+      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
+      "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "qK_Ou4jZglk",
       "title": "Elmas Neden Sudan Pahalı? Fiyatı Kim Belirliyor? | Kerem Cantekin",
@@ -135,6 +147,18 @@
       "isShort": false
     },
     {
+      "id": "lpqt968r_eE",
+      "title": "G20. F-35 ve Made in Europe: 2026 Biterken Türkiye Nereye?| Aydın Selcen | İkili Görüş #117",
+      "link": "https://www.youtube.com/watch?v=lpqt968r_eE",
+      "pubDate": "2026-12-18T12:36:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lpqt968r_eE/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "s2cJoIyqP9w",
       "title": "''BAŞ DÖNDÜRÜCÜ TEKLİF ALIRSA...'' | Rizespor Maçı, Kimler Ayrılacak? | Ara Transfer, Antony, Cerny",
       "link": "https://www.youtube.com/watch?v=s2cJoIyqP9w",
@@ -148,7 +172,7 @@
     },
     {
       "id": "SzFrho2Y4Es",
-      "title": "Made In Europe Felaketimiz Mi Olacak? & Asıl Tehdit Yapay Zeka! | Atilla Yeşilada",
+      "title": "Made In Europe Felaketi Mi, Fırsat Mı? & Asıl Tehdit Yapay Zeka! | Atilla Yeşilada",
       "link": "https://www.youtube.com/watch?v=SzFrho2Y4Es",
       "pubDate": "2026-12-18T12:06:42+00:00",
       "thumbnail": "https://i.ytimg.com/vi/SzFrho2Y4Es/mqdefault.jpg",
@@ -659,18 +683,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ZR7gS4mIq4I",
-      "title": "KASIMPAŞA - FENERBAHÇE MAÇ SONU CANLI | Murat Aşık, Berkay Tokgöz, Oğulcan Akçe",
-      "link": "https://www.youtube.com/watch?v=ZR7gS4mIq4I",
-      "pubDate": "2026-12-17T13:20:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ZR7gS4mIq4I/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3569,6 +3581,30 @@
   ],
   "shorts": [
     {
+      "id": "UPFJm4P6g4E",
+      "title": "Fırat Günayer: ''Beşiktaş'ın bu borcu azaltması için tek şart sportif başarı''",
+      "link": "https://www.youtube.com/shorts/UPFJm4P6g4E",
+      "pubDate": "2026-12-18T15:15:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UPFJm4P6g4E/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "pBK0nhr7y8s",
+      "title": "Transfer Nasıl Yapılmalı? | Kaya Çilingiroğlu",
+      "link": "https://www.youtube.com/shorts/pBK0nhr7y8s",
+      "pubDate": "2026-12-18T15:02:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pBK0nhr7y8s/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "jxUMIjg1034",
       "title": "Türkiye’nin otomotivde “Made in Europe” damgası almasını Fransa mı engelledi?",
       "link": "https://www.youtube.com/shorts/jxUMIjg1034",
@@ -3577,6 +3613,18 @@
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "MtgD00AUcvE",
+      "title": "\"SENİN LİGİN YETİŞTİRİCİ BİR LİG DEĞİL\"",
+      "link": "https://www.youtube.com/shorts/MtgD00AUcvE",
+      "pubDate": "2026-12-18T15:00:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MtgD00AUcvE/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -4069,18 +4117,6 @@
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "3iu3YPXt08M",
-      "title": "Oğulcan Akçe: ''Şu an ligde en iyi bilen teknik adam.''",
-      "link": "https://www.youtube.com/shorts/3iu3YPXt08M",
-      "pubDate": "2026-12-17T12:00:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3iu3YPXt08M/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -4733,18 +4769,6 @@
       "isShort": true
     },
     {
-      "id": "VWKkdRyhvp0",
-      "title": "\"BU MAÇTA EN FAZLA, ÖZELLİKLE İLK YARIDA BATRAKOV'U BEĞENDİM\"",
-      "link": "https://www.youtube.com/shorts/VWKkdRyhvp0",
-      "pubDate": "2026-12-13T19:00:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VWKkdRyhvp0/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "MYIefpAFz0U",
       "title": "“Batrakov’a 2027 itibarıyla Şampiyonlar Ligi’ndeki ikinci perdede  çok ihtiyacımız var!”",
       "link": "https://www.youtube.com/shorts/MYIefpAFz0U",
@@ -5105,18 +5129,6 @@
       "isShort": true
     },
     {
-      "id": "YKopVeTmpoM",
-      "title": "Yargıtay mutlak butlanı onayladı, Özgür Özel’in fotoğrafı CHP Genel Merkezinden indiriliyor.",
-      "link": "https://www.youtube.com/shorts/YKopVeTmpoM",
-      "pubDate": "2026-12-10T15:00:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/YKopVeTmpoM/mqdefault.jpg",
-      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
-      "channelName": "Murat Yetkin",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "7_-WnEwpW5I",
       "title": "Legal de Olur! #shorts #kuklakabare #dayı",
       "link": "https://www.youtube.com/shorts/7_-WnEwpW5I",
@@ -5172,18 +5184,6 @@
       "thumbnail": "https://i.ytimg.com/vi/zyiEDLM2uK0/mqdefault.jpg",
       "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
       "channelName": "RIKODISCO",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "FPJ0F22YFYc",
-      "title": "Morning focus music for a productive day",
-      "link": "https://www.youtube.com/shorts/FPJ0F22YFYc",
-      "pubDate": "2026-12-08T10:00:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/FPJ0F22YFYc/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
       "category": "Müzik",
       "isLive": false,
       "isShort": true
