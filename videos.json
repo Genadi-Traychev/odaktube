@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:01:15.673548+00:00",
+  "generatedAt": "2026-12-18T13:31:10.993951+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,30 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "Bslv_oZFLmM",
+      "title": "İnan Demirel - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=Bslv_oZFLmM",
+      "pubDate": "2026-12-18T13:31:09.073161+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Bslv_oZFLmM/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "uWHLj8sjDmI",
+      "title": "Maçtayız - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=uWHLj8sjDmI",
+      "pubDate": "2026-12-18T13:31:07.703678+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uWHLj8sjDmI/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "lpqt968r_eE",
       "title": "Daktilo1984 - Canlı Yayın",
@@ -63,11 +87,11 @@
   ],
   "videos": [
     {
-      "id": "3xj5rCCCsig",
-      "title": "Hrant Dink'i kim öldürdü? Ogün Samast tek tetikçi değil miydi? | NATO tahliyeleri | Mütalaa",
-      "link": "https://www.youtube.com/watch?v=3xj5rCCCsig",
-      "pubDate": "2026-12-18T13:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3xj5rCCCsig/mqdefault.jpg",
+      "id": "5EJPkK65YjU",
+      "title": "TİP Milletvekili Ahmet Şık, TBMM’de basın toplantısı düzenliyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=5EJPkK65YjU",
+      "pubDate": "2026-12-18T13:13:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5EJPkK65YjU/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -75,11 +99,11 @@
       "isShort": false
     },
     {
-      "id": "5EJPkK65YjU",
-      "title": "TİP Milletvekili Ahmet Şık, TBMM’de basın toplantısı düzenliyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=5EJPkK65YjU",
-      "pubDate": "2026-12-18T12:34:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5EJPkK65YjU/mqdefault.jpg",
+      "id": "3xj5rCCCsig",
+      "title": "Hrant Dink'i kim öldürdü? Ogün Samast tek tetikçi değil miydi? | NATO tahliyeleri | Mütalaa",
+      "link": "https://www.youtube.com/watch?v=3xj5rCCCsig",
+      "pubDate": "2026-12-18T13:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3xj5rCCCsig/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -358,18 +382,6 @@
       "thumbnail": "https://i.ytimg.com/vi/FVTXmF3mWbw/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "BPEIEN0ceEg",
-      "title": "Hem dindar hem muhalif hatta solcu olmak | Ruşen Çakır yorumluyor",
-      "link": "https://www.youtube.com/watch?v=BPEIEN0ceEg",
-      "pubDate": "2026-12-18T04:30:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BPEIEN0ceEg/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1307,18 +1319,6 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "WuzBX_rWt6Y",
-      "title": "“Ligin En İyi Yedek Forveti” | Gaziantep FK 1-3 Beşiktaş, Oh & Vlahovic, Cerny, Volkan Demirel",
-      "link": "https://www.youtube.com/watch?v=WuzBX_rWt6Y",
-      "pubDate": "2026-12-14T21:29:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WuzBX_rWt6Y/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3581,6 +3581,30 @@
   ],
   "shorts": [
     {
+      "id": "5xV1QqncKhc",
+      "title": "Transfer iddialarına net yanıt! Ayşegül Ovalıoğlu’na AKP’den teklif geldi mi? #shorts",
+      "link": "https://www.youtube.com/shorts/5xV1QqncKhc",
+      "pubDate": "2026-12-18T13:20:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5xV1QqncKhc/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "wGYJeoT0QuM",
+      "title": "İlk bölümü herkes izlediyse, teorileri konuşmaya başlayalım.",
+      "link": "https://www.youtube.com/shorts/wGYJeoT0QuM",
+      "pubDate": "2026-12-18T13:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wGYJeoT0QuM/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "nGrev_Hi2cY",
       "title": "Zeynep Özdemir'in izlenimleriyle \"Fenerbahçe x Trabzonspor Derbi Vlog\" Sizlerle!",
       "link": "https://www.youtube.com/shorts/nGrev_Hi2cY",
@@ -4409,18 +4433,6 @@
       "isShort": true
     },
     {
-      "id": "be4NZE6xynY",
-      "title": "Kalbime iyi gelen filmler listeme ekledim.",
-      "link": "https://www.youtube.com/shorts/be4NZE6xynY",
-      "pubDate": "2026-12-15T13:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/be4NZE6xynY/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "oRowFm5QsRo",
       "title": "Kıvılcımı Kante yaktı. #shorts",
       "link": "https://www.youtube.com/shorts/oRowFm5QsRo",
@@ -4489,18 +4501,6 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Atskxw_veY0",
-      "title": "Siyasi partiler ne kadar hazine yardımı alacak?",
-      "link": "https://www.youtube.com/shorts/Atskxw_veY0",
-      "pubDate": "2026-12-15T04:00:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Atskxw_veY0/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
