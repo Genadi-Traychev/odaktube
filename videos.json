@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:31:00.240532+00:00",
+  "generatedAt": "2026-12-18T04:31:10.507670+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "BPEIEN0ceEg",
+      "title": "Hem dindar hem muhalif hatta solcu olmak | Ruşen Çakır yorumluyor",
+      "link": "https://www.youtube.com/watch?v=BPEIEN0ceEg",
+      "pubDate": "2026-12-18T04:30:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/BPEIEN0ceEg/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "qO_ErYaRNLs",
+      "title": "A101’DE HERMES ÇANTA: TÜRKİYE’NİN ÖZETİ | Deniz Zeyrek",
+      "link": "https://www.youtube.com/watch?v=qO_ErYaRNLs",
+      "pubDate": "2026-12-18T04:00:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qO_ErYaRNLs/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "KKLcm7xO1X0",
       "title": "Kızılyıldız 2 - 1 Trabzonspor Maç Sonu, Konferans Ligi'nde Yola Devam, Onuachu | Avrupa Lokali #07",
@@ -332,18 +356,6 @@
       "link": "https://www.youtube.com/watch?v=LipaZQe6_ZE",
       "pubDate": "2026-12-17T14:41:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/LipaZQe6_ZE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "G3gsptVgnUY",
-      "title": "Türkiye ekonomisi çıkmazda mı? İşsizlik, enflasyon ve Made in Europe | Ağır Ekonomi",
-      "link": "https://www.youtube.com/watch?v=G3gsptVgnUY",
-      "pubDate": "2026-12-17T14:00:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/G3gsptVgnUY/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -4345,18 +4357,6 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "3yeJALFPZy4",
-      "title": "Ak Partililer Neden Rahatsız! | Deniz Zeyrek",
-      "link": "https://www.youtube.com/shorts/3yeJALFPZy4",
-      "pubDate": "2026-12-15T10:59:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3yeJALFPZy4/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
