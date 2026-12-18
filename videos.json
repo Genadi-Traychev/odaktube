@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:01:15.638218+00:00",
+  "generatedAt": "2026-12-18T18:31:15.823819+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "gLCQzooJqp4",
+      "title": "\"DAHA İYİ OYUN ŞART YOKSA...\" | Kasımpaşa 0-0 Fenerbahçe İlk Yarı Sonucu, Greenwood, Oğuz Aydın",
+      "link": "https://www.youtube.com/watch?v=gLCQzooJqp4",
+      "pubDate": "2026-12-18T18:01:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gLCQzooJqp4/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "xHMGZ0xmThk",
       "title": "TRANSFER GÜNDEMİ | SANE'DE SON DURUM, ORTA SAHAYA KİM GELMELİ, ALANYASPOR | Konsey",
@@ -191,18 +203,6 @@
       "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
       "channelName": "Kendine Milyoner",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "5EJPkK65YjU",
-      "title": "TİP Milletvekili Ahmet Şık, TBMM’de basın toplantısı düzenliyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=5EJPkK65YjU",
-      "pubDate": "2026-12-18T13:13:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5EJPkK65YjU/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -635,18 +635,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "gLCQzooJqp4",
-      "title": "KASIMPAŞA - FENERBAHÇE DEVRE ARASI CANLI | Murat Aşık, Berkay Tokgöz",
-      "link": "https://www.youtube.com/watch?v=gLCQzooJqp4",
-      "pubDate": "2026-12-17T13:22:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gLCQzooJqp4/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3496,6 +3484,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "afHR6Csw30I",
+      "title": "Kılıçdaroğlu’nun Diyarbakır ziyaretine Tanrıkulu’ndan tepki: “Hayretler içerisindeyim” #shorts",
+      "link": "https://www.youtube.com/shorts/afHR6Csw30I",
+      "pubDate": "2026-12-18T18:15:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/afHR6Csw30I/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "FfT74iv0-y8",
       "title": "Geliriniz İki Katına Çıksa Bir Çocuk Daha Düşünür müydünüz?",
