@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:31:07.188899+00:00",
+  "generatedAt": "2026-12-18T10:01:12.368074+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "DgE_BjNsHT4",
+      "title": "F-35 geliyor, S-400 gidiyor mu? Made in Europe krizi fonunda Türkiye-ABD ilişkileri  #CANLI",
+      "link": "https://www.youtube.com/watch?v=DgE_BjNsHT4",
+      "pubDate": "2026-12-18T09:49:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DgE_BjNsHT4/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "83ps3Ryemm0",
+      "title": "Geçmişten Günümüze Beşiktaş - Çaykur Rizespor Maçlarının Golleri | Trendyol Süper Lig",
+      "link": "https://www.youtube.com/watch?v=83ps3Ryemm0",
+      "pubDate": "2026-12-18T09:30:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/83ps3Ryemm0/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "aIbbHq3eXfM",
       "title": "Geçmişten Günümüze Galatasaray - Alanyaspor Maçlarının Golleri | Trendyol Süper Lig",
@@ -244,7 +268,7 @@
     },
     {
       "id": "0YFWtHZYZjU",
-      "title": "DEVRE ARASINDAN ÖNCEKİ KRİTİK HAFTA! | GS - Alanya, Paşa - FB, BJK - Rize, TS - Kocaeli Maç Önü",
+      "title": "DEVRE ARASINDAN ÖNCEKİ HAFTA! | GS - Alanya, Paşa - FB, BJK - Rize, TS - Kocaeli Maç Önü",
       "link": "https://www.youtube.com/watch?v=0YFWtHZYZjU",
       "pubDate": "2026-12-17T22:44:30+00:00",
       "thumbnail": "https://i.ytimg.com/vi/0YFWtHZYZjU/mqdefault.jpg",
@@ -3581,6 +3605,30 @@
   ],
   "shorts": [
     {
+      "id": "kujtW7VbHF0",
+      "title": "Cengiz Uygur: \"Bu ligi Nijerya'dan takip eden adam Alperen'i ilk 5'e yazmalı mı?\"",
+      "link": "https://www.youtube.com/shorts/kujtW7VbHF0",
+      "pubDate": "2026-12-18T09:49:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kujtW7VbHF0/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "L7auCi0_Pas",
+      "title": "Kaya Çilingiroğlu: ''En büyük sıkıntı ocak ayında yapılacak Divan Kurulu toplantısı.''",
+      "link": "https://www.youtube.com/shorts/L7auCi0_Pas",
+      "pubDate": "2026-12-18T09:45:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/L7auCi0_Pas/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "5ufuxRSNpHs",
       "title": "Ucuzluk Marketinde Milyonluk Çanta! | Deniz Zeyrek",
       "link": "https://www.youtube.com/shorts/5ufuxRSNpHs",
@@ -3797,18 +3845,6 @@
       "isShort": true
     },
     {
-      "id": "Y_WOmg3pHe4",
-      "title": "Hrant Dink’i kim(ler) öldürdü? Ogün Samast tek tetikçi değil miydi? #shorts",
-      "link": "https://www.youtube.com/shorts/Y_WOmg3pHe4",
-      "pubDate": "2026-12-17T16:15:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Y_WOmg3pHe4/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "verYg8xaJHg",
       "title": "Yavru Kurtlarım Nerede? #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
       "link": "https://www.youtube.com/shorts/verYg8xaJHg",
@@ -3840,18 +3876,6 @@
       "thumbnail": "https://i.ytimg.com/vi/5PFxfduE1AU/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "3nw8uu4gdWA",
-      "title": "👀 Sarunas Jasikevicius'un hücum sistemi #shorts #fenerbahçetarfin",
-      "link": "https://www.youtube.com/shorts/3nw8uu4gdWA",
-      "pubDate": "2026-12-17T14:32:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3nw8uu4gdWA/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": true
@@ -3972,18 +3996,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Qz6M3hd8AxY/mqdefault.jpg",
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "MlW2ltd73Uo",
-      "title": "🤩Hakan Çalhanoğlu'ndan Arda Güler'e Ballon d'Or Övgüsü!",
-      "link": "https://www.youtube.com/shorts/MlW2ltd73Uo",
-      "pubDate": "2026-12-17T10:48:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MlW2ltd73Uo/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": true
@@ -4993,18 +5005,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "X52PODqfeZs",
-      "title": "Cengiz Uygur: \"Doncic'in ilk 10-12 maç yaptıkları uzaylı performansıydı.\"",
-      "link": "https://www.youtube.com/shorts/X52PODqfeZs",
-      "pubDate": "2026-12-11T10:23:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/X52PODqfeZs/mqdefault.jpg",
-      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
-      "channelName": "NBA Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
