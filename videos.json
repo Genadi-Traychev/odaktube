@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:31:05.677939+00:00",
+  "generatedAt": "2026-12-18T18:01:15.638218+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "ZR7gS4mIq4I",
+      "title": "Sports Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=ZR7gS4mIq4I",
+      "pubDate": "2026-12-18T18:01:14.708459+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZR7gS4mIq4I/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "wi8yFSSaibE",
       "title": "NBA Digitale - Canlı Yayın",
@@ -32,18 +44,6 @@
       "thumbnail": "https://i.ytimg.com/vi/uWHLj8sjDmI/mqdefault.jpg",
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "gLCQzooJqp4",
-      "title": "Sports Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=gLCQzooJqp4",
-      "pubDate": "2026-12-18T12:31:02.211385+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gLCQzooJqp4/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": true,
       "isShort": false
@@ -298,18 +298,6 @@
       "thumbnail": "https://i.ytimg.com/vi/cr0SGakx6Y8/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "83ps3Ryemm0",
-      "title": "Geçmişten Günümüze Beşiktaş - Çaykur Rizespor Maçlarının Golleri | Trendyol Süper Lig",
-      "link": "https://www.youtube.com/watch?v=83ps3Ryemm0",
-      "pubDate": "2026-12-18T09:30:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/83ps3Ryemm0/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -627,18 +615,6 @@
       "isShort": false
     },
     {
-      "id": "NDlez2Vnq1o",
-      "title": "ALMANYA'DA HEDEF 2'DE 2! | Anadolu Efes Nefes Aldı, Beşiktaş Sonunu Getiremedi, Obradovic, Nunn",
-      "link": "https://www.youtube.com/watch?v=NDlez2Vnq1o",
-      "pubDate": "2026-12-17T14:00:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NDlez2Vnq1o/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "04PaqQCg5uc",
       "title": "Özel bombaladı: Erdoğan s400’de “tükürdüğünü yaladı”. Gürlek fon çetesi reisini koruyor.",
       "link": "https://www.youtube.com/watch?v=04PaqQCg5uc",
@@ -659,6 +635,18 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "gLCQzooJqp4",
+      "title": "KASIMPAŞA - FENERBAHÇE DEVRE ARASI CANLI | Murat Aşık, Berkay Tokgöz",
+      "link": "https://www.youtube.com/watch?v=gLCQzooJqp4",
+      "pubDate": "2026-12-17T13:22:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gLCQzooJqp4/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3517,6 +3505,18 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "cWotYOvGtx4",
+      "title": "🤩 Evin balkonundan maç izleme keyfi…",
+      "link": "https://www.youtube.com/shorts/cWotYOvGtx4",
+      "pubDate": "2026-12-18T17:22:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/cWotYOvGtx4/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
