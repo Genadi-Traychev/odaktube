@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T07:30:54.539863+00:00",
+  "generatedAt": "2026-12-18T08:01:07.565823+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -25,18 +25,6 @@
       "isShort": false
     },
     {
-      "id": "om6UiqtK4OY",
-      "title": "Mirgün Cabas - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=om6UiqtK4OY",
-      "pubDate": "2026-12-18T07:30:52.479728+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/om6UiqtK4OY/mqdefault.jpg",
-      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
-      "channelName": "Mirgün Cabas",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
       "id": "s2cJoIyqP9w",
       "title": "Sports Digitale - Canlı Yayın",
       "link": "https://www.youtube.com/watch?v=s2cJoIyqP9w",
@@ -51,13 +39,37 @@
   ],
   "videos": [
     {
+      "id": "yIc4fT1zywg",
+      "title": "Trabzonspor, hala Fenerbahçe maçının etkisinde gibiydi.",
+      "link": "https://www.youtube.com/watch?v=yIc4fT1zywg",
+      "pubDate": "2026-12-18T08:00:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/yIc4fT1zywg/mqdefault.jpg",
+      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
+      "channelName": "Mert Aydın Spor TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "azEkg3ibV_Y",
       "title": "18 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
       "link": "https://www.youtube.com/watch?v=azEkg3ibV_Y",
-      "pubDate": "2026-12-18T06:38:31+00:00",
+      "pubDate": "2026-12-18T07:55:50+00:00",
       "thumbnail": "https://i.ytimg.com/vi/azEkg3ibV_Y/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "om6UiqtK4OY",
+      "title": "2,7 Milyar Dolar Hangarda Bekliyor: F-35 Gelecek mi, S-400 Gidecek mi? | Hüseyin Fazla",
+      "link": "https://www.youtube.com/watch?v=om6UiqtK4OY",
+      "pubDate": "2026-12-18T07:20:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/om6UiqtK4OY/mqdefault.jpg",
+      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
+      "channelName": "Mirgün Cabas",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -136,7 +148,7 @@
     },
     {
       "id": "KKLcm7xO1X0",
-      "title": "Kızılyıldız 2 - 1 Trabzonspor Maç Sonu, Konferans Ligi'nde Yola Devam, Onuachu | Avrupa Lokali #07",
+      "title": "Kızılyıldız 2-1 Trabzonspor Maç Sonu, Konferans Ligi'nde Yola Devam, Onuachu | Avrupa Lokali #07",
       "link": "https://www.youtube.com/watch?v=KKLcm7xO1X0",
       "pubDate": "2026-12-17T23:00:10+00:00",
       "thumbnail": "https://i.ytimg.com/vi/KKLcm7xO1X0/mqdefault.jpg",
@@ -430,18 +442,6 @@
       "thumbnail": "https://i.ytimg.com/vi/uvdg8bTgADc/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "LipaZQe6_ZE",
-      "title": "Hrant Dink’i kim öldürdü? Samast dışında biri daha mı ateş etti? Bulguları olay yerinde anlattılar",
-      "link": "https://www.youtube.com/watch?v=LipaZQe6_ZE",
-      "pubDate": "2026-12-17T14:41:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/LipaZQe6_ZE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1787,18 +1787,6 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ex8YpugOqJk",
-      "title": "Trabzonspor ilk 8’e çok yakın; Beşiktaş’tan 4 sakatla bu kadar!",
-      "link": "https://www.youtube.com/watch?v=ex8YpugOqJk",
-      "pubDate": "2026-12-11T06:30:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ex8YpugOqJk/mqdefault.jpg",
-      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
-      "channelName": "Mert Aydın Spor TV",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -4909,18 +4897,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "BDgFWp3miYc",
-      "title": "Markalar Muhalif Duruşumuzdan Hoşlanmadı - REDD #REDD #Müzik #Shorts #mirgüncabas",
-      "link": "https://www.youtube.com/shorts/BDgFWp3miYc",
-      "pubDate": "2026-12-12T09:55:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BDgFWp3miYc/mqdefault.jpg",
-      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
-      "channelName": "Mirgün Cabas",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
