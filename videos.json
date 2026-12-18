@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:31:02.693322+00:00",
+  "generatedAt": "2026-12-18T13:01:15.673548+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "lpqt968r_eE",
+      "title": "Daktilo1984 - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=lpqt968r_eE",
+      "pubDate": "2026-12-18T13:01:14.368793+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lpqt968r_eE/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "gLCQzooJqp4",
       "title": "Sports Digitale - Canlı Yayın",
@@ -50,6 +62,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "3xj5rCCCsig",
+      "title": "Hrant Dink'i kim öldürdü? Ogün Samast tek tetikçi değil miydi? | NATO tahliyeleri | Mütalaa",
+      "link": "https://www.youtube.com/watch?v=3xj5rCCCsig",
+      "pubDate": "2026-12-18T13:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3xj5rCCCsig/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "5EJPkK65YjU",
+      "title": "TİP Milletvekili Ahmet Şık, TBMM’de basın toplantısı düzenliyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=5EJPkK65YjU",
+      "pubDate": "2026-12-18T12:34:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5EJPkK65YjU/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "s2cJoIyqP9w",
       "title": "''BAŞ DÖNDÜRÜCÜ TEKLİF ALIRSA...'' | Rizespor Maçı, Kimler Ayrılacak? | Ara Transfer, Antony, Cerny",
@@ -106,18 +142,6 @@
       "thumbnail": "https://i.ytimg.com/vi/8LgJb3YOlfM/mqdefault.jpg",
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "3xj5rCCCsig",
-      "title": "Hrant Dink'i kim öldürdü? Ogün Samast tek tetikçi değil miydi? | NATO tahliyeleri | Mütalaa",
-      "link": "https://www.youtube.com/watch?v=3xj5rCCCsig",
-      "pubDate": "2026-12-18T10:38:47+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3xj5rCCCsig/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -387,18 +411,6 @@
       "isShort": false
     },
     {
-      "id": "HcPLi8iGMc0",
-      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=HcPLi8iGMc0",
-      "pubDate": "2026-12-17T21:39:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HcPLi8iGMc0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "42_S2L8_Asc",
       "title": "Fonda Yolun Sonu mu? Seçim yılı mı kriz yılı mı? Bahadır Özgür anlatıyor #VerManşeti",
       "link": "https://www.youtube.com/watch?v=42_S2L8_Asc",
@@ -503,18 +515,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Y0THacKL1t0",
-      "title": "Gaziantep FK - Beşiktaş | 15. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=Y0THacKL1t0",
-      "pubDate": "2026-12-17T17:00:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Y0THacKL1t0/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -2079,18 +2079,6 @@
       "isShort": false
     },
     {
-      "id": "NtuiXPyNUts",
-      "title": "COP31 ve Sonrası | Ümit Şahin, Berkan Özyer | Özel Yayın",
-      "link": "https://www.youtube.com/watch?v=NtuiXPyNUts",
-      "pubDate": "2026-12-04T08:30:40+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NtuiXPyNUts/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "hjz0FVSlTSw",
       "title": "NARMÖ x Mabbi x BØXEN - On My Mind (Official Music Video)",
       "link": "https://www.youtube.com/watch?v=hjz0FVSlTSw",
@@ -3592,6 +3580,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "nGrev_Hi2cY",
+      "title": "Zeynep Özdemir'in izlenimleriyle \"Fenerbahçe x Trabzonspor Derbi Vlog\" Sizlerle!",
+      "link": "https://www.youtube.com/shorts/nGrev_Hi2cY",
+      "pubDate": "2026-12-18T12:23:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nGrev_Hi2cY/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "hjFLtOp4obs",
       "title": "Görende Mahmut Hoca Arkanda Sanar #hababamsınıfıtatilde #kemalsunal #münirözkul #şenerşen",
