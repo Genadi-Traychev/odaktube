@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T04:31:10.507670+00:00",
+  "generatedAt": "2026-12-18T05:01:11.852669+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "FVTXmF3mWbw",
+      "title": "Hem dindar hem muhalif hatta solcu olmak",
+      "link": "https://www.youtube.com/watch?v=FVTXmF3mWbw",
+      "pubDate": "2026-12-18T04:30:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/FVTXmF3mWbw/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "BPEIEN0ceEg",
       "title": "Hem dindar hem muhalif hatta solcu olmak | Ruşen Çakır yorumluyor",
@@ -1223,18 +1235,6 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "7tAdPK3cWyo",
-      "title": "Türkiye'nin Gidişatı: Siyasette transfer sezonu kapanmıyor | Diploma meselesi ve üniversitelerimiz",
-      "link": "https://www.youtube.com/watch?v=7tAdPK3cWyo",
-      "pubDate": "2026-12-14T17:00:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/7tAdPK3cWyo/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
