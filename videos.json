@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:31:04.177613+00:00",
+  "generatedAt": "2026-12-18T06:01:09.915050+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "9PjMm246ZC0",
+      "title": "Ünsal Ünlü - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=9PjMm246ZC0",
+      "pubDate": "2026-12-18T06:01:09.914330+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9PjMm246ZC0/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "s2cJoIyqP9w",
       "title": "Sports Digitale - Canlı Yayın",
@@ -927,18 +939,6 @@
       "isShort": false
     },
     {
-      "id": "ONeTJFV41wU",
-      "title": "F-35 uçar, sen uçan parayı hatırla!",
-      "link": "https://www.youtube.com/watch?v=ONeTJFV41wU",
-      "pubDate": "2026-12-16T06:38:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ONeTJFV41wU/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "cubH4ZTcT9o",
       "title": "Altın 3700 USD, Borsalar sıfır, ÖTV su yok size, KANADA PANİK, İstanbul Anadolu",
       "link": "https://www.youtube.com/watch?v=cubH4ZTcT9o",
@@ -1426,18 +1426,6 @@
       "thumbnail": "https://i.ytimg.com/vi/J5UyFvW2M-k/mqdefault.jpg",
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "PjNGhpk-RoM",
-      "title": "KAYIPSIZ GEÇİLDİ! | EYÜPSPOR 0-4 GALATASARAY | DAKİKA DAKİKA ANALİZ",
-      "link": "https://www.youtube.com/watch?v=PjNGhpk-RoM",
-      "pubDate": "2026-12-13T14:30:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PjNGhpk-RoM/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -3569,6 +3557,30 @@
   ],
   "shorts": [
     {
+      "id": "Yynsu4E4LoE",
+      "title": "\"BUNUN CİDDİYE ALINIR BİR TARAFI YOK ZATEN\"",
+      "link": "https://www.youtube.com/shorts/Yynsu4E4LoE",
+      "pubDate": "2026-12-18T06:00:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Yynsu4E4LoE/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "qfzN_DXCx4E",
+      "title": "🗯️ “Alperen hücumun merkezi.” | #shorts",
+      "link": "https://www.youtube.com/shorts/qfzN_DXCx4E",
+      "pubDate": "2026-12-18T05:35:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qfzN_DXCx4E/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "GEhZEejq93k",
       "title": "Hidayet Türkoğlu fonzede olsaydı kaç para alırdı?",
       "link": "https://www.youtube.com/shorts/GEhZEejq93k",
@@ -4249,18 +4261,6 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Yo3mrSWMvw4",
-      "title": "👀 Tarihe geçen üçlük | #shorts",
-      "link": "https://www.youtube.com/shorts/Yo3mrSWMvw4",
-      "pubDate": "2026-12-15T18:32:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Yo3mrSWMvw4/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
