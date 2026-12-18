@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:01:09.492654+00:00",
+  "generatedAt": "2026-12-18T22:31:05.699554+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -3569,6 +3569,18 @@
   ],
   "shorts": [
     {
+      "id": "tvVpE7N8gBU",
+      "title": "Ok, we're impressed with this one.",
+      "link": "https://www.youtube.com/shorts/tvVpE7N8gBU",
+      "pubDate": "2026-12-18T22:15:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tvVpE7N8gBU/mqdefault.jpg",
+      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
+      "channelName": "Sofar Sounds",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "jGyZ1912VTI",
       "title": "Hidayet Türkoğlu’nun Fon Parası | Deniz Zeyrek",
       "link": "https://www.youtube.com/shorts/jGyZ1912VTI",
@@ -4813,18 +4825,6 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "logHB55Cm6I",
-      "title": "​ @Carverjones1 covers \"Adia\" by @sarahmclachlan",
-      "link": "https://www.youtube.com/shorts/logHB55Cm6I",
-      "pubDate": "2026-12-13T20:00:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/logHB55Cm6I/mqdefault.jpg",
-      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
-      "channelName": "Sofar Sounds",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
