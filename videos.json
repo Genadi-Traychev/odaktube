@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:01:07.565823+00:00",
+  "generatedAt": "2026-12-18T08:31:18.853079+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "svJDmGw39QI",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=svJDmGw39QI",
-      "pubDate": "2026-12-18T07:30:53.018912+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/svJDmGw39QI/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "s2cJoIyqP9w",
       "title": "Sports Digitale - Canlı Yayın",
@@ -38,6 +26,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "LxugN-qBSko",
+      "title": "2027’ye Girerken Portföyünüzde Neleri Gözden Geçirmelisiniz?",
+      "link": "https://www.youtube.com/watch?v=LxugN-qBSko",
+      "pubDate": "2026-12-18T08:11:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/LxugN-qBSko/mqdefault.jpg",
+      "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
+      "channelName": "İYİ GELİR",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "BsTo6LYaDHQ",
+      "title": "Aile Dayanışma Ağı’nın 54. buluşması | Bakırköy Özgürlük Meydanı | #CANLI",
+      "link": "https://www.youtube.com/watch?v=BsTo6LYaDHQ",
+      "pubDate": "2026-12-18T08:07:54+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/BsTo6LYaDHQ/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "yIc4fT1zywg",
       "title": "Trabzonspor, hala Fenerbahçe maçının etkisinde gibiydi.",
@@ -58,6 +70,30 @@
       "thumbnail": "https://i.ytimg.com/vi/azEkg3ibV_Y/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "MLM6LS3Csr0",
+      "title": "Özer Kabaş kimdir? Denizlerin ressamının bilinmeyen dünyası | Şehir Hepimizin",
+      "link": "https://www.youtube.com/watch?v=MLM6LS3Csr0",
+      "pubDate": "2026-12-18T07:44:47+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MLM6LS3Csr0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "svJDmGw39QI",
+      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=svJDmGw39QI",
+      "pubDate": "2026-12-18T07:24:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/svJDmGw39QI/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -407,18 +443,6 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "f-L8qkPP8r4",
-      "title": "\"İmamoğlu'nun diploma hamlesini görünce 'Helal olsun' dedim\" | Şaban Sevinç | Konuşmazsak Olmaz",
-      "link": "https://www.youtube.com/watch?v=f-L8qkPP8r4",
-      "pubDate": "2026-12-17T16:00:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/f-L8qkPP8r4/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2211,18 +2235,6 @@
       "isShort": false
     },
     {
-      "id": "SpCRuW9U8lI",
-      "title": "Para Piyasası Fonları Gerçekten Risksiz Mi?",
-      "link": "https://www.youtube.com/watch?v=SpCRuW9U8lI",
-      "pubDate": "2026-11-24T16:30:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/SpCRuW9U8lI/mqdefault.jpg",
-      "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
-      "channelName": "İYİ GELİR",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "ag922cMIx70",
       "title": "The Most Dangerous Excel User",
       "link": "https://www.youtube.com/watch?v=ag922cMIx70",
@@ -3581,6 +3593,18 @@
   ],
   "shorts": [
     {
+      "id": "FtlOZT29AQ0",
+      "title": "Cevdet Bey ve fotoğrafları!",
+      "link": "https://www.youtube.com/shorts/FtlOZT29AQ0",
+      "pubDate": "2026-12-18T08:15:58+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/FtlOZT29AQ0/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "sJNsF6-VSLs",
       "title": "Yapay zeka dinleri yükleniyor",
       "link": "https://www.youtube.com/shorts/sJNsF6-VSLs",
@@ -3769,18 +3793,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "y1t-KuVPm1s",
-      "title": "Mümtaz'er Türköne: “Erdoğan'ın otokratik iktidar araçları çöktü” #shorts",
-      "link": "https://www.youtube.com/shorts/y1t-KuVPm1s",
-      "pubDate": "2026-12-17T15:18:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/y1t-KuVPm1s/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4248,18 +4260,6 @@
       "thumbnail": "https://i.ytimg.com/vi/p2MK1odw4ZU/mqdefault.jpg",
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "abKh81NANCo",
-      "title": "Bizim yerli malımız yok ki Yerli Malı Haftası kutlayalım!",
-      "link": "https://www.youtube.com/shorts/abKh81NANCo",
-      "pubDate": "2026-12-16T08:04:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/abKh81NANCo/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
