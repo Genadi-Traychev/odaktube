@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:01:14.187639+00:00",
+  "generatedAt": "2026-12-18T16:31:07.784701+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "wi8yFSSaibE",
+      "title": "NBA Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=wi8yFSSaibE",
+      "pubDate": "2026-12-18T16:31:07.504130+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wi8yFSSaibE/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "uWHLj8sjDmI",
       "title": "Maçtayız - Canlı Yayın",
@@ -35,21 +47,21 @@
       "category": "Spor",
       "isLive": true,
       "isShort": false
-    },
-    {
-      "id": "xHMGZ0xmThk",
-      "title": "Eski Açık - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=xHMGZ0xmThk",
-      "pubDate": "2026-12-18T09:01:12.017242+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xHMGZ0xmThk/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "gUdO33vmJvE",
+      "title": "İsrail'de iç savaş riski var mı? G20: Trump dünyayı nasıl bölüşmek istiyor? | Soli Özel",
+      "link": "https://www.youtube.com/watch?v=gUdO33vmJvE",
+      "pubDate": "2026-12-18T16:00:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gUdO33vmJvE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "F-dhcIkY-BY",
       "title": "Denver-Clippers Takası, Seattle Dönüyor, Las Vegas, Chicago Bulls I Amerikan Mutfak #24",
@@ -315,6 +327,18 @@
       "isShort": false
     },
     {
+      "id": "xHMGZ0xmThk",
+      "title": "TRANSFER GÜNDEMİ | SANE'DE SON DURUM, ORTA SAHAYA KİM GELMELİ, ALANYASPOR | Konsey",
+      "link": "https://www.youtube.com/watch?v=xHMGZ0xmThk",
+      "pubDate": "2026-12-18T08:59:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xHMGZ0xmThk/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "LxugN-qBSko",
       "title": "2027’ye Girerken Portföyünüzde Neleri Gözden Geçirmelisiniz?",
       "link": "https://www.youtube.com/watch?v=LxugN-qBSko",
@@ -323,18 +347,6 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "BsTo6LYaDHQ",
-      "title": "Aile Dayanışma Ağı’nın 54. buluşması | Bakırköy Özgürlük Meydanı | #CANLI",
-      "link": "https://www.youtube.com/watch?v=BsTo6LYaDHQ",
-      "pubDate": "2026-12-18T08:07:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BsTo6LYaDHQ/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -358,18 +370,6 @@
       "thumbnail": "https://i.ytimg.com/vi/azEkg3ibV_Y/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "svJDmGw39QI",
-      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=svJDmGw39QI",
-      "pubDate": "2026-12-18T07:24:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/svJDmGw39QI/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -500,18 +500,6 @@
       "link": "https://www.youtube.com/watch?v=TNAFZG6v_p4",
       "pubDate": "2026-12-17T19:00:26+00:00",
       "thumbnail": "https://i.ytimg.com/vi/TNAFZG6v_p4/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "f-GccpT0joU",
-      "title": "Volkswagen Caddy İncelemesi | beIN GARAJ",
-      "link": "https://www.youtube.com/watch?v=f-GccpT0joU",
-      "pubDate": "2026-12-17T19:00:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/f-GccpT0joU/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -1715,18 +1703,6 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "xjoJzAKQ8t4",
-      "title": "TAKASIN KAZANANI KİM? | Kupa Sahibini Buluyor, Alperen'den Bir Triple-Double Daha, Brunson, KAT",
-      "link": "https://www.youtube.com/watch?v=xjoJzAKQ8t4",
-      "pubDate": "2026-12-11T15:00:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xjoJzAKQ8t4/mqdefault.jpg",
-      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
-      "channelName": "NBA Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3569,6 +3545,54 @@
   ],
   "shorts": [
     {
+      "id": "YaS4Tu0wdko",
+      "title": "Ruşen Çakır’dan İslamcılık yorumu: “Büyük bir hüsran var ve büyük bir yıkım var” #shorts",
+      "link": "https://www.youtube.com/shorts/YaS4Tu0wdko",
+      "pubDate": "2026-12-18T16:15:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YaS4Tu0wdko/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "isgoP4-7mpo",
+      "title": "🐈 Sevimli bir kedi, mücadeleyi heyecanla bekliyor…",
+      "link": "https://www.youtube.com/shorts/isgoP4-7mpo",
+      "pubDate": "2026-12-18T16:06:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/isgoP4-7mpo/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "uzBfFzYxYdo",
+      "title": "Sercan Dikme: ''Antony için baş döndürücü bir teklif yapılırsa...''",
+      "link": "https://www.youtube.com/shorts/uzBfFzYxYdo",
+      "pubDate": "2026-12-18T16:00:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uzBfFzYxYdo/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "V-V_4UQZ_eU",
+      "title": "İzci Doğmuşuz Hocam #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
+      "link": "https://www.youtube.com/shorts/V-V_4UQZ_eU",
+      "pubDate": "2026-12-18T16:00:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/V-V_4UQZ_eU/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "HswVVXYPsIo",
       "title": "⚽️ Mert Günok ve Adrian Benedyczak, zeminde #shorts #kasımpaşa #fenerbahçe",
       "link": "https://www.youtube.com/shorts/HswVVXYPsIo",
@@ -4285,18 +4309,6 @@
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "JtOVMN1nKk4",
-      "title": "Atlayabilir Miyim? #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
-      "link": "https://www.youtube.com/shorts/JtOVMN1nKk4",
-      "pubDate": "2026-12-16T16:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/JtOVMN1nKk4/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
