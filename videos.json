@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:31:16.984734+00:00",
+  "generatedAt": "2026-12-18T12:01:14.984041+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,78 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "vvp9Cudv1pQ",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
-      "pubDate": "2026-12-18T11:31:16.983804+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "s2cJoIyqP9w",
-      "title": "Sports Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=s2cJoIyqP9w",
-      "pubDate": "2026-12-18T11:31:16.469064+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/s2cJoIyqP9w/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "GQ6t0cq2n2c",
-      "title": "ARZU FİLM - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
-      "pubDate": "2026-12-18T11:31:15.780269+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "i7UpPgxfZZ8",
-      "title": "beIN SPORTS Türkiye - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
-      "pubDate": "2026-12-18T11:31:15.427580+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "svJDmGw39QI",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=svJDmGw39QI",
-      "pubDate": "2026-12-18T11:31:15.321191+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/svJDmGw39QI/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "qlxf_LuCQxU",
-      "title": "NOTE. - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
-      "pubDate": "2026-12-18T11:31:15.203982+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "Ug8cEzBXn3E",
       "title": "Rusen Cakir medyascope - Canlı Yayın",
@@ -110,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "fWIPm7YSzC4",
+      "title": "Zeynep Özdemir'le Fenerbahçe - Trabzonspor Derbi VLOG",
+      "link": "https://www.youtube.com/watch?v=fWIPm7YSzC4",
+      "pubDate": "2026-12-18T11:32:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fWIPm7YSzC4/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "b5zsW7ikvtQ",
       "title": "Slow Morning | Refined Chill House Grooves for Focus, Coding & Flow",
@@ -272,6 +212,18 @@
       "link": "https://www.youtube.com/watch?v=MLM6LS3Csr0",
       "pubDate": "2026-12-18T07:44:47+00:00",
       "thumbnail": "https://i.ytimg.com/vi/MLM6LS3Csr0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "svJDmGw39QI",
+      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=svJDmGw39QI",
+      "pubDate": "2026-12-18T07:24:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/svJDmGw39QI/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -543,18 +495,6 @@
       "isShort": false
     },
     {
-      "id": "YO62YIqewkI",
-      "title": "Mardin 1969 Spor - Sarıyer | 17. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=YO62YIqewkI",
-      "pubDate": "2026-12-17T16:34:48+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/YO62YIqewkI/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "lg345YHJWok",
       "title": "37 dk'da Mukavemet Hazırlık Sorularıyla Finale Hazırlan",
       "link": "https://www.youtube.com/watch?v=lg345YHJWok",
@@ -694,6 +634,18 @@
       "thumbnail": "https://i.ytimg.com/vi/o9AT9qO8BL8/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "s2cJoIyqP9w",
+      "title": "ARA ÖNCESİ SON SINAV | Siyahla Beyaz | CANLI | Fırat Günayer, Sercan Dikme",
+      "link": "https://www.youtube.com/watch?v=s2cJoIyqP9w",
+      "pubDate": "2026-12-17T12:06:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/s2cJoIyqP9w/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -1295,6 +1247,18 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "vvp9Cudv1pQ",
+      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Music",
+      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
+      "pubDate": "2026-12-15T13:13:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
