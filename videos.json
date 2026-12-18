@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:01:15.056369+00:00",
+  "generatedAt": "2026-12-18T19:31:09.885511+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "nz4KgAX9bVo",
+      "title": "Stüdyo Recap - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=nz4KgAX9bVo",
+      "pubDate": "2026-12-18T19:31:08.881922+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nz4KgAX9bVo/mqdefault.jpg",
+      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
+      "channelName": "Stüdyo Recap",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "wi8yFSSaibE",
       "title": "NBA Digitale - Canlı Yayın",
@@ -38,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "IBnIGIx-2NQ",
+      "title": "ÖZET | Trabzonspor - Galatasaray MCT Technic | Türkiye Sigorta Basketbol Süper Ligi",
+      "link": "https://www.youtube.com/watch?v=IBnIGIx-2NQ",
+      "pubDate": "2026-12-18T18:59:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/IBnIGIx-2NQ/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "Ie0wJo68_RQ",
       "title": "Dia Saba'nın Müthiş Frikik Golü | Amed SF - Göztepe | Trendyol Süper Lig",
@@ -495,18 +519,6 @@
       "isShort": false
     },
     {
-      "id": "kdw6orFm-RM",
-      "title": "\"RAFA SILVA TARZI OYUNCU ŞART!\" | Ara Transfer Dönemi, Osimhen Nerede?, Beşiktaş Transfer, Greenwood",
-      "link": "https://www.youtube.com/watch?v=kdw6orFm-RM",
-      "pubDate": "2026-12-17T17:32:50+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/kdw6orFm-RM/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "YfzLEoOi_3g",
       "title": "Ben Nişanlıyım Abi - Yalancı Yarim",
       "link": "https://www.youtube.com/watch?v=YfzLEoOi_3g",
@@ -623,6 +635,18 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ZR7gS4mIq4I",
+      "title": "KASIMPAŞA - FENERBAHÇE MAÇ SONU CANLI | Murat Aşık, Berkay Tokgöz, Oğulcan Akçe",
+      "link": "https://www.youtube.com/watch?v=ZR7gS4mIq4I",
+      "pubDate": "2026-12-17T13:20:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZR7gS4mIq4I/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3461,6 +3485,30 @@
   ],
   "shorts": [
     {
+      "id": "CFJm03nCl1Y",
+      "title": "👀 Maçın son anlarında Romelu Lukaku'nun şutunda Andreas Gianniotis'in yaptığı kurtarış!",
+      "link": "https://www.youtube.com/shorts/CFJm03nCl1Y",
+      "pubDate": "2026-12-18T19:15:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/CFJm03nCl1Y/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "i1Wd9W4XkzU",
+      "title": "⚽ @mislicom ile maçın golü! Dia Saba'nın serbest vuruştan bulduğu enfes gol!",
+      "link": "https://www.youtube.com/shorts/i1Wd9W4XkzU",
+      "pubDate": "2026-12-18T19:13:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i1Wd9W4XkzU/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "KdJk1QJqpuI",
       "title": "👀 Kasımpaşa, üst üste şutlarla Fenerbahçe karşısında gole yaklaştı!",
       "link": "https://www.youtube.com/shorts/KdJk1QJqpuI",
@@ -3557,18 +3605,6 @@
       "isShort": true
     },
     {
-      "id": "isgoP4-7mpo",
-      "title": "🐈 Sevimli bir kedi, mücadeleyi heyecanla bekliyor…",
-      "link": "https://www.youtube.com/shorts/isgoP4-7mpo",
-      "pubDate": "2026-12-18T16:06:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/isgoP4-7mpo/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "uzBfFzYxYdo",
       "title": "Sercan Dikme: ''Antony için baş döndürücü bir teklif yapılırsa...''",
       "link": "https://www.youtube.com/shorts/uzBfFzYxYdo",
@@ -3589,18 +3625,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "HswVVXYPsIo",
-      "title": "⚽️ Mert Günok ve Adrian Benedyczak, zeminde #shorts #kasımpaşa #fenerbahçe",
-      "link": "https://www.youtube.com/shorts/HswVVXYPsIo",
-      "pubDate": "2026-12-18T15:53:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HswVVXYPsIo/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -3757,18 +3781,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "nGrev_Hi2cY",
-      "title": "Zeynep Özdemir'in izlenimleriyle \"Fenerbahçe x Trabzonspor Derbi Vlog\" Sizlerle!",
-      "link": "https://www.youtube.com/shorts/nGrev_Hi2cY",
-      "pubDate": "2026-12-18T12:23:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nGrev_Hi2cY/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -5196,18 +5208,6 @@
       "thumbnail": "https://i.ytimg.com/vi/DwN0EPd6Zio/mqdefault.jpg",
       "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
       "channelName": "Bilgin Gökberk",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "jcipMqbfiXk",
-      "title": "KKTC’de iktidar değişirken Ankara’nın Kıbrıs politikası ne olacak?",
-      "link": "https://www.youtube.com/shorts/jcipMqbfiXk",
-      "pubDate": "2026-12-07T17:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jcipMqbfiXk/mqdefault.jpg",
-      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
-      "channelName": "Stüdyo Recap",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
