@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:31:07.234325+00:00",
+  "generatedAt": "2026-12-18T15:57:02.246559+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -683,18 +683,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "o9AT9qO8BL8",
-      "title": "Orkun'un GTA Keşfi, Sonuncu Kaan Kural, Socrates Koşuyor, Back-to-Back Gece | Haftalık Fantezi #03",
-      "link": "https://www.youtube.com/watch?v=o9AT9qO8BL8",
-      "pubDate": "2026-12-17T13:09:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/o9AT9qO8BL8/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3580,6 +3568,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "mR5mm3m0JmM",
+      "title": "🗯️ “Alperen, en iyi 15’e girdi!” | #shorts",
+      "link": "https://www.youtube.com/shorts/mR5mm3m0JmM",
+      "pubDate": "2026-12-18T15:27:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/mR5mm3m0JmM/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "UPFJm4P6g4E",
       "title": "Fırat Günayer: ''Beşiktaş'ın bu borcu azaltması için tek şart sportif başarı''",
