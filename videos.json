@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:01:16.837431+00:00",
+  "generatedAt": "2026-12-18T17:31:05.677939+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -51,6 +51,18 @@
   ],
   "videos": [
     {
+      "id": "xHMGZ0xmThk",
+      "title": "TRANSFER GÜNDEMİ | SANE'DE SON DURUM, ORTA SAHAYA KİM GELMELİ, ALANYASPOR | Konsey",
+      "link": "https://www.youtube.com/watch?v=xHMGZ0xmThk",
+      "pubDate": "2026-12-18T17:03:58+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xHMGZ0xmThk/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "mows0fpxskU",
       "title": "Bunları Bi Sen Yola Getirirsin Eşkiya Bilo - Erkek Güzeli Sefil Bilo",
       "link": "https://www.youtube.com/watch?v=mows0fpxskU",
@@ -59,6 +71,18 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "OC876mCnDoA",
+      "title": "Bizi kim asgari ücrete hapsediyor? | Tonlarca buğdayı kim çaldı? | Bi' de Buradan Bak",
+      "link": "https://www.youtube.com/watch?v=OC876mCnDoA",
+      "pubDate": "2026-12-18T17:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/OC876mCnDoA/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -183,18 +207,6 @@
       "isShort": false
     },
     {
-      "id": "3xj5rCCCsig",
-      "title": "Hrant Dink'i kim öldürdü? Ogün Samast tek tetikçi değil miydi? | NATO tahliyeleri | Mütalaa",
-      "link": "https://www.youtube.com/watch?v=3xj5rCCCsig",
-      "pubDate": "2026-12-18T13:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3xj5rCCCsig/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "lpqt968r_eE",
       "title": "G20. F-35 ve Made in Europe: 2026 Biterken Türkiye Nereye?| Aydın Selcen | İkili Görüş #117",
       "link": "https://www.youtube.com/watch?v=lpqt968r_eE",
@@ -291,18 +303,6 @@
       "isShort": false
     },
     {
-      "id": "DgE_BjNsHT4",
-      "title": "F-35 geliyor, S-400 gidiyor mu? Made in Europe krizi fonunda Türkiye-ABD ilişkileri #CANLI",
-      "link": "https://www.youtube.com/watch?v=DgE_BjNsHT4",
-      "pubDate": "2026-12-18T09:49:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DgE_BjNsHT4/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "83ps3Ryemm0",
       "title": "Geçmişten Günümüze Beşiktaş - Çaykur Rizespor Maçlarının Golleri | Trendyol Süper Lig",
       "link": "https://www.youtube.com/watch?v=83ps3Ryemm0",
@@ -327,18 +327,6 @@
       "isShort": false
     },
     {
-      "id": "aIbbHq3eXfM",
-      "title": "Geçmişten Günümüze Galatasaray - Alanyaspor Maçlarının Golleri | Trendyol Süper Lig",
-      "link": "https://www.youtube.com/watch?v=aIbbHq3eXfM",
-      "pubDate": "2026-12-18T09:00:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/aIbbHq3eXfM/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "icbDY-nypQo",
       "title": "Trabzonspor İlk 8'de, Süper Lig'de 16. Hafta, Transfer Planları, Osimhen | 10 Kahvesi",
       "link": "https://www.youtube.com/watch?v=icbDY-nypQo",
@@ -346,18 +334,6 @@
       "thumbnail": "https://i.ytimg.com/vi/icbDY-nypQo/mqdefault.jpg",
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "xHMGZ0xmThk",
-      "title": "TRANSFER GÜNDEMİ | SANE'DE SON DURUM, ORTA SAHAYA KİM GELMELİ, ALANYASPOR | Konsey",
-      "link": "https://www.youtube.com/watch?v=xHMGZ0xmThk",
-      "pubDate": "2026-12-18T08:59:41+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xHMGZ0xmThk/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -515,18 +491,6 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "TNAFZG6v_p4",
-      "title": "Geçmişten Günümüze Kasımpaşa - Fenerbahçe Maçlarının Golleri | Trendyol Süper Lig",
-      "link": "https://www.youtube.com/watch?v=TNAFZG6v_p4",
-      "pubDate": "2026-12-17T19:00:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TNAFZG6v_p4/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1091,18 +1055,6 @@
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "lDJkjfth-yI",
-      "title": "Petrol Düştü, Mazot Ucuzlamadı! 241 TL Nereye Gitti? Dolar, Altın ve 2027 Hesabı",
-      "link": "https://www.youtube.com/watch?v=lDJkjfth-yI",
-      "pubDate": "2026-12-16T07:01:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lDJkjfth-yI/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -3556,6 +3508,54 @@
     }
   ],
   "shorts": [
+    {
+      "id": "FfT74iv0-y8",
+      "title": "Geliriniz İki Katına Çıksa Bir Çocuk Daha Düşünür müydünüz?",
+      "link": "https://www.youtube.com/shorts/FfT74iv0-y8",
+      "pubDate": "2026-12-18T17:30:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/FfT74iv0-y8/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "X8WvrrR_moE",
+      "title": "Mümtaz’er Türköne: “Selahattin Demirtaş cezaevinde kaldıkça çözüm olmaz” #shorts",
+      "link": "https://www.youtube.com/shorts/X8WvrrR_moE",
+      "pubDate": "2026-12-18T17:15:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/X8WvrrR_moE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "FR7422OLJEM",
+      "title": "💐 Kasımpaşa taraftarları, Emre Belözoğlu’na çiçek takdim etti #shorts",
+      "link": "https://www.youtube.com/shorts/FR7422OLJEM",
+      "pubDate": "2026-12-18T17:10:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/FR7422OLJEM/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "VDrZ41txAw0",
+      "title": "🔴🔵 Andre Onana, Trabzonspor x Galatasaray MCT Technic karşılaşmasını tribünden takip ediyor!",
+      "link": "https://www.youtube.com/shorts/VDrZ41txAw0",
+      "pubDate": "2026-12-18T17:00:54+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VDrZ41txAw0/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "YaS4Tu0wdko",
       "title": "Ruşen Çakır’dan İslamcılık yorumu: “Büyük bir hüsran var ve büyük bir yıkım var” #shorts",
