@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:01:08.369621+00:00",
+  "generatedAt": "2026-12-18T21:31:04.453600+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "5Kq_Zd5-uFI",
+      "title": "Maçtayız - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=5Kq_Zd5-uFI",
+      "pubDate": "2026-12-18T21:31:02.419653+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5Kq_Zd5-uFI/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "eH-GSO7fLD8",
       "title": "Sports Digitale - Canlı Yayın",
@@ -38,6 +50,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "BsTo6LYaDHQ",
+      "title": "Aile Dayanışma Ağı’nın 54. buluşması | Bakırköy Özgürlük Meydanı | #CANLI",
+      "link": "https://www.youtube.com/watch?v=BsTo6LYaDHQ",
+      "pubDate": "2026-12-18T21:17:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/BsTo6LYaDHQ/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "uWHLj8sjDmI",
+      "title": "Kasımpaşa 0-0 Fenerbahçe l Canlı l Niko Yenibayrak, Berat Kunt, Sinan Yılmaz, Koray Koç",
+      "link": "https://www.youtube.com/watch?v=uWHLj8sjDmI",
+      "pubDate": "2026-12-18T21:10:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uWHLj8sjDmI/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "nz4KgAX9bVo",
       "title": "Fon Şeytanları Bütçede Ortaya Çıkmadı: Erişah Arıcan oğluyla ilgili tartışılıyor  #PolitikSüdyo",
@@ -327,18 +363,6 @@
       "isShort": false
     },
     {
-      "id": "uWHLj8sjDmI",
-      "title": "Kasımpaşa 0-0 Fenerbahçe l Canlı l Niko Yenibayrak, Berat Kunt, Sinan Yılmaz, Koray Koç",
-      "link": "https://www.youtube.com/watch?v=uWHLj8sjDmI",
-      "pubDate": "2026-12-18T13:29:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uWHLj8sjDmI/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "lpqt968r_eE",
       "title": "G20. F-35 ve Made in Europe: 2026 Biterken Türkiye Nereye?| Aydın Selcen | İkili Görüş #117",
       "link": "https://www.youtube.com/watch?v=lpqt968r_eE",
@@ -466,6 +490,18 @@
       "thumbnail": "https://i.ytimg.com/vi/azEkg3ibV_Y/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "svJDmGw39QI",
+      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=svJDmGw39QI",
+      "pubDate": "2026-12-18T07:24:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/svJDmGw39QI/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1067,18 +1103,6 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "8SsmYf6IBzs",
-      "title": "SANE GİDECEK Mİ? Eyüpspor 0-4 Galatasaray, Osimhen'in Açıklamaları, Dursun Özbek | Parçalı",
-      "link": "https://www.youtube.com/watch?v=8SsmYf6IBzs",
-      "pubDate": "2026-12-16T09:00:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8SsmYf6IBzs/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3737,18 +3761,6 @@
       "isShort": true
     },
     {
-      "id": "2aqMnOE1fP0",
-      "title": "Kadir İnanır’dan 19 yaşındaki bir gence üç öğüt: \"Çok oku, sağlığına dikkat et, onurlu yaşa\" #shorts",
-      "link": "https://www.youtube.com/shorts/2aqMnOE1fP0",
-      "pubDate": "2026-12-18T14:30:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2aqMnOE1fP0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "M1qlZx1X3gU",
       "title": "Bir Aydır Çay İçmemiştim #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
       "link": "https://www.youtube.com/shorts/M1qlZx1X3gU",
@@ -3805,18 +3817,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "5xV1QqncKhc",
-      "title": "Transfer iddialarına net yanıt! Ayşegül Ovalıoğlu’na AKP’den teklif geldi mi? #shorts",
-      "link": "https://www.youtube.com/shorts/5xV1QqncKhc",
-      "pubDate": "2026-12-18T13:20:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5xV1QqncKhc/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
