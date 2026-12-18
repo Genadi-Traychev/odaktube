@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:31:07.964043+00:00",
+  "generatedAt": "2026-12-18T15:01:20.707761+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -63,6 +63,42 @@
   ],
   "videos": [
     {
+      "id": "qK_Ou4jZglk",
+      "title": "Elmas Neden Sudan Pahalı? Fiyatı Kim Belirliyor? | Kerem Cantekin",
+      "link": "https://www.youtube.com/watch?v=qK_Ou4jZglk",
+      "pubDate": "2026-12-18T14:50:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qK_Ou4jZglk/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Bslv_oZFLmM",
+      "title": "Deniz Yavuzyılmaz'a Özgür Özel de Ulaşamıyor | Belediye Başkanı da Foncu Çıktı | İnan Demirel",
+      "link": "https://www.youtube.com/watch?v=Bslv_oZFLmM",
+      "pubDate": "2026-12-18T14:47:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Bslv_oZFLmM/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Ug8cEzBXn3E",
+      "title": "Haftaya Bakış (345):  Özel'den sonra Kılıçdaroğlu Güneydoğu'da | Erdoğan G20'den nasıl döndü?",
+      "link": "https://www.youtube.com/watch?v=Ug8cEzBXn3E",
+      "pubDate": "2026-12-18T14:37:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ug8cEzBXn3E/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "WWNRzpzqP_s",
       "title": "Devletlerden Daha Güçlü Şirketler mi Var? Yeni Dünya Düzeni",
       "link": "https://www.youtube.com/watch?v=WWNRzpzqP_s",
@@ -82,18 +118,6 @@
       "thumbnail": "https://i.ytimg.com/vi/5EJPkK65YjU/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Bslv_oZFLmM",
-      "title": "Deniz Yavuzyılmaz'a Özgür Özel de Ulaşamıyor | Belediye Başkanı da Foncu Çıktı | İnan Demirel",
-      "link": "https://www.youtube.com/watch?v=Bslv_oZFLmM",
-      "pubDate": "2026-12-18T13:08:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Bslv_oZFLmM/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -136,7 +160,7 @@
     },
     {
       "id": "fWIPm7YSzC4",
-      "title": "Maç Öncesinden Son Düdüğe: Fenerbahçe - Trabzonspor Derbi Günü | Derbi Günü #1",
+      "title": "Maç Öncesinden Son Düdüğe: Fenerbahçe - Trabzonspor Derbi VLOG | Derbi Günü #1",
       "link": "https://www.youtube.com/watch?v=fWIPm7YSzC4",
       "pubDate": "2026-12-18T11:32:05+00:00",
       "thumbnail": "https://i.ytimg.com/vi/fWIPm7YSzC4/mqdefault.jpg",
@@ -215,18 +239,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Ug8cEzBXn3E",
-      "title": "Haftaya Bakış (345):  Özel'den sonra Kılıçdaroğlu Güneydoğu'da | Erdoğan G20'den nasıl döndü?",
-      "link": "https://www.youtube.com/watch?v=Ug8cEzBXn3E",
-      "pubDate": "2026-12-18T09:27:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ug8cEzBXn3E/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -310,18 +322,6 @@
       "thumbnail": "https://i.ytimg.com/vi/azEkg3ibV_Y/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "MLM6LS3Csr0",
-      "title": "Özer Kabaş kimdir? Denizlerin ressamının bilinmeyen dünyası | Şehir Hepimizin",
-      "link": "https://www.youtube.com/watch?v=MLM6LS3Csr0",
-      "pubDate": "2026-12-18T07:44:47+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MLM6LS3Csr0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3569,6 +3569,30 @@
   ],
   "shorts": [
     {
+      "id": "jxUMIjg1034",
+      "title": "Türkiye’nin otomotivde “Made in Europe” damgası almasını Fransa mı engelledi?",
+      "link": "https://www.youtube.com/shorts/jxUMIjg1034",
+      "pubDate": "2026-12-18T15:00:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jxUMIjg1034/mqdefault.jpg",
+      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
+      "channelName": "Stüdyo Recap",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "2aqMnOE1fP0",
+      "title": "Kadir İnanır’dan 19 yaşındaki bir gence üç öğüt: \"Çok oku, sağlığına dikkat et, onurlu yaşa\" #shorts",
+      "link": "https://www.youtube.com/shorts/2aqMnOE1fP0",
+      "pubDate": "2026-12-18T14:30:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2aqMnOE1fP0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "M1qlZx1X3gU",
       "title": "Bir Aydır Çay İçmemiştim #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
       "link": "https://www.youtube.com/shorts/M1qlZx1X3gU",
@@ -4369,18 +4393,6 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "gbMsiahQ8kg",
-      "title": "3.600 ve 7.200 gün prim ödeyenler aynı zammı mı almalı?",
-      "link": "https://www.youtube.com/shorts/gbMsiahQ8kg",
-      "pubDate": "2026-12-16T05:00:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gbMsiahQ8kg/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
@@ -5194,18 +5206,6 @@
       "link": "https://www.youtube.com/shorts/jcipMqbfiXk",
       "pubDate": "2026-12-07T17:00:21+00:00",
       "thumbnail": "https://i.ytimg.com/vi/jcipMqbfiXk/mqdefault.jpg",
-      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
-      "channelName": "Stüdyo Recap",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "lYJT257z3xg",
-      "title": "İncirli'den Ankara'ya karşılıklı saygı mesajı",
-      "link": "https://www.youtube.com/shorts/lYJT257z3xg",
-      "pubDate": "2026-12-07T14:44:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lYJT257z3xg/mqdefault.jpg",
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
       "category": "Siyaset/Gündem",
