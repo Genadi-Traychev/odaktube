@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:30:56.245744+00:00",
+  "generatedAt": "2026-12-19T10:01:06.544256+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "qYwhqChnO-0",
+      "title": "Kasımpaşa - Fenerbahçe | Amed SF - Göztepe | Tartışmalı Pozisyonlar | Trio",
+      "link": "https://www.youtube.com/watch?v=qYwhqChnO-0",
+      "pubDate": "2026-12-19T09:54:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qYwhqChnO-0/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "5Kq_Zd5-uFI",
+      "title": "En Kritik Viraj | Beşiktaş - Ç. Rizespor, Transfer Planlaması Nasıl Olacak? Gelenler & Gidenler",
+      "link": "https://www.youtube.com/watch?v=5Kq_Zd5-uFI",
+      "pubDate": "2026-12-19T09:33:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5Kq_Zd5-uFI/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "TM2dG3powJo",
       "title": "Daha Pahalı Sattı, Daha Az Kazandı! 729 Euro Nereye Gitti?",
@@ -382,18 +406,6 @@
       "thumbnail": "https://i.ytimg.com/vi/kE0dlXBwRls/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "5Kq_Zd5-uFI",
-      "title": "Akaretler Canlı | Beşiktaş - Ç. Rizespor, Transfer Planlaması Nasıl Olacak? Gelenler & Gidenler",
-      "link": "https://www.youtube.com/watch?v=5Kq_Zd5-uFI",
-      "pubDate": "2026-12-18T19:20:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5Kq_Zd5-uFI/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -3797,18 +3809,6 @@
       "isShort": true
     },
     {
-      "id": "i1Wd9W4XkzU",
-      "title": "⚽ @mislicom ile maçın golü! Dia Saba'nın serbest vuruştan bulduğu enfes gol!",
-      "link": "https://www.youtube.com/shorts/i1Wd9W4XkzU",
-      "pubDate": "2026-12-18T19:13:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i1Wd9W4XkzU/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "FfT74iv0-y8",
       "title": "Geliriniz İki Katına Çıksa Bir Çocuk Daha Düşünür müydünüz?",
       "link": "https://www.youtube.com/shorts/FfT74iv0-y8",
@@ -4813,18 +4813,6 @@
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "M948-_Hvulk",
-      "title": "“Pape Gueye cesaret ve cüretkarlığı alacak, pas trafiğinde olacak oyuncu!”",
-      "link": "https://www.youtube.com/shorts/M948-_Hvulk",
-      "pubDate": "2026-12-14T13:07:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/M948-_Hvulk/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
