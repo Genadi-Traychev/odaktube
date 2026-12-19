@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:01:06.845394+00:00",
+  "generatedAt": "2026-12-19T09:30:56.245744+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "NMXL6MsC_xg",
+      "title": "Eski Açık - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=NMXL6MsC_xg",
+      "pubDate": "2026-12-19T09:30:54.844131+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NMXL6MsC_xg/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "pObC3g4s0y0",
       "title": "Socrates Dergi - Canlı Yayın",
@@ -38,6 +50,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "TM2dG3powJo",
+      "title": "Daha Pahalı Sattı, Daha Az Kazandı! 729 Euro Nereye Gitti?",
+      "link": "https://www.youtube.com/watch?v=TM2dG3powJo",
+      "pubDate": "2026-12-19T09:09:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TM2dG3powJo/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "83U20_B4P98",
+      "title": "Süreci sabote etmek bu kadar kolay mı?  | Ruşen Çakır yorumluyor",
+      "link": "https://www.youtube.com/watch?v=83U20_B4P98",
+      "pubDate": "2026-12-19T09:00:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/83U20_B4P98/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "xRtQn1MQhPA",
       "title": "Süreci sabote etmek bu kadar kolay mı?",
@@ -755,18 +791,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "73MAuOYstQA",
-      "title": "Hull City Rüyası, Burak Yılmaz, Avengers: Doomsday Yorumu, Trent & Dumfries | Atıf Bey Sokak #16",
-      "link": "https://www.youtube.com/watch?v=73MAuOYstQA",
-      "pubDate": "2026-12-17T16:40:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/73MAuOYstQA/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3617,6 +3641,30 @@
   ],
   "shorts": [
     {
+      "id": "pjhC7LsTiSk",
+      "title": "Medyascope ekibine sorduk: Şu an ne okuyorsunuz? #shorts",
+      "link": "https://www.youtube.com/shorts/pjhC7LsTiSk",
+      "pubDate": "2026-12-19T09:15:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pjhC7LsTiSk/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "6p6AIcupzPo",
+      "title": "Türchen 19: Die Krippe | Learn German",
+      "link": "https://www.youtube.com/shorts/6p6AIcupzPo",
+      "pubDate": "2026-12-19T09:00:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6p6AIcupzPo/mqdefault.jpg",
+      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
+      "channelName": "Learn German",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "e39UTKMlC9Q",
       "title": "Sol parti, Almanya cumhurbaşkanlığı için, Avukat Seda Başay Yıldız'ı aday gösterdi",
       "link": "https://www.youtube.com/shorts/e39UTKMlC9Q",
@@ -3761,18 +3809,6 @@
       "isShort": true
     },
     {
-      "id": "afHR6Csw30I",
-      "title": "Kılıçdaroğlu’nun Diyarbakır ziyaretine Tanrıkulu’ndan tepki: “Hayretler içerisindeyim” #shorts",
-      "link": "https://www.youtube.com/shorts/afHR6Csw30I",
-      "pubDate": "2026-12-18T18:15:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/afHR6Csw30I/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "FfT74iv0-y8",
       "title": "Geliriniz İki Katına Çıksa Bir Çocuk Daha Düşünür müydünüz?",
       "link": "https://www.youtube.com/shorts/FfT74iv0-y8",
@@ -3781,18 +3817,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "X8WvrrR_moE",
-      "title": "Mümtaz’er Türköne: “Selahattin Demirtaş cezaevinde kaldıkça çözüm olmaz” #shorts",
-      "link": "https://www.youtube.com/shorts/X8WvrrR_moE",
-      "pubDate": "2026-12-18T17:15:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/X8WvrrR_moE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4553,18 +4577,6 @@
       "isShort": true
     },
     {
-      "id": "Ba2sHsr9W_I",
-      "title": "Mazotta 241 TL Nereye Gitti? 50 Litrelik Depo Hesabı",
-      "link": "https://www.youtube.com/shorts/Ba2sHsr9W_I",
-      "pubDate": "2026-12-16T09:15:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ba2sHsr9W_I/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "Cqs-4GSB-Vw",
       "title": "Türchen 16: Der Weihnachtsbaum | Learn German",
       "link": "https://www.youtube.com/shorts/Cqs-4GSB-Vw",
@@ -5053,18 +5065,6 @@
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "BczeyQd147U",
-      "title": "Türchen 12: Wichteln | Learn German",
-      "link": "https://www.youtube.com/shorts/BczeyQd147U",
-      "pubDate": "2026-12-12T09:00:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BczeyQd147U/mqdefault.jpg",
-      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
-      "channelName": "Learn German",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
