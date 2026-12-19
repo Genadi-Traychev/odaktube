@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:30:56.922061+00:00",
+  "generatedAt": "2026-12-19T22:01:03.504916+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "mc5cGOPZvP0",
+      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=mc5cGOPZvP0",
+      "pubDate": "2026-12-19T22:00:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/mc5cGOPZvP0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "Tg7kncSnUcE",
       "title": "Tayfun Kahraman'ın İsyanı: \"Beni Öldürmeye Çalıştığınızı Biliyorum\" #VerManşeti",
@@ -383,18 +395,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "mc5cGOPZvP0",
-      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=mc5cGOPZvP0",
-      "pubDate": "2026-12-19T07:56:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mc5cGOPZvP0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
