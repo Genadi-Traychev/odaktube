@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:31:06.322609+00:00",
+  "generatedAt": "2026-12-19T15:01:11.440941+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -20,30 +20,6 @@
       "thumbnail": "https://i.ytimg.com/vi/wjtxUFhPLcw/mqdefault.jpg",
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "6p_yf-o-C_I",
-      "title": "BORGES TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=6p_yf-o-C_I",
-      "pubDate": "2026-12-19T10:30:58.349080+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6p_yf-o-C_I/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "NMXL6MsC_xg",
-      "title": "Eski Açık - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=NMXL6MsC_xg",
-      "pubDate": "2026-12-19T09:30:54.844131+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NMXL6MsC_xg/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
       "category": "Spor",
       "isLive": true,
       "isShort": false
@@ -159,6 +135,18 @@
       "isShort": false
     },
     {
+      "id": "6p_yf-o-C_I",
+      "title": "GALATASARAY - ALANYASPOR MAÇ ÖNÜ CANLI YAYIN I ORHAN ULUCA",
+      "link": "https://www.youtube.com/watch?v=6p_yf-o-C_I",
+      "pubDate": "2026-12-19T10:18:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6p_yf-o-C_I/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "AOVR8SI8Ukg",
       "title": "Vergiye Otomatik Zam, Emekliye Neden Yok? | Deniz Zeyrek ve Ozan Bingöl",
       "link": "https://www.youtube.com/watch?v=AOVR8SI8Ukg",
@@ -183,30 +171,6 @@
       "isShort": false
     },
     {
-      "id": "PSIhtqRGJU4",
-      "title": "US Oberlauterbach Eberbach - Strasbourg | MAÇ ÖZETİ | Fransa Kupası Son 64 Turu - 2026/2027",
-      "link": "https://www.youtube.com/watch?v=PSIhtqRGJU4",
-      "pubDate": "2026-12-19T10:02:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PSIhtqRGJU4/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "qYwhqChnO-0",
-      "title": "Kasımpaşa - Fenerbahçe | Amed SF - Göztepe | Tartışmalı Pozisyonlar | Trio",
-      "link": "https://www.youtube.com/watch?v=qYwhqChnO-0",
-      "pubDate": "2026-12-19T09:54:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qYwhqChnO-0/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "5Kq_Zd5-uFI",
       "title": "En Kritik Viraj | Beşiktaş - Ç. Rizespor, Transfer Planlaması, Rrahmani Aranan Profil Mi?",
       "link": "https://www.youtube.com/watch?v=5Kq_Zd5-uFI",
@@ -214,6 +178,18 @@
       "thumbnail": "https://i.ytimg.com/vi/5Kq_Zd5-uFI/mqdefault.jpg",
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "NMXL6MsC_xg",
+      "title": "GALATASARAY vs ALANYASPOR MAÇ ÖNÜ | Eski Açık",
+      "link": "https://www.youtube.com/watch?v=NMXL6MsC_xg",
+      "pubDate": "2026-12-19T09:29:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NMXL6MsC_xg/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -1455,18 +1431,6 @@
       "isShort": false
     },
     {
-      "id": "a8dYwRUOIPg",
-      "title": "Almanya'da Kira Reformu Geliyor! Yüksek Kira İsteyene Ceza... | 14 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=a8dYwRUOIPg",
-      "pubDate": "2026-12-14T18:47:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/a8dYwRUOIPg/mqdefault.jpg",
-      "channelId": "UCMPlontdgRVRzTp47rOef2g",
-      "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "4obpD4aTlSU",
       "title": "music for intense coding & vibe coding | pomodoro 50/10",
       "link": "https://www.youtube.com/watch?v=4obpD4aTlSU",
@@ -2074,18 +2038,6 @@
       "thumbnail": "https://i.ytimg.com/vi/a7u6Qrs1NEM/mqdefault.jpg",
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "R3wElb0WLf0",
-      "title": "KKTC Seçimlerinde Ne Olur? | Dr. Sinem Arslan, Dr. Hasan Erçakıca | Seçim Özel Yayını",
-      "link": "https://www.youtube.com/watch?v=R3wElb0WLf0",
-      "pubDate": "2026-12-05T16:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/R3wElb0WLf0/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3605,6 +3557,66 @@
   ],
   "shorts": [
     {
+      "id": "lsIikPlLWY0",
+      "title": "Su Olmadan Yaşayamıyoruz. Ama Elmas Neden Daha Pahalı?",
+      "link": "https://www.youtube.com/shorts/lsIikPlLWY0",
+      "pubDate": "2026-12-19T15:00:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lsIikPlLWY0/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "2-RJum5t4Jo",
+      "title": "Bir de skimflasyon var; bu benim favorim.",
+      "link": "https://www.youtube.com/shorts/2-RJum5t4Jo",
+      "pubDate": "2026-12-19T15:00:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2-RJum5t4Jo/mqdefault.jpg",
+      "channelId": "UCMPlontdgRVRzTp47rOef2g",
+      "channelName": "Oktan Erdikmen",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "pqUHP4fCOOs",
+      "title": "Türkiye'nin Değeri Erdoğan'dan da Muhalefetten de Bağımsız.",
+      "link": "https://www.youtube.com/shorts/pqUHP4fCOOs",
+      "pubDate": "2026-12-19T14:40:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pqUHP4fCOOs/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "_UlGtBRe0gM",
+      "title": "🧣 Konya deplasmanında Eyüpspor'u yalnız bırakmayan, tek başına mücadeleyi takip eden taraftar...",
+      "link": "https://www.youtube.com/shorts/_UlGtBRe0gM",
+      "pubDate": "2026-12-19T14:36:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_UlGtBRe0gM/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "VLTFSRIGHtQ",
+      "title": "⚽ Metehan Mert'in, 90+1'de Batman Petrolspor'a galibiyeti getiren golü! #shorts",
+      "link": "https://www.youtube.com/shorts/VLTFSRIGHtQ",
+      "pubDate": "2026-12-19T14:34:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VLTFSRIGHtQ/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "CTf7H62FTGo",
       "title": "⚽ @mislicom ile maçın golü!🟢⚪ Melih İbrahimoğlu, klas bir vuruşla takımına galibiyeti getiriyor!",
       "link": "https://www.youtube.com/shorts/CTf7H62FTGo",
@@ -4572,18 +4584,6 @@
       "thumbnail": "https://i.ytimg.com/vi/-hSm-KckbDo/mqdefault.jpg",
       "channelId": "UCxgAuX3XZROujMmGphN_scA",
       "channelName": "Mark Tilbury",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "T0svmIRihVM",
-      "title": "Evin Değeri 10 Milyondan 8 Milyona Düşerse 2 Milyon TL Kime Gider?",
-      "link": "https://www.youtube.com/shorts/T0svmIRihVM",
-      "pubDate": "2026-12-16T15:30:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/T0svmIRihVM/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
