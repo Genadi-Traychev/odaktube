@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:31:06.655230+00:00",
+  "generatedAt": "2026-12-19T19:49:17.135530+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "W2Yzk-6b8O0",
+      "title": "GALATASARAY vs ALANYASPOR MAÇ SONU | Eski Açık",
+      "link": "https://www.youtube.com/watch?v=W2Yzk-6b8O0",
+      "pubDate": "2026-12-19T19:42:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/W2Yzk-6b8O0/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "iG9XRdFqRc4",
       "title": "GALATASARAY - ALANYASPOR MAÇ SONU CANLI YAYIN I ORHAN ULUCA",
@@ -178,18 +190,6 @@
       "thumbnail": "https://i.ytimg.com/vi/pObC3g4s0y0/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "W2Yzk-6b8O0",
-      "title": "GALATASARAY vs ALANYASPOR MAÇ SONU | Eski Açık",
-      "link": "https://www.youtube.com/watch?v=W2Yzk-6b8O0",
-      "pubDate": "2026-12-19T15:59:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/W2Yzk-6b8O0/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -3605,6 +3605,18 @@
   ],
   "shorts": [
     {
+      "id": "q34dKxVg2v0",
+      "title": "Cutting the Whole Side Off a Wrecked VW Tiguan \\ Срезаю всю боковину с разбитого VW Tiguan",
+      "link": "https://www.youtube.com/shorts/q34dKxVg2v0",
+      "pubDate": "2026-12-19T19:36:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/q34dKxVg2v0/mqdefault.jpg",
+      "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
+      "channelName": "Arthur tussik",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "pw4Ow8Ag6tM",
       "title": "Laubali Hücum Denge Bozan Değişiklikler! | Galatasaray - Alanyaspor Maç Sonu!",
       "link": "https://www.youtube.com/shorts/pw4Ow8Ag6tM",
@@ -5521,18 +5533,6 @@
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Is0ZrNjldSc",
-      "title": "Going into surgery. Be back soon! /Иду на операцию. Скоро вернусь!",
-      "link": "https://www.youtube.com/shorts/Is0ZrNjldSc",
-      "pubDate": "2026-11-10T12:06:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Is0ZrNjldSc/mqdefault.jpg",
-      "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
-      "channelName": "Arthur tussik",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
