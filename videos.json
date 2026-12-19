@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:45:12.307041+00:00",
+  "generatedAt": "2026-12-19T11:01:10.526036+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "wjtxUFhPLcw",
+      "title": "Maçtayız - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=wjtxUFhPLcw",
+      "pubDate": "2026-12-19T11:01:08.474601+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wjtxUFhPLcw/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "6p_yf-o-C_I",
       "title": "BORGES TV - Canlı Yayın",
@@ -995,18 +1007,6 @@
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "jfGLZKjUznk",
-      "title": "BUENDIA ARANAN PROFİL Mİ? | Fenerbahçe 3-1 Trabzonspor, Greenwood & Archie Brown, Emre Belözoğlu",
-      "link": "https://www.youtube.com/watch?v=jfGLZKjUznk",
-      "pubDate": "2026-12-17T09:00:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jfGLZKjUznk/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3665,6 +3665,18 @@
   ],
   "shorts": [
     {
+      "id": "9ykKPZvaC38",
+      "title": "“Başkası kendine yeni yemek söylüyor, kalanları senin önüne koyuyor!”",
+      "link": "https://www.youtube.com/shorts/9ykKPZvaC38",
+      "pubDate": "2026-12-19T11:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9ykKPZvaC38/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "AtQS8OAxDhc",
       "title": "Murat Aşık: ''Fenerbahçe yorucu bir takım.''",
       "link": "https://www.youtube.com/shorts/AtQS8OAxDhc",
@@ -4369,18 +4381,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Qz6M3hd8AxY",
-      "title": "\"Alanyaspor maçının game changer’ı Uğurcan Çakır!\"",
-      "link": "https://www.youtube.com/shorts/Qz6M3hd8AxY",
-      "pubDate": "2026-12-17T11:00:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Qz6M3hd8AxY/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
