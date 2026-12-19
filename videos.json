@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T03:01:06.958126+00:00",
+  "generatedAt": "2026-12-19T04:31:01.016151+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "lpqt968r_eE",
+      "title": "G20. F-35 ve Made in Europe: 2026 Biterken Türkiye Nereye?| Aydın Selcen | İkili Görüş #117",
+      "link": "https://www.youtube.com/watch?v=lpqt968r_eE",
+      "pubDate": "2026-12-19T04:10:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lpqt968r_eE/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "DIYABRRp1Bw",
       "title": "Özel'den sonra Kılıçdaroğlu Güneydoğu'da | Erdoğan G20'den nasıl döndü? | Haftaya Bakış #CANLI",
@@ -395,18 +407,6 @@
       "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
       "channelName": "Kendine Milyoner",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "lpqt968r_eE",
-      "title": "G20. F-35 ve Made in Europe: 2026 Biterken Türkiye Nereye?| Aydın Selcen | İkili Görüş #117",
-      "link": "https://www.youtube.com/watch?v=lpqt968r_eE",
-      "pubDate": "2026-12-18T12:36:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lpqt968r_eE/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
