@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T13:01:12.076775+00:00",
+  "generatedAt": "2026-12-19T13:31:09.302137+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -344,18 +344,6 @@
       "link": "https://www.youtube.com/watch?v=DIYABRRp1Bw",
       "pubDate": "2026-12-19T02:45:09+00:00",
       "thumbnail": "https://i.ytimg.com/vi/DIYABRRp1Bw/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "svJDmGw39QI",
-      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=svJDmGw39QI",
-      "pubDate": "2026-12-19T00:55:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/svJDmGw39QI/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -3628,6 +3616,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "G1fbaX7ZhYo",
+      "title": "Şaban Sevinç’ten İmamoğlu ve Özgür Özel’in diploma hamlesine: “Helal olsun dedim\" #shorts",
+      "link": "https://www.youtube.com/shorts/G1fbaX7ZhYo",
+      "pubDate": "2026-12-19T13:15:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/G1fbaX7ZhYo/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "D2JQMdlqzbo",
       "title": "“Eğer Sane’den çıkarsan oraya alacağın adam kulübeden girip can suyu olacak biri olmalı!”",
