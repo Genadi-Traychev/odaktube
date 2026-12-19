@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:01:11.440941+00:00",
+  "generatedAt": "2026-12-19T15:30:57.154493+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "swAOzeCnSRI",
+      "title": "Brentford - Newcastle | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "link": "https://www.youtube.com/watch?v=swAOzeCnSRI",
+      "pubDate": "2026-12-19T15:09:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/swAOzeCnSRI/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "gQMa97Xaugo",
       "title": "ÖZET | Biotekno Körfez Basket - Bursaspor | Türkiye Sigorta Basketbol Süper Ligi",
@@ -155,18 +167,6 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "C0dSVT_9gEk",
-      "title": "Stade Bordelais - Lorient | MAÇ ÖZETİ | Fransa Kupası Son 64 Turu - 2026/2027",
-      "link": "https://www.youtube.com/watch?v=C0dSVT_9gEk",
-      "pubDate": "2026-12-19T10:09:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/C0dSVT_9gEk/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3557,6 +3557,18 @@
   ],
   "shorts": [
     {
+      "id": "0YNoGiYQRus",
+      "title": "How Much Is 20 lbs of Coins Worth?",
+      "link": "https://www.youtube.com/shorts/0YNoGiYQRus",
+      "pubDate": "2026-12-19T15:20:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0YNoGiYQRus/mqdefault.jpg",
+      "channelId": "UCxgAuX3XZROujMmGphN_scA",
+      "channelName": "Mark Tilbury",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "lsIikPlLWY0",
       "title": "Su Olmadan Yaşayamıyoruz. Ama Elmas Neden Daha Pahalı?",
       "link": "https://www.youtube.com/shorts/lsIikPlLWY0",
@@ -3576,6 +3588,30 @@
       "thumbnail": "https://i.ytimg.com/vi/2-RJum5t4Jo/mqdefault.jpg",
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "VFGfuJ2aOgc",
+      "title": "⚽ @mislicom ile maçın golü! 🟠🔵 Umut Güneş'ten klas gol!",
+      "link": "https://www.youtube.com/shorts/VFGfuJ2aOgc",
+      "pubDate": "2026-12-19T14:58:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VFGfuJ2aOgc/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "XC8LihwpEQE",
+      "title": "Doğalgaz faturalarına isyan",
+      "link": "https://www.youtube.com/shorts/XC8LihwpEQE",
+      "pubDate": "2026-12-19T14:56:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XC8LihwpEQE/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
@@ -3792,18 +3828,6 @@
       "thumbnail": "https://i.ytimg.com/vi/AtQS8OAxDhc/mqdefault.jpg",
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "4EUIzjNbPPc",
-      "title": "Amed SK Teknik Direktörü Besnik Hasi, Gift Orban hakkında çıkan transfer iddiaları hakkında konuştu.",
-      "link": "https://www.youtube.com/shorts/4EUIzjNbPPc",
-      "pubDate": "2026-12-19T10:10:50+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4EUIzjNbPPc/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": true
@@ -4685,18 +4709,6 @@
       "isShort": true
     },
     {
-      "id": "0n-lZapAwM0",
-      "title": "Erdoğan efsaneleri ve gerçekler",
-      "link": "https://www.youtube.com/shorts/0n-lZapAwM0",
-      "pubDate": "2026-12-15T15:36:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0n-lZapAwM0/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "imzfr6H_M20",
       "title": "Particilik Dayı'nın İşi! #shorts #kuklakabare #dayı",
       "link": "https://www.youtube.com/shorts/imzfr6H_M20",
@@ -5484,18 +5496,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Sry6i50AHzs/mqdefault.jpg",
       "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
       "channelName": "Arthur tussik",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "K2atMPgZxw4",
-      "title": "Why You Should NEVER Use A Credit Card (at an ATM)",
-      "link": "https://www.youtube.com/shorts/K2atMPgZxw4",
-      "pubDate": "2026-11-14T14:27:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/K2atMPgZxw4/mqdefault.jpg",
-      "channelId": "UCxgAuX3XZROujMmGphN_scA",
-      "channelName": "Mark Tilbury",
       "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
