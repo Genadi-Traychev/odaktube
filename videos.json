@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:30:55.043867+00:00",
+  "generatedAt": "2026-12-19T08:01:07.377003+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -35,21 +35,21 @@
       "category": "Spor",
       "isLive": true,
       "isShort": false
-    },
-    {
-      "id": "wi8yFSSaibE",
-      "title": "NBA Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=wi8yFSSaibE",
-      "pubDate": "2026-12-18T16:31:07.504130+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wi8yFSSaibE/mqdefault.jpg",
-      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
-      "channelName": "NBA Digitale",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "W1BUr_ZaBG4",
+      "title": "En İyi Ev Aletleri | Eşleşmeye Bağlı #12",
+      "link": "https://www.youtube.com/watch?v=W1BUr_ZaBG4",
+      "pubDate": "2026-12-19T08:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/W1BUr_ZaBG4/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "d1bH8fLnODQ",
       "title": "Bir Milletin Alın Yazısını Değiştiren Harf İnkılabının Hiç Bilinmeyen Hikayesi | Deniz Zeyrek",
@@ -371,6 +371,18 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "wi8yFSSaibE",
+      "title": "KİMLER HAK ETMİYOR? | Cengiz Uygur, İlker Sırt, İlkan Gençgüven | Overtime | CANLI",
+      "link": "https://www.youtube.com/watch?v=wi8yFSSaibE",
+      "pubDate": "2026-12-18T16:24:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wi8yFSSaibE/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3593,6 +3605,18 @@
   ],
   "shorts": [
     {
+      "id": "eNpWcNegT7o",
+      "title": "“Alanyaspor maçının ardından zemin tekrar yenilenecek!”",
+      "link": "https://www.youtube.com/shorts/eNpWcNegT7o",
+      "pubDate": "2026-12-19T08:00:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/eNpWcNegT7o/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "9m7lE8yJYSE",
       "title": "“Osimhen’in içinde yanan başka türlü bir ateş var!”",
       "link": "https://www.youtube.com/shorts/9m7lE8yJYSE",
@@ -4853,18 +4877,6 @@
       "isShort": true
     },
     {
-      "id": "MYIefpAFz0U",
-      "title": "“Batrakov’a 2027 itibarıyla Şampiyonlar Ligi’ndeki ikinci perdede  çok ihtiyacımız var!”",
-      "link": "https://www.youtube.com/shorts/MYIefpAFz0U",
-      "pubDate": "2026-12-13T18:00:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MYIefpAFz0U/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "JrCuPozYZO0",
       "title": "Wrecked Porsche 911 GT2 Rebuilt — Full body repair\\ Разбитый Porsche 911 GT2 — полный ремонт кузова",
       "link": "https://www.youtube.com/shorts/JrCuPozYZO0",
@@ -4980,18 +4992,6 @@
       "thumbnail": "https://i.ytimg.com/vi/BLAZeWmpu-0/mqdefault.jpg",
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "JPVt9IPYdyk",
-      "title": "🤔 Kaan Kural, Al Pacino'nun \"tiyatral\" oyunculuğunu eleştiriyor...",
-      "link": "https://www.youtube.com/shorts/JPVt9IPYdyk",
-      "pubDate": "2026-12-12T13:38:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/JPVt9IPYdyk/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
       "category": "Spor",
       "isLive": false,
       "isShort": true
