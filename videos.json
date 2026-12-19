@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:31:04.845987+00:00",
+  "generatedAt": "2026-12-19T19:01:05.870987+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "iG9XRdFqRc4",
+      "title": "GALATASARAY - ALANYASPOR MAÇ SONU CANLI YAYIN I ORHAN ULUCA",
+      "link": "https://www.youtube.com/watch?v=iG9XRdFqRc4",
+      "pubDate": "2026-12-19T18:59:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/iG9XRdFqRc4/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "nYuANk7HI44",
+      "title": "ÖZET | Yukatel Denizli Basket - Pizzabulls Bordo Bandırma | Türkiye Sigorta Basketbol Süper Ligi",
+      "link": "https://www.youtube.com/watch?v=nYuANk7HI44",
+      "pubDate": "2026-12-19T18:36:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nYuANk7HI44/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "KbyMvUs7F-k",
       "title": "Galatasaray - Alanyaspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -119,18 +143,6 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Sb7D9DFGZfE",
-      "title": "Bournemouth - Coventry | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=Sb7D9DFGZfE",
-      "pubDate": "2026-12-19T17:14:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Sb7D9DFGZfE/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -250,18 +262,6 @@
       "thumbnail": "https://i.ytimg.com/vi/H-wpucdlAh8/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "iG9XRdFqRc4",
-      "title": "GALATASARAY - ALANYASPOR MAÇ SONU CANLI YAYIN I ORHAN ULUCA",
-      "link": "https://www.youtube.com/watch?v=iG9XRdFqRc4",
-      "pubDate": "2026-12-19T10:24:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/iG9XRdFqRc4/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -3605,6 +3605,42 @@
   ],
   "shorts": [
     {
+      "id": "pw4Ow8Ag6tM",
+      "title": "Laubali Hücum Denge Bozan Değişiklikler! | Galatasaray - Alanyaspor Maç Sonu!",
+      "link": "https://www.youtube.com/shorts/pw4Ow8Ag6tM",
+      "pubDate": "2026-12-19T18:40:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pw4Ow8Ag6tM/mqdefault.jpg",
+      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
+      "channelName": "Saha İçi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Dx6aStA4Yko",
+      "title": "Fatih Karagümrük x Bodrum FK maçında eğlenceli anlar #shorts",
+      "link": "https://www.youtube.com/shorts/Dx6aStA4Yko",
+      "pubDate": "2026-12-19T18:35:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Dx6aStA4Yko/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "_lrlddwKzfk",
+      "title": "⚽ @mislicom ile maçın golü! 🟠🟢 Ivan Cedric'in Alanyaspor'a beraberliği getiren golü!",
+      "link": "https://www.youtube.com/shorts/_lrlddwKzfk",
+      "pubDate": "2026-12-19T18:18:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_lrlddwKzfk/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "2Sa_HBZ0fco",
       "title": "Mümtaz’er Türköne: “Bahçeli aynı zamanda milliyetçiliği yeniden tanımlıyor” #shorts",
       "link": "https://www.youtube.com/shorts/2Sa_HBZ0fco",
@@ -3617,18 +3653,6 @@
       "isShort": true
     },
     {
-      "id": "WCma3RTAqFE",
-      "title": "🪡 Dominic Calvert-Lewin, iğne deliğinden topu geçiriyor! #shorts",
-      "link": "https://www.youtube.com/shorts/WCma3RTAqFE",
-      "pubDate": "2026-12-19T17:35:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WCma3RTAqFE/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "TKiBZBV9uJQ",
       "title": "2.230 € İndirim Yapınca Nasıl 729 € Daha Fazla Kazanırsınız? #shorts",
       "link": "https://www.youtube.com/shorts/TKiBZBV9uJQ",
@@ -3637,18 +3661,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "lmaZugPsCvE",
-      "title": "Donnarumma Ansah'a Adeta \"Al da At!\" Dedi #shorts #donnaruma",
-      "link": "https://www.youtube.com/shorts/lmaZugPsCvE",
-      "pubDate": "2026-12-19T17:02:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lmaZugPsCvE/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -5101,18 +5113,6 @@
       "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
       "channelName": "RIKODISCO",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "OxHnXOfZeo8",
-      "title": "🦁 Barış Alper'in maçın önüne geçen hareketi! #işbirliği",
-      "link": "https://www.youtube.com/shorts/OxHnXOfZeo8",
-      "pubDate": "2026-12-11T16:00:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OxHnXOfZeo8/mqdefault.jpg",
-      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
-      "channelName": "Saha İçi",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
