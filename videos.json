@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:01:06.083061+00:00",
+  "generatedAt": "2026-12-19T17:30:56.931376+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,14 +13,14 @@
   ],
   "live": [
     {
-      "id": "vvp9Cudv1pQ",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
-      "pubDate": "2026-12-19T17:01:06.082172+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
+      "id": "iG9XRdFqRc4",
+      "title": "BORGES TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=iG9XRdFqRc4",
+      "pubDate": "2026-12-19T17:30:54.375981+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/iG9XRdFqRc4/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
       "isLive": true,
       "isShort": false
     },
@@ -51,6 +51,30 @@
   ],
   "videos": [
     {
+      "id": "Sb7D9DFGZfE",
+      "title": "Bournemouth - Coventry | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "link": "https://www.youtube.com/watch?v=Sb7D9DFGZfE",
+      "pubDate": "2026-12-19T17:14:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Sb7D9DFGZfE/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "g5NdNCbA82Y",
+      "title": "GALATASARAY - ALANYASPOR DEVRE ARASI CANLI YAYIN I ORHAN ULUCA",
+      "link": "https://www.youtube.com/watch?v=g5NdNCbA82Y",
+      "pubDate": "2026-12-19T17:09:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/g5NdNCbA82Y/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "dR2lw9l42BQ",
       "title": "İzin Kağıdını Almayacağım - Süt Kardeşler",
       "link": "https://www.youtube.com/watch?v=dR2lw9l42BQ",
@@ -76,7 +100,7 @@
     },
     {
       "id": "pObC3g4s0y0",
-      "title": "🔴 CANLI | Brentford-Newcastle, Bayern Tesislerinde Olay, Umtiti İçini Döktü, Lazio | Gol Yağmuru #14",
+      "title": "Brentford-Newcastle, Bayern Tesislerinde Olay, Umtiti İçini Döktü, Lazio | Gol Yağmuru #14",
       "link": "https://www.youtube.com/watch?v=pObC3g4s0y0",
       "pubDate": "2026-12-19T16:02:57+00:00",
       "thumbnail": "https://i.ytimg.com/vi/pObC3g4s0y0/mqdefault.jpg",
@@ -159,18 +183,6 @@
       "isShort": false
     },
     {
-      "id": "swAOzeCnSRI",
-      "title": "Brentford - Newcastle | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=swAOzeCnSRI",
-      "pubDate": "2026-12-19T15:09:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/swAOzeCnSRI/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "409GsdzT1P8",
       "title": "\"AKP'ye teslim olanlara ömür boyu selam vermeyeceğiz\" | Suat Özçağdaş | Konuşmazsak Olmaz",
       "link": "https://www.youtube.com/watch?v=409GsdzT1P8",
@@ -202,30 +214,6 @@
       "thumbnail": "https://i.ytimg.com/vi/H-wpucdlAh8/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "iG9XRdFqRc4",
-      "title": "GALATASARAY - ALANYASPOR MAÇ SONU CANLI YAYIN I ORHAN ULUCA",
-      "link": "https://www.youtube.com/watch?v=iG9XRdFqRc4",
-      "pubDate": "2026-12-19T10:24:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/iG9XRdFqRc4/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "g5NdNCbA82Y",
-      "title": "GALATASARAY - ALANYASPOR DEVRE ARASI CANLI YAYIN I ORHAN ULUCA",
-      "link": "https://www.youtube.com/watch?v=g5NdNCbA82Y",
-      "pubDate": "2026-12-19T10:22:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/g5NdNCbA82Y/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -927,18 +915,6 @@
       "isShort": false
     },
     {
-      "id": "j8pMvPG8xwg",
-      "title": "Made in Europe Şoku: Türk Fabrikaları Risk Altında mı? 12 Milyar Dolarlık Hesap",
-      "link": "https://www.youtube.com/watch?v=j8pMvPG8xwg",
-      "pubDate": "2026-12-17T13:57:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/j8pMvPG8xwg/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Y1O0pQdaw-4",
       "title": "Soft Snowfall | Refined Chill House for Deep Work & Coding",
       "link": "https://www.youtube.com/watch?v=Y1O0pQdaw-4",
@@ -1391,6 +1367,18 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "vvp9Cudv1pQ",
+      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Music",
+      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
+      "pubDate": "2026-12-15T13:13:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3593,6 +3581,30 @@
   ],
   "shorts": [
     {
+      "id": "TKiBZBV9uJQ",
+      "title": "2.230 € İndirim Yapınca Nasıl 729 € Daha Fazla Kazanırsınız? #shorts",
+      "link": "https://www.youtube.com/shorts/TKiBZBV9uJQ",
+      "pubDate": "2026-12-19T17:30:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TKiBZBV9uJQ/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "lmaZugPsCvE",
+      "title": "Donnarumma Ansah'a Adeta \"Al da At!\" Dedi #shorts #donnaruma",
+      "link": "https://www.youtube.com/shorts/lmaZugPsCvE",
+      "pubDate": "2026-12-19T17:02:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lmaZugPsCvE/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "xIotn0aK2ns",
       "title": "Barış Alper Yılmaz'ın sert şutu auta çıkıyor #shorts #galatasaray",
       "link": "https://www.youtube.com/shorts/xIotn0aK2ns",
@@ -3661,18 +3673,6 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "VFGfuJ2aOgc",
-      "title": "⚽ @mislicom ile maçın golü! 🟠🔵 Umut Güneş'ten klas gol!",
-      "link": "https://www.youtube.com/shorts/VFGfuJ2aOgc",
-      "pubDate": "2026-12-19T14:58:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VFGfuJ2aOgc/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
