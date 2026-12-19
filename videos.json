@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:01:10.174784+00:00",
+  "generatedAt": "2026-12-19T07:30:55.043867+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -51,14 +51,50 @@
   ],
   "videos": [
     {
+      "id": "d1bH8fLnODQ",
+      "title": "Bir Milletin Alın Yazısını Değiştiren Harf İnkılabının Hiç Bilinmeyen Hikayesi | Deniz Zeyrek",
+      "link": "https://www.youtube.com/watch?v=d1bH8fLnODQ",
+      "pubDate": "2026-12-19T07:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/d1bH8fLnODQ/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "H7j7o9VrX3Q",
+      "title": "Pişirmesi Kadar Yemesini de Bileceksin / AHMET GÜZELYAĞDÖKEN / Tolga Aybakan ile 10 Soru #09",
+      "link": "https://www.youtube.com/watch?v=H7j7o9VrX3Q",
+      "pubDate": "2026-12-19T06:00:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/H7j7o9VrX3Q/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "yQnTVIi-P4M",
       "title": "Faizler Artacaksa Noel Rallisi Normal mi? Altın Gümüşte 2027 Olasılıkları, Vegas Sıkıntılı,200 Gemi",
       "link": "https://www.youtube.com/watch?v=yQnTVIi-P4M",
-      "pubDate": "2026-12-19T04:47:40+00:00",
+      "pubDate": "2026-12-19T05:24:36+00:00",
       "thumbnail": "https://i.ytimg.com/vi/yQnTVIi-P4M/mqdefault.jpg",
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "j9lOnfvUtcI",
+      "title": "Prof. Dr. Mustafa Öztürk Anlattı: Fon Vurgunu İktidarı Götürmez",
+      "link": "https://www.youtube.com/watch?v=j9lOnfvUtcI",
+      "pubDate": "2026-12-19T05:00:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/j9lOnfvUtcI/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -352,7 +388,7 @@
     },
     {
       "id": "s5Qz9guwD0k",
-      "title": "coding music that makes hours feel like minutes | synthwave mix",
+      "title": "coding music that makes hours feel like minutes | synthwave music",
       "link": "https://www.youtube.com/watch?v=s5Qz9guwD0k",
       "pubDate": "2026-12-18T15:16:42+00:00",
       "thumbnail": "https://i.ytimg.com/vi/s5Qz9guwD0k/mqdefault.jpg",
@@ -1283,18 +1319,6 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "fuxBT1qPsH4",
-      "title": "FBSK İddianamede Nasıl Yer Alacak? Ahmet Şık'tan Yeni Fon Vurgunu İddiaları  | Asıl Mesele-Canlı",
-      "link": "https://www.youtube.com/watch?v=fuxBT1qPsH4",
-      "pubDate": "2026-12-15T14:50:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fuxBT1qPsH4/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3569,6 +3593,18 @@
   ],
   "shorts": [
     {
+      "id": "9m7lE8yJYSE",
+      "title": "“Osimhen’in içinde yanan başka türlü bir ateş var!”",
+      "link": "https://www.youtube.com/shorts/9m7lE8yJYSE",
+      "pubDate": "2026-12-19T07:00:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9m7lE8yJYSE/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "tvVpE7N8gBU",
       "title": "Ok, we're impressed with this one.",
       "link": "https://www.youtube.com/shorts/tvVpE7N8gBU",
@@ -4481,18 +4517,6 @@
       "isShort": true
     },
     {
-      "id": "p2MK1odw4ZU",
-      "title": "Liste Neden Açıklanmıyor? - Deniz Zeyrek",
-      "link": "https://www.youtube.com/shorts/p2MK1odw4ZU",
-      "pubDate": "2026-12-16T08:48:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/p2MK1odw4ZU/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "UXnB9w01dkg",
       "title": "Italiano temposu yoktu sahada. #shorts",
       "link": "https://www.youtube.com/shorts/UXnB9w01dkg",
@@ -4853,18 +4877,6 @@
       "isShort": true
     },
     {
-      "id": "N5pnWQMKCyQ",
-      "title": "“Çoğu insan kendini Okan Hoca’ya dokunabilme hakkına sahip olduğunu hissediyor!”",
-      "link": "https://www.youtube.com/shorts/N5pnWQMKCyQ",
-      "pubDate": "2026-12-13T17:00:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/N5pnWQMKCyQ/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "0iq-LYgPeVg",
       "title": "Tag Heuer tarihine geçen iki ikon!",
       "link": "https://www.youtube.com/shorts/0iq-LYgPeVg",
@@ -4957,18 +4969,6 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "8PMAtk6HZM0",
-      "title": "\"İmamoğlu'nu bitirecek hamle\"",
-      "link": "https://www.youtube.com/shorts/8PMAtk6HZM0",
-      "pubDate": "2026-12-12T19:00:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8PMAtk6HZM0/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
