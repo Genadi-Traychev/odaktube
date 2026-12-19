@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T13:31:09.302137+00:00",
+  "generatedAt": "2026-12-19T14:01:07.563403+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "qOAC13p7rVA",
+      "title": "Batman Petrolspor - Antalyaspor | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=qOAC13p7rVA",
+      "pubDate": "2026-12-19T13:40:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qOAC13p7rVA/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "fnX7sKLCRq8",
+      "title": "Konyaspor - Eyüpspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=fnX7sKLCRq8",
+      "pubDate": "2026-12-19T13:36:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fnX7sKLCRq8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "409GsdzT1P8",
       "title": "\"AKP'ye teslim olanlara ömür boyu selam vermeyeceğiz\" | Suat Özçağdaş | Konuşmazsak Olmaz",
@@ -440,30 +464,6 @@
       "link": "https://www.youtube.com/watch?v=jByXlWyK4qw",
       "pubDate": "2026-12-18T20:18:53+00:00",
       "thumbnail": "https://i.ytimg.com/vi/jByXlWyK4qw/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "QcMTXxvnN9M",
-      "title": "Kasımpaşa - Fenerbahçe Maç Sonu Teknik Direktör Emre Belözoğlu'nun Açıklamaları",
-      "link": "https://www.youtube.com/watch?v=QcMTXxvnN9M",
-      "pubDate": "2026-12-18T20:16:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QcMTXxvnN9M/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "MsLs3GBdkhg",
-      "title": "Bursaspor - Ümraniyespor | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=MsLs3GBdkhg",
-      "pubDate": "2026-12-18T20:12:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MsLs3GBdkhg/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -3617,6 +3617,18 @@
   ],
   "shorts": [
     {
+      "id": "ZThMeubpAaY",
+      "title": "Vahdettin tartışması üzerinden asıl yapılmaya çalışılan Atatürk'ü tartışılır hale getirmek!",
+      "link": "https://www.youtube.com/shorts/ZThMeubpAaY",
+      "pubDate": "2026-12-19T13:32:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZThMeubpAaY/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "G1fbaX7ZhYo",
       "title": "Şaban Sevinç’ten İmamoğlu ve Özgür Özel’in diploma hamlesine: “Helal olsun dedim\" #shorts",
       "link": "https://www.youtube.com/shorts/G1fbaX7ZhYo",
@@ -4597,18 +4609,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Nt0AMqp1LEs",
-      "title": "As bayrakları F-35 geliyor!",
-      "link": "https://www.youtube.com/shorts/Nt0AMqp1LEs",
-      "pubDate": "2026-12-16T12:59:44+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Nt0AMqp1LEs/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
