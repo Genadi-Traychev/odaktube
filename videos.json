@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:01:05.870987+00:00",
+  "generatedAt": "2026-12-19T19:31:06.655230+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -23,18 +23,6 @@
       "category": "Spor",
       "isLive": true,
       "isShort": false
-    },
-    {
-      "id": "wjtxUFhPLcw",
-      "title": "Maçtayız - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=wjtxUFhPLcw",
-      "pubDate": "2026-12-19T11:01:08.474601+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wjtxUFhPLcw/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
     }
   ],
   "videos": [
@@ -46,6 +34,42 @@
       "thumbnail": "https://i.ytimg.com/vi/iG9XRdFqRc4/mqdefault.jpg",
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "4dBcD3PLZbk",
+      "title": "Galatasaray - Alanyaspor Maç Sonu Teknik Direktör Uğur Uçar'ın Açıklamaları",
+      "link": "https://www.youtube.com/watch?v=4dBcD3PLZbk",
+      "pubDate": "2026-12-19T18:56:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4dBcD3PLZbk/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "WeorSXEuRLM",
+      "title": "Galatasaray - Alanyaspor Maç Sonu Teknik Direktör Okan Buruk'un Açıklamaları",
+      "link": "https://www.youtube.com/watch?v=WeorSXEuRLM",
+      "pubDate": "2026-12-19T18:56:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WeorSXEuRLM/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "D3sX2MbMQPM",
+      "title": "Fatih Karagümrük - Bodrum FK | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=D3sX2MbMQPM",
+      "pubDate": "2026-12-19T18:51:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/D3sX2MbMQPM/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -87,18 +111,6 @@
       "isShort": false
     },
     {
-      "id": "UB22HcylNeU",
-      "title": "Manchester City - Hull City | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=UB22HcylNeU",
-      "pubDate": "2026-12-19T18:05:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UB22HcylNeU/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "4uBItVs7AGs",
       "title": "Synthwave Hangout with VHS DREAMS - Ep. 107 - 12/19/2026 - Memory Design and Woren",
       "link": "https://www.youtube.com/watch?v=4uBItVs7AGs",
@@ -107,30 +119,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "McCfyjyXSG4",
-      "title": "Ivan Cedric'in Son Dakikalarda Attığı Beraberlik Golü! | Galatasaray - Alanyaspor",
-      "link": "https://www.youtube.com/watch?v=McCfyjyXSG4",
-      "pubDate": "2026-12-19T17:57:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/McCfyjyXSG4/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "DzrjcULNJIk",
-      "title": "Lucas Torreira'nın Galatasaray'ı Öne Geçiren Golü | Galatasaray - Alanyaspor | Trendyol Süper Lig",
-      "link": "https://www.youtube.com/watch?v=DzrjcULNJIk",
-      "pubDate": "2026-12-19T17:55:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DzrjcULNJIk/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -311,6 +299,18 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "wjtxUFhPLcw",
+      "title": "Galatasaray 1-1 Alanyaspor Maç Sonu Canlı Yayını | Sinan Yılmaz, Koray Koç, Ersin İleri, HHA",
+      "link": "https://www.youtube.com/watch?v=wjtxUFhPLcw",
+      "pubDate": "2026-12-19T09:04:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wjtxUFhPLcw/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
