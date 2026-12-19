@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:30:56.931376+00:00",
+  "generatedAt": "2026-12-19T18:01:08.208179+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,30 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "iG9XRdFqRc4",
-      "title": "BORGES TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=iG9XRdFqRc4",
-      "pubDate": "2026-12-19T17:30:54.375981+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/iG9XRdFqRc4/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "W2Yzk-6b8O0",
-      "title": "Eski Açık - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=W2Yzk-6b8O0",
-      "pubDate": "2026-12-19T16:01:04.563709+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/W2Yzk-6b8O0/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "wjtxUFhPLcw",
       "title": "Maçtayız - Canlı Yayın",
@@ -50,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "bHaBmrkSxng",
+      "title": "Gözde Şeker haftanın gündemini anlatıyor: Hrant Dink, kayıp buğday, asgari ücret | Gölgede Kalmasın",
+      "link": "https://www.youtube.com/watch?v=bHaBmrkSxng",
+      "pubDate": "2026-12-19T17:31:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bHaBmrkSxng/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "Sb7D9DFGZfE",
       "title": "Bournemouth - Coventry | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
@@ -111,6 +99,18 @@
       "isShort": false
     },
     {
+      "id": "W2Yzk-6b8O0",
+      "title": "GALATASARAY vs ALANYASPOR MAÇ SONU | Eski Açık",
+      "link": "https://www.youtube.com/watch?v=W2Yzk-6b8O0",
+      "pubDate": "2026-12-19T15:59:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/W2Yzk-6b8O0/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "5blk7KDnkTg",
       "title": "Kayserispor - Boluspor | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
       "link": "https://www.youtube.com/watch?v=5blk7KDnkTg",
@@ -152,18 +152,6 @@
       "link": "https://www.youtube.com/watch?v=WbJIVTeRXdU",
       "pubDate": "2026-12-19T15:50:30+00:00",
       "thumbnail": "https://i.ytimg.com/vi/WbJIVTeRXdU/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "vmpTjiAi6pU",
-      "title": "Esenler Erokspor - Bandırmaspor | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=vmpTjiAi6pU",
-      "pubDate": "2026-12-19T15:50:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vmpTjiAi6pU/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -214,6 +202,18 @@
       "thumbnail": "https://i.ytimg.com/vi/H-wpucdlAh8/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "iG9XRdFqRc4",
+      "title": "GALATASARAY - ALANYASPOR MAÇ SONU CANLI YAYIN I ORHAN ULUCA",
+      "link": "https://www.youtube.com/watch?v=iG9XRdFqRc4",
+      "pubDate": "2026-12-19T10:24:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/iG9XRdFqRc4/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -394,18 +394,6 @@
       "thumbnail": "https://i.ytimg.com/vi/lpqt968r_eE/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "DIYABRRp1Bw",
-      "title": "Özel'den sonra Kılıçdaroğlu Güneydoğu'da | Erdoğan G20'den nasıl döndü? | Haftaya Bakış #CANLI",
-      "link": "https://www.youtube.com/watch?v=DIYABRRp1Bw",
-      "pubDate": "2026-12-19T02:45:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DIYABRRp1Bw/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3580,6 +3568,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "WCma3RTAqFE",
+      "title": "🪡 Dominic Calvert-Lewin, iğne deliğinden topu geçiriyor! #shorts",
+      "link": "https://www.youtube.com/shorts/WCma3RTAqFE",
+      "pubDate": "2026-12-19T17:35:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WCma3RTAqFE/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "TKiBZBV9uJQ",
       "title": "2.230 € İndirim Yapınca Nasıl 729 € Daha Fazla Kazanırsınız? #shorts",
