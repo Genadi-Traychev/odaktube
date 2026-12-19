@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T04:31:01.016151+00:00",
+  "generatedAt": "2026-12-19T05:01:10.174784+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "yQnTVIi-P4M",
+      "title": "Faizler Artacaksa Noel Rallisi Normal mi? Altın Gümüşte 2027 Olasılıkları, Vegas Sıkıntılı,200 Gemi",
+      "link": "https://www.youtube.com/watch?v=yQnTVIi-P4M",
+      "pubDate": "2026-12-19T04:47:40+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/yQnTVIi-P4M/mqdefault.jpg",
+      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
+      "channelName": "Cihat E. Çiçek",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "lpqt968r_eE",
       "title": "G20. F-35 ve Made in Europe: 2026 Biterken Türkiye Nereye?| Aydın Selcen | İkili Görüş #117",
@@ -1835,18 +1847,6 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "1y_4c0Oi_pE",
-      "title": "Tüm Piyasalarda Düşüş, Arjantin Yasaya Bağladı , ABD de Senato ile Meclis Uzlaşamıyor İran Savaşı",
-      "link": "https://www.youtube.com/watch?v=1y_4c0Oi_pE",
-      "pubDate": "2026-12-11T06:01:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1y_4c0Oi_pE/mqdefault.jpg",
-      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
-      "channelName": "Cihat E. Çiçek",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
