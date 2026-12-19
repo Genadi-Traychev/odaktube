@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:01:06.325476+00:00",
+  "generatedAt": "2026-12-19T16:30:57.523127+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -51,6 +51,54 @@
   ],
   "videos": [
     {
+      "id": "NMXL6MsC_xg",
+      "title": "GALATASARAY vs ALANYASPOR MAÇ ÖNÜ | Eski Açık",
+      "link": "https://www.youtube.com/watch?v=NMXL6MsC_xg",
+      "pubDate": "2026-12-19T16:02:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NMXL6MsC_xg/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "pObC3g4s0y0",
+      "title": "🔴 CANLI | Brentford-Newcastle, Bayern Tesislerinde Olay, Umtiti İçini Döktü, Lazio | Gol Yağmuru #14",
+      "link": "https://www.youtube.com/watch?v=pObC3g4s0y0",
+      "pubDate": "2026-12-19T16:02:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pObC3g4s0y0/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "5blk7KDnkTg",
+      "title": "Kayserispor - Boluspor | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=5blk7KDnkTg",
+      "pubDate": "2026-12-19T15:53:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5blk7KDnkTg/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "-iy7E7uqR58",
+      "title": "ÖZET | Aliağa Petkimspor - Karşıyaka | Türkiye Sigorta Basketbol Süper Ligi",
+      "link": "https://www.youtube.com/watch?v=-iy7E7uqR58",
+      "pubDate": "2026-12-19T15:53:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-iy7E7uqR58/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "6p_yf-o-C_I",
       "title": "GALATASARAY - ALANYASPOR MAÇ ÖNÜ CANLI YAYIN I ORHAN ULUCA",
       "link": "https://www.youtube.com/watch?v=6p_yf-o-C_I",
@@ -58,6 +106,30 @@
       "thumbnail": "https://i.ytimg.com/vi/6p_yf-o-C_I/mqdefault.jpg",
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "WbJIVTeRXdU",
+      "title": "Başakşehir - Erzurumspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=WbJIVTeRXdU",
+      "pubDate": "2026-12-19T15:50:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WbJIVTeRXdU/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "vmpTjiAi6pU",
+      "title": "Esenler Erokspor - Bandırmaspor | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=vmpTjiAi6pU",
+      "pubDate": "2026-12-19T15:50:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vmpTjiAi6pU/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -80,42 +152,6 @@
       "link": "https://www.youtube.com/watch?v=swAOzeCnSRI",
       "pubDate": "2026-12-19T15:09:42+00:00",
       "thumbnail": "https://i.ytimg.com/vi/swAOzeCnSRI/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "gQMa97Xaugo",
-      "title": "ÖZET | Biotekno Körfez Basket - Bursaspor | Türkiye Sigorta Basketbol Süper Ligi",
-      "link": "https://www.youtube.com/watch?v=gQMa97Xaugo",
-      "pubDate": "2026-12-19T14:19:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gQMa97Xaugo/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "qOAC13p7rVA",
-      "title": "Batman Petrolspor - Antalyaspor | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=qOAC13p7rVA",
-      "pubDate": "2026-12-19T13:40:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qOAC13p7rVA/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "fnX7sKLCRq8",
-      "title": "Konyaspor - Eyüpspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=fnX7sKLCRq8",
-      "pubDate": "2026-12-19T13:36:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fnX7sKLCRq8/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -207,18 +243,6 @@
       "isShort": false
     },
     {
-      "id": "NMXL6MsC_xg",
-      "title": "GALATASARAY vs ALANYASPOR MAÇ ÖNÜ | Eski Açık",
-      "link": "https://www.youtube.com/watch?v=NMXL6MsC_xg",
-      "pubDate": "2026-12-19T09:29:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NMXL6MsC_xg/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "TM2dG3powJo",
       "title": "Daha Pahalı Sattı, Daha Az Kazandı! 729 Euro Nereye Gitti?",
       "link": "https://www.youtube.com/watch?v=TM2dG3powJo",
@@ -251,18 +275,6 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "pObC3g4s0y0",
-      "title": "🔴 CANLI | Brentford-Newcastle, Bayern Tesislerinde Olay, Umtiti İçini Döktü, Lazio | Gol Yağmuru #14",
-      "link": "https://www.youtube.com/watch?v=pObC3g4s0y0",
-      "pubDate": "2026-12-19T08:59:48+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pObC3g4s0y0/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3581,6 +3593,18 @@
   ],
   "shorts": [
     {
+      "id": "n-X7UE0X_sE",
+      "title": "🟡🔴 Lucas Torreira'nın attığı golün ardından yaşadığı sevinç! #shorts #galatasaray #torreira",
+      "link": "https://www.youtube.com/shorts/n-X7UE0X_sE",
+      "pubDate": "2026-12-19T16:19:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/n-X7UE0X_sE/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "P0GwZ5zZ4yM",
       "title": "Ben Şimdi Yahni Mi Oluyorum? #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
       "link": "https://www.youtube.com/shorts/P0GwZ5zZ4yM",
@@ -3670,30 +3694,6 @@
       "link": "https://www.youtube.com/shorts/_UlGtBRe0gM",
       "pubDate": "2026-12-19T14:36:29+00:00",
       "thumbnail": "https://i.ytimg.com/vi/_UlGtBRe0gM/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "VLTFSRIGHtQ",
-      "title": "⚽ Metehan Mert'in, 90+1'de Batman Petrolspor'a galibiyeti getiren golü! #shorts",
-      "link": "https://www.youtube.com/shorts/VLTFSRIGHtQ",
-      "pubDate": "2026-12-19T14:34:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VLTFSRIGHtQ/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "CTf7H62FTGo",
-      "title": "⚽ @mislicom ile maçın golü!🟢⚪ Melih İbrahimoğlu, klas bir vuruşla takımına galibiyeti getiriyor!",
-      "link": "https://www.youtube.com/shorts/CTf7H62FTGo",
-      "pubDate": "2026-12-19T14:18:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CTf7H62FTGo/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
