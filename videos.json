@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:01:10.526036+00:00",
+  "generatedAt": "2026-12-19T11:30:58.721141+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -62,6 +62,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "H-wpucdlAh8",
+      "title": "Fenerbahçe Hata Yapmıyor, Beşiktaş'ta Çare Transfer mi?, İstikrarsız Anadolu Efes | EuroStep #13",
+      "link": "https://www.youtube.com/watch?v=H-wpucdlAh8",
+      "pubDate": "2026-12-19T11:02:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/H-wpucdlAh8/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "iG9XRdFqRc4",
       "title": "GALATASARAY - ALANYASPOR MAÇ SONU CANLI YAYIN I ORHAN ULUCA",
@@ -363,18 +375,6 @@
       "isShort": false
     },
     {
-      "id": "BsTo6LYaDHQ",
-      "title": "Aile Dayanışma Ağı’nın 54. buluşması | Bakırköy Özgürlük Meydanı | #CANLI",
-      "link": "https://www.youtube.com/watch?v=BsTo6LYaDHQ",
-      "pubDate": "2026-12-18T21:17:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BsTo6LYaDHQ/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "uWHLj8sjDmI",
       "title": "Fenerbahçe'de Tekrar Eden Problemler | Kasımpaşa 0-0 Fenerbahçe, Emre Belözoğlu, Skriniar, Greenwood",
       "link": "https://www.youtube.com/watch?v=uWHLj8sjDmI",
@@ -496,7 +496,7 @@
     },
     {
       "id": "eH-GSO7fLD8",
-      "title": "FENERBAHÇE EVİNDE YENİLMİYOR! | Anadolu Efes'e Milano Şoku | Beşiktaş Varlık Gösteremedi | CANLI",
+      "title": "“ARTIK ZAMAN DARALIYOR” | Fenerbahçe Tam Gaz, Anadolu Efes’in Sorunları, Beşiktaş’ı Sakatlık Vurdu",
       "link": "https://www.youtube.com/watch?v=eH-GSO7fLD8",
       "pubDate": "2026-12-18T17:54:19+00:00",
       "thumbnail": "https://i.ytimg.com/vi/eH-GSO7fLD8/mqdefault.jpg",
@@ -791,18 +791,6 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "KKLcm7xO1X0",
-      "title": "Kızılyıldız 2-1 Trabzonspor Maç Sonu, Konferans Ligi'nde Yola Devam, Onuachu | Avrupa Lokali #07",
-      "link": "https://www.youtube.com/watch?v=KKLcm7xO1X0",
-      "pubDate": "2026-12-17T23:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KKLcm7xO1X0/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3664,6 +3652,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "oLkPPQCVdOQ",
+      "title": "Hrant Dink cinayetinde kamera kayıtlarına ne oldu? #shorts",
+      "link": "https://www.youtube.com/shorts/oLkPPQCVdOQ",
+      "pubDate": "2026-12-19T11:15:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/oLkPPQCVdOQ/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "9ykKPZvaC38",
       "title": "“Başkası kendine yeni yemek söylüyor, kalanları senin önüne koyuyor!”",
