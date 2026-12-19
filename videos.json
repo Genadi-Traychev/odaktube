@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:49:17.135530+00:00",
+  "generatedAt": "2026-12-19T20:01:06.021985+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "djleHB2vQbo",
+      "title": "Galatasaray her değişiklikle daha geriye gitti.",
+      "link": "https://www.youtube.com/watch?v=djleHB2vQbo",
+      "pubDate": "2026-12-19T19:57:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/djleHB2vQbo/mqdefault.jpg",
+      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
+      "channelName": "Mert Aydın Spor TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "W2Yzk-6b8O0",
       "title": "GALATASARAY vs ALANYASPOR MAÇ SONU | Eski Açık",
@@ -1703,18 +1715,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "GGORx7B5t24",
-      "title": "Sane ve İlkay, bu maçta ilk 11 başlayamıyorsa ne zaman başlayacak?",
-      "link": "https://www.youtube.com/watch?v=GGORx7B5t24",
-      "pubDate": "2026-12-12T18:59:40+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GGORx7B5t24/mqdefault.jpg",
-      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
-      "channelName": "Mert Aydın Spor TV",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3605,6 +3605,18 @@
   ],
   "shorts": [
     {
+      "id": "LV6zevJTqrQ",
+      "title": "Bu ne çay bu ne palamut?",
+      "link": "https://www.youtube.com/shorts/LV6zevJTqrQ",
+      "pubDate": "2026-12-19T20:00:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/LV6zevJTqrQ/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "q34dKxVg2v0",
       "title": "Cutting the Whole Side Off a Wrecked VW Tiguan \\ Срезаю всю боковину с разбитого VW Tiguan",
       "link": "https://www.youtube.com/shorts/q34dKxVg2v0",
@@ -4969,18 +4981,6 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "QOY_mf4jxkI",
-      "title": "Fast food ilişkiler",
-      "link": "https://www.youtube.com/shorts/QOY_mf4jxkI",
-      "pubDate": "2026-12-13T10:45:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QOY_mf4jxkI/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
