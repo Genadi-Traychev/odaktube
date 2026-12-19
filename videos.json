@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:31:00.727086+00:00",
+  "generatedAt": "2026-12-19T10:45:12.307041+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -136,7 +136,7 @@
     },
     {
       "id": "5Kq_Zd5-uFI",
-      "title": "En Kritik Viraj | Beşiktaş - Ç. Rizespor, Transfer Planlaması Nasıl Olacak? Gelenler & Gidenler",
+      "title": "En Kritik Viraj | Beşiktaş - Ç. Rizespor, Transfer Planlaması, Rrahmani Aranan Profil Mi?",
       "link": "https://www.youtube.com/watch?v=5Kq_Zd5-uFI",
       "pubDate": "2026-12-19T09:33:42+00:00",
       "thumbnail": "https://i.ytimg.com/vi/5Kq_Zd5-uFI/mqdefault.jpg",
@@ -3665,6 +3665,18 @@
   ],
   "shorts": [
     {
+      "id": "AtQS8OAxDhc",
+      "title": "Murat Aşık: ''Fenerbahçe yorucu bir takım.''",
+      "link": "https://www.youtube.com/shorts/AtQS8OAxDhc",
+      "pubDate": "2026-12-19T10:19:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/AtQS8OAxDhc/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "4EUIzjNbPPc",
       "title": "Amed SK Teknik Direktörü Besnik Hasi, Gift Orban hakkında çıkan transfer iddiaları hakkında konuştu.",
       "link": "https://www.youtube.com/shorts/4EUIzjNbPPc",
@@ -4056,18 +4068,6 @@
       "thumbnail": "https://i.ytimg.com/vi/kujtW7VbHF0/mqdefault.jpg",
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "L7auCi0_Pas",
-      "title": "Kaya Çilingiroğlu: ''En büyük sıkıntı ocak ayında yapılacak Divan Kurulu toplantısı.''",
-      "link": "https://www.youtube.com/shorts/L7auCi0_Pas",
-      "pubDate": "2026-12-18T09:45:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/L7auCi0_Pas/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": true
