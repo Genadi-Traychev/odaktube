@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:53:36.445636+00:00",
+  "generatedAt": "2026-12-19T16:01:06.325476+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "W2Yzk-6b8O0",
+      "title": "Eski Açık - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=W2Yzk-6b8O0",
+      "pubDate": "2026-12-19T16:01:04.563709+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/W2Yzk-6b8O0/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "g5NdNCbA82Y",
       "title": "BORGES TV - Canlı Yayın",
@@ -47,6 +59,18 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "NpCRb5BpPwg",
+      "title": "Synthwave Hangout with VHS DREAMS - Ep. 107 - 12/19/2026 - Memory Design and Woren",
+      "link": "https://www.youtube.com/watch?v=NpCRb5BpPwg",
+      "pubDate": "2026-12-19T15:49:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NpCRb5BpPwg/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3557,6 +3581,18 @@
   ],
   "shorts": [
     {
+      "id": "P0GwZ5zZ4yM",
+      "title": "Ben Şimdi Yahni Mi Oluyorum? #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
+      "link": "https://www.youtube.com/shorts/P0GwZ5zZ4yM",
+      "pubDate": "2026-12-19T16:00:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/P0GwZ5zZ4yM/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "0YNoGiYQRus",
       "title": "How Much Is 20 lbs of Coins Worth?",
       "link": "https://www.youtube.com/shorts/0YNoGiYQRus",
@@ -3937,18 +3973,6 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "9m7lE8yJYSE",
-      "title": "“Osimhen’in içinde yanan başka türlü bir ateş var!”",
-      "link": "https://www.youtube.com/shorts/9m7lE8yJYSE",
-      "pubDate": "2026-12-19T07:00:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9m7lE8yJYSE/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -4369,18 +4393,6 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "verYg8xaJHg",
-      "title": "Yavru Kurtlarım Nerede? #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
-      "link": "https://www.youtube.com/shorts/verYg8xaJHg",
-      "pubDate": "2026-12-17T16:00:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/verYg8xaJHg/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -5065,18 +5077,6 @@
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "tG5Ho9bVpKA",
-      "title": "Nightflyer & Memory Design - Frequency Separation / Out now. Link in bio",
-      "link": "https://www.youtube.com/shorts/tG5Ho9bVpKA",
-      "pubDate": "2026-12-12T00:45:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tG5Ho9bVpKA/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
