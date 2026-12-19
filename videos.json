@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T08:30:56.276209+00:00",
+  "generatedAt": "2026-12-19T09:01:06.845394+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "pObC3g4s0y0",
+      "title": "Socrates Dergi - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=pObC3g4s0y0",
+      "pubDate": "2026-12-19T09:01:06.512577+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pObC3g4s0y0/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "eH-GSO7fLD8",
       "title": "Sports Digitale - Canlı Yayın",
@@ -26,6 +38,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "xRtQn1MQhPA",
+      "title": "Süreci sabote etmek bu kadar kolay mı?",
+      "link": "https://www.youtube.com/watch?v=xRtQn1MQhPA",
+      "pubDate": "2026-12-19T09:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xRtQn1MQhPA/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "wi8yFSSaibE",
+      "title": "KİMLER HAK ETMİYOR? | OKC'nin Geleceği, Joel Embiid, Trae Young, Sabonis, Zion Williamson, Ingram",
+      "link": "https://www.youtube.com/watch?v=wi8yFSSaibE",
+      "pubDate": "2026-12-19T08:40:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wi8yFSSaibE/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "W1BUr_ZaBG4",
       "title": "En İyi Ev Aletleri | Eşleşmeye Bağlı #12",
@@ -383,18 +419,6 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "wi8yFSSaibE",
-      "title": "KİMLER HAK ETMİYOR? | Cengiz Uygur, İlker Sırt, İlkan Gençgüven | Overtime | CANLI",
-      "link": "https://www.youtube.com/watch?v=wi8yFSSaibE",
-      "pubDate": "2026-12-18T16:24:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wi8yFSSaibE/mqdefault.jpg",
-      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
-      "channelName": "NBA Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1223,18 +1247,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Ep9F0MhawLA",
-      "title": "DEM Parti-CHP ittifakı spekülasyonları",
-      "link": "https://www.youtube.com/watch?v=Ep9F0MhawLA",
-      "pubDate": "2026-12-16T04:30:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ep9F0MhawLA/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3605,6 +3617,30 @@
   ],
   "shorts": [
     {
+      "id": "e39UTKMlC9Q",
+      "title": "Sol parti, Almanya cumhurbaşkanlığı için, Avukat Seda Başay Yıldız'ı aday gösterdi",
+      "link": "https://www.youtube.com/shorts/e39UTKMlC9Q",
+      "pubDate": "2026-12-19T09:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/e39UTKMlC9Q/mqdefault.jpg",
+      "channelId": "UCMPlontdgRVRzTp47rOef2g",
+      "channelName": "Oktan Erdikmen",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "exFEpvO3YqE",
+      "title": "“Alanya maçında çok zorlanmayacağımızı düşünüyorum!”",
+      "link": "https://www.youtube.com/shorts/exFEpvO3YqE",
+      "pubDate": "2026-12-19T09:00:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/exFEpvO3YqE/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "D-2kDSH3q0o",
       "title": "Tost makinesi, ocakla yarışabilir mi?",
       "link": "https://www.youtube.com/shorts/D-2kDSH3q0o",
@@ -4769,18 +4805,6 @@
       "isShort": true
     },
     {
-      "id": "rKFGnSDilRg",
-      "title": "🇹🇷 Taptap Send ile Türkiye’ye hızlı, güvenli ve komisyonsuz para gönderin!",
-      "link": "https://www.youtube.com/shorts/rKFGnSDilRg",
-      "pubDate": "2026-12-14T13:29:48+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/rKFGnSDilRg/mqdefault.jpg",
-      "channelId": "UCMPlontdgRVRzTp47rOef2g",
-      "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "M948-_Hvulk",
       "title": "“Pape Gueye cesaret ve cüretkarlığı alacak, pas trafiğinde olacak oyuncu!”",
       "link": "https://www.youtube.com/shorts/M948-_Hvulk",
@@ -4824,18 +4848,6 @@
       "thumbnail": "https://i.ytimg.com/vi/mqtFquuewCM/mqdefault.jpg",
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "3zx66_HXGaU",
-      "title": "“İlkay ve Sane’nin Eyüpspor maçında daha çok varlık göstermesini beklerdim!”",
-      "link": "https://www.youtube.com/shorts/3zx66_HXGaU",
-      "pubDate": "2026-12-14T10:48:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3zx66_HXGaU/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
       "category": "Spor",
       "isLive": false,
       "isShort": true
