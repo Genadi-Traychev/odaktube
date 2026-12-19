@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:31:07.737176+00:00",
+  "generatedAt": "2026-12-19T13:01:12.076775+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -44,18 +44,6 @@
       "thumbnail": "https://i.ytimg.com/vi/NMXL6MsC_xg/mqdefault.jpg",
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "pObC3g4s0y0",
-      "title": "Socrates Dergi - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=pObC3g4s0y0",
-      "pubDate": "2026-12-19T09:01:06.512577+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pObC3g4s0y0/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
       "category": "Spor",
       "isLive": true,
       "isShort": false
@@ -227,6 +215,18 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "pObC3g4s0y0",
+      "title": "🔴 CANLI | Brentford-Newcastle, Bayern Tesislerinde Olay, Umtiti İçini Döktü, Lazio | Gol Yağmuru #14",
+      "link": "https://www.youtube.com/watch?v=pObC3g4s0y0",
+      "pubDate": "2026-12-19T08:59:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pObC3g4s0y0/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -514,18 +514,6 @@
       "thumbnail": "https://i.ytimg.com/vi/eH-GSO7fLD8/mqdefault.jpg",
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "xHMGZ0xmThk",
-      "title": "TRANSFER GÜNDEMİ | SANE'DE SON DURUM, ORTA SAHAYA KİM GELMELİ, ALANYASPOR | Konsey",
-      "link": "https://www.youtube.com/watch?v=xHMGZ0xmThk",
-      "pubDate": "2026-12-18T17:03:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xHMGZ0xmThk/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -3641,6 +3629,54 @@
   ],
   "shorts": [
     {
+      "id": "D2JQMdlqzbo",
+      "title": "“Eğer Sane’den çıkarsan oraya alacağın adam kulübeden girip can suyu olacak biri olmalı!”",
+      "link": "https://www.youtube.com/shorts/D2JQMdlqzbo",
+      "pubDate": "2026-12-19T13:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/D2JQMdlqzbo/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Zhdl9cWfs34",
+      "title": "Kalbim mi daha çok kırıldı hayallerim mi bilemiyorum…",
+      "link": "https://www.youtube.com/shorts/Zhdl9cWfs34",
+      "pubDate": "2026-12-19T13:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Zhdl9cWfs34/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "HpvMzOaU7Uo",
+      "title": "Oğulcan Akçe: \"Fenerbahçeliler kötü bir şeye alıştı.\"",
+      "link": "https://www.youtube.com/shorts/HpvMzOaU7Uo",
+      "pubDate": "2026-12-19T12:45:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HpvMzOaU7Uo/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "BCTvLizElXc",
+      "title": "🗯️ “Arda Güler kareye girdi.” | #shorts",
+      "link": "https://www.youtube.com/shorts/BCTvLizElXc",
+      "pubDate": "2026-12-19T12:29:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/BCTvLizElXc/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "nAcX7Aqm-tA",
       "title": "Berkay Tokgöz: ''Bu raporlara kimse bakmadı mı?",
       "link": "https://www.youtube.com/shorts/nAcX7Aqm-tA",
@@ -3953,18 +3989,6 @@
       "isShort": true
     },
     {
-      "id": "UPFJm4P6g4E",
-      "title": "Fırat Günayer: ''Beşiktaş'ın bu borcu azaltması için tek şart sportif başarı''",
-      "link": "https://www.youtube.com/shorts/UPFJm4P6g4E",
-      "pubDate": "2026-12-18T15:15:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UPFJm4P6g4E/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "jxUMIjg1034",
       "title": "Türkiye’nin otomotivde “Made in Europe” damgası almasını Fransa mı engelledi?",
       "link": "https://www.youtube.com/shorts/jxUMIjg1034",
@@ -4188,18 +4212,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Yynsu4E4LoE/mqdefault.jpg",
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "qfzN_DXCx4E",
-      "title": "🗯️ “Alperen hücumun merkezi.” | #shorts",
-      "link": "https://www.youtube.com/shorts/qfzN_DXCx4E",
-      "pubDate": "2026-12-18T05:35:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qfzN_DXCx4E/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
       "category": "Spor",
       "isLive": false,
       "isShort": true
@@ -4584,18 +4596,6 @@
       "thumbnail": "https://i.ytimg.com/vi/V9T_6BwPByY/mqdefault.jpg",
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "sCeZ9ziABl8",
-      "title": "Yaptığım en ufak işte ben de yöneticimden böyle bir tepki bekliyorum.",
-      "link": "https://www.youtube.com/shorts/sCeZ9ziABl8",
-      "pubDate": "2026-12-16T13:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/sCeZ9ziABl8/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
       "category": "Müzik",
       "isLive": false,
       "isShort": true
