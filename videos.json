@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:01:07.563403+00:00",
+  "generatedAt": "2026-12-19T14:31:06.322609+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "gQMa97Xaugo",
+      "title": "ÖZET | Biotekno Körfez Basket - Bursaspor | Türkiye Sigorta Basketbol Süper Ligi",
+      "link": "https://www.youtube.com/watch?v=gQMa97Xaugo",
+      "pubDate": "2026-12-19T14:19:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gQMa97Xaugo/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "qOAC13p7rVA",
       "title": "Batman Petrolspor - Antalyaspor | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
@@ -375,18 +387,6 @@
       "isShort": false
     },
     {
-      "id": "y3A4lBa8uo8",
-      "title": "Nice - Toulouse | MAÇ ÖZETİ | Fransa Kupası Son 32 Turu - 2026/2027",
-      "link": "https://www.youtube.com/watch?v=y3A4lBa8uo8",
-      "pubDate": "2026-12-18T21:31:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/y3A4lBa8uo8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "HCpsTfv2Am0",
       "title": "@katielynnesharbaugh covers \"Closing Time\" by @Semisonicband",
       "link": "https://www.youtube.com/watch?v=HCpsTfv2Am0",
@@ -454,18 +454,6 @@
       "thumbnail": "https://i.ytimg.com/vi/GXAh8hI02IY/mqdefault.jpg",
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "jByXlWyK4qw",
-      "title": "Kasımpaşa - Fenerbahçe Maç Sonu Teknik Direktör Alfred Schreuder'in Açıklamaları",
-      "link": "https://www.youtube.com/watch?v=jByXlWyK4qw",
-      "pubDate": "2026-12-18T20:18:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jByXlWyK4qw/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -3617,6 +3605,30 @@
   ],
   "shorts": [
     {
+      "id": "CTf7H62FTGo",
+      "title": "⚽ @mislicom ile maçın golü!🟢⚪ Melih İbrahimoğlu, klas bir vuruşla takımına galibiyeti getiriyor!",
+      "link": "https://www.youtube.com/shorts/CTf7H62FTGo",
+      "pubDate": "2026-12-19T14:18:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/CTf7H62FTGo/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "X8682-tRkgg",
+      "title": "Benden Korktun Demi #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
+      "link": "https://www.youtube.com/shorts/X8682-tRkgg",
+      "pubDate": "2026-12-19T14:00:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/X8682-tRkgg/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "ZThMeubpAaY",
       "title": "Vahdettin tartışması üzerinden asıl yapılmaya çalışılan Atatürk'ü tartışılır hale getirmek!",
       "link": "https://www.youtube.com/shorts/ZThMeubpAaY",
@@ -4369,18 +4381,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "jjgVKTNjoH4",
-      "title": "Salako Halvetin Ortasına Düştü #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
-      "link": "https://www.youtube.com/shorts/jjgVKTNjoH4",
-      "pubDate": "2026-12-17T14:00:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jjgVKTNjoH4/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
