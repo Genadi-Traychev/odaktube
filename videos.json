@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T01:01:07.087074+00:00",
+  "generatedAt": "2026-12-19T03:01:06.958126+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "DIYABRRp1Bw",
+      "title": "Özel'den sonra Kılıçdaroğlu Güneydoğu'da | Erdoğan G20'den nasıl döndü? | Haftaya Bakış #CANLI",
+      "link": "https://www.youtube.com/watch?v=DIYABRRp1Bw",
+      "pubDate": "2026-12-19T02:45:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DIYABRRp1Bw/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "svJDmGw39QI",
       "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
@@ -298,18 +310,6 @@
       "thumbnail": "https://i.ytimg.com/vi/WpUgt2R0ev4/mqdefault.jpg",
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "gUdO33vmJvE",
-      "title": "İsrail'de iç savaş riski var mı? G20: Trump dünyayı nasıl bölüşmek istiyor? | Soli Özel",
-      "link": "https://www.youtube.com/watch?v=gUdO33vmJvE",
-      "pubDate": "2026-12-18T16:00:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gUdO33vmJvE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
