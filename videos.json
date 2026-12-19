@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T08:01:07.377003+00:00",
+  "generatedAt": "2026-12-19T08:30:56.276209+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "5Kq_Zd5-uFI",
-      "title": "Maçtayız - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=5Kq_Zd5-uFI",
-      "pubDate": "2026-12-18T21:31:02.419653+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5Kq_Zd5-uFI/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "eH-GSO7fLD8",
       "title": "Sports Digitale - Canlı Yayın",
@@ -47,6 +35,30 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "HOa0VZIdVKY",
+      "title": "Quiz'in Yankıları, İtalyan Futbolunun Sorunları, Gidilemeyen Konserler, Klose | Socrates FC #17",
+      "link": "https://www.youtube.com/watch?v=HOa0VZIdVKY",
+      "pubDate": "2026-12-19T07:59:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HOa0VZIdVKY/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "mc5cGOPZvP0",
+      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=mc5cGOPZvP0",
+      "pubDate": "2026-12-19T07:56:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/mc5cGOPZvP0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -303,6 +315,18 @@
       "isShort": false
     },
     {
+      "id": "5Kq_Zd5-uFI",
+      "title": "Akaretler Canlı | Beşiktaş - Ç. Rizespor, Transfer Planlaması Nasıl Olacak? Gelenler & Gidenler",
+      "link": "https://www.youtube.com/watch?v=5Kq_Zd5-uFI",
+      "pubDate": "2026-12-18T19:20:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5Kq_Zd5-uFI/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "un0pRCbgkis",
       "title": "Feedback Thursdays show with Alex Lightspeed & Deformaty - 12/17/26 - RetroSynth #feedback",
       "link": "https://www.youtube.com/watch?v=un0pRCbgkis",
@@ -347,18 +371,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "OC876mCnDoA",
-      "title": "Bizi kim asgari ücrete hapsediyor? | Tonlarca buğdayı kim çaldı? | Bi' de Buradan Bak",
-      "link": "https://www.youtube.com/watch?v=OC876mCnDoA",
-      "pubDate": "2026-12-18T17:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OC876mCnDoA/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1619,18 +1631,6 @@
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "9Mb95a80ShQ",
-      "title": "Neslihan Demir ve Burcu Hakyemez ile Anlat Şekerim #9 I Konuk: Buket Gülübay",
-      "link": "https://www.youtube.com/watch?v=9Mb95a80ShQ",
-      "pubDate": "2026-12-13T08:21:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9Mb95a80ShQ/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3605,6 +3605,18 @@
   ],
   "shorts": [
     {
+      "id": "D-2kDSH3q0o",
+      "title": "Tost makinesi, ocakla yarışabilir mi?",
+      "link": "https://www.youtube.com/shorts/D-2kDSH3q0o",
+      "pubDate": "2026-12-19T08:10:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/D-2kDSH3q0o/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "eNpWcNegT7o",
       "title": "“Alanyaspor maçının ardından zemin tekrar yenilenecek!”",
       "link": "https://www.youtube.com/shorts/eNpWcNegT7o",
@@ -3613,6 +3625,18 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "WuOBSV5-wxM",
+      "title": "Ahmet Kaya ve Kadir İnanır’ın yarım kalan film projesi: Mendilimde Kan Sesleri #shorts",
+      "link": "https://www.youtube.com/shorts/WuOBSV5-wxM",
+      "pubDate": "2026-12-19T08:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WuOBSV5-wxM/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -3730,18 +3754,6 @@
       "link": "https://www.youtube.com/shorts/X8WvrrR_moE",
       "pubDate": "2026-12-18T17:15:04+00:00",
       "thumbnail": "https://i.ytimg.com/vi/X8WvrrR_moE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "YaS4Tu0wdko",
-      "title": "Ruşen Çakır’dan İslamcılık yorumu: “Büyük bir hüsran var ve büyük bir yıkım var” #shorts",
-      "link": "https://www.youtube.com/shorts/YaS4Tu0wdko",
-      "pubDate": "2026-12-18T16:15:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/YaS4Tu0wdko/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -4153,18 +4165,6 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "WiOC2mmTBfs",
-      "title": "🏀 Çift maç haftasında ikinci perde! | #shorts",
-      "link": "https://www.youtube.com/shorts/WiOC2mmTBfs",
-      "pubDate": "2026-12-17T16:38:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WiOC2mmTBfs/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
