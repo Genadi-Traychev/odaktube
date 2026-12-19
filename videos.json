@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:01:06.544256+00:00",
+  "generatedAt": "2026-12-19T10:31:00.727086+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "6p_yf-o-C_I",
+      "title": "BORGES TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=6p_yf-o-C_I",
+      "pubDate": "2026-12-19T10:30:58.349080+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6p_yf-o-C_I/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "NMXL6MsC_xg",
       "title": "Eski Açık - Canlı Yayın",
@@ -35,21 +47,81 @@
       "category": "Spor",
       "isLive": true,
       "isShort": false
-    },
-    {
-      "id": "eH-GSO7fLD8",
-      "title": "Sports Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=eH-GSO7fLD8",
-      "pubDate": "2026-12-18T21:01:07.574882+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/eH-GSO7fLD8/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "iG9XRdFqRc4",
+      "title": "GALATASARAY - ALANYASPOR MAÇ SONU CANLI YAYIN I ORHAN ULUCA",
+      "link": "https://www.youtube.com/watch?v=iG9XRdFqRc4",
+      "pubDate": "2026-12-19T10:24:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/iG9XRdFqRc4/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "g5NdNCbA82Y",
+      "title": "GALATASARAY - ALANYASPOR DEVRE ARASI CANLI YAYIN I ORHAN ULUCA",
+      "link": "https://www.youtube.com/watch?v=g5NdNCbA82Y",
+      "pubDate": "2026-12-19T10:22:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/g5NdNCbA82Y/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "eYijSFH40ro",
+      "title": "Her Şey Düşerken Ne Almalı? | Seçim Sonrası Dolar, Altın ve 2027 Borsa Tahmini | Murat Sağman",
+      "link": "https://www.youtube.com/watch?v=eYijSFH40ro",
+      "pubDate": "2026-12-19T10:20:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/eYijSFH40ro/mqdefault.jpg",
+      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
+      "channelName": "Mesele Ekonomi",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "AOVR8SI8Ukg",
+      "title": "Vergiye Otomatik Zam, Emekliye Neden Yok? | Deniz Zeyrek ve Ozan Bingöl",
+      "link": "https://www.youtube.com/watch?v=AOVR8SI8Ukg",
+      "pubDate": "2026-12-19T10:13:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/AOVR8SI8Ukg/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "C0dSVT_9gEk",
+      "title": "Stade Bordelais - Lorient | MAÇ ÖZETİ | Fransa Kupası Son 64 Turu - 2026/2027",
+      "link": "https://www.youtube.com/watch?v=C0dSVT_9gEk",
+      "pubDate": "2026-12-19T10:09:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/C0dSVT_9gEk/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "PSIhtqRGJU4",
+      "title": "US Oberlauterbach Eberbach - Strasbourg | MAÇ ÖZETİ | Fransa Kupası Son 64 Turu - 2026/2027",
+      "link": "https://www.youtube.com/watch?v=PSIhtqRGJU4",
+      "pubDate": "2026-12-19T10:02:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PSIhtqRGJU4/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "qYwhqChnO-0",
       "title": "Kasımpaşa - Fenerbahçe | Amed SF - Göztepe | Tartışmalı Pozisyonlar | Trio",
@@ -387,30 +459,6 @@
       "isShort": false
     },
     {
-      "id": "U2YBtH6NlOM",
-      "title": "Amed SF - Göztepe - Highlights/Özet | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=U2YBtH6NlOM",
-      "pubDate": "2026-12-18T20:09:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/U2YBtH6NlOM/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "kE0dlXBwRls",
-      "title": "Kasımpaşa - Fenerbahçe - Highlights/Özet | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=kE0dlXBwRls",
-      "pubDate": "2026-12-18T20:08:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/kE0dlXBwRls/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "un0pRCbgkis",
       "title": "Feedback Thursdays show with Alex Lightspeed & Deformaty - 12/17/26 - RetroSynth #feedback",
       "link": "https://www.youtube.com/watch?v=un0pRCbgkis",
@@ -428,6 +476,18 @@
       "link": "https://www.youtube.com/watch?v=gLCQzooJqp4",
       "pubDate": "2026-12-18T18:01:30+00:00",
       "thumbnail": "https://i.ytimg.com/vi/gLCQzooJqp4/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "eH-GSO7fLD8",
+      "title": "FENERBAHÇE EVİNDE YENİLMİYOR! | Anadolu Efes'e Milano Şoku | Beşiktaş Varlık Gösteremedi | CANLI",
+      "link": "https://www.youtube.com/watch?v=eH-GSO7fLD8",
+      "pubDate": "2026-12-18T17:54:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/eH-GSO7fLD8/mqdefault.jpg",
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
@@ -1119,18 +1179,6 @@
       "isShort": false
     },
     {
-      "id": "TPeAz0PKTwA",
-      "title": "GALATASARAY - ALANYASPOR MAÇI NE OLUR? | Kusursuz Kapanış İçin! | Maç Önü",
-      "link": "https://www.youtube.com/watch?v=TPeAz0PKTwA",
-      "pubDate": "2026-12-16T17:22:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TPeAz0PKTwA/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "BshbY6gS6HY",
       "title": "Transatlantik: Netanyahusuz İsrail | F-35'ler bu sefer geliyor mu?",
       "link": "https://www.youtube.com/watch?v=BshbY6gS6HY",
@@ -1151,30 +1199,6 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "z7HYnRhCopE",
-      "title": "NETLEŞEN 11, ARTAN OYUN! | KASIMPAŞA - FENERBAHÇE | MAÇA DOĞRU",
-      "link": "https://www.youtube.com/watch?v=z7HYnRhCopE",
-      "pubDate": "2026-12-16T15:45:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/z7HYnRhCopE/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "OJOP8umg-H0",
-      "title": "ONUACHU AYRILACAK MI? Fenerbahçe 3-1 Trabzonspor, İlk 8 İhtimali, Salah Ne Zaman Dönecek? | Fırtına",
-      "link": "https://www.youtube.com/watch?v=OJOP8umg-H0",
-      "pubDate": "2026-12-16T15:00:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OJOP8umg-H0/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1763,18 +1787,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "l2UYK7W1IrQ",
-      "title": "Memleket Kimsesiz Kaldı! Kaç Yıl Geriye Gittik? | Türkiye Mısır'a Dönüşüyor | Özge Öner & Berk Esen",
-      "link": "https://www.youtube.com/watch?v=l2UYK7W1IrQ",
-      "pubDate": "2026-12-12T10:07:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/l2UYK7W1IrQ/mqdefault.jpg",
-      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
-      "channelName": "Mesele Ekonomi",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -3653,6 +3665,42 @@
   ],
   "shorts": [
     {
+      "id": "4EUIzjNbPPc",
+      "title": "Amed SK Teknik Direktörü Besnik Hasi, Gift Orban hakkında çıkan transfer iddiaları hakkında konuştu.",
+      "link": "https://www.youtube.com/shorts/4EUIzjNbPPc",
+      "pubDate": "2026-12-19T10:10:50+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4EUIzjNbPPc/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "dwLDk8WIXxg",
+      "title": "“Sara Galatasaray’da hiç 10 numara oynamamış olsaydı bu kadar eleştirilmezdi!”",
+      "link": "https://www.youtube.com/shorts/dwLDk8WIXxg",
+      "pubDate": "2026-12-19T10:00:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dwLDk8WIXxg/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "_WcK5Lr-Ki4",
+      "title": "🎙️ “Antrenörlerin Bir Şeyleri Farklı Göstermesine Bayılıyorum.”",
+      "link": "https://www.youtube.com/shorts/_WcK5Lr-Ki4",
+      "pubDate": "2026-12-19T09:58:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_WcK5Lr-Ki4/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "pjhC7LsTiSk",
       "title": "Medyascope ekibine sorduk: Şu an ne okuyorsunuz? #shorts",
       "link": "https://www.youtube.com/shorts/pjhC7LsTiSk",
@@ -3793,18 +3841,6 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "CFJm03nCl1Y",
-      "title": "👀 Maçın son anlarında Romelu Lukaku'nun şutunda Andreas Gianniotis'in yaptığı kurtarış!",
-      "link": "https://www.youtube.com/shorts/CFJm03nCl1Y",
-      "pubDate": "2026-12-18T19:15:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CFJm03nCl1Y/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -4565,18 +4601,6 @@
       "isShort": true
     },
     {
-      "id": "OrdhcHebcvo",
-      "title": "13 bin ton buğday nerede? | Deniz Zeyrek",
-      "link": "https://www.youtube.com/shorts/OrdhcHebcvo",
-      "pubDate": "2026-12-16T11:30:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OrdhcHebcvo/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "Cqs-4GSB-Vw",
       "title": "Türchen 16: Der Weihnachtsbaum | Learn German",
       "link": "https://www.youtube.com/shorts/Cqs-4GSB-Vw",
@@ -4745,18 +4769,6 @@
       "isShort": true
     },
     {
-      "id": "hpl80lzVQjo",
-      "title": "\"SANE'YE BİR MESAJ VERMEK İSTİYOR DERDİM\"",
-      "link": "https://www.youtube.com/shorts/hpl80lzVQjo",
-      "pubDate": "2026-12-15T06:00:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hpl80lzVQjo/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "WFXEg7Vl6D8",
       "title": "Sedat Peker ifşaları engellenmedi mi?",
       "link": "https://www.youtube.com/shorts/WFXEg7Vl6D8",
@@ -4813,18 +4825,6 @@
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "0M6njbttmP4",
-      "title": "\"FİNAL PASLARINI VE KOŞULARI DA DÜZELTTİĞİNDE SKOR SAYISINI %50 ARTIRABİLİR\"",
-      "link": "https://www.youtube.com/shorts/0M6njbttmP4",
-      "pubDate": "2026-12-14T13:00:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0M6njbttmP4/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
