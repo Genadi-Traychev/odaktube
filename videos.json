@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:30:57.523127+00:00",
+  "generatedAt": "2026-12-19T17:01:06.083061+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [
     {
+      "id": "vvp9Cudv1pQ",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
+      "pubDate": "2026-12-19T17:01:06.082172+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
       "id": "W2Yzk-6b8O0",
       "title": "Eski Açık - Canlı Yayın",
       "link": "https://www.youtube.com/watch?v=W2Yzk-6b8O0",
@@ -20,18 +32,6 @@
       "thumbnail": "https://i.ytimg.com/vi/W2Yzk-6b8O0/mqdefault.jpg",
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "g5NdNCbA82Y",
-      "title": "BORGES TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=g5NdNCbA82Y",
-      "pubDate": "2026-12-19T15:53:34.091860+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/g5NdNCbA82Y/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
       "category": "Spor",
       "isLive": true,
       "isShort": false
@@ -50,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "dR2lw9l42BQ",
+      "title": "İzin Kağıdını Almayacağım - Süt Kardeşler",
+      "link": "https://www.youtube.com/watch?v=dR2lw9l42BQ",
+      "pubDate": "2026-12-19T17:00:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dR2lw9l42BQ/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "NMXL6MsC_xg",
       "title": "GALATASARAY vs ALANYASPOR MAÇ ÖNÜ | Eski Açık",
@@ -200,6 +212,18 @@
       "link": "https://www.youtube.com/watch?v=iG9XRdFqRc4",
       "pubDate": "2026-12-19T10:24:14+00:00",
       "thumbnail": "https://i.ytimg.com/vi/iG9XRdFqRc4/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "g5NdNCbA82Y",
+      "title": "GALATASARAY - ALANYASPOR DEVRE ARASI CANLI YAYIN I ORHAN ULUCA",
+      "link": "https://www.youtube.com/watch?v=g5NdNCbA82Y",
+      "pubDate": "2026-12-19T10:22:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/g5NdNCbA82Y/mqdefault.jpg",
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
@@ -604,7 +628,7 @@
     },
     {
       "id": "WWNRzpzqP_s",
-      "title": "Devletlerden Daha Güçlü Şirketler mi Var? Yeni Dünya Düzeni",
+      "title": "Dünya Ekonomisini Kim Kontrol Ediyor? Türkiye Bu Düzenin Neresinde?",
       "link": "https://www.youtube.com/watch?v=WWNRzpzqP_s",
       "pubDate": "2026-12-18T14:30:03+00:00",
       "thumbnail": "https://i.ytimg.com/vi/WWNRzpzqP_s/mqdefault.jpg",
@@ -815,18 +839,6 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "YfzLEoOi_3g",
-      "title": "Ben Nişanlıyım Abi - Yalancı Yarim",
-      "link": "https://www.youtube.com/watch?v=YfzLEoOi_3g",
-      "pubDate": "2026-12-17T17:00:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/YfzLEoOi_3g/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -1379,18 +1391,6 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "vvp9Cudv1pQ",
-      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Music",
-      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
-      "pubDate": "2026-12-15T13:13:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3593,6 +3593,18 @@
   ],
   "shorts": [
     {
+      "id": "xIotn0aK2ns",
+      "title": "Barış Alper Yılmaz'ın sert şutu auta çıkıyor #shorts #galatasaray",
+      "link": "https://www.youtube.com/shorts/xIotn0aK2ns",
+      "pubDate": "2026-12-19T16:48:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xIotn0aK2ns/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "n-X7UE0X_sE",
       "title": "🟡🔴 Lucas Torreira'nın attığı golün ardından yaşadığı sevinç! #shorts #galatasaray #torreira",
       "link": "https://www.youtube.com/shorts/n-X7UE0X_sE",
@@ -3685,18 +3697,6 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "_UlGtBRe0gM",
-      "title": "🧣 Konya deplasmanında Eyüpspor'u yalnız bırakmayan, tek başına mücadeleyi takip eden taraftar...",
-      "link": "https://www.youtube.com/shorts/_UlGtBRe0gM",
-      "pubDate": "2026-12-19T14:36:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_UlGtBRe0gM/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
