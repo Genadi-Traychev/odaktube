@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T23:01:31.329708+00:00",
+  "generatedAt": "2026-12-19T01:01:07.087074+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "svJDmGw39QI",
+      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=svJDmGw39QI",
+      "pubDate": "2026-12-19T00:55:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/svJDmGw39QI/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "DgE_BjNsHT4",
       "title": "F-35 geliyor, S-400 gidiyor mu? Made in Europe krizi fonunda Türkiye-ABD ilişkileri #CANLI",
@@ -502,18 +514,6 @@
       "thumbnail": "https://i.ytimg.com/vi/azEkg3ibV_Y/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "svJDmGw39QI",
-      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=svJDmGw39QI",
-      "pubDate": "2026-12-18T07:24:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/svJDmGw39QI/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
