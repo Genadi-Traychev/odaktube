@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:59:45.072538+00:00",
+  "generatedAt": "2026-12-19T23:30:57.071695+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "eH-GSO7fLD8",
+      "title": "“ARTIK ZAMAN DARALIYOR” | Fenerbahçe Tam Gaz, Anadolu Efes’in Sorunları, Beşiktaş’ı Sakatlık Vurdu",
+      "link": "https://www.youtube.com/watch?v=eH-GSO7fLD8",
+      "pubDate": "2026-12-19T23:06:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/eH-GSO7fLD8/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "mc5cGOPZvP0",
       "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
@@ -548,18 +560,6 @@
       "link": "https://www.youtube.com/watch?v=gLCQzooJqp4",
       "pubDate": "2026-12-18T18:01:30+00:00",
       "thumbnail": "https://i.ytimg.com/vi/gLCQzooJqp4/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "eH-GSO7fLD8",
-      "title": "“ARTIK ZAMAN DARALIYOR” | Fenerbahçe Tam Gaz, Anadolu Efes’in Sorunları, Beşiktaş’ı Sakatlık Vurdu",
-      "link": "https://www.youtube.com/watch?v=eH-GSO7fLD8",
-      "pubDate": "2026-12-18T17:54:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/eH-GSO7fLD8/mqdefault.jpg",
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
