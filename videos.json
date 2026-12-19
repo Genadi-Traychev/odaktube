@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:30:57.154493+00:00",
+  "generatedAt": "2026-12-19T15:53:36.445636+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "g5NdNCbA82Y",
+      "title": "BORGES TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=g5NdNCbA82Y",
+      "pubDate": "2026-12-19T15:53:34.091860+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/g5NdNCbA82Y/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "wjtxUFhPLcw",
       "title": "Maçtayız - Canlı Yayın",
@@ -26,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "6p_yf-o-C_I",
+      "title": "GALATASARAY - ALANYASPOR MAÇ ÖNÜ CANLI YAYIN I ORHAN ULUCA",
+      "link": "https://www.youtube.com/watch?v=6p_yf-o-C_I",
+      "pubDate": "2026-12-19T15:50:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6p_yf-o-C_I/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "swAOzeCnSRI",
       "title": "Brentford - Newcastle | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
@@ -123,18 +147,6 @@
       "isShort": false
     },
     {
-      "id": "g5NdNCbA82Y",
-      "title": "GALATASARAY - ALANYASPOR DEVRE ARASI CANLI YAYIN I ORHAN ULUCA",
-      "link": "https://www.youtube.com/watch?v=g5NdNCbA82Y",
-      "pubDate": "2026-12-19T10:22:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/g5NdNCbA82Y/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "eYijSFH40ro",
       "title": "Her Şey Düşerken Ne Almalı? | Seçim Sonrası Dolar, Altın ve 2027 Borsa Tahmini | Murat Sağman",
       "link": "https://www.youtube.com/watch?v=eYijSFH40ro",
@@ -143,18 +155,6 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "6p_yf-o-C_I",
-      "title": "GALATASARAY - ALANYASPOR MAÇ ÖNÜ CANLI YAYIN I ORHAN ULUCA",
-      "link": "https://www.youtube.com/watch?v=6p_yf-o-C_I",
-      "pubDate": "2026-12-19T10:18:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6p_yf-o-C_I/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
