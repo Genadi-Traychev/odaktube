@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:01:08.208179+00:00",
+  "generatedAt": "2026-12-19T18:31:04.845987+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "IbZlC-kfx10",
+      "title": "Sports Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=IbZlC-kfx10",
+      "pubDate": "2026-12-19T18:31:04.078320+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/IbZlC-kfx10/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "wjtxUFhPLcw",
       "title": "Maçtayız - Canlı Yayın",
@@ -26,6 +38,78 @@
     }
   ],
   "videos": [
+    {
+      "id": "KbyMvUs7F-k",
+      "title": "Galatasaray - Alanyaspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=KbyMvUs7F-k",
+      "pubDate": "2026-12-19T18:11:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KbyMvUs7F-k/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "d528pERfTk0",
+      "title": "Leeds United - Fulham | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "link": "https://www.youtube.com/watch?v=d528pERfTk0",
+      "pubDate": "2026-12-19T18:08:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/d528pERfTk0/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "UB22HcylNeU",
+      "title": "Manchester City - Hull City | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "link": "https://www.youtube.com/watch?v=UB22HcylNeU",
+      "pubDate": "2026-12-19T18:05:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UB22HcylNeU/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "4uBItVs7AGs",
+      "title": "Synthwave Hangout with VHS DREAMS - Ep. 107 - 12/19/2026 - Memory Design and Woren",
+      "link": "https://www.youtube.com/watch?v=4uBItVs7AGs",
+      "pubDate": "2026-12-19T18:02:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4uBItVs7AGs/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "McCfyjyXSG4",
+      "title": "Ivan Cedric'in Son Dakikalarda Attığı Beraberlik Golü! | Galatasaray - Alanyaspor",
+      "link": "https://www.youtube.com/watch?v=McCfyjyXSG4",
+      "pubDate": "2026-12-19T17:57:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/McCfyjyXSG4/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "DzrjcULNJIk",
+      "title": "Lucas Torreira'nın Galatasaray'ı Öne Geçiren Golü | Galatasaray - Alanyaspor | Trendyol Süper Lig",
+      "link": "https://www.youtube.com/watch?v=DzrjcULNJIk",
+      "pubDate": "2026-12-19T17:55:54+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DzrjcULNJIk/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "bHaBmrkSxng",
       "title": "Gözde Şeker haftanın gündemini anlatıyor: Hrant Dink, kayıp buğday, asgari ücret | Gölgede Kalmasın",
@@ -111,30 +195,6 @@
       "isShort": false
     },
     {
-      "id": "5blk7KDnkTg",
-      "title": "Kayserispor - Boluspor | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=5blk7KDnkTg",
-      "pubDate": "2026-12-19T15:53:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5blk7KDnkTg/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "-iy7E7uqR58",
-      "title": "ÖZET | Aliağa Petkimspor - Karşıyaka | Türkiye Sigorta Basketbol Süper Ligi",
-      "link": "https://www.youtube.com/watch?v=-iy7E7uqR58",
-      "pubDate": "2026-12-19T15:53:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-iy7E7uqR58/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "6p_yf-o-C_I",
       "title": "GALATASARAY - ALANYASPOR MAÇ ÖNÜ CANLI YAYIN I ORHAN ULUCA",
       "link": "https://www.youtube.com/watch?v=6p_yf-o-C_I",
@@ -142,18 +202,6 @@
       "thumbnail": "https://i.ytimg.com/vi/6p_yf-o-C_I/mqdefault.jpg",
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "WbJIVTeRXdU",
-      "title": "Başakşehir - Erzurumspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=WbJIVTeRXdU",
-      "pubDate": "2026-12-19T15:50:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WbJIVTeRXdU/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -1691,18 +1739,6 @@
       "channelId": "UCxgAuX3XZROujMmGphN_scA",
       "channelName": "Mark Tilbury",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "0suROjUw89w",
-      "title": "Casual Friday's with Dan | Synthwave Livestream | RetroSynth Radio - 12/11/2026",
-      "link": "https://www.youtube.com/watch?v=0suROjUw89w",
-      "pubDate": "2026-12-12T10:35:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0suROjUw89w/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3569,6 +3605,18 @@
   ],
   "shorts": [
     {
+      "id": "2Sa_HBZ0fco",
+      "title": "Mümtaz’er Türköne: “Bahçeli aynı zamanda milliyetçiliği yeniden tanımlıyor” #shorts",
+      "link": "https://www.youtube.com/shorts/2Sa_HBZ0fco",
+      "pubDate": "2026-12-19T18:15:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2Sa_HBZ0fco/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "WCma3RTAqFE",
       "title": "🪡 Dominic Calvert-Lewin, iğne deliğinden topu geçiriyor! #shorts",
       "link": "https://www.youtube.com/shorts/WCma3RTAqFE",
@@ -3598,30 +3646,6 @@
       "link": "https://www.youtube.com/shorts/lmaZugPsCvE",
       "pubDate": "2026-12-19T17:02:01+00:00",
       "thumbnail": "https://i.ytimg.com/vi/lmaZugPsCvE/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "xIotn0aK2ns",
-      "title": "Barış Alper Yılmaz'ın sert şutu auta çıkıyor #shorts #galatasaray",
-      "link": "https://www.youtube.com/shorts/xIotn0aK2ns",
-      "pubDate": "2026-12-19T16:48:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xIotn0aK2ns/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "n-X7UE0X_sE",
-      "title": "🟡🔴 Lucas Torreira'nın attığı golün ardından yaşadığı sevinç! #shorts #galatasaray #torreira",
-      "link": "https://www.youtube.com/shorts/n-X7UE0X_sE",
-      "pubDate": "2026-12-19T16:19:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/n-X7UE0X_sE/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -3961,18 +3985,6 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "WuOBSV5-wxM",
-      "title": "Ahmet Kaya ve Kadir İnanır’ın yarım kalan film projesi: Mendilimde Kan Sesleri #shorts",
-      "link": "https://www.youtube.com/shorts/WuOBSV5-wxM",
-      "pubDate": "2026-12-19T08:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WuOBSV5-wxM/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
