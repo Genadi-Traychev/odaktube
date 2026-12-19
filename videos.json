@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:01:17.676271+00:00",
+  "generatedAt": "2026-12-19T12:31:07.737176+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -62,6 +62,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "409GsdzT1P8",
+      "title": "\"AKP'ye teslim olanlara ömür boyu selam vermeyeceğiz\" | Suat Özçağdaş | Konuşmazsak Olmaz",
+      "link": "https://www.youtube.com/watch?v=409GsdzT1P8",
+      "pubDate": "2026-12-19T12:00:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/409GsdzT1P8/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "DA5kJikN9A0",
       "title": "''MALİ AÇIDAN EN GÜÇLÜ OLMAN LAZIM'' | Kasımpaşa Beraberliği, Maltepe Projesi, Seçim, Amatör Şubeler",
@@ -344,18 +356,6 @@
       "link": "https://www.youtube.com/watch?v=svJDmGw39QI",
       "pubDate": "2026-12-19T00:55:37+00:00",
       "thumbnail": "https://i.ytimg.com/vi/svJDmGw39QI/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "DgE_BjNsHT4",
-      "title": "F-35 geliyor, S-400 gidiyor mu? Made in Europe krizi fonunda Türkiye-ABD ilişkileri #CANLI",
-      "link": "https://www.youtube.com/watch?v=DgE_BjNsHT4",
-      "pubDate": "2026-12-18T22:48:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DgE_BjNsHT4/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -839,18 +839,6 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "KfOKc4IxtcE",
-      "title": "SANE HULL CITY'E Mİ GİDİYOR, SOL STOPER GELECEK Mİ? | Galatasaray vs Alanyaspor Maça Doğru",
-      "link": "https://www.youtube.com/watch?v=KfOKc4IxtcE",
-      "pubDate": "2026-12-17T18:39:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KfOKc4IxtcE/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3653,6 +3641,42 @@
   ],
   "shorts": [
     {
+      "id": "nAcX7Aqm-tA",
+      "title": "Berkay Tokgöz: ''Bu raporlara kimse bakmadı mı?",
+      "link": "https://www.youtube.com/shorts/nAcX7Aqm-tA",
+      "pubDate": "2026-12-19T12:04:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nAcX7Aqm-tA/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "04s-MKVTOMo",
+      "title": "Hiç Darılmamıştım ki #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
+      "link": "https://www.youtube.com/shorts/04s-MKVTOMo",
+      "pubDate": "2026-12-19T12:00:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/04s-MKVTOMo/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "XgalU6mLxLE",
+      "title": "“Şampiyonlar Ligi’nde ilk 8’de güçlendirme yapacağın yerlerden biri stoper rotasyonu olmalı!”",
+      "link": "https://www.youtube.com/shorts/XgalU6mLxLE",
+      "pubDate": "2026-12-19T12:00:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XgalU6mLxLE/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "57SsP3gYaTw",
       "title": "Hikayemi beğenmeyen arkadaşlarımı darlayışım.",
       "link": "https://www.youtube.com/shorts/57SsP3gYaTw",
@@ -3934,18 +3958,6 @@
       "link": "https://www.youtube.com/shorts/UPFJm4P6g4E",
       "pubDate": "2026-12-18T15:15:12+00:00",
       "thumbnail": "https://i.ytimg.com/vi/UPFJm4P6g4E/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "pBK0nhr7y8s",
-      "title": "Transfer Nasıl Yapılmalı? | Kaya Çilingiroğlu",
-      "link": "https://www.youtube.com/shorts/pBK0nhr7y8s",
-      "pubDate": "2026-12-18T15:02:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pBK0nhr7y8s/mqdefault.jpg",
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
@@ -4381,18 +4393,6 @@
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "nrwDGgLDTSw",
-      "title": "Sen Bu İşin Sonunu Düşünmedin mi? #hababamsınıfıtatilde #kemalsunal #münirözkul #şenerşen",
-      "link": "https://www.youtube.com/shorts/nrwDGgLDTSw",
-      "pubDate": "2026-12-17T12:00:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nrwDGgLDTSw/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
