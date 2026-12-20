@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:30:57.071695+00:00",
+  "generatedAt": "2026-12-20T00:01:13.788755+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "5U4PeQgQSOc",
+      "title": "Saint-Pierre Milizac - Paris Saint-Germain | MAÇ ÖZETİ | Fransa Kupası Son 64 Turu - 2026/2027",
+      "link": "https://www.youtube.com/watch?v=5U4PeQgQSOc",
+      "pubDate": "2026-12-19T23:43:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5U4PeQgQSOc/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "eH-GSO7fLD8",
       "title": "“ARTIK ZAMAN DARALIYOR” | Fenerbahçe Tam Gaz, Anadolu Efes’in Sorunları, Beşiktaş’ı Sakatlık Vurdu",
@@ -3672,18 +3684,6 @@
       "thumbnail": "https://i.ytimg.com/vi/pw4Ow8Ag6tM/mqdefault.jpg",
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Dx6aStA4Yko",
-      "title": "Fatih Karagümrük x Bodrum FK maçında eğlenceli anlar #shorts",
-      "link": "https://www.youtube.com/shorts/Dx6aStA4Yko",
-      "pubDate": "2026-12-19T18:35:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Dx6aStA4Yko/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": true
