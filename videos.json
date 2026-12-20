@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:01:07.942230+00:00",
+  "generatedAt": "2026-12-20T21:30:54.464360+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,8 +11,33 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "HS_pqHczLcU",
+      "title": "Maçtayız - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=HS_pqHczLcU",
+      "pubDate": "2026-12-20T21:30:52.024431+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HS_pqHczLcU/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
+    {
+      "id": "8vPHhBF7iJU",
+      "title": "Beşiktaş 3-0 Ç. Rizespor Maç Sonu Canlı | Sinan Yılmaz, Enes Güntekin, Ersin İleri, Taylan Kılıç",
+      "link": "https://www.youtube.com/watch?v=8vPHhBF7iJU",
+      "pubDate": "2026-12-20T21:29:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8vPHhBF7iJU/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "I8kRW9b_eMA",
       "title": "ÖZET | Esenler Erokspor - Beşiktaş Fuzul | Türkiye Sigorta Basketbol Süper Ligi",
@@ -273,18 +298,6 @@
       "thumbnail": "https://i.ytimg.com/vi/MahRuUcQMiw/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "8vPHhBF7iJU",
-      "title": "Beşiktaş 3-0 Ç. Rizespor Maç Sonu Canlı | Sinan Yılmaz, Enes Güntekin, Ersin İleri, Taylan Kılıç",
-      "link": "https://www.youtube.com/watch?v=8vPHhBF7iJU",
-      "pubDate": "2026-12-20T11:39:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8vPHhBF7iJU/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -4353,18 +4366,6 @@
       "link": "https://www.youtube.com/shorts/-ePS2Qixl78",
       "pubDate": "2026-12-18T10:39:09+00:00",
       "thumbnail": "https://i.ytimg.com/vi/-ePS2Qixl78/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "eQv0CPxHCP4",
-      "title": "\"Bunun Evlatçılıkla Alakası Yok.\" #reklam",
-      "link": "https://www.youtube.com/shorts/eQv0CPxHCP4",
-      "pubDate": "2026-12-18T10:31:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/eQv0CPxHCP4/mqdefault.jpg",
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
