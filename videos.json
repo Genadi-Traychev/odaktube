@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:31:14.600729+00:00",
+  "generatedAt": "2026-12-20T20:01:08.705181+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,81 +11,44 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
+  "live": [],
+  "videos": [
     {
-      "id": "vvp9Cudv1pQ",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
-      "pubDate": "2026-12-20T19:01:20.629077+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
+      "id": "HCpsTfv2Am0",
+      "title": "@katielynnesharbaugh covers \"Closing Time\" by @Semisonicband",
+      "link": "https://www.youtube.com/watch?v=HCpsTfv2Am0",
+      "pubDate": "2026-12-20T20:00:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HCpsTfv2Am0/mqdefault.jpg",
+      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
+      "channelName": "Sofar Sounds",
       "category": "Müzik",
-      "isLive": true,
+      "isLive": false,
       "isShort": false
     },
     {
-      "id": "GQ6t0cq2n2c",
-      "title": "ARZU FİLM - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
-      "pubDate": "2026-12-20T19:01:19.043410+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": true,
+      "id": "uXnbc4w-9OE",
+      "title": "\"TRANSFERDE İLK HEDEF SAĞ KANAT!\" | Beşiktaş 3-0 Rizespor, Transfer Çalışmaları, Vlahovic, Cerny",
+      "link": "https://www.youtube.com/watch?v=uXnbc4w-9OE",
+      "pubDate": "2026-12-20T19:35:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uXnbc4w-9OE/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
       "isShort": false
     },
     {
-      "id": "i7UpPgxfZZ8",
-      "title": "beIN SPORTS Türkiye - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
-      "pubDate": "2026-12-20T19:01:18.899812+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "id": "vpHAeYmJoF8",
+      "title": "Arsenal - Manchester United | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "link": "https://www.youtube.com/watch?v=vpHAeYmJoF8",
+      "pubDate": "2026-12-20T19:31:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vpHAeYmJoF8/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": true,
+      "isLive": false,
       "isShort": false
     },
-    {
-      "id": "m0aMsAwAh1I",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=m0aMsAwAh1I",
-      "pubDate": "2026-12-20T19:01:18.584885+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/m0aMsAwAh1I/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "qlxf_LuCQxU",
-      "title": "NOTE. - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
-      "pubDate": "2026-12-20T19:01:18.406852+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "8vPHhBF7iJU",
-      "title": "Maçtayız - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=8vPHhBF7iJU",
-      "pubDate": "2026-12-20T12:01:22.712090+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8vPHhBF7iJU/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    }
-  ],
-  "videos": [
     {
       "id": "rNiAgnChsIE",
       "title": "Beşiktaş - Çaykur Rizespor Maç Sonu Teknik Direktör Recep Uçar'ın Açıklamaları",
@@ -274,6 +237,18 @@
       "thumbnail": "https://i.ytimg.com/vi/MahRuUcQMiw/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "8vPHhBF7iJU",
+      "title": "Beşiktaş 3-0 Ç. Rizespor Maç Sonu Canlı | Sinan Yılmaz, Enes Güntekin, Ersin İleri, Taylan Kılıç",
+      "link": "https://www.youtube.com/watch?v=8vPHhBF7iJU",
+      "pubDate": "2026-12-20T11:39:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8vPHhBF7iJU/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -711,18 +686,6 @@
       "isShort": false
     },
     {
-      "id": "HCpsTfv2Am0",
-      "title": "@katielynnesharbaugh covers \"Closing Time\" by @Semisonicband",
-      "link": "https://www.youtube.com/watch?v=HCpsTfv2Am0",
-      "pubDate": "2026-12-18T21:25:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HCpsTfv2Am0/mqdefault.jpg",
-      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
-      "channelName": "Sofar Sounds",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "uWHLj8sjDmI",
       "title": "Fenerbahçe'de Tekrar Eden Problemler | Kasımpaşa 0-0 Fenerbahçe, Emre Belözoğlu, Skriniar, Greenwood",
       "link": "https://www.youtube.com/watch?v=uWHLj8sjDmI",
@@ -791,18 +754,6 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "uXnbc4w-9OE",
-      "title": "BEŞİKTAŞ - ÇAYKUR RİZESPOR MAÇ SONU CANLI | Bora Beyzade, Sercan Dikme, Fırat Günayer, Berkay Tokgöz",
-      "link": "https://www.youtube.com/watch?v=uXnbc4w-9OE",
-      "pubDate": "2026-12-18T15:42:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uXnbc4w-9OE/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1535,6 +1486,18 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "vvp9Cudv1pQ",
+      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Music",
+      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
+      "pubDate": "2026-12-15T13:13:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3682,18 +3645,6 @@
       "link": "https://www.youtube.com/shorts/tbZCXTf5Rio",
       "pubDate": "2026-12-20T18:11:18+00:00",
       "thumbnail": "https://i.ytimg.com/vi/tbZCXTf5Rio/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "5enRkpiNsVw",
-      "title": "⚽ @mislicom ile maçın golleri! Junior Olaitan ceza sahası dışından klas bir golle ağları buluyor!",
-      "link": "https://www.youtube.com/shorts/5enRkpiNsVw",
-      "pubDate": "2026-12-20T18:10:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5enRkpiNsVw/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
