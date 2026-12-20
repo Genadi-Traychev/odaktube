@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:01:24.979722+00:00",
+  "generatedAt": "2026-12-20T12:30:58.665003+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -39,8 +39,32 @@
   ],
   "videos": [
     {
+      "id": "2fN8-6ckiCI",
+      "title": "Türkiye’de belediyeleri kim yönetiyor? Yerel demokrasi neden işlemiyor? | Yeni Arayış",
+      "link": "https://www.youtube.com/watch?v=2fN8-6ckiCI",
+      "pubDate": "2026-12-20T12:00:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2fN8-6ckiCI/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "MahRuUcQMiw",
+      "title": "34 🏆 Özel Röportaj - Giovanni Guidetti: Hedef Zirvede Kalmak, Takım Kültürü, Zehra Güneş | [SUBS 🇹🇷]",
+      "link": "https://www.youtube.com/watch?v=MahRuUcQMiw",
+      "pubDate": "2026-12-20T11:59:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MahRuUcQMiw/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "pTbBRhceyno",
-      "title": "Başakşehir - Erzurumspor | Galatasaray - Alanyaspor | Tartışmalı Pozisyonlar | Trio",
+      "title": "Galatasaray - Alanyaspor  | Başakşehir - Erzurumspor | Tartışmalı Pozisyonlar | Trio",
       "link": "https://www.youtube.com/watch?v=pTbBRhceyno",
       "pubDate": "2026-12-20T11:51:25+00:00",
       "thumbnail": "https://i.ytimg.com/vi/pTbBRhceyno/mqdefault.jpg",
@@ -323,18 +347,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "bHaBmrkSxng",
-      "title": "Gözde Şeker haftanın gündemini anlatıyor: Hrant Dink, kayıp buğday, asgari ücret | Gölgede Kalmasın",
-      "link": "https://www.youtube.com/watch?v=bHaBmrkSxng",
-      "pubDate": "2026-12-19T17:31:51+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bHaBmrkSxng/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -683,18 +695,6 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "F-dhcIkY-BY",
-      "title": "Denver-Clippers Takası, Seattle Dönüyor, Las Vegas, Chicago Bulls I Amerikan Mutfak #24",
-      "link": "https://www.youtube.com/watch?v=F-dhcIkY-BY",
-      "pubDate": "2026-12-18T15:59:41+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/F-dhcIkY-BY/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3605,6 +3605,30 @@
   ],
   "shorts": [
     {
+      "id": "VeoLme7CwiQ",
+      "title": "Ruşen Çakır: “Hrant Dink'i göstere göstere tehdit ettiler ve yine göstere göstere vurdular\" #shorts",
+      "link": "https://www.youtube.com/shorts/VeoLme7CwiQ",
+      "pubDate": "2026-12-20T12:15:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VeoLme7CwiQ/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "dgKkN2U60e8",
+      "title": "Beni Külbastı Yapsanız Olmaz mı? #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
+      "link": "https://www.youtube.com/shorts/dgKkN2U60e8",
+      "pubDate": "2026-12-20T12:01:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dgKkN2U60e8/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "B5_Tkjw6_eA",
       "title": "İkili hukuk, ikili finans, ikili bütçe: Fon krizinin gösterdiği gerçeği Bahadır Özgür, anlatıyor",
       "link": "https://www.youtube.com/shorts/B5_Tkjw6_eA",
@@ -3769,18 +3793,6 @@
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "2Sa_HBZ0fco",
-      "title": "Mümtaz’er Türköne: “Bahçeli aynı zamanda milliyetçiliği yeniden tanımlıyor” #shorts",
-      "link": "https://www.youtube.com/shorts/2Sa_HBZ0fco",
-      "pubDate": "2026-12-19T18:15:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2Sa_HBZ0fco/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4249,18 +4261,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "hjFLtOp4obs",
-      "title": "Görende Mahmut Hoca Arkanda Sanar #hababamsınıfıtatilde #kemalsunal #münirözkul #şenerşen",
-      "link": "https://www.youtube.com/shorts/hjFLtOp4obs",
-      "pubDate": "2026-12-18T12:00:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hjFLtOp4obs/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
