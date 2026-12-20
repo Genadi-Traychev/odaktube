@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:04:12.628678+00:00",
+  "generatedAt": "2026-12-20T08:30:59.481748+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,66 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "vvp9Cudv1pQ",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
-      "pubDate": "2026-12-20T08:04:12.627939+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "GQ6t0cq2n2c",
-      "title": "ARZU FİLM - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
-      "pubDate": "2026-12-20T08:04:11.351610+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "i7UpPgxfZZ8",
-      "title": "beIN SPORTS Türkiye - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
-      "pubDate": "2026-12-20T08:04:11.173554+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "qlxf_LuCQxU",
-      "title": "NOTE. - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
-      "pubDate": "2026-12-20T08:04:10.821142+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "TAmYZhsqLy4",
-      "title": "İnan Demirel - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=TAmYZhsqLy4",
-      "pubDate": "2026-12-20T07:31:13.801549+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TAmYZhsqLy4/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "IbZlC-kfx10",
       "title": "Sports Digitale - Canlı Yayın",
@@ -86,6 +26,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "m0aMsAwAh1I",
+      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=m0aMsAwAh1I",
+      "pubDate": "2026-12-20T08:08:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/m0aMsAwAh1I/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "m6om2SKfWCs",
+      "title": "Özel Röportaj: Tuncay Duran, \"Patlayıcı Servis\", Challenger Şampiyonluğu, Tek El Backhand | 0-40",
+      "link": "https://www.youtube.com/watch?v=m6om2SKfWCs",
+      "pubDate": "2026-12-20T08:00:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/m6om2SKfWCs/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "TAmYZhsqLy4",
+      "title": "Bahçeli Özgür Özel'in \"Keşke\" Çağrısını Duyar mı? Yeni Parti'nin Fon Raporundan Ne Çıkar?",
+      "link": "https://www.youtube.com/watch?v=TAmYZhsqLy4",
+      "pubDate": "2026-12-20T07:08:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TAmYZhsqLy4/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "NpCRb5BpPwg",
       "title": "Synthwave Hangout with VHS DREAMS - Ep. 107 - 12/19/2026 - Memory Design and Woren",
@@ -447,18 +423,6 @@
       "isShort": false
     },
     {
-      "id": "83U20_B4P98",
-      "title": "Süreci sabote etmek bu kadar kolay mı?  | Ruşen Çakır yorumluyor",
-      "link": "https://www.youtube.com/watch?v=83U20_B4P98",
-      "pubDate": "2026-12-19T09:00:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/83U20_B4P98/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "xRtQn1MQhPA",
       "title": "Süreci sabote etmek bu kadar kolay mı?",
       "link": "https://www.youtube.com/watch?v=xRtQn1MQhPA",
@@ -803,18 +767,6 @@
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "cr0SGakx6Y8",
-      "title": "\"Yattara mı, Alanzinho mu?\" | Can Önduygu ile Socrates Quiz #03 | Emre Gürkaynak",
-      "link": "https://www.youtube.com/watch?v=cr0SGakx6Y8",
-      "pubDate": "2026-12-18T10:00:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/cr0SGakx6Y8/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1499,6 +1451,18 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "vvp9Cudv1pQ",
+      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Music",
+      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
+      "pubDate": "2026-12-15T13:13:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3665,6 +3629,30 @@
   ],
   "shorts": [
     {
+      "id": "Uh1sF5IVCac",
+      "title": "Murat Zorlu: ''Fenerbahçe gerçeklerinde hiç olmamış bir şey...''",
+      "link": "https://www.youtube.com/shorts/Uh1sF5IVCac",
+      "pubDate": "2026-12-20T08:25:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Uh1sF5IVCac/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "uYRxWnR7nQQ",
+      "title": "Kadir İnanır’ın sinema emekçilerine desteği | Mazlum Vesek: \"Sendika aidatlarını üstlendi\" #shorts",
+      "link": "https://www.youtube.com/shorts/uYRxWnR7nQQ",
+      "pubDate": "2026-12-20T08:00:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uYRxWnR7nQQ/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "tt-pKyNNMzY",
       "title": "🌍 Balkon sefası eşliğinde futbol aşkı, evrensel #shorts",
       "link": "https://www.youtube.com/shorts/tt-pKyNNMzY",
@@ -4013,18 +4001,6 @@
       "isShort": true
     },
     {
-      "id": "pjhC7LsTiSk",
-      "title": "Medyascope ekibine sorduk: Şu an ne okuyorsunuz? #shorts",
-      "link": "https://www.youtube.com/shorts/pjhC7LsTiSk",
-      "pubDate": "2026-12-19T09:15:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pjhC7LsTiSk/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "6p6AIcupzPo",
       "title": "Türchen 19: Die Krippe | Learn German",
       "link": "https://www.youtube.com/shorts/6p6AIcupzPo",
@@ -4141,18 +4117,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "uzBfFzYxYdo",
-      "title": "Sercan Dikme: ''Antony için baş döndürücü bir teklif yapılırsa...''",
-      "link": "https://www.youtube.com/shorts/uzBfFzYxYdo",
-      "pubDate": "2026-12-18T16:00:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uzBfFzYxYdo/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
