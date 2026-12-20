@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:48:23.523385+00:00",
+  "generatedAt": "2026-12-20T17:01:15.847847+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "uXnbc4w-9OE",
+      "title": "Sports Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=uXnbc4w-9OE",
+      "pubDate": "2026-12-20T17:01:10.602208+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uXnbc4w-9OE/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "8vPHhBF7iJU",
       "title": "Maçtayız - Canlı Yayın",
@@ -26,6 +38,66 @@
     }
   ],
   "videos": [
+    {
+      "id": "aS6i4OxM8BU",
+      "title": "Tüm Lütfü Tellioğlu Anları (Şener Şen) | Türkiye'nin Stratejik Dehası: LÜTFÜ",
+      "link": "https://www.youtube.com/watch?v=aS6i4OxM8BU",
+      "pubDate": "2026-12-20T17:00:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/aS6i4OxM8BU/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ELHLli2he5I",
+      "title": "VW Tiguan 3 Rollover: 100-Hour Rebuild | Сложный кузовной ремонт за 100 часов",
+      "link": "https://www.youtube.com/watch?v=ELHLli2he5I",
+      "pubDate": "2026-12-20T17:00:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ELHLli2he5I/mqdefault.jpg",
+      "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
+      "channelName": "Arthur tussik",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "djphb_tKcUo",
+      "title": "US Castanet - Marsilya | MAÇ ÖZETİ | Fransa Kupası Son 64 Turu - 2026/2027",
+      "link": "https://www.youtube.com/watch?v=djphb_tKcUo",
+      "pubDate": "2026-12-20T16:57:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/djphb_tKcUo/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "r7HU_MQvopA",
+      "title": "Nottingham Forest - Everton | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "link": "https://www.youtube.com/watch?v=r7HU_MQvopA",
+      "pubDate": "2026-12-20T16:48:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/r7HU_MQvopA/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "UnNRNywHuCA",
+      "title": "Brighton - Ipswich Town | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "link": "https://www.youtube.com/watch?v=UnNRNywHuCA",
+      "pubDate": "2026-12-20T16:45:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UnNRNywHuCA/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "gvTSvdV4xys",
       "title": "Sunderland - Crystal Palace | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
@@ -56,18 +128,6 @@
       "link": "https://www.youtube.com/watch?v=rXXsn2ePwvk",
       "pubDate": "2026-12-20T15:33:33+00:00",
       "thumbnail": "https://i.ytimg.com/vi/rXXsn2ePwvk/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "XdwAm8WHItE",
-      "title": "Samsunspor - Gaziantep FK - Highlights/Özet | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=XdwAm8WHItE",
-      "pubDate": "2026-12-20T15:20:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XdwAm8WHItE/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -683,18 +743,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "mows0fpxskU",
-      "title": "Bunları Bi Sen Yola Getirirsin Eşkiya Bilo - Erkek Güzeli Sefil Bilo",
-      "link": "https://www.youtube.com/watch?v=mows0fpxskU",
-      "pubDate": "2026-12-18T17:00:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mows0fpxskU/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -3617,30 +3665,6 @@
       "isShort": true
     },
     {
-      "id": "CFJdAY1BzTY",
-      "title": "⚫️⚪️ Beşiktaşlı futbolcular, tribünleri selamladı! #shorts #beşiktaş",
-      "link": "https://www.youtube.com/shorts/CFJdAY1BzTY",
-      "pubDate": "2026-12-20T15:29:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CFJdAY1BzTY/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "x9mqMQhgJz0",
-      "title": "⚽ @mislicom ile maçın golleri! Myenty Abena, 89. dakikada takımına puanı getiriyor!",
-      "link": "https://www.youtube.com/shorts/x9mqMQhgJz0",
-      "pubDate": "2026-12-20T15:17:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/x9mqMQhgJz0/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "3Y8wqcTzD_o",
       "title": "Mustafa Öztürk: Allah adamı çarpar ama çarpmıyor",
       "link": "https://www.youtube.com/shorts/3Y8wqcTzD_o",
@@ -5497,18 +5521,6 @@
       "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
       "channelName": "Başka Sinema",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Sry6i50AHzs",
-      "title": "BMW. 3 hours and no problem. 3 часа и проблемы нет.",
-      "link": "https://www.youtube.com/shorts/Sry6i50AHzs",
-      "pubDate": "2026-11-15T17:00:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Sry6i50AHzs/mqdefault.jpg",
-      "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
-      "channelName": "Arthur tussik",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
