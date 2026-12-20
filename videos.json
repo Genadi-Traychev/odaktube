@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T07:31:14.976225+00:00",
+  "generatedAt": "2026-12-20T08:01:06.079860+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "NpCRb5BpPwg",
+      "title": "Synthwave Hangout with VHS DREAMS - Ep. 107 - 12/19/2026 - Memory Design and Woren",
+      "link": "https://www.youtube.com/watch?v=NpCRb5BpPwg",
+      "pubDate": "2026-12-20T06:26:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NpCRb5BpPwg/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "gCCrYJJ7e80",
+      "title": "Tayfun Kahraman’ın adalet çığlığı. Özel’den Bahçeli’ye erken seçim çağrısı. | Deniz Zeyrek",
+      "link": "https://www.youtube.com/watch?v=gCCrYJJ7e80",
+      "pubDate": "2026-12-20T06:00:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gCCrYJJ7e80/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "uqo5k_OlGMw",
       "title": "Yapay Zeka İle Sağlıkta Önemli Gelişmeler, Depremler ,Sİber Saldıırlar Avustralya",
@@ -287,18 +311,6 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "NpCRb5BpPwg",
-      "title": "Synthwave Hangout with VHS DREAMS - Ep. 107 - 12/19/2026 - Memory Design and Woren",
-      "link": "https://www.youtube.com/watch?v=NpCRb5BpPwg",
-      "pubDate": "2026-12-19T15:49:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NpCRb5BpPwg/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -1107,18 +1119,6 @@
       "isShort": false
     },
     {
-      "id": "v87bdNfcqwI",
-      "title": "Gürlek fon soruşturması ve Fatma Betül Kaya’dan bahsederken “O şahıs” dedi. | Deniz Zeyrek",
-      "link": "https://www.youtube.com/watch?v=v87bdNfcqwI",
-      "pubDate": "2026-12-17T04:00:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/v87bdNfcqwI/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "fhjnQooELmg",
       "title": "Cem Onat Kat & Yağmur Tüm & Ali Tüm / Tattoo Studio Live #13",
       "link": "https://www.youtube.com/watch?v=fhjnQooELmg",
@@ -1451,6 +1451,18 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "vvp9Cudv1pQ",
+      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Music",
+      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
+      "pubDate": "2026-12-15T13:13:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -4729,18 +4741,6 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Ui-SdjcXFgY",
-      "title": "ABD Kübalıları Türkiye'ye mi gönderecek?",
-      "link": "https://www.youtube.com/shorts/Ui-SdjcXFgY",
-      "pubDate": "2026-12-15T19:00:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ui-SdjcXFgY/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
