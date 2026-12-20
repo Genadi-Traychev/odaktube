@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T13:01:05.092100+00:00",
+  "generatedAt": "2026-12-20T13:31:10.337303+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,66 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "vvp9Cudv1pQ",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
+      "pubDate": "2026-12-20T13:31:10.336336+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-20T13:31:09.048127+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-20T13:31:08.874424+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "m0aMsAwAh1I",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=m0aMsAwAh1I",
+      "pubDate": "2026-12-20T13:31:08.586203+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/m0aMsAwAh1I/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-20T13:31:08.474142+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "8vPHhBF7iJU",
       "title": "Maçtayız - Canlı Yayın",
@@ -38,6 +98,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "l4SUUKvUGq8",
+      "title": "2027'ye Bitkin Giriyoruz! Kabine Değişecek Mi? & Sorunlu Krediler | Erdal Sağlam",
+      "link": "https://www.youtube.com/watch?v=l4SUUKvUGq8",
+      "pubDate": "2026-12-20T13:08:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/l4SUUKvUGq8/mqdefault.jpg",
+      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
+      "channelName": "Mesele Ekonomi",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "2fN8-6ckiCI",
       "title": "Türkiye’de belediyeleri kim yönetiyor? Yerel demokrasi neden işlemiyor? | Yeni Arayış",
@@ -142,18 +214,6 @@
       "thumbnail": "https://i.ytimg.com/vi/TAmYZhsqLy4/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "m0aMsAwAh1I",
-      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=m0aMsAwAh1I",
-      "pubDate": "2026-12-20T08:08:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/m0aMsAwAh1I/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1443,18 +1503,6 @@
       "isShort": false
     },
     {
-      "id": "vvp9Cudv1pQ",
-      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Music",
-      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
-      "pubDate": "2026-12-15T13:13:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "m3qm4kSoB1E",
       "title": "Cozy Glow | Elegant Chill House for Mindful Focus & Coding",
       "link": "https://www.youtube.com/watch?v=m3qm4kSoB1E",
@@ -1691,18 +1739,6 @@
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "OIUkd7pYFUE",
-      "title": "Ekonomide Çıpa Kalmadı! & KKM Geri Mi Dönüyor? | Erdal Sağlam",
-      "link": "https://www.youtube.com/watch?v=OIUkd7pYFUE",
-      "pubDate": "2026-12-13T12:10:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OIUkd7pYFUE/mqdefault.jpg",
-      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
-      "channelName": "Mesele Ekonomi",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
