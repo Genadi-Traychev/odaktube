@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:01:15.847847+00:00",
+  "generatedAt": "2026-12-20T17:31:13.038237+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -39,6 +39,30 @@
   ],
   "videos": [
     {
+      "id": "H1ZAxBV3Ob4",
+      "title": "Paris FC - Sochaux | MAÇ ÖZETİ | Fransa Kupası Son 64 Turu - 2026/2027",
+      "link": "https://www.youtube.com/watch?v=H1ZAxBV3Ob4",
+      "pubDate": "2026-12-20T17:12:54+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/H1ZAxBV3Ob4/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "IbZlC-kfx10",
+      "title": "\"VLAHOVIC SADECE GOLCÜ DEĞİL!\" | Beşiktaş 1-0 Çaykur Rizespor İlk Yarı Sonucu, Cerny, İlhan , Mithat",
+      "link": "https://www.youtube.com/watch?v=IbZlC-kfx10",
+      "pubDate": "2026-12-20T17:01:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/IbZlC-kfx10/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "aS6i4OxM8BU",
       "title": "Tüm Lütfü Tellioğlu Anları (Şener Şen) | Türkiye'nin Stratejik Dehası: LÜTFÜ",
       "link": "https://www.youtube.com/watch?v=aS6i4OxM8BU",
@@ -59,6 +83,18 @@
       "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
       "channelName": "Arthur tussik",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "cW7e5RoegP0",
+      "title": "Valenciennes - Lille | MAÇ ÖZETİ | Fransa Kupası Son 64 Turu - 2026/2027",
+      "link": "https://www.youtube.com/watch?v=cW7e5RoegP0",
+      "pubDate": "2026-12-20T16:59:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/cW7e5RoegP0/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -92,42 +128,6 @@
       "link": "https://www.youtube.com/watch?v=UnNRNywHuCA",
       "pubDate": "2026-12-20T16:45:36+00:00",
       "thumbnail": "https://i.ytimg.com/vi/UnNRNywHuCA/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "gvTSvdV4xys",
-      "title": "Sunderland - Crystal Palace | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=gvTSvdV4xys",
-      "pubDate": "2026-12-20T16:37:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gvTSvdV4xys/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "A49vowhvj3o",
-      "title": "ÖZET | Fenerbahçe Tarfin - Türk Telekom | Türkiye Sigorta Basketbol Süper Ligi",
-      "link": "https://www.youtube.com/watch?v=A49vowhvj3o",
-      "pubDate": "2026-12-20T15:34:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/A49vowhvj3o/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "rXXsn2ePwvk",
-      "title": "Iğdır FK - Vanspor FK  | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=rXXsn2ePwvk",
-      "pubDate": "2026-12-20T15:33:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/rXXsn2ePwvk/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -3605,6 +3605,66 @@
   ],
   "shorts": [
     {
+      "id": "dSKTGU1bgHs",
+      "title": "⚫️⚪️ Junior Olaitan’ın golünün ardından Beşiktaşlı futbolcuların yaşadığı sevinç! #shorts",
+      "link": "https://www.youtube.com/shorts/dSKTGU1bgHs",
+      "pubDate": "2026-12-20T17:18:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dSKTGU1bgHs/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "93l4eDUz4Tc",
+      "title": "\"300 liralık para transferinden terör örgütü üyeliği çıkardılar” | Furkan Karabay #shorts",
+      "link": "https://www.youtube.com/shorts/93l4eDUz4Tc",
+      "pubDate": "2026-12-20T17:15:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/93l4eDUz4Tc/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "ndBEGhcbCkk",
+      "title": "🎯 Sunderland, Kevin Danso'nun son dakikada attığı golle bir puanı kaptı #shorts",
+      "link": "https://www.youtube.com/shorts/ndBEGhcbCkk",
+      "pubDate": "2026-12-20T17:12:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ndBEGhcbCkk/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "PK-FK0dPAlY",
+      "title": "😤 Christos Tzolis, çok sert vuruyor! #shorts #arsenal",
+      "link": "https://www.youtube.com/shorts/PK-FK0dPAlY",
+      "pubDate": "2026-12-20T17:11:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PK-FK0dPAlY/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "SOyfbXeFbGk",
+      "title": "“Okan Hoca’nın talepleri artık iki hafta önceden farklı!”",
+      "link": "https://www.youtube.com/shorts/SOyfbXeFbGk",
+      "pubDate": "2026-12-20T17:00:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SOyfbXeFbGk/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "d2JmbA9Z42U",
       "title": "Yılbaşında 100 gram altın 15.000 €, bugün 11.000 € civarında",
       "link": "https://www.youtube.com/shorts/d2JmbA9Z42U",
@@ -3629,18 +3689,6 @@
       "isShort": true
     },
     {
-      "id": "R29JFIzenCU",
-      "title": "🤝 İki teknik direktör Vincenzo Italiano ve Recep Uçar, birbirlerine başarı diledi! #shorts",
-      "link": "https://www.youtube.com/shorts/R29JFIzenCU",
-      "pubDate": "2026-12-20T16:01:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/R29JFIzenCU/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "1BGP2LSvCwI",
       "title": "At Ekrem Bey'i Kaçırdı #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
       "link": "https://www.youtube.com/shorts/1BGP2LSvCwI",
@@ -3649,18 +3697,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "GKBl0etVBb8",
-      "title": "⚫️⚪️ Junior Olaitan’ın maç öncesi duası… #shorts #beşiktaş",
-      "link": "https://www.youtube.com/shorts/GKBl0etVBb8",
-      "pubDate": "2026-12-20T15:44:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GKBl0etVBb8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -3817,18 +3853,6 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "uYRxWnR7nQQ",
-      "title": "Kadir İnanır’ın sinema emekçilerine desteği | Mazlum Vesek: \"Sendika aidatlarını üstlendi\" #shorts",
-      "link": "https://www.youtube.com/shorts/uYRxWnR7nQQ",
-      "pubDate": "2026-12-20T08:00:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uYRxWnR7nQQ/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4085,18 +4109,6 @@
       "isShort": true
     },
     {
-      "id": "AtQS8OAxDhc",
-      "title": "Murat Aşık: ''Fenerbahçe yorucu bir takım.''",
-      "link": "https://www.youtube.com/shorts/AtQS8OAxDhc",
-      "pubDate": "2026-12-19T10:19:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/AtQS8OAxDhc/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "dwLDk8WIXxg",
       "title": "“Sara Galatasaray’da hiç 10 numara oynamamış olsaydı bu kadar eleştirilmezdi!”",
       "link": "https://www.youtube.com/shorts/dwLDk8WIXxg",
@@ -4164,18 +4176,6 @@
       "thumbnail": "https://i.ytimg.com/vi/D-2kDSH3q0o/mqdefault.jpg",
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "eNpWcNegT7o",
-      "title": "“Alanyaspor maçının ardından zemin tekrar yenilenecek!”",
-      "link": "https://www.youtube.com/shorts/eNpWcNegT7o",
-      "pubDate": "2026-12-19T08:00:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/eNpWcNegT7o/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
       "category": "Spor",
       "isLive": false,
       "isShort": true
