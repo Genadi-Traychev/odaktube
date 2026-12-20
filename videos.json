@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:01:06.691951+00:00",
+  "generatedAt": "2026-12-20T09:30:58.214688+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "tXnG-Ke4_pY",
+      "title": "Bazı muhalif liderlerin Ekrem İmamoğlu takıntısı | Ruşen Çakır yorumluyor",
+      "link": "https://www.youtube.com/watch?v=tXnG-Ke4_pY",
+      "pubDate": "2026-12-20T09:00:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tXnG-Ke4_pY/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "KEtHscGNRD0",
+      "title": "Bazı muhalif liderlerin Ekrem İmamoğlu takıntısı",
+      "link": "https://www.youtube.com/watch?v=KEtHscGNRD0",
+      "pubDate": "2026-12-20T09:00:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KEtHscGNRD0/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "TAmYZhsqLy4",
       "title": "Bahçeli Özgür Özel'in \"Keşke\" Çağrısını Duyar mı? Yeni Parti'nin Fon Raporundan Ne Çıkar?",
@@ -1246,18 +1270,6 @@
       "thumbnail": "https://i.ytimg.com/vi/S2cxurkI9Uc/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "vvK3K8O963A",
-      "title": "S-400 ve F-35'ler konusunda kafası karışıklar için kılavuz | Sinan Ülgen ile söyleşi",
-      "link": "https://www.youtube.com/watch?v=vvK3K8O963A",
-      "pubDate": "2026-12-16T14:00:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vvK3K8O963A/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3629,6 +3641,18 @@
   ],
   "shorts": [
     {
+      "id": "e_EfX6lviM8",
+      "title": "Türchen 20: Die Christmette | Learn German",
+      "link": "https://www.youtube.com/shorts/e_EfX6lviM8",
+      "pubDate": "2026-12-20T09:00:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/e_EfX6lviM8/mqdefault.jpg",
+      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
+      "channelName": "Learn German",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "Uh1sF5IVCac",
       "title": "Murat Zorlu: ''Fenerbahçe gerçeklerinde hiç olmamış bir şey...''",
       "link": "https://www.youtube.com/shorts/Uh1sF5IVCac",
@@ -3937,18 +3961,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "oLkPPQCVdOQ",
-      "title": "Hrant Dink cinayetinde kamera kayıtlarına ne oldu? #shorts",
-      "link": "https://www.youtube.com/shorts/oLkPPQCVdOQ",
-      "pubDate": "2026-12-19T11:15:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/oLkPPQCVdOQ/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5029,18 +5041,6 @@
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "9Cfk9L1a2ZU",
-      "title": "Türchen 13: Weihnachtslieder | Learn German",
-      "link": "https://www.youtube.com/shorts/9Cfk9L1a2ZU",
-      "pubDate": "2026-12-13T09:00:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9Cfk9L1a2ZU/mqdefault.jpg",
-      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
-      "channelName": "Learn German",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
