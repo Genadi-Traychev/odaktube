@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:30:56.017461+00:00",
+  "generatedAt": "2026-12-20T12:01:24.979722+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "8vPHhBF7iJU",
+      "title": "Maçtayız - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=8vPHhBF7iJU",
+      "pubDate": "2026-12-20T12:01:22.712090+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8vPHhBF7iJU/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "IbZlC-kfx10",
       "title": "Sports Digitale - Canlı Yayın",
@@ -26,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "pTbBRhceyno",
+      "title": "Başakşehir - Erzurumspor | Galatasaray - Alanyaspor | Tartışmalı Pozisyonlar | Trio",
+      "link": "https://www.youtube.com/watch?v=pTbBRhceyno",
+      "pubDate": "2026-12-20T11:51:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pTbBRhceyno/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "SQyBs-eoXiE",
       "title": "Unrushed Hour: Meditative Sounds from Around the World with Gülnihal",
@@ -284,30 +308,6 @@
       "link": "https://www.youtube.com/watch?v=WeorSXEuRLM",
       "pubDate": "2026-12-19T18:56:53+00:00",
       "thumbnail": "https://i.ytimg.com/vi/WeorSXEuRLM/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "D3sX2MbMQPM",
-      "title": "Fatih Karagümrük - Bodrum FK | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=D3sX2MbMQPM",
-      "pubDate": "2026-12-19T18:51:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/D3sX2MbMQPM/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "nYuANk7HI44",
-      "title": "ÖZET | Yukatel Denizli Basket - Pizzabulls Bordo Bandırma | Türkiye Sigorta Basketbol Süper Ligi",
-      "link": "https://www.youtube.com/watch?v=nYuANk7HI44",
-      "pubDate": "2026-12-19T18:36:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nYuANk7HI44/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -1006,18 +1006,6 @@
       "thumbnail": "https://i.ytimg.com/vi/n2_leXSq1ik/mqdefault.jpg",
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "uOR5LW8gDzU",
-      "title": "ITALIANO VE REIS'İN ZOR KARARI | Vlahovic, Franculino, Greenwood’un Rolü, Batrakov & Barış Alper",
-      "link": "https://www.youtube.com/watch?v=uOR5LW8gDzU",
-      "pubDate": "2026-12-17T15:14:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uOR5LW8gDzU/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -1738,18 +1726,6 @@
       "thumbnail": "https://i.ytimg.com/vi/kuo1xwwkL6g/mqdefault.jpg",
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "fPnKXbWA7zQ",
-      "title": "Ne Liste Açıklandı ne Kavcıoğlu'nun İfadesi Alındı : Fondan Bize Kalan #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=fPnKXbWA7zQ",
-      "pubDate": "2026-12-13T08:09:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fPnKXbWA7zQ/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3628,6 +3604,30 @@
     }
   ],
   "shorts": [
+    {
+      "id": "B5_Tkjw6_eA",
+      "title": "İkili hukuk, ikili finans, ikili bütçe: Fon krizinin gösterdiği gerçeği Bahadır Özgür, anlatıyor",
+      "link": "https://www.youtube.com/shorts/B5_Tkjw6_eA",
+      "pubDate": "2026-12-20T11:40:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/B5_Tkjw6_eA/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "IU4m94vyOCU",
+      "title": "👀 Franco Tongya, kale önünde Çağlar Söyüncü'yle baş başa kaldığı pozisyondan faydalanamıyor!",
+      "link": "https://www.youtube.com/shorts/IU4m94vyOCU",
+      "pubDate": "2026-12-20T11:35:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/IU4m94vyOCU/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "PJfxYB63wiI",
       "title": "\"İmamoğlu'nun diploma hamlesini görünce 'Helal olsun' dedim\" | Şaban Sevinç | Konuşmazsak Olmaz",
