@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:01:05.907707+00:00",
+  "generatedAt": "2026-12-20T10:30:53.280283+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "_om1SgBX1bE",
+      "title": "Türkiye’de gazetecilik nereye gidiyor? | Savaşlar, medya ve tanıklık | Bertan Ayduk anlattı",
+      "link": "https://www.youtube.com/watch?v=_om1SgBX1bE",
+      "pubDate": "2026-12-20T10:00:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_om1SgBX1bE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "g05IqLbF954",
+      "title": "NBA’i NBA Yapan Sözleşme: Salary Cap I NBA Mitleri S2B9",
+      "link": "https://www.youtube.com/watch?v=g05IqLbF954",
+      "pubDate": "2026-12-20T10:00:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/g05IqLbF954/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "tXnG-Ke4_pY",
       "title": "Bazı muhalif liderlerin Ekrem İmamoğlu takıntısı | Ruşen Çakır yorumluyor",
@@ -359,18 +383,6 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "409GsdzT1P8",
-      "title": "\"AKP'ye teslim olanlara ömür boyu selam vermeyeceğiz\" | Suat Özçağdaş | Konuşmazsak Olmaz",
-      "link": "https://www.youtube.com/watch?v=409GsdzT1P8",
-      "pubDate": "2026-12-19T12:00:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/409GsdzT1P8/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -4141,18 +4153,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "mR5mm3m0JmM",
-      "title": "🗯️ “Alperen, en iyi 15’e girdi!” | #shorts",
-      "link": "https://www.youtube.com/shorts/mR5mm3m0JmM",
-      "pubDate": "2026-12-18T15:27:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mR5mm3m0JmM/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
