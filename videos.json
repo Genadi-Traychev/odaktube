@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:29:44.408817+00:00",
+  "generatedAt": "2026-12-20T14:30:58.454168+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "ByMO4JfC9Gg",
+      "title": "İstanbulspor - Sivasspor | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=ByMO4JfC9Gg",
+      "pubDate": "2026-12-20T14:19:47+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ByMO4JfC9Gg/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "XyfxrMFjtmE",
+      "title": "ÖZET | TOFAŞ - Glint Çayırova Belediyesi | Türkiye Sigorta Basketbol Süper Ligi",
+      "link": "https://www.youtube.com/watch?v=XyfxrMFjtmE",
+      "pubDate": "2026-12-20T14:17:58+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XyfxrMFjtmE/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "XoJMhYwiNXk",
       "title": "Bir Fatih Bir Atatürk. BAŞKA DEHA GELMEMİŞ | Deniz Zeyrek - Celal Şengör - Bülent Özükan",
@@ -315,18 +339,6 @@
       "isShort": false
     },
     {
-      "id": "bDykQUyYzFY",
-      "title": "Liverpool - Tottenham | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=bDykQUyYzFY",
-      "pubDate": "2026-12-19T20:26:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bDykQUyYzFY/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "djleHB2vQbo",
       "title": "Galatasaray her değişiklikle daha geriye gitti.",
       "link": "https://www.youtube.com/watch?v=djleHB2vQbo",
@@ -358,18 +370,6 @@
       "thumbnail": "https://i.ytimg.com/vi/iG9XRdFqRc4/mqdefault.jpg",
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "4dBcD3PLZbk",
-      "title": "Galatasaray - Alanyaspor Maç Sonu Teknik Direktör Uğur Uçar'ın Açıklamaları",
-      "link": "https://www.youtube.com/watch?v=4dBcD3PLZbk",
-      "pubDate": "2026-12-19T18:56:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4dBcD3PLZbk/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -3605,6 +3605,18 @@
   ],
   "shorts": [
     {
+      "id": "q5h3Mf-Zxek",
+      "title": "⚽ @mislicom ile maçın golü! Salih Uçan, klas vuruşla takımına galibiyeti getiren golü buluyor!",
+      "link": "https://www.youtube.com/shorts/q5h3Mf-Zxek",
+      "pubDate": "2026-12-20T14:22:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/q5h3Mf-Zxek/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "3tf60cyONOk",
       "title": "Kolay Gelsin Hiç Rahatsız Olmayın #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
       "link": "https://www.youtube.com/shorts/3tf60cyONOk",
@@ -3766,18 +3778,6 @@
       "link": "https://www.youtube.com/shorts/tt-pKyNNMzY",
       "pubDate": "2026-12-19T20:48:22+00:00",
       "thumbnail": "https://i.ytimg.com/vi/tt-pKyNNMzY/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "z1VIspE0TL8",
-      "title": "Yukatel Denizli Basket forması giyen Egemen Güven, muhabirimiz Egemen Güven'in sorularını yanıtladı",
-      "link": "https://www.youtube.com/shorts/z1VIspE0TL8",
-      "pubDate": "2026-12-19T20:44:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/z1VIspE0TL8/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
