@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:30:58.665003+00:00",
+  "generatedAt": "2026-12-20T13:01:05.092100+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -1007,18 +1007,6 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "uvdg8bTgADc",
-      "title": "Tera'cılar Fatma Betül'le Hido'yu Ayırmamışlar | Şahap Kavcıoğlu Koruma Altında mı? Asıl Mesele",
-      "link": "https://www.youtube.com/watch?v=uvdg8bTgADc",
-      "pubDate": "2026-12-17T14:53:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uvdg8bTgADc/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3604,6 +3592,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "q2MGZsB2pts",
+      "title": "Hapisteki foncular isim veriyor",
+      "link": "https://www.youtube.com/shorts/q2MGZsB2pts",
+      "pubDate": "2026-12-20T12:40:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/q2MGZsB2pts/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "VeoLme7CwiQ",
       "title": "Ruşen Çakır: “Hrant Dink'i göstere göstere tehdit ettiler ve yine göstere göstere vurdular\" #shorts",
