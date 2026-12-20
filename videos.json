@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:01:21.194778+00:00",
+  "generatedAt": "2026-12-20T19:31:14.600729+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -21,18 +21,6 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "uXnbc4w-9OE",
-      "title": "Sports Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=uXnbc4w-9OE",
-      "pubDate": "2026-12-20T19:01:19.970621+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uXnbc4w-9OE/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": true,
       "isShort": false
     },
@@ -99,6 +87,30 @@
   ],
   "videos": [
     {
+      "id": "rNiAgnChsIE",
+      "title": "Beşiktaş - Çaykur Rizespor Maç Sonu Teknik Direktör Recep Uçar'ın Açıklamaları",
+      "link": "https://www.youtube.com/watch?v=rNiAgnChsIE",
+      "pubDate": "2026-12-20T19:24:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/rNiAgnChsIE/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "XnVV9_ruzqs",
+      "title": "Beşiktaş - Çaykur Rizespor Maç Sonu Teknik Direktör Vincenzo Italiano'nun Açıklamaları",
+      "link": "https://www.youtube.com/watch?v=XnVV9_ruzqs",
+      "pubDate": "2026-12-20T19:21:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XnVV9_ruzqs/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "DExjg6r5Lns",
       "title": "Italiano son 4 yıldır uyuyan devi uyandırdı. #besiktas",
       "link": "https://www.youtube.com/watch?v=DExjg6r5Lns",
@@ -140,30 +152,6 @@
       "link": "https://www.youtube.com/watch?v=Y5VB2-m8JZA",
       "pubDate": "2026-12-20T18:17:51+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Y5VB2-m8JZA/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "vDETioC1AGg",
-      "title": "ÖZET | Anadolu Efes - Bahçeşehir Koleji | Türkiye Sigorta Basketbol Süper Ligi",
-      "link": "https://www.youtube.com/watch?v=vDETioC1AGg",
-      "pubDate": "2026-12-20T18:06:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vDETioC1AGg/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "RT7ref334Oo",
-      "title": "Lyon - Nancy | MAÇ ÖZETİ | Fransa Kupası Son 64 Turu - 2026/2027",
-      "link": "https://www.youtube.com/watch?v=RT7ref334Oo",
-      "pubDate": "2026-12-20T18:00:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/RT7ref334Oo/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -803,6 +791,18 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "uXnbc4w-9OE",
+      "title": "BEŞİKTAŞ - ÇAYKUR RİZESPOR MAÇ SONU CANLI | Bora Beyzade, Sercan Dikme, Fırat Günayer, Berkay Tokgöz",
+      "link": "https://www.youtube.com/watch?v=uXnbc4w-9OE",
+      "pubDate": "2026-12-18T15:42:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uXnbc4w-9OE/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3629,6 +3629,18 @@
   ],
   "shorts": [
     {
+      "id": "J_yfEVx7Sls",
+      "title": "“Galatasaray’ın 60-75 dakikaları arasında sürekli yaşadığı bir kriz var!”",
+      "link": "https://www.youtube.com/shorts/J_yfEVx7Sls",
+      "pubDate": "2026-12-20T19:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/J_yfEVx7Sls/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "cpILdtKiBxE",
       "title": "2 Aile Arasında’da ürün yerleştirmenin dozu kaçtı mı? #shorts",
       "link": "https://www.youtube.com/shorts/cpILdtKiBxE",
@@ -4174,18 +4186,6 @@
       "link": "https://www.youtube.com/shorts/9ykKPZvaC38",
       "pubDate": "2026-12-19T11:00:04+00:00",
       "thumbnail": "https://i.ytimg.com/vi/9ykKPZvaC38/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "dwLDk8WIXxg",
-      "title": "“Sara Galatasaray’da hiç 10 numara oynamamış olsaydı bu kadar eleştirilmezdi!”",
-      "link": "https://www.youtube.com/shorts/dwLDk8WIXxg",
-      "pubDate": "2026-12-19T10:00:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dwLDk8WIXxg/mqdefault.jpg",
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
