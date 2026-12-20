@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:50:00.238726+00:00",
+  "generatedAt": "2026-12-20T19:01:21.194778+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,78 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "vvp9Cudv1pQ",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
+      "pubDate": "2026-12-20T19:01:20.629077+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "uXnbc4w-9OE",
+      "title": "Sports Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=uXnbc4w-9OE",
+      "pubDate": "2026-12-20T19:01:19.970621+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uXnbc4w-9OE/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-20T19:01:19.043410+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-20T19:01:18.899812+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "m0aMsAwAh1I",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=m0aMsAwAh1I",
+      "pubDate": "2026-12-20T19:01:18.584885+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/m0aMsAwAh1I/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-20T19:01:18.406852+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "8vPHhBF7iJU",
       "title": "Maçtayız - Canlı Yayın",
@@ -26,6 +98,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "DExjg6r5Lns",
+      "title": "Italiano son 4 yıldır uyuyan devi uyandırdı. #besiktas",
+      "link": "https://www.youtube.com/watch?v=DExjg6r5Lns",
+      "pubDate": "2026-12-20T18:55:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DExjg6r5Lns/mqdefault.jpg",
+      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
+      "channelName": "Mert Aydın Spor TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "oPFXZsjA-Sg",
+      "title": "KAÇAN FIRSATLAR! | GALATASARAY 1-1 ALANYASPOR | DAKİKA DAKİKA ANALİZ",
+      "link": "https://www.youtube.com/watch?v=oPFXZsjA-Sg",
+      "pubDate": "2026-12-20T18:45:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/oPFXZsjA-Sg/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "ZPW7rx7AY_M",
       "title": "Muğlaspor - Keçiörengücü | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
@@ -707,18 +803,6 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "uXnbc4w-9OE",
-      "title": "BEŞİKTAŞ - ÇAYKUR RİZESPOR MAÇ SONU CANLI | Bora Beyzade, Sercan Dikme, Fırat Günayer, Berkay Tokgöz",
-      "link": "https://www.youtube.com/watch?v=uXnbc4w-9OE",
-      "pubDate": "2026-12-18T15:42:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uXnbc4w-9OE/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1455,18 +1539,6 @@
       "isShort": false
     },
     {
-      "id": "vvp9Cudv1pQ",
-      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Music",
-      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
-      "pubDate": "2026-12-15T13:13:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "m3qm4kSoB1E",
       "title": "Cozy Glow | Elegant Chill House for Mindful Focus & Coding",
       "link": "https://www.youtube.com/watch?v=m3qm4kSoB1E",
@@ -1667,18 +1739,6 @@
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "9HZvxSv2R60",
-      "title": "Fenerbahçe, Salah’ın arkasındaki madeni devre arasında fark etti.",
-      "link": "https://www.youtube.com/watch?v=9HZvxSv2R60",
-      "pubDate": "2026-12-13T19:13:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9HZvxSv2R60/mqdefault.jpg",
-      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
-      "channelName": "Mert Aydın Spor TV",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -4645,18 +4705,6 @@
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "0l14VSLXoZs",
-      "title": "\"PERFORMANS VEREBİLMESİ İÇİN BİRBİRILERİNİ TANIYAN OYUNCULARI SAHAYA SÜRMEK GEREKİR\"",
-      "link": "https://www.youtube.com/shorts/0l14VSLXoZs",
-      "pubDate": "2026-12-17T06:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0l14VSLXoZs/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
