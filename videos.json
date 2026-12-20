@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:01:11.233164+00:00",
+  "generatedAt": "2026-12-20T16:48:23.523385+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -23,21 +23,21 @@
       "category": "Spor",
       "isLive": true,
       "isShort": false
-    },
-    {
-      "id": "IbZlC-kfx10",
-      "title": "Sports Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=IbZlC-kfx10",
-      "pubDate": "2026-12-19T18:31:04.078320+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/IbZlC-kfx10/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "gvTSvdV4xys",
+      "title": "Sunderland - Crystal Palace | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "link": "https://www.youtube.com/watch?v=gvTSvdV4xys",
+      "pubDate": "2026-12-20T16:37:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gvTSvdV4xys/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "A49vowhvj3o",
       "title": "ÖZET | Fenerbahçe Tarfin - Türk Telekom | Türkiye Sigorta Basketbol Süper Ligi",
@@ -303,18 +303,6 @@
       "isShort": false
     },
     {
-      "id": "mc5cGOPZvP0",
-      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=mc5cGOPZvP0",
-      "pubDate": "2026-12-19T22:00:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mc5cGOPZvP0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Tg7kncSnUcE",
       "title": "Tayfun Kahraman'ın İsyanı: \"Beni Öldürmeye Çalıştığınızı Biliyorum\" #VerManşeti",
       "link": "https://www.youtube.com/watch?v=Tg7kncSnUcE",
@@ -424,7 +412,7 @@
     },
     {
       "id": "pObC3g4s0y0",
-      "title": "Brentford-Newcastle, Bayern Tesislerinde Olay, Umtiti İçini Döktü, Lazio | Gol Yağmuru #14",
+      "title": "Newcastle'in Dönüşü, Bayern Tesislerinde Olay, Mame Mor Faye, Regensburg | Gol Yağmuru #14",
       "link": "https://www.youtube.com/watch?v=pObC3g4s0y0",
       "pubDate": "2026-12-19T16:02:57+00:00",
       "thumbnail": "https://i.ytimg.com/vi/pObC3g4s0y0/mqdefault.jpg",
@@ -1535,18 +1523,6 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "a8dYwRUOIPg",
-      "title": "Almanya'da Kira Reformu Geliyor! Yüksek Kira İsteyene Ceza... | 14 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=a8dYwRUOIPg",
-      "pubDate": "2026-12-14T18:47:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/a8dYwRUOIPg/mqdefault.jpg",
-      "channelId": "UCMPlontdgRVRzTp47rOef2g",
-      "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3581,6 +3557,42 @@
   ],
   "shorts": [
     {
+      "id": "d2JmbA9Z42U",
+      "title": "Yılbaşında 100 gram altın 15.000 €, bugün 11.000 € civarında",
+      "link": "https://www.youtube.com/shorts/d2JmbA9Z42U",
+      "pubDate": "2026-12-20T16:21:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/d2JmbA9Z42U/mqdefault.jpg",
+      "channelId": "UCMPlontdgRVRzTp47rOef2g",
+      "channelName": "Oktan Erdikmen",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "m1PHZsBhDMM",
+      "title": "Suat Özçağdaş: \"Seçimi kazanır, aslanlar gibi iktidarı devralırız!\" #shorts",
+      "link": "https://www.youtube.com/shorts/m1PHZsBhDMM",
+      "pubDate": "2026-12-20T16:15:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/m1PHZsBhDMM/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "R29JFIzenCU",
+      "title": "🤝 İki teknik direktör Vincenzo Italiano ve Recep Uçar, birbirlerine başarı diledi! #shorts",
+      "link": "https://www.youtube.com/shorts/R29JFIzenCU",
+      "pubDate": "2026-12-20T16:01:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/R29JFIzenCU/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "1BGP2LSvCwI",
       "title": "At Ekrem Bey'i Kaçırdı #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
       "link": "https://www.youtube.com/shorts/1BGP2LSvCwI",
@@ -3622,30 +3634,6 @@
       "link": "https://www.youtube.com/shorts/x9mqMQhgJz0",
       "pubDate": "2026-12-20T15:17:03+00:00",
       "thumbnail": "https://i.ytimg.com/vi/x9mqMQhgJz0/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "rwsl9oKAEXE",
-      "title": "⚽ @mislicom ile maçın golleri! 🔴⚪ Afonso Sousa'dan enfes vuruş!",
-      "link": "https://www.youtube.com/shorts/rwsl9oKAEXE",
-      "pubDate": "2026-12-20T14:59:47+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/rwsl9oKAEXE/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "6Vj9wbJlb1A",
-      "title": "⚫️⚪️ Fabio Miretti, mücadele öncesinde zeminde! #shorts #beşiktaş",
-      "link": "https://www.youtube.com/shorts/6Vj9wbJlb1A",
-      "pubDate": "2026-12-20T14:51:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6Vj9wbJlb1A/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
