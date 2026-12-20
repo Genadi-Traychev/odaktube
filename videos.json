@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:31:13.038237+00:00",
+  "generatedAt": "2026-12-20T18:01:04.301714+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "uXnbc4w-9OE",
-      "title": "Sports Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=uXnbc4w-9OE",
-      "pubDate": "2026-12-20T17:01:10.602208+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uXnbc4w-9OE/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "8vPHhBF7iJU",
       "title": "Maçtayız - Canlı Yayın",
@@ -38,6 +26,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "JkYQd4MXbdU",
+      "title": "Orkun Kökçü & Vlahovic İş Birliği Golü Getirdi! | Beşiktaş - Çaykur Rizespor | Trendyol Süper Lig",
+      "link": "https://www.youtube.com/watch?v=JkYQd4MXbdU",
+      "pubDate": "2026-12-20T17:51:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/JkYQd4MXbdU/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ywsHHHbEX14",
+      "title": "⚫⚪ Junior Olaitan ceza sahası dışından klas bir golle ağları buluyor! | Beşiktaş - Çaykur Rizespor",
+      "link": "https://www.youtube.com/watch?v=ywsHHHbEX14",
+      "pubDate": "2026-12-20T17:51:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ywsHHHbEX14/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "m523ck-AJTM",
+      "title": "Sable - Rennes | MAÇ ÖZETİ | Fransa Kupası Son 64 Turu - 2026/2027",
+      "link": "https://www.youtube.com/watch?v=m523ck-AJTM",
+      "pubDate": "2026-12-20T17:48:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/m523ck-AJTM/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "H1ZAxBV3Ob4",
       "title": "Paris FC - Sochaux | MAÇ ÖZETİ | Fransa Kupası Son 64 Turu - 2026/2027",
@@ -83,54 +107,6 @@
       "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
       "channelName": "Arthur tussik",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "cW7e5RoegP0",
-      "title": "Valenciennes - Lille | MAÇ ÖZETİ | Fransa Kupası Son 64 Turu - 2026/2027",
-      "link": "https://www.youtube.com/watch?v=cW7e5RoegP0",
-      "pubDate": "2026-12-20T16:59:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/cW7e5RoegP0/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "djphb_tKcUo",
-      "title": "US Castanet - Marsilya | MAÇ ÖZETİ | Fransa Kupası Son 64 Turu - 2026/2027",
-      "link": "https://www.youtube.com/watch?v=djphb_tKcUo",
-      "pubDate": "2026-12-20T16:57:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/djphb_tKcUo/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "r7HU_MQvopA",
-      "title": "Nottingham Forest - Everton | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=r7HU_MQvopA",
-      "pubDate": "2026-12-20T16:48:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/r7HU_MQvopA/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "UnNRNywHuCA",
-      "title": "Brighton - Ipswich Town | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=UnNRNywHuCA",
-      "pubDate": "2026-12-20T16:45:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UnNRNywHuCA/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -495,18 +471,6 @@
       "isShort": false
     },
     {
-      "id": "DA5kJikN9A0",
-      "title": "''MALİ AÇIDAN EN GÜÇLÜ OLMAN LAZIM'' | Kasımpaşa Beraberliği, Maltepe Projesi, Seçim, Amatör Şubeler",
-      "link": "https://www.youtube.com/watch?v=DA5kJikN9A0",
-      "pubDate": "2026-12-19T11:49:47+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DA5kJikN9A0/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "H-wpucdlAh8",
       "title": "Fenerbahçe Hata Yapmıyor, Beşiktaş'ta Çare Transfer mi?, İstikrarsız Anadolu Efes | EuroStep #13",
       "link": "https://www.youtube.com/watch?v=H-wpucdlAh8",
@@ -755,6 +719,18 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "uXnbc4w-9OE",
+      "title": "BEŞİKTAŞ - ÇAYKUR RİZESPOR MAÇ SONU CANLI | Bora Beyzade, Sercan Dikme, Fırat Günayer, Berkay Tokgöz",
+      "link": "https://www.youtube.com/watch?v=uXnbc4w-9OE",
+      "pubDate": "2026-12-18T15:42:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uXnbc4w-9OE/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3605,6 +3581,30 @@
   ],
   "shorts": [
     {
+      "id": "a9xMxXHQ0NQ",
+      "title": "\"BU MAÇ EREN ÜZERİNDEN OKUNUR MU? AYIP ETMİŞ OLURUZ YANİ\"",
+      "link": "https://www.youtube.com/shorts/a9xMxXHQ0NQ",
+      "pubDate": "2026-12-20T17:34:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/a9xMxXHQ0NQ/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "y0rCmXMCLwg",
+      "title": "⚫️⚪️ Beşiktaş tribünleri, oldukça coşkulu! #shorts #beşiktaş",
+      "link": "https://www.youtube.com/shorts/y0rCmXMCLwg",
+      "pubDate": "2026-12-20T17:30:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/y0rCmXMCLwg/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "dSKTGU1bgHs",
       "title": "⚫️⚪️ Junior Olaitan’ın golünün ardından Beşiktaşlı futbolcuların yaşadığı sevinç! #shorts",
       "link": "https://www.youtube.com/shorts/dSKTGU1bgHs",
@@ -4669,18 +4669,6 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "hgQbkHAHmGA",
-      "title": "\"BAŞARISIZLIKLARI İLLA Kİ BİR DIŞ FAKTÖRE BAĞLIYORLAR VE BU KONUDA BAŞARILILAR\"",
-      "link": "https://www.youtube.com/shorts/hgQbkHAHmGA",
-      "pubDate": "2026-12-16T19:00:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hgQbkHAHmGA/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
