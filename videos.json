@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:01:08.705181+00:00",
+  "generatedAt": "2026-12-20T20:30:56.168271+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "_aFQ5gq-lKY",
+      "title": "YOL KAZASI! | Galatasaray - Alanyaspor Maç Sonu, Nereye Transfer Gelebilir?",
+      "link": "https://www.youtube.com/watch?v=_aFQ5gq-lKY",
+      "pubDate": "2026-12-20T20:00:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_aFQ5gq-lKY/mqdefault.jpg",
+      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
+      "channelName": "Saha İçi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "HCpsTfv2Am0",
       "title": "@katielynnesharbaugh covers \"Closing Time\" by @Semisonicband",
@@ -1774,18 +1786,6 @@
       "channelId": "UCxgAuX3XZROujMmGphN_scA",
       "channelName": "Mark Tilbury",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "iI4eCzd6g3g",
-      "title": "SÜPER LİG'DE KRİTİK HAFTA! | Eyüp - GS, FB - TS, ANTEP- BJK MAÇ ÖNÜ!",
-      "link": "https://www.youtube.com/watch?v=iI4eCzd6g3g",
-      "pubDate": "2026-12-11T23:33:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/iI4eCzd6g3g/mqdefault.jpg",
-      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
-      "channelName": "Saha İçi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3592,6 +3592,18 @@
   ],
   "shorts": [
     {
+      "id": "skSzoWDYtVk",
+      "title": "@katielynnesharbaugh covers \"Closing Time\" by @Semisonicband",
+      "link": "https://www.youtube.com/shorts/skSzoWDYtVk",
+      "pubDate": "2026-12-20T20:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/skSzoWDYtVk/mqdefault.jpg",
+      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
+      "channelName": "Sofar Sounds",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "J_yfEVx7Sls",
       "title": "“Galatasaray’ın 60-75 dakikaları arasında sürekli yaşadığı bir kriz var!”",
       "link": "https://www.youtube.com/shorts/J_yfEVx7Sls",
@@ -4895,18 +4907,6 @@
       "thumbnail": "https://i.ytimg.com/vi/1SGYzL1VXGM/mqdefault.jpg",
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "0IK5BFmAheA",
-      "title": "@piri-io gets vulnerable about how her relationship ended and what it meant for their music.",
-      "link": "https://www.youtube.com/shorts/0IK5BFmAheA",
-      "pubDate": "2026-12-14T17:00:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0IK5BFmAheA/mqdefault.jpg",
-      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
-      "channelName": "Sofar Sounds",
       "category": "Müzik",
       "isLive": false,
       "isShort": true
