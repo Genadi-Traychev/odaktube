@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T13:31:10.337303+00:00",
+  "generatedAt": "2026-12-20T14:01:07.957872+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,66 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "vvp9Cudv1pQ",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
-      "pubDate": "2026-12-20T13:31:10.336336+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "GQ6t0cq2n2c",
-      "title": "ARZU FİLM - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
-      "pubDate": "2026-12-20T13:31:09.048127+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "i7UpPgxfZZ8",
-      "title": "beIN SPORTS Türkiye - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
-      "pubDate": "2026-12-20T13:31:08.874424+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "m0aMsAwAh1I",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=m0aMsAwAh1I",
-      "pubDate": "2026-12-20T13:31:08.586203+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/m0aMsAwAh1I/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "qlxf_LuCQxU",
-      "title": "NOTE. - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
-      "pubDate": "2026-12-20T13:31:08.474142+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "8vPHhBF7iJU",
       "title": "Maçtayız - Canlı Yayın",
@@ -98,6 +38,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "XoJMhYwiNXk",
+      "title": "Bir Fatih Bir Atatürk. BAŞKA DEHA GELMEMİŞ | Deniz Zeyrek - Celal Şengör - Bülent Özükan",
+      "link": "https://www.youtube.com/watch?v=XoJMhYwiNXk",
+      "pubDate": "2026-12-20T14:00:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XoJMhYwiNXk/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "dO9mf428Yuc",
+      "title": "Gençlerbirliği - Çorum FK - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=dO9mf428Yuc",
+      "pubDate": "2026-12-20T13:51:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dO9mf428Yuc/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "2BOw1SnRIOM",
+      "title": "Fon krizi AK Parti seçmenini nasıl etkiliyor? Şaşırtıcı sonuçlar var? | Murat Yetkin",
+      "link": "https://www.youtube.com/watch?v=2BOw1SnRIOM",
+      "pubDate": "2026-12-20T13:30:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2BOw1SnRIOM/mqdefault.jpg",
+      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
+      "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "l4SUUKvUGq8",
       "title": "2027'ye Bitkin Giriyoruz! Kabine Değişecek Mi? & Sorunlu Krediler | Erdal Sağlam",
@@ -214,6 +190,18 @@
       "thumbnail": "https://i.ytimg.com/vi/TAmYZhsqLy4/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "m0aMsAwAh1I",
+      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=m0aMsAwAh1I",
+      "pubDate": "2026-12-20T08:08:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/m0aMsAwAh1I/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -380,18 +368,6 @@
       "link": "https://www.youtube.com/watch?v=4dBcD3PLZbk",
       "pubDate": "2026-12-19T18:56:56+00:00",
       "thumbnail": "https://i.ytimg.com/vi/4dBcD3PLZbk/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "WeorSXEuRLM",
-      "title": "Galatasaray - Alanyaspor Maç Sonu Teknik Direktör Okan Buruk'un Açıklamaları",
-      "link": "https://www.youtube.com/watch?v=WeorSXEuRLM",
-      "pubDate": "2026-12-19T18:56:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WeorSXEuRLM/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -1503,6 +1479,18 @@
       "isShort": false
     },
     {
+      "id": "vvp9Cudv1pQ",
+      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Music",
+      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
+      "pubDate": "2026-12-15T13:13:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "m3qm4kSoB1E",
       "title": "Cozy Glow | Elegant Chill House for Mindful Focus & Coding",
       "link": "https://www.youtube.com/watch?v=m3qm4kSoB1E",
@@ -1823,18 +1811,6 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "y4oRcbvgUFI",
-      "title": "Netanyahu nihayet gitti. S400’ler de gidecek mi? | Murat Yetkin",
-      "link": "https://www.youtube.com/watch?v=y4oRcbvgUFI",
-      "pubDate": "2026-12-11T14:35:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/y4oRcbvgUFI/mqdefault.jpg",
-      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
-      "channelName": "Murat Yetkin",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3629,6 +3605,18 @@
   ],
   "shorts": [
     {
+      "id": "Vs7Xe_l_eT0",
+      "title": "Yeni Gösterimiz Yayında! #shorts #kuklakabare #dayı",
+      "link": "https://www.youtube.com/shorts/Vs7Xe_l_eT0",
+      "pubDate": "2026-12-20T14:00:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Vs7Xe_l_eT0/mqdefault.jpg",
+      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
+      "channelName": "Kukla Kabare",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "q2MGZsB2pts",
       "title": "Hapisteki foncular isim veriyor",
       "link": "https://www.youtube.com/shorts/q2MGZsB2pts",
@@ -4577,18 +4565,6 @@
       "isShort": true
     },
     {
-      "id": "mYhJsAyym14",
-      "title": "SIRÇA KÖŞKTE YAŞAYAN BAKAN | Deniz Zeyrek",
-      "link": "https://www.youtube.com/shorts/mYhJsAyym14",
-      "pubDate": "2026-12-17T10:25:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mYhJsAyym14/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "I-MWvhO_li0",
       "title": "Ekrem İmamoğlu’nun diploma mücadelesi seçmende karşılık buluyor mu?",
       "link": "https://www.youtube.com/shorts/I-MWvhO_li0",
@@ -5208,18 +5184,6 @@
       "thumbnail": "https://i.ytimg.com/vi/4D52wuZdLsM/mqdefault.jpg",
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "7_-WnEwpW5I",
-      "title": "Legal de Olur! #shorts #kuklakabare #dayı",
-      "link": "https://www.youtube.com/shorts/7_-WnEwpW5I",
-      "pubDate": "2026-12-10T14:00:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/7_-WnEwpW5I/mqdefault.jpg",
-      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
-      "channelName": "Kukla Kabare",
       "category": "Müzik",
       "isLive": false,
       "isShort": true
