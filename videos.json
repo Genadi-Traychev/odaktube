@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:01:07.957872+00:00",
+  "generatedAt": "2026-12-20T14:29:44.408817+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -3605,6 +3605,18 @@
   ],
   "shorts": [
     {
+      "id": "3tf60cyONOk",
+      "title": "Kolay Gelsin Hiç Rahatsız Olmayın #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
+      "link": "https://www.youtube.com/shorts/3tf60cyONOk",
+      "pubDate": "2026-12-20T14:00:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3tf60cyONOk/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "Vs7Xe_l_eT0",
       "title": "Yeni Gösterimiz Yayında! #shorts #kuklakabare #dayı",
       "link": "https://www.youtube.com/shorts/Vs7Xe_l_eT0",
@@ -4213,18 +4225,6 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "M1qlZx1X3gU",
-      "title": "Bir Aydır Çay İçmemiştim #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
-      "link": "https://www.youtube.com/shorts/M1qlZx1X3gU",
-      "pubDate": "2026-12-18T14:00:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/M1qlZx1X3gU/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
