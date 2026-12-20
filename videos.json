@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T07:01:03.658059+00:00",
+  "generatedAt": "2026-12-20T07:31:14.976225+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "TAmYZhsqLy4",
+      "title": "İnan Demirel - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=TAmYZhsqLy4",
+      "pubDate": "2026-12-20T07:31:13.801549+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TAmYZhsqLy4/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "IbZlC-kfx10",
       "title": "Sports Digitale - Canlı Yayın",
@@ -124,7 +136,7 @@
     },
     {
       "id": "W2Yzk-6b8O0",
-      "title": "GALATASARAY vs ALANYASPOR MAÇ SONU | Eski Açık",
+      "title": "CİDDİYETSİZLİK Mİ BECERİKSİZLİK Mİ? | Galatasaray vs Alanyaspor Maç Sonu | Eski Açık",
       "link": "https://www.youtube.com/watch?v=W2Yzk-6b8O0",
       "pubDate": "2026-12-19T19:42:27+00:00",
       "thumbnail": "https://i.ytimg.com/vi/W2Yzk-6b8O0/mqdefault.jpg",
