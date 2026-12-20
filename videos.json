@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:30:53.280283+00:00",
+  "generatedAt": "2026-12-20T11:30:56.017461+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "SQyBs-eoXiE",
+      "title": "Unrushed Hour: Meditative Sounds from Around the World with Gülnihal",
+      "link": "https://www.youtube.com/watch?v=SQyBs-eoXiE",
+      "pubDate": "2026-12-20T11:00:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SQyBs-eoXiE/mqdefault.jpg",
+      "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
+      "channelName": "MAJ",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "_om1SgBX1bE",
       "title": "Türkiye’de gazetecilik nereye gidiyor? | Savaşlar, medya ve tanıklık | Bertan Ayduk anlattı",
@@ -1259,18 +1271,6 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "S2cxurkI9Uc",
-      "title": "Dink Cinayeti Sil Baştan mı? | Akın Gürlek Fon Listesini Kapattı | İmamoğlu Özgür Özel'le Aynı Yerde",
-      "link": "https://www.youtube.com/watch?v=S2cxurkI9Uc",
-      "pubDate": "2026-12-16T14:56:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/S2cxurkI9Uc/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2751,18 +2751,6 @@
       "isShort": false
     },
     {
-      "id": "7oa2SAt8_TA",
-      "title": "A Soulful Cosmic Ride with Peppe Moffa",
-      "link": "https://www.youtube.com/watch?v=7oa2SAt8_TA",
-      "pubDate": "2026-10-11T08:32:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/7oa2SAt8_TA/mqdefault.jpg",
-      "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
-      "channelName": "MAJ",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "AGO9GR5Mf_k",
       "title": "OMER BALIK - Lost Words",
       "link": "https://www.youtube.com/watch?v=AGO9GR5Mf_k",
@@ -3641,6 +3629,30 @@
   ],
   "shorts": [
     {
+      "id": "PJfxYB63wiI",
+      "title": "\"İmamoğlu'nun diploma hamlesini görünce 'Helal olsun' dedim\" | Şaban Sevinç | Konuşmazsak Olmaz",
+      "link": "https://www.youtube.com/shorts/PJfxYB63wiI",
+      "pubDate": "2026-12-20T11:15:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PJfxYB63wiI/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "wmM1uR6TO5k",
+      "title": "Mustafa Öztürk: Fon vurgunu iktidarı götürmez",
+      "link": "https://www.youtube.com/shorts/wmM1uR6TO5k",
+      "pubDate": "2026-12-20T10:53:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wmM1uR6TO5k/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "vb7qq21RZik",
       "title": "Murat Zorlu: ''Stadını yapan şampiyon oldu.''",
       "link": "https://www.youtube.com/shorts/vb7qq21RZik",
@@ -3864,18 +3876,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ZThMeubpAaY/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "G1fbaX7ZhYo",
-      "title": "Şaban Sevinç’ten İmamoğlu ve Özgür Özel’in diploma hamlesine: “Helal olsun dedim\" #shorts",
-      "link": "https://www.youtube.com/shorts/G1fbaX7ZhYo",
-      "pubDate": "2026-12-19T13:15:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/G1fbaX7ZhYo/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
