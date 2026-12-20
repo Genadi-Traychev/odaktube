@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:01:04.301714+00:00",
+  "generatedAt": "2026-12-20T18:31:13.406307+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,78 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "vvp9Cudv1pQ",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
+      "pubDate": "2026-12-20T18:31:13.405544+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "uXnbc4w-9OE",
+      "title": "Sports Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=uXnbc4w-9OE",
+      "pubDate": "2026-12-20T18:31:12.890208+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uXnbc4w-9OE/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-20T18:31:12.047213+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-20T18:31:11.707471+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "m0aMsAwAh1I",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=m0aMsAwAh1I",
+      "pubDate": "2026-12-20T18:31:11.404761+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/m0aMsAwAh1I/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-20T18:31:11.184993+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "8vPHhBF7iJU",
       "title": "Maçtayız - Canlı Yayın",
@@ -27,47 +99,47 @@
   ],
   "videos": [
     {
+      "id": "Y5VB2-m8JZA",
+      "title": "Beşiktaş - Çaykur Rizespor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=Y5VB2-m8JZA",
+      "pubDate": "2026-12-20T18:17:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Y5VB2-m8JZA/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "vDETioC1AGg",
+      "title": "ÖZET | Anadolu Efes - Bahçeşehir Koleji | Türkiye Sigorta Basketbol Süper Ligi",
+      "link": "https://www.youtube.com/watch?v=vDETioC1AGg",
+      "pubDate": "2026-12-20T18:06:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vDETioC1AGg/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "RT7ref334Oo",
+      "title": "Lyon - Nancy | MAÇ ÖZETİ | Fransa Kupası Son 64 Turu - 2026/2027",
+      "link": "https://www.youtube.com/watch?v=RT7ref334Oo",
+      "pubDate": "2026-12-20T18:00:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/RT7ref334Oo/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "JkYQd4MXbdU",
       "title": "Orkun Kökçü & Vlahovic İş Birliği Golü Getirdi! | Beşiktaş - Çaykur Rizespor | Trendyol Süper Lig",
       "link": "https://www.youtube.com/watch?v=JkYQd4MXbdU",
       "pubDate": "2026-12-20T17:51:51+00:00",
       "thumbnail": "https://i.ytimg.com/vi/JkYQd4MXbdU/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ywsHHHbEX14",
-      "title": "⚫⚪ Junior Olaitan ceza sahası dışından klas bir golle ağları buluyor! | Beşiktaş - Çaykur Rizespor",
-      "link": "https://www.youtube.com/watch?v=ywsHHHbEX14",
-      "pubDate": "2026-12-20T17:51:48+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ywsHHHbEX14/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "m523ck-AJTM",
-      "title": "Sable - Rennes | MAÇ ÖZETİ | Fransa Kupası Son 64 Turu - 2026/2027",
-      "link": "https://www.youtube.com/watch?v=m523ck-AJTM",
-      "pubDate": "2026-12-20T17:48:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/m523ck-AJTM/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "H1ZAxBV3Ob4",
-      "title": "Paris FC - Sochaux | MAÇ ÖZETİ | Fransa Kupası Son 64 Turu - 2026/2027",
-      "link": "https://www.youtube.com/watch?v=H1ZAxBV3Ob4",
-      "pubDate": "2026-12-20T17:12:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/H1ZAxBV3Ob4/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -262,18 +334,6 @@
       "thumbnail": "https://i.ytimg.com/vi/TAmYZhsqLy4/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "m0aMsAwAh1I",
-      "title": "TBMM'de kritik bütçe mesaisi devam ediyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=m0aMsAwAh1I",
-      "pubDate": "2026-12-20T08:08:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/m0aMsAwAh1I/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -719,18 +779,6 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "uXnbc4w-9OE",
-      "title": "BEŞİKTAŞ - ÇAYKUR RİZESPOR MAÇ SONU CANLI | Bora Beyzade, Sercan Dikme, Fırat Günayer, Berkay Tokgöz",
-      "link": "https://www.youtube.com/watch?v=uXnbc4w-9OE",
-      "pubDate": "2026-12-18T15:42:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uXnbc4w-9OE/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1463,18 +1511,6 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "vvp9Cudv1pQ",
-      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Music",
-      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
-      "pubDate": "2026-12-15T13:13:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3581,6 +3617,78 @@
   ],
   "shorts": [
     {
+      "id": "cpILdtKiBxE",
+      "title": "2 Aile Arasında’da ürün yerleştirmenin dozu kaçtı mı? #shorts",
+      "link": "https://www.youtube.com/shorts/cpILdtKiBxE",
+      "pubDate": "2026-12-20T18:15:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/cpILdtKiBxE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "z6O92X8TLJE",
+      "title": "🧿 Alexander Nübel, galibiyetin ardından kızıyla beraber… #shorts #beşiktaş",
+      "link": "https://www.youtube.com/shorts/z6O92X8TLJE",
+      "pubDate": "2026-12-20T18:12:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/z6O92X8TLJE/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "e4IMV8JD8vY",
+      "title": "⚽ @mislicom ile maçın golleri! Orkun Kökçü'nün klas asistinde, Dusan Vlahovic'ten şık gol!",
+      "link": "https://www.youtube.com/shorts/e4IMV8JD8vY",
+      "pubDate": "2026-12-20T18:12:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/e4IMV8JD8vY/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "tbZCXTf5Rio",
+      "title": "🦅 Beşiktaş’ın galibiyet sevinci! #shorts #beşiktaş",
+      "link": "https://www.youtube.com/shorts/tbZCXTf5Rio",
+      "pubDate": "2026-12-20T18:11:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tbZCXTf5Rio/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "5enRkpiNsVw",
+      "title": "⚽ @mislicom ile maçın golleri! Junior Olaitan ceza sahası dışından klas bir golle ağları buluyor!",
+      "link": "https://www.youtube.com/shorts/5enRkpiNsVw",
+      "pubDate": "2026-12-20T18:10:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5enRkpiNsVw/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "eQCAmHswdp0",
+      "title": "“Galatasaray’ın şalter indirme problemi Alanya maçında iyice ayyuka çıktı!”",
+      "link": "https://www.youtube.com/shorts/eQCAmHswdp0",
+      "pubDate": "2026-12-20T18:00:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/eQCAmHswdp0/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "a9xMxXHQ0NQ",
       "title": "\"BU MAÇ EREN ÜZERİNDEN OKUNUR MU? AYIP ETMİŞ OLURUZ YANİ\"",
       "link": "https://www.youtube.com/shorts/a9xMxXHQ0NQ",
@@ -3588,30 +3696,6 @@
       "thumbnail": "https://i.ytimg.com/vi/a9xMxXHQ0NQ/mqdefault.jpg",
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "y0rCmXMCLwg",
-      "title": "⚫️⚪️ Beşiktaş tribünleri, oldukça coşkulu! #shorts #beşiktaş",
-      "link": "https://www.youtube.com/shorts/y0rCmXMCLwg",
-      "pubDate": "2026-12-20T17:30:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/y0rCmXMCLwg/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "dSKTGU1bgHs",
-      "title": "⚫️⚪️ Junior Olaitan’ın golünün ardından Beşiktaşlı futbolcuların yaşadığı sevinç! #shorts",
-      "link": "https://www.youtube.com/shorts/dSKTGU1bgHs",
-      "pubDate": "2026-12-20T17:18:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dSKTGU1bgHs/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": true
@@ -3625,30 +3709,6 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "ndBEGhcbCkk",
-      "title": "🎯 Sunderland, Kevin Danso'nun son dakikada attığı golle bir puanı kaptı #shorts",
-      "link": "https://www.youtube.com/shorts/ndBEGhcbCkk",
-      "pubDate": "2026-12-20T17:12:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ndBEGhcbCkk/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "PK-FK0dPAlY",
-      "title": "😤 Christos Tzolis, çok sert vuruyor! #shorts #arsenal",
-      "link": "https://www.youtube.com/shorts/PK-FK0dPAlY",
-      "pubDate": "2026-12-20T17:11:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PK-FK0dPAlY/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -4153,18 +4213,6 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "exFEpvO3YqE",
-      "title": "“Alanya maçında çok zorlanmayacağımızı düşünüyorum!”",
-      "link": "https://www.youtube.com/shorts/exFEpvO3YqE",
-      "pubDate": "2026-12-19T09:00:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/exFEpvO3YqE/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
