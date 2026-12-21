@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T17:31:22.976555+00:00",
+  "generatedAt": "2026-12-21T17:53:48.537467+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,54 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "EjHNIYVNKAY",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-21T17:31:22.975683+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "GQ6t0cq2n2c",
-      "title": "ARZU FİLM - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
-      "pubDate": "2026-12-21T17:31:21.569203+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "i7UpPgxfZZ8",
-      "title": "beIN SPORTS Türkiye - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
-      "pubDate": "2026-12-21T17:31:21.299519+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "qlxf_LuCQxU",
-      "title": "NOTE. - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
-      "pubDate": "2026-12-21T17:31:20.786453+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "o8HVhtTZvLI",
       "title": "Maçtayız - Canlı Yayın",
@@ -227,6 +179,18 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-21T13:07:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -790,18 +754,6 @@
       "thumbnail": "https://i.ytimg.com/vi/6p_yf-o-C_I/mqdefault.jpg",
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "H-wpucdlAh8",
-      "title": "Fenerbahçe Hata Yapmıyor, Beşiktaş'ta Çare Transfer mi?, İstikrarsız Anadolu Efes | EuroStep #13",
-      "link": "https://www.youtube.com/watch?v=H-wpucdlAh8",
-      "pubDate": "2026-12-19T11:02:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/H-wpucdlAh8/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -3653,6 +3605,42 @@
   ],
   "shorts": [
     {
+      "id": "0K76fwztLPk",
+      "title": "Dolar ve Gram Altın Kaç TL Olursa 32 Günlük Mevduatı Geçer?",
+      "link": "https://www.youtube.com/shorts/0K76fwztLPk",
+      "pubDate": "2026-12-21T17:45:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0K76fwztLPk/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "4sDSXd7HaPE",
+      "title": "🔴🔵 Richarlison Trabzonspor'da | Emre Özcan | Tardini Büfe",
+      "link": "https://www.youtube.com/shorts/4sDSXd7HaPE",
+      "pubDate": "2026-12-21T17:21:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4sDSXd7HaPE/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "GFJ5gTUsFQ0",
+      "title": "🔴🔵 Trabzon’da Mohamed Salah’a ilgi yoğun… #shorts #trabzonspor #salah",
+      "link": "https://www.youtube.com/shorts/GFJ5gTUsFQ0",
+      "pubDate": "2026-12-21T17:20:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GFJ5gTUsFQ0/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "YMfg523QaOA",
       "title": "После операции — обратно в мастерскую! / After Surgery — Back to the Workshop!",
       "link": "https://www.youtube.com/shorts/YMfg523QaOA",
@@ -3718,18 +3706,6 @@
       "link": "https://www.youtube.com/shorts/qrXYaHy-1O8",
       "pubDate": "2026-12-21T16:06:03+00:00",
       "thumbnail": "https://i.ytimg.com/vi/qrXYaHy-1O8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "FuVe2Tm67SQ",
-      "title": "💫 Thomas Reis, yardımcılarıyla sohbet halinde #shorts #trabzonspor",
-      "link": "https://www.youtube.com/shorts/FuVe2Tm67SQ",
-      "pubDate": "2026-12-21T16:05:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/FuVe2Tm67SQ/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -4645,18 +4621,6 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "KKEmzikNICw",
-      "title": "Fabrikanıza yeni model gelmezse ne olur?",
-      "link": "https://www.youtube.com/shorts/KKEmzikNICw",
-      "pubDate": "2026-12-18T06:00:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KKEmzikNICw/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
