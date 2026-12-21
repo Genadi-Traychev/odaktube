@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:01:11.707305+00:00",
+  "generatedAt": "2026-12-21T10:31:05.596299+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -1138,18 +1138,6 @@
       "thumbnail": "https://i.ytimg.com/vi/FVTXmF3mWbw/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "qO_ErYaRNLs",
-      "title": "ÖZEL’İN AÇIKLADIĞI FON İDDİASI KİMDEN GELDİ? | Deniz Zeyrek",
-      "link": "https://www.youtube.com/watch?v=qO_ErYaRNLs",
-      "pubDate": "2026-12-18T04:00:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qO_ErYaRNLs/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3676,6 +3664,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "0e6Hl929kOE",
+      "title": "Ptolemaios ve iki deha",
+      "link": "https://www.youtube.com/shorts/0e6Hl929kOE",
+      "pubDate": "2026-12-21T09:58:47+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0e6Hl929kOE/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "Vs_cduvoMiY",
       "title": "Ruşen Çakır: \"Kılıçdaroğlu yatıp kalkıp Özgür Özel'e dua etsin!\" #shorts",
