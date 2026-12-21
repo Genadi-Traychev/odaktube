@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:31:10.804499+00:00",
+  "generatedAt": "2026-12-21T23:30:57.422818+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "cjD7unQ1ueg",
+      "title": "Beşiktaş'ta Italiano Farkı, Batrakov Etkisi, Fenerbahçe'de 3-5-2 Tercihi, Trabzonspor'un Aldığı Risk",
+      "link": "https://www.youtube.com/watch?v=cjD7unQ1ueg",
+      "pubDate": "2026-12-21T22:41:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/cjD7unQ1ueg/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "U_I97C-IJ_Y",
       "title": "Rio Ave - Benfica | 15. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
@@ -3677,6 +3689,18 @@
   ],
   "shorts": [
     {
+      "id": "uJAbyhqmutE",
+      "title": "Going viral can change everything. 📱✨",
+      "link": "https://www.youtube.com/shorts/uJAbyhqmutE",
+      "pubDate": "2026-12-21T23:00:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uJAbyhqmutE/mqdefault.jpg",
+      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
+      "channelName": "Sofar Sounds",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "KdsMWb1Osuw",
       "title": "⚡ Alenis Vargas, çok hızlı bir koşuyla topu kazanıp golü buluyor! #shorts",
       "link": "https://www.youtube.com/shorts/KdsMWb1Osuw",
@@ -3694,18 +3718,6 @@
       "link": "https://www.youtube.com/shorts/UXPhtEqPwq8",
       "pubDate": "2026-12-21T19:30:34+00:00",
       "thumbnail": "https://i.ytimg.com/vi/UXPhtEqPwq8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "s-fbsA8V-S8",
-      "title": "⚽ @mislicom ile maçın golü!🟢⚫ Tobias Gulliksen'in 90+5'te Kocaelispor'a galibiyeti getiren golü!",
-      "link": "https://www.youtube.com/shorts/s-fbsA8V-S8",
-      "pubDate": "2026-12-21T19:11:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/s-fbsA8V-S8/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -4921,18 +4933,6 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "wr3LLoaUOcM",
-      "title": "@piri-io says that her ambition now is just to have a good time.",
-      "link": "https://www.youtube.com/shorts/wr3LLoaUOcM",
-      "pubDate": "2026-12-15T17:00:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wr3LLoaUOcM/mqdefault.jpg",
-      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
-      "channelName": "Sofar Sounds",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
