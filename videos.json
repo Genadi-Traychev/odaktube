@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T07:01:07.717091+00:00",
+  "generatedAt": "2026-12-21T07:31:00.752744+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,36 +13,36 @@
   ],
   "live": [
     {
-      "id": "jM9fUSoT-5o",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=jM9fUSoT-5o",
-      "pubDate": "2026-12-21T07:01:06.394140+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jM9fUSoT-5o/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
+      "id": "_T611PUYM-g",
+      "title": "Hilmi Hacaloğlu - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=_T611PUYM-g",
+      "pubDate": "2026-12-21T07:31:00.481753+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_T611PUYM-g/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "HS_pqHczLcU",
-      "title": "Maçtayız - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=HS_pqHczLcU",
-      "pubDate": "2026-12-20T21:30:52.024431+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HS_pqHczLcU/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
       "isLive": true,
       "isShort": false
     }
   ],
   "videos": [
     {
+      "id": "nzanbIPCDig",
+      "title": "21 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
+      "link": "https://www.youtube.com/watch?v=nzanbIPCDig",
+      "pubDate": "2026-12-21T06:42:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nzanbIPCDig/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "_qgxVovRiPc",
       "title": "Anayasa yaşatır, yokluğu öldürür!",
       "link": "https://www.youtube.com/watch?v=_qgxVovRiPc",
-      "pubDate": "2026-12-21T05:53:29+00:00",
+      "pubDate": "2026-12-21T06:37:09+00:00",
       "thumbnail": "https://i.ytimg.com/vi/_qgxVovRiPc/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
@@ -1247,18 +1247,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "uaBpr0B8u-Q",
-      "title": "17 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
-      "link": "https://www.youtube.com/watch?v=uaBpr0B8u-Q",
-      "pubDate": "2026-12-17T07:56:44+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uaBpr0B8u-Q/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
