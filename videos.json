@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:31:05.596299+00:00",
+  "generatedAt": "2026-12-21T11:01:16.919546+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "Ct17PG4m2UA",
+      "title": "Little Treat | Chill House Mix for Quiet Focus & Deep Work",
+      "link": "https://www.youtube.com/watch?v=Ct17PG4m2UA",
+      "pubDate": "2026-12-21T11:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ct17PG4m2UA/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "D_fIZsNEAqs",
       "title": "Beşiktaş - Çaykur Rizespor | Samsunspor - Gaziantep FK | Maçlarının Tartışmalı Pozisyonlar | Trio",
@@ -2043,18 +2055,6 @@
       "isShort": false
     },
     {
-      "id": "WQ4Fo5Umiyc",
-      "title": "Ruby Noel | Soft Chill House for a Slow & Cozy Morning",
-      "link": "https://www.youtube.com/watch?v=WQ4Fo5Umiyc",
-      "pubDate": "2026-12-09T11:00:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WQ4Fo5Umiyc/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "heVTX-ri2mE",
       "title": "Dış Politikanın Muhasebesi | Çavuşesku'nun Termometresi #333",
       "link": "https://www.youtube.com/watch?v=heVTX-ri2mE",
@@ -3665,6 +3665,30 @@
   ],
   "shorts": [
     {
+      "id": "YPa4CzeDhlo",
+      "title": "Demir Leydi Neslihan Demir'den genç voleybolculara taktikler!",
+      "link": "https://www.youtube.com/shorts/YPa4CzeDhlo",
+      "pubDate": "2026-12-21T10:45:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YPa4CzeDhlo/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "3a2NvpeFWio",
+      "title": "Bülent Timurlenk: \"Bildiğim kadarıyla takımın adı Galatasaray, 'Osimhenspor' değil!\"",
+      "link": "https://www.youtube.com/shorts/3a2NvpeFWio",
+      "pubDate": "2026-12-21T10:30:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3a2NvpeFWio/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "0e6Hl929kOE",
       "title": "Ptolemaios ve iki deha",
       "link": "https://www.youtube.com/shorts/0e6Hl929kOE",
@@ -4165,18 +4189,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "HpvMzOaU7Uo",
-      "title": "Oğulcan Akçe: \"Fenerbahçeliler kötü bir şeye alıştı.\"",
-      "link": "https://www.youtube.com/shorts/HpvMzOaU7Uo",
-      "pubDate": "2026-12-19T12:45:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HpvMzOaU7Uo/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -5029,18 +5041,6 @@
       "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
       "channelName": "Arthur tussik",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "0iq-LYgPeVg",
-      "title": "Tag Heuer tarihine geçen iki ikon!",
-      "link": "https://www.youtube.com/shorts/0iq-LYgPeVg",
-      "pubDate": "2026-12-13T13:27:41+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0iq-LYgPeVg/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
