@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:31:02.297550+00:00",
+  "generatedAt": "2026-12-21T12:01:09.517945+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -14,6 +14,18 @@
   "live": [],
   "videos": [
     {
+      "id": "8ghfQRm9H68",
+      "title": "Hafta Başı (111): Özel ve Kılıçdaroğlu Güneydoğu'da | Türkiye'nin Batı ile ilişkileri",
+      "link": "https://www.youtube.com/watch?v=8ghfQRm9H68",
+      "pubDate": "2026-12-21T11:44:58+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8ghfQRm9H68/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "Ct17PG4m2UA",
       "title": "Little Treat | Chill House Mix for Quiet Focus & Deep Work",
       "link": "https://www.youtube.com/watch?v=Ct17PG4m2UA",
@@ -26,13 +38,13 @@
       "isShort": false
     },
     {
-      "id": "8ghfQRm9H68",
-      "title": "Hafta Başı (111): Özel ve Kılıçdaroğlu Güneydoğu'da | Türkiye'nin Batı ile ilişkileri",
-      "link": "https://www.youtube.com/watch?v=8ghfQRm9H68",
-      "pubDate": "2026-12-21T09:42:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8ghfQRm9H68/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
+      "id": "AJOAS67Hdqc",
+      "title": "Reha Tanör anlatıyor: Kaç Ayar Benim Burjuvam? | Zeytin Dalı",
+      "link": "https://www.youtube.com/watch?v=AJOAS67Hdqc",
+      "pubDate": "2026-12-21T09:58:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/AJOAS67Hdqc/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3652,6 +3664,42 @@
   ],
   "shorts": [
     {
+      "id": "EacVa6xttis",
+      "title": "En Büyük Banknot Bir Damacanaya Yetmiyor",
+      "link": "https://www.youtube.com/shorts/EacVa6xttis",
+      "pubDate": "2026-12-21T11:53:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EacVa6xttis/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "dTU_e2rbH18",
+      "title": "🎙️ “Eğer Beş Dakika Galatasaray’da Futbol Oynayamıyorsan…”",
+      "link": "https://www.youtube.com/shorts/dTU_e2rbH18",
+      "pubDate": "2026-12-21T11:36:40+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dTU_e2rbH18/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "rrHSP4QJgX4",
+      "title": "Anayasa uygulanmazsa hiçbirimiz güvende olamayız!",
+      "link": "https://www.youtube.com/shorts/rrHSP4QJgX4",
+      "pubDate": "2026-12-21T11:30:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/rrHSP4QJgX4/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "wTnMSwwd9Hw",
       "title": "Sercan Dikme: \"Saha içinde lider hocadır.\"",
       "link": "https://www.youtube.com/shorts/wTnMSwwd9Hw",
@@ -3840,18 +3888,6 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "93l4eDUz4Tc",
-      "title": "\"300 liralık para transferinden terör örgütü üyeliği çıkardılar” | Furkan Karabay #shorts",
-      "link": "https://www.youtube.com/shorts/93l4eDUz4Tc",
-      "pubDate": "2026-12-20T17:15:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/93l4eDUz4Tc/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4444,18 +4480,6 @@
       "isShort": true
     },
     {
-      "id": "-ePS2Qixl78",
-      "title": "😂 Hayalinizdeki Kel Kim?",
-      "link": "https://www.youtube.com/shorts/-ePS2Qixl78",
-      "pubDate": "2026-12-18T10:39:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-ePS2Qixl78/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "kujtW7VbHF0",
       "title": "Cengiz Uygur: \"Bu ligi Nijerya'dan takip eden adam Alperen'i ilk 5'e yazmalı mı?\"",
       "link": "https://www.youtube.com/shorts/kujtW7VbHF0",
@@ -4464,18 +4488,6 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "5ufuxRSNpHs",
-      "title": "Ucuzluk Marketinde Milyonluk Çanta! | Deniz Zeyrek",
-      "link": "https://www.youtube.com/shorts/5ufuxRSNpHs",
-      "pubDate": "2026-12-18T09:04:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5ufuxRSNpHs/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4715,18 +4727,6 @@
       "thumbnail": "https://i.ytimg.com/vi/tm09SJwyilU/mqdefault.jpg",
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "RH_ljmCXQHM",
-      "title": "F-35 ama 34,5'tan 35 sanki...",
-      "link": "https://www.youtube.com/shorts/RH_ljmCXQHM",
-      "pubDate": "2026-12-17T08:25:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/RH_ljmCXQHM/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
