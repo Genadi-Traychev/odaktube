@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T09:31:00.903389+00:00",
+  "generatedAt": "2026-12-21T10:01:11.707305+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,8 +11,45 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "8ghfQRm9H68",
+      "title": "Rusen Cakir medyascope - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=8ghfQRm9H68",
+      "pubDate": "2026-12-21T10:01:11.182020+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8ghfQRm9H68/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "VslygX4AM7g",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=VslygX4AM7g",
+      "pubDate": "2026-12-21T10:01:10.188257+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VslygX4AM7g/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
+    {
+      "id": "D_fIZsNEAqs",
+      "title": "Beşiktaş - Çaykur Rizespor | Samsunspor - Gaziantep FK | Maçlarının Tartışmalı Pozisyonlar | Trio",
+      "link": "https://www.youtube.com/watch?v=D_fIZsNEAqs",
+      "pubDate": "2026-12-21T09:28:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/D_fIZsNEAqs/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "HS_pqHczLcU",
       "title": "Beşiktaş Hata Yapmadı, Galatasaray ve Fenerbahçe'den 1 Puan, Trabzonspor - Kocaelispor | 10 Kahvesi",
@@ -319,18 +356,6 @@
       "link": "https://www.youtube.com/watch?v=ZPW7rx7AY_M",
       "pubDate": "2026-12-20T18:36:21+00:00",
       "thumbnail": "https://i.ytimg.com/vi/ZPW7rx7AY_M/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Y5VB2-m8JZA",
-      "title": "Beşiktaş - Çaykur Rizespor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=Y5VB2-m8JZA",
-      "pubDate": "2026-12-20T18:17:51+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Y5VB2-m8JZA/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -1353,18 +1378,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ATwnTZwRZ9A/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "aPTVghB8ex4",
-      "title": "Netanyahu sonrası İran savaşının kaderi | Reza Talebi ile söyleşi",
-      "link": "https://www.youtube.com/watch?v=aPTVghB8ex4",
-      "pubDate": "2026-12-16T19:00:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/aPTVghB8ex4/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3664,6 +3677,30 @@
   ],
   "shorts": [
     {
+      "id": "Vs_cduvoMiY",
+      "title": "Ruşen Çakır: \"Kılıçdaroğlu yatıp kalkıp Özgür Özel'e dua etsin!\" #shorts",
+      "link": "https://www.youtube.com/shorts/Vs_cduvoMiY",
+      "pubDate": "2026-12-21T09:46:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Vs_cduvoMiY/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "oUShRRKwoA0",
+      "title": "Fırat Günayer: \"Baba forvetin olduğu zaman sen bu ligde bir adım öndesin.\"",
+      "link": "https://www.youtube.com/shorts/oUShRRKwoA0",
+      "pubDate": "2026-12-21T09:44:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/oUShRRKwoA0/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "KKG6htwLIt8",
       "title": "Suat Özçağdaş:“Seçmenin iradesini sattılar, ömür boyu selam vermeyeceğiz” #shorts",
       "link": "https://www.youtube.com/shorts/KKG6htwLIt8",
@@ -3820,18 +3857,6 @@
       "isShort": true
     },
     {
-      "id": "m1PHZsBhDMM",
-      "title": "Suat Özçağdaş: \"Seçimi kazanır, aslanlar gibi iktidarı devralırız!\" #shorts",
-      "link": "https://www.youtube.com/shorts/m1PHZsBhDMM",
-      "pubDate": "2026-12-20T16:15:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/m1PHZsBhDMM/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "1BGP2LSvCwI",
       "title": "At Ekrem Bey'i Kaçırdı #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
       "link": "https://www.youtube.com/shorts/1BGP2LSvCwI",
@@ -3899,18 +3924,6 @@
       "thumbnail": "https://i.ytimg.com/vi/q2MGZsB2pts/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "VeoLme7CwiQ",
-      "title": "Ruşen Çakır: “Hrant Dink'i göstere göstere tehdit ettiler ve yine göstere göstere vurdular\" #shorts",
-      "link": "https://www.youtube.com/shorts/VeoLme7CwiQ",
-      "pubDate": "2026-12-20T12:15:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VeoLme7CwiQ/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
@@ -4175,18 +4188,6 @@
       "thumbnail": "https://i.ytimg.com/vi/BCTvLizElXc/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "nAcX7Aqm-tA",
-      "title": "Berkay Tokgöz: ''Bu raporlara kimse bakmadı mı?",
-      "link": "https://www.youtube.com/shorts/nAcX7Aqm-tA",
-      "pubDate": "2026-12-19T12:04:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nAcX7Aqm-tA/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": true
