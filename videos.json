@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:31:00.943915+00:00",
+  "generatedAt": "2026-12-21T13:01:13.138996+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,42 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "MLM6LS3Csr0",
+      "title": "Özer Kabaş kimdir? Denizlerin ressamının bilinmeyen dünyası | Şehir Hepimizin",
+      "link": "https://www.youtube.com/watch?v=MLM6LS3Csr0",
+      "pubDate": "2026-12-21T13:00:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MLM6LS3Csr0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "yFTzJktjqbo",
+      "title": "From Kreuzberg to Karaköy: Türkiye x Germany Conversations|65 Years after the Recruitment Agreement",
+      "link": "https://www.youtube.com/watch?v=yFTzJktjqbo",
+      "pubDate": "2026-12-21T12:52:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/yFTzJktjqbo/mqdefault.jpg",
+      "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
+      "channelName": "Istanbul Policy Center",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "fuMFz00zE8Q",
+      "title": "YENİ Parti Sözcüsü Salih Uzun, MYK gündemi hakkında basın açıklaması yapıyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=fuMFz00zE8Q",
+      "pubDate": "2026-12-21T12:34:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fuMFz00zE8Q/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "VslygX4AM7g",
       "title": "Özel ve Kılıçdaroğlu Güneydoğu'da | Türkiye'nin Batı ile ilişkileri | Hafta Başı #CANLI",
@@ -213,18 +249,6 @@
       "thumbnail": "https://i.ytimg.com/vi/KD4tE-DA90A/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "OSXJGGKnOxo",
-      "title": "Kemal Kılıçdaroğlu Özgür Özel'e minnettar olmalı | Ruşen Çakır yorumluyor",
-      "link": "https://www.youtube.com/watch?v=OSXJGGKnOxo",
-      "pubDate": "2026-12-21T04:30:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OSXJGGKnOxo/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1678,18 +1702,6 @@
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "KanxR3xs5kI",
-      "title": "Pelé'den Mbappé'ye: 10 Numaranın Değişen Anlamı | Cihat Akbel ile Buraya Nasıl Geldik?",
-      "link": "https://www.youtube.com/watch?v=KanxR3xs5kI",
-      "pubDate": "2026-12-14T19:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KanxR3xs5kI/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3652,6 +3664,18 @@
   ],
   "shorts": [
     {
+      "id": "HNXG1Z7MnBw",
+      "title": "Her bilekte yer bulmuş bir fenomen: Casio!⌚️",
+      "link": "https://www.youtube.com/shorts/HNXG1Z7MnBw",
+      "pubDate": "2026-12-21T12:31:50+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HNXG1Z7MnBw/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "4UHYRnA9kLQ",
       "title": "Nerede Bu Yahninin Soğanı? #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
       "link": "https://www.youtube.com/shorts/4UHYRnA9kLQ",
@@ -3876,18 +3900,6 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "cpILdtKiBxE",
-      "title": "2 Aile Arasında’da ürün yerleştirmenin dozu kaçtı mı? #shorts",
-      "link": "https://www.youtube.com/shorts/cpILdtKiBxE",
-      "pubDate": "2026-12-20T18:15:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/cpILdtKiBxE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5313,18 +5325,6 @@
       "link": "https://www.youtube.com/shorts/4bVqoOjuyOM",
       "pubDate": "2026-12-03T14:37:19+00:00",
       "thumbnail": "https://i.ytimg.com/vi/4bVqoOjuyOM/mqdefault.jpg",
-      "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
-      "channelName": "Istanbul Policy Center",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "8iJ5mo756FY",
-      "title": "Who else comes to the #COP? | Farhana Yamin & Ümit Şahin",
-      "link": "https://www.youtube.com/shorts/8iJ5mo756FY",
-      "pubDate": "2026-12-02T15:13:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8iJ5mo756FY/mqdefault.jpg",
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
       "category": "Siyaset/Gündem",
