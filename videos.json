@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:01:09.488118+00:00",
+  "generatedAt": "2026-12-21T05:31:01.022939+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,30 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "OrvrLGRY7dg",
+      "title": "Onur Alp Yılmaz - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=OrvrLGRY7dg",
+      "pubDate": "2026-12-21T05:31:00.846120+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/OrvrLGRY7dg/mqdefault.jpg",
+      "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
+      "channelName": "Onur Alp Yılmaz",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "uofTPpCG3aU",
+      "title": "Kayıt Dışı İktisat - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=uofTPpCG3aU",
+      "pubDate": "2026-12-21T05:30:58.659510+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uofTPpCG3aU/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "HS_pqHczLcU",
       "title": "Maçtayız - Canlı Yayın",
@@ -26,6 +50,54 @@
     }
   ],
   "videos": [
+    {
+      "id": "2rpjGE3c0KY",
+      "title": "Gram Altın 6134 Tl Gümüş 78 TL , ABD de Veriler büyük Fianansal Krizden Bile Kötü ve Faiz Arttıracak",
+      "link": "https://www.youtube.com/watch?v=2rpjGE3c0KY",
+      "pubDate": "2026-12-21T04:47:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2rpjGE3c0KY/mqdefault.jpg",
+      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
+      "channelName": "Cihat E. Çiçek",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "KD4tE-DA90A",
+      "title": "Kemal Kılıçdaroğlu Özgür Özel'e minnettar olmalı",
+      "link": "https://www.youtube.com/watch?v=KD4tE-DA90A",
+      "pubDate": "2026-12-21T04:30:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KD4tE-DA90A/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "OSXJGGKnOxo",
+      "title": "Kemal Kılıçdaroğlu Özgür Özel'e minnettar olmalı | Ruşen Çakır yorumluyor",
+      "link": "https://www.youtube.com/watch?v=OSXJGGKnOxo",
+      "pubDate": "2026-12-21T04:30:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/OSXJGGKnOxo/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "431gNoXY3rQ",
+      "title": "Özlem Zengin: Fiyatlar çarpıyor! Fon listesi açıklansın! Meclis boş, tweet atmak kolay! Deniz Zeyrek",
+      "link": "https://www.youtube.com/watch?v=431gNoXY3rQ",
+      "pubDate": "2026-12-21T04:00:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/431gNoXY3rQ/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "8vPHhBF7iJU",
       "title": "Italiano Sunar | Beşiktaş 3-0 Ç. Rizespor | Sinan Yılmaz, Enes Güntekin, Ersin İleri, Taylan Kılıç",
@@ -335,18 +407,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "tXnG-Ke4_pY",
-      "title": "Bazı muhalif liderlerin Ekrem İmamoğlu takıntısı | Ruşen Çakır yorumluyor",
-      "link": "https://www.youtube.com/watch?v=tXnG-Ke4_pY",
-      "pubDate": "2026-12-20T09:00:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tXnG-Ke4_pY/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1311,18 +1371,6 @@
       "isShort": false
     },
     {
-      "id": "BshbY6gS6HY",
-      "title": "Transatlantik: Netanyahusuz İsrail | F-35'ler bu sefer geliyor mu?",
-      "link": "https://www.youtube.com/watch?v=BshbY6gS6HY",
-      "pubDate": "2026-12-16T16:32:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BshbY6gS6HY/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "zr-7CEllpVo",
       "title": "Made in Europe! 30 Yıllık Ortaklık Bitiyor mu? & Otomobil Sektörü Ölecek Mi? | Hakan Doğu",
       "link": "https://www.youtube.com/watch?v=zr-7CEllpVo",
@@ -1535,6 +1583,18 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "vvp9Cudv1pQ",
+      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Music",
+      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
+      "pubDate": "2026-12-15T13:13:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -1775,18 +1835,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "wC5ba3gVXww",
-      "title": "İstanbul Avrupa Leşber Toplantısı,Aşçı yok aşçı,Bavulla Para Gerek",
-      "link": "https://www.youtube.com/watch?v=wC5ba3gVXww",
-      "pubDate": "2026-12-13T05:39:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wC5ba3gVXww/mqdefault.jpg",
-      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
-      "channelName": "Cihat E. Çiçek",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -4505,18 +4553,6 @@
       "isShort": true
     },
     {
-      "id": "2IyBquZ3RRk",
-      "title": "Japonya var, Bursa neden yok? AB’nin %75 hesabı",
-      "link": "https://www.youtube.com/shorts/2IyBquZ3RRk",
-      "pubDate": "2026-12-17T16:45:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2IyBquZ3RRk/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "pQ4Y-YdBWJg",
       "title": "Almanya'da temizlik bezinin bile kuralı var",
       "link": "https://www.youtube.com/shorts/pQ4Y-YdBWJg",
@@ -4524,18 +4560,6 @@
       "thumbnail": "https://i.ytimg.com/vi/pQ4Y-YdBWJg/mqdefault.jpg",
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "vR7QD-_opOU",
-      "title": "Eski Bakan Artık ‘O Şahıs’ | Deniz Zeyrek",
-      "link": "https://www.youtube.com/shorts/vR7QD-_opOU",
-      "pubDate": "2026-12-17T14:07:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vR7QD-_opOU/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
@@ -5257,18 +5281,6 @@
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "jrRJYGaCSqw",
-      "title": "#ekremimamoğlu #imamoğlu #diploma #shorts",
-      "link": "https://www.youtube.com/shorts/jrRJYGaCSqw",
-      "pubDate": "2026-12-04T18:25:47+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jrRJYGaCSqw/mqdefault.jpg",
-      "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
-      "channelName": "Onur Alp Yılmaz",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
