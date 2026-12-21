@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T08:31:01.565163+00:00",
+  "generatedAt": "2026-12-21T09:01:33.631652+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -3676,6 +3676,18 @@
   ],
   "shorts": [
     {
+      "id": "1fo-SK3zgQI",
+      "title": "Türchen 21: Zwei Weihnachtsfeiertage | Learn German",
+      "link": "https://www.youtube.com/shorts/1fo-SK3zgQI",
+      "pubDate": "2026-12-21T09:00:40+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1fo-SK3zgQI/mqdefault.jpg",
+      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
+      "channelName": "Learn German",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "U_sv39dV97E",
       "title": "\"ŞİMDİ BU GÖZLE KORNERİ BİR DAHA İZLEYELİM\"",
       "link": "https://www.youtube.com/shorts/U_sv39dV97E",
@@ -4992,18 +5004,6 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "1wONinhMtGQ",
-      "title": "Türchen 14: Christkind oder Weihnachtsmann? | Learn German",
-      "link": "https://www.youtube.com/shorts/1wONinhMtGQ",
-      "pubDate": "2026-12-14T09:00:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1wONinhMtGQ/mqdefault.jpg",
-      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
-      "channelName": "Learn German",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
