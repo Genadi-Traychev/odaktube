@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T16:31:00.210292+00:00",
+  "generatedAt": "2026-12-21T17:01:19.343125+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -27,6 +27,54 @@
   ],
   "videos": [
     {
+      "id": "DmlZPjb8S58",
+      "title": "Damat Seni Bir Yerden Gözüm Isırıyor - Süt Kardeşler",
+      "link": "https://www.youtube.com/watch?v=DmlZPjb8S58",
+      "pubDate": "2026-12-21T17:00:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DmlZPjb8S58/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "dKR5VScjpOU",
+      "title": "Mardin 1969 Spor - Pendikspor | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=dKR5VScjpOU",
+      "pubDate": "2026-12-21T16:45:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dKR5VScjpOU/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "T_3oG8QAMIg",
+      "title": "Cumhurbaşkanı Erdoğan, Kabine Toplantısı'nın ardından açıklama yapıyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=T_3oG8QAMIg",
+      "pubDate": "2026-12-21T16:36:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/T_3oG8QAMIg/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "aaBv-DtwaIY",
+      "title": "Wawrinka'ya Görkemli Veda! Federer Etkisi... WTA ve ATP'de 2026 Ödülleri | beIN Tenis",
+      "link": "https://www.youtube.com/watch?v=aaBv-DtwaIY",
+      "pubDate": "2026-12-21T16:29:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/aaBv-DtwaIY/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "cCdoRmGdZRI",
       "title": "Bu Devir Kapandı, Geri Dönüş Yok! Şirket Kapanmaları, Fon Krizi & Pahalılık | Atilla Yeşilada",
       "link": "https://www.youtube.com/watch?v=cCdoRmGdZRI",
@@ -35,30 +83,6 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "v_hyJUOou6k",
-      "title": "Amed SF - Göztepe | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=v_hyJUOou6k",
-      "pubDate": "2026-12-21T16:01:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/v_hyJUOou6k/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "jWPU5BmIiD0",
-      "title": "Kasımpaşa - Fenerbahçe | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=jWPU5BmIiD0",
-      "pubDate": "2026-12-21T16:01:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jWPU5BmIiD0/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -250,18 +274,6 @@
       "thumbnail": "https://i.ytimg.com/vi/_T611PUYM-g/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "jM9fUSoT-5o",
-      "title": "Kemal Kılıçdaroğlu ile Ahmet Türk ziyaretin ardından açıklama yapıyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=jM9fUSoT-5o",
-      "pubDate": "2026-12-21T07:47:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jM9fUSoT-5o/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -707,18 +719,6 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "dR2lw9l42BQ",
-      "title": "İzin Kağıdını Almayacağım - Süt Kardeşler",
-      "link": "https://www.youtube.com/watch?v=dR2lw9l42BQ",
-      "pubDate": "2026-12-19T17:00:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dR2lw9l42BQ/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -3617,6 +3617,42 @@
   ],
   "shorts": [
     {
+      "id": "UcDPp-2gOYg",
+      "title": "🙏 Aral Şimşir’in maç önü duası #shorts #trabzonspor",
+      "link": "https://www.youtube.com/shorts/UcDPp-2gOYg",
+      "pubDate": "2026-12-21T16:41:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UcDPp-2gOYg/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "ddfHTotHMeM",
+      "title": "👋 Kocaelisporlu futbolcular, deplasman tribününü selamlıyor! #shorts",
+      "link": "https://www.youtube.com/shorts/ddfHTotHMeM",
+      "pubDate": "2026-12-21T16:40:50+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ddfHTotHMeM/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "PnmtvwV8f0s",
+      "title": "⚡️ İki takım oyuncuları ısınma çalışmaları için sahada!🔴🔵 Trabzonspor x Kocaelispor 🟢⚫#shorts",
+      "link": "https://www.youtube.com/shorts/PnmtvwV8f0s",
+      "pubDate": "2026-12-21T16:39:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PnmtvwV8f0s/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "PtC2xyHaeFo",
       "title": "📸 Tayfur Bingöl, Trabzonsporlu miniklerle fotoğraf çekildi #shorts #kocaelispor",
       "link": "https://www.youtube.com/shorts/PtC2xyHaeFo",
@@ -3684,42 +3720,6 @@
       "thumbnail": "https://i.ytimg.com/vi/7KHwZW7IuyM/mqdefault.jpg",
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "6hYixL9V6nA",
-      "title": "Ümit Özat: \"Emre Belözoğlu, futbol aklına çok inandığım birisi.\" #shorts",
-      "link": "https://www.youtube.com/shorts/6hYixL9V6nA",
-      "pubDate": "2026-12-21T14:25:50+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6hYixL9V6nA/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "rr5cyVVe3Qw",
-      "title": "⚫️⚪️ Beşiktaş’ın 3. golünün saha içinden çekimi! #shorts #beşiktaş",
-      "link": "https://www.youtube.com/shorts/rr5cyVVe3Qw",
-      "pubDate": "2026-12-21T14:24:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/rr5cyVVe3Qw/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Yhzbe9CRDpQ",
-      "title": "Ümit Özat'tan \"Bozkırın Conte'si\" Lakabının Hikayesi #shorts",
-      "link": "https://www.youtube.com/shorts/Yhzbe9CRDpQ",
-      "pubDate": "2026-12-21T14:24:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Yhzbe9CRDpQ/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": true
