@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:01:27.448903+00:00",
+  "generatedAt": "2026-12-21T20:31:26.328167+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,8 +11,93 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-21T20:31:26.313957+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "KW32TqPVLW0",
+      "title": "Hilmi Hacaloğlu - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=KW32TqPVLW0",
+      "pubDate": "2026-12-21T20:31:26.166517+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KW32TqPVLW0/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-21T20:31:25.838246+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-21T20:31:25.007102+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-21T20:31:24.723332+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
+    {
+      "id": "o8HVhtTZvLI",
+      "title": "Trabzon'da Şok Son | Trabzonspor 0-1 Kocaelispor, Salah, Franculino, Nwaiwu, Richarlison Hamlesi",
+      "link": "https://www.youtube.com/watch?v=o8HVhtTZvLI",
+      "pubDate": "2026-12-21T20:20:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/o8HVhtTZvLI/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Bmu7iFXcXy8",
+      "title": "Trabzonspor enerjisini kaybetmiş.",
+      "link": "https://www.youtube.com/watch?v=Bmu7iFXcXy8",
+      "pubDate": "2026-12-21T20:06:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Bmu7iFXcXy8/mqdefault.jpg",
+      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
+      "channelName": "Mert Aydın Spor TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "ZcP2o0VQURY",
       "title": "Almanya'da Bıçaklı Saldırı! İki Öğrenci ve Bir Veli Bıçakla Yaralandı... I 21 Aralık 2026",
@@ -21,18 +106,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ZcP2o0VQURY/mqdefault.jpg",
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "KW32TqPVLW0",
-      "title": "İBB Davasında Mütalaa Çıktı: İmamoğlu'na 1000 Yıldan Fazla Hapis İsteniyor #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=KW32TqPVLW0",
-      "pubDate": "2026-12-21T19:46:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KW32TqPVLW0/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -79,18 +152,6 @@
       "link": "https://www.youtube.com/watch?v=s349hb-q_Uc",
       "pubDate": "2026-12-21T19:13:55+00:00",
       "thumbnail": "https://i.ytimg.com/vi/s349hb-q_Uc/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "YzuaaAW0muE",
-      "title": "Gulliksen'den Son Dakika Golü! | Trabzonspor - Kocaelispor | Trendyol Süper Lig",
-      "link": "https://www.youtube.com/watch?v=YzuaaAW0muE",
-      "pubDate": "2026-12-21T18:59:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/YzuaaAW0muE/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -278,18 +339,6 @@
       "isShort": false
     },
     {
-      "id": "EjHNIYVNKAY",
-      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-21T13:07:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "MLM6LS3Csr0",
       "title": "Özer Kabaş kimdir? Denizlerin ressamının bilinmeyen dünyası | Şehir Hepimizin",
       "link": "https://www.youtube.com/watch?v=MLM6LS3Csr0",
@@ -310,18 +359,6 @@
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "o8HVhtTZvLI",
-      "title": "Trabzonspor 0-1 Kocaelispor | Fırtına Canlı | Richarlison | Doğuş Usta, Merve Al, Onur Nizamoğlu",
-      "link": "https://www.youtube.com/watch?v=o8HVhtTZvLI",
-      "pubDate": "2026-12-21T12:44:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/o8HVhtTZvLI/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3652,6 +3689,18 @@
   ],
   "shorts": [
     {
+      "id": "KdsMWb1Osuw",
+      "title": "⚡ Alenis Vargas, çok hızlı bir koşuyla topu kazanıp golü buluyor! #shorts",
+      "link": "https://www.youtube.com/shorts/KdsMWb1Osuw",
+      "pubDate": "2026-12-21T20:28:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KdsMWb1Osuw/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "UXPhtEqPwq8",
       "title": "🟢⚫️ Bitiş düdüğünün ardından Serhat Öztaşdelen, galibiyet golünün sahibi Tobias Gulliksen’e koşuyor!",
       "link": "https://www.youtube.com/shorts/UXPhtEqPwq8",
@@ -5040,18 +5089,6 @@
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "mqtFquuewCM",
-      "title": "Eyüpspor, ligin değerini düşürüyor. #shorts",
-      "link": "https://www.youtube.com/shorts/mqtFquuewCM",
-      "pubDate": "2026-12-14T11:00:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mqtFquuewCM/mqdefault.jpg",
-      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
-      "channelName": "Mert Aydın Spor TV",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
