@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T08:01:05.216140+00:00",
+  "generatedAt": "2026-12-21T08:31:01.565163+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "_T611PUYM-g",
+      "title": "Fonda en çok kazananlar, en çok kaybedenler: Asgari Ücret ne olsa derde deva olur? #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=_T611PUYM-g",
+      "pubDate": "2026-12-21T08:27:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_T611PUYM-g/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "jM9fUSoT-5o",
       "title": "Kemal Kılıçdaroğlu ile Ahmet Türk ziyaretin ardından açıklama yapıyor #CANLI",
@@ -46,18 +58,6 @@
       "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
       "channelName": "Başka Sinema",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "_T611PUYM-g",
-      "title": "Fonda en çok kazananlar, en çok kaybedenler: Asgari Ücret ne olsa derde deva olur? #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=_T611PUYM-g",
-      "pubDate": "2026-12-21T07:27:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_T611PUYM-g/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
