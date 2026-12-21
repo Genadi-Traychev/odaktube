@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:01:16.919546+00:00",
+  "generatedAt": "2026-12-21T11:31:02.297550+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,32 +11,7 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
-    {
-      "id": "8ghfQRm9H68",
-      "title": "Rusen Cakir medyascope - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=8ghfQRm9H68",
-      "pubDate": "2026-12-21T10:01:11.182020+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8ghfQRm9H68/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "VslygX4AM7g",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=VslygX4AM7g",
-      "pubDate": "2026-12-21T10:01:10.188257+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VslygX4AM7g/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    }
-  ],
+  "live": [],
   "videos": [
     {
       "id": "Ct17PG4m2UA",
@@ -47,6 +22,18 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "8ghfQRm9H68",
+      "title": "Hafta Başı (111): Özel ve Kılıçdaroğlu Güneydoğu'da | Türkiye'nin Batı ile ilişkileri",
+      "link": "https://www.youtube.com/watch?v=8ghfQRm9H68",
+      "pubDate": "2026-12-21T09:42:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8ghfQRm9H68/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -82,6 +69,18 @@
       "thumbnail": "https://i.ytimg.com/vi/_T611PUYM-g/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "VslygX4AM7g",
+      "title": "Özel ve Kılıçdaroğlu Güneydoğu'da | Türkiye'nin Batı ile ilişkileri | Hafta Başı #CANLI",
+      "link": "https://www.youtube.com/watch?v=VslygX4AM7g",
+      "pubDate": "2026-12-21T08:23:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VslygX4AM7g/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -575,18 +574,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "eH-GSO7fLD8",
-      "title": "“ARTIK ZAMAN DARALIYOR” | Fenerbahçe Tam Gaz, Anadolu Efes’in Sorunları, Beşiktaş’ı Sakatlık Vurdu",
-      "link": "https://www.youtube.com/watch?v=eH-GSO7fLD8",
-      "pubDate": "2026-12-19T23:06:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/eH-GSO7fLD8/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3664,6 +3651,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "wTnMSwwd9Hw",
+      "title": "Sercan Dikme: \"Saha içinde lider hocadır.\"",
+      "link": "https://www.youtube.com/shorts/wTnMSwwd9Hw",
+      "pubDate": "2026-12-21T11:15:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wTnMSwwd9Hw/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "YPa4CzeDhlo",
       "title": "Demir Leydi Neslihan Demir'den genç voleybolculara taktikler!",
