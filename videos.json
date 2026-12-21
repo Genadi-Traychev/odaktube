@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:01:18.532464+00:00",
+  "generatedAt": "2026-12-21T14:31:02.371741+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "IKVRYh0IixA",
+      "title": "Emeklinin, emekçinin gündemi geçim, AK Partinin gündemi Anayasa | Murat Yetkin",
+      "link": "https://www.youtube.com/watch?v=IKVRYh0IixA",
+      "pubDate": "2026-12-21T14:05:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/IKVRYh0IixA/mqdefault.jpg",
+      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
+      "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "AJOAS67Hdqc",
       "title": "Reha Tanör anlatıyor: Kaç Ayar Benim Burjuvam? | Zeytin Dalı",
@@ -3665,6 +3677,18 @@
   ],
   "shorts": [
     {
+      "id": "QKsxAbRMjO8",
+      "title": "Ağlarsan Kimsenin Yüreği Dayanmaz #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
+      "link": "https://www.youtube.com/shorts/QKsxAbRMjO8",
+      "pubDate": "2026-12-21T14:00:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QKsxAbRMjO8/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "4H42EVWpcaY",
       "title": "Evliysen Yaşamın Boşandığında Başlar! #shorts #kuklakabare #dayı",
       "link": "https://www.youtube.com/shorts/4H42EVWpcaY",
@@ -3762,7 +3786,7 @@
     },
     {
       "id": "EacVa6xttis",
-      "title": "En Büyük Banknot Bir Damacanaya Yetmiyor",
+      "title": "En Büyük Banknot Bir Damacanaya Yetmiyor | Deniz Zeyrek",
       "link": "https://www.youtube.com/shorts/EacVa6xttis",
       "pubDate": "2026-12-21T11:53:12+00:00",
       "thumbnail": "https://i.ytimg.com/vi/EacVa6xttis/mqdefault.jpg",
@@ -4237,18 +4261,6 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "X8682-tRkgg",
-      "title": "Benden Korktun Demi #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
-      "link": "https://www.youtube.com/shorts/X8682-tRkgg",
-      "pubDate": "2026-12-19T14:00:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/X8682-tRkgg/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -5038,18 +5050,6 @@
       "link": "https://www.youtube.com/shorts/HxgUmn58r2o",
       "pubDate": "2026-12-14T10:00:30+00:00",
       "thumbnail": "https://i.ytimg.com/vi/HxgUmn58r2o/mqdefault.jpg",
-      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
-      "channelName": "Murat Yetkin",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "v49ve0y6OK8",
-      "title": "Fatma Betül vakası ve siyasetle zenginleşen yeni nesil oligarşi | Murat Yetkin",
-      "link": "https://www.youtube.com/shorts/v49ve0y6OK8",
-      "pubDate": "2026-12-14T03:32:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/v49ve0y6OK8/mqdefault.jpg",
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
