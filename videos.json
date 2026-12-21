@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:31:26.328167+00:00",
+  "generatedAt": "2026-12-21T21:01:12.597786+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,67 +13,31 @@
   ],
   "live": [
     {
-      "id": "EjHNIYVNKAY",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-21T20:31:26.313957+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "KW32TqPVLW0",
-      "title": "Hilmi Hacaloğlu - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=KW32TqPVLW0",
-      "pubDate": "2026-12-21T20:31:26.166517+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KW32TqPVLW0/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
+      "id": "qC4ZojCpcuc",
+      "title": "Peki - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qC4ZojCpcuc",
+      "pubDate": "2026-12-21T21:01:12.114100+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qC4ZojCpcuc/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
       "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "qlxf_LuCQxU",
-      "title": "NOTE. - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
-      "pubDate": "2026-12-21T20:31:25.838246+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "GQ6t0cq2n2c",
-      "title": "ARZU FİLM - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
-      "pubDate": "2026-12-21T20:31:25.007102+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "i7UpPgxfZZ8",
-      "title": "beIN SPORTS Türkiye - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
-      "pubDate": "2026-12-21T20:31:24.723332+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": true,
       "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "KW32TqPVLW0",
+      "title": "İBB Davasında Mütalaa Çıktı: İmamoğlu'na 1000 Yıldan Fazla Hapis İsteniyor #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=KW32TqPVLW0",
+      "pubDate": "2026-12-21T20:57:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KW32TqPVLW0/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "o8HVhtTZvLI",
       "title": "Trabzon'da Şok Son | Trabzonspor 0-1 Kocaelispor, Salah, Franculino, Nwaiwu, Richarlison Hamlesi",
@@ -335,6 +299,18 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-21T13:07:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -5028,18 +5004,6 @@
       "thumbnail": "https://i.ytimg.com/vi/CyJWxeSpOHQ/mqdefault.jpg",
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "WFXEg7Vl6D8",
-      "title": "Sedat Peker ifşaları engellenmedi mi?",
-      "link": "https://www.youtube.com/shorts/WFXEg7Vl6D8",
-      "pubDate": "2026-12-14T19:54:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WFXEg7Vl6D8/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
