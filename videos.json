@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:01:09.517945+00:00",
+  "generatedAt": "2026-12-21T12:31:00.943915+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "VslygX4AM7g",
+      "title": "Özel ve Kılıçdaroğlu Güneydoğu'da | Türkiye'nin Batı ile ilişkileri | Hafta Başı #CANLI",
+      "link": "https://www.youtube.com/watch?v=VslygX4AM7g",
+      "pubDate": "2026-12-21T12:02:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VslygX4AM7g/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "8ghfQRm9H68",
       "title": "Hafta Başı (111): Özel ve Kılıçdaroğlu Güneydoğu'da | Türkiye'nin Batı ile ilişkileri",
@@ -81,18 +93,6 @@
       "thumbnail": "https://i.ytimg.com/vi/_T611PUYM-g/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "VslygX4AM7g",
-      "title": "Özel ve Kılıçdaroğlu Güneydoğu'da | Türkiye'nin Batı ile ilişkileri | Hafta Başı #CANLI",
-      "link": "https://www.youtube.com/watch?v=VslygX4AM7g",
-      "pubDate": "2026-12-21T08:23:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VslygX4AM7g/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1282,18 +1282,6 @@
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "amjsyLwJ8bg",
-      "title": "Sonra Gözler Görür | Şimdi Yayında | Netflix",
-      "link": "https://www.youtube.com/watch?v=amjsyLwJ8bg",
-      "pubDate": "2026-12-17T08:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/amjsyLwJ8bg/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3664,6 +3652,42 @@
   ],
   "shorts": [
     {
+      "id": "4UHYRnA9kLQ",
+      "title": "Nerede Bu Yahninin Soğanı? #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
+      "link": "https://www.youtube.com/shorts/4UHYRnA9kLQ",
+      "pubDate": "2026-12-21T12:00:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4UHYRnA9kLQ/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "6eKaN5vYcnc",
+      "title": "Bülent Timurlenk: \"Bu adamlarla iyi futbol oynanmaz.\"",
+      "link": "https://www.youtube.com/shorts/6eKaN5vYcnc",
+      "pubDate": "2026-12-21T12:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6eKaN5vYcnc/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "3Suc5JGjAqw",
+      "title": "Ekran neden buğulandı anlayan var mı? 🥲",
+      "link": "https://www.youtube.com/shorts/3Suc5JGjAqw",
+      "pubDate": "2026-12-21T12:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3Suc5JGjAqw/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "EacVa6xttis",
       "title": "En Büyük Banknot Bir Damacanaya Yetmiyor",
       "link": "https://www.youtube.com/shorts/EacVa6xttis",
@@ -4048,18 +4072,6 @@
       "isShort": true
     },
     {
-      "id": "Uh1sF5IVCac",
-      "title": "Murat Zorlu: ''Fenerbahçe gerçeklerinde hiç olmamış bir şey...''",
-      "link": "https://www.youtube.com/shorts/Uh1sF5IVCac",
-      "pubDate": "2026-12-20T08:25:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Uh1sF5IVCac/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "FsehrkEIg-0",
       "title": "👬 Kocaelispor - Hull City benzerliği | Erman Yaşar & Emre Özcan | Atıf Bey Sokak",
       "link": "https://www.youtube.com/shorts/FsehrkEIg-0",
@@ -4236,18 +4248,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "04s-MKVTOMo",
-      "title": "Hiç Darılmamıştım ki #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
-      "link": "https://www.youtube.com/shorts/04s-MKVTOMo",
-      "pubDate": "2026-12-19T12:00:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/04s-MKVTOMo/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
