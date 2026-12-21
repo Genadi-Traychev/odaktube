@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:01:12.597786+00:00",
+  "generatedAt": "2026-12-21T21:31:10.804499+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -27,8 +27,20 @@
   ],
   "videos": [
     {
+      "id": "U_I97C-IJ_Y",
+      "title": "Rio Ave - Benfica | 15. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
+      "link": "https://www.youtube.com/watch?v=U_I97C-IJ_Y",
+      "pubDate": "2026-12-21T21:20:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/U_I97C-IJ_Y/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "KW32TqPVLW0",
-      "title": "İBB Davasında Mütalaa Çıktı: İmamoğlu'na 1000 Yıldan Fazla Hapis İsteniyor #VerManşeti",
+      "title": "İBB Davasında Mütalaa: İmamoğlu'na Kaç Yıl Hapis İsteniyor? Örgüt Şemasında Kim Eksik? #VerManşeti",
       "link": "https://www.youtube.com/watch?v=KW32TqPVLW0",
       "pubDate": "2026-12-21T20:57:15+00:00",
       "thumbnail": "https://i.ytimg.com/vi/KW32TqPVLW0/mqdefault.jpg",
@@ -3709,18 +3721,6 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "6TmMOMjApuY",
-      "title": "🟢⚫️ Kocaelispor takımının galibiyetin ardından yaşadığı sevinç! #shorts #kocaelispor",
-      "link": "https://www.youtube.com/shorts/6TmMOMjApuY",
-      "pubDate": "2026-12-21T19:03:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6TmMOMjApuY/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
