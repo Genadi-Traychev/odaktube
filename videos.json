@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T07:31:00.752744+00:00",
+  "generatedAt": "2026-12-21T07:54:08.938658+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,20 +11,7 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
-    {
-      "id": "_T611PUYM-g",
-      "title": "Hilmi Hacaloğlu - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=_T611PUYM-g",
-      "pubDate": "2026-12-21T07:31:00.481753+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_T611PUYM-g/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    }
-  ],
+  "live": [],
   "videos": [
     {
       "id": "nzanbIPCDig",
