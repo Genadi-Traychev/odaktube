@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:01:09.568705+00:00",
+  "generatedAt": "2026-12-21T06:31:22.630624+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,30 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "_qgxVovRiPc",
-      "title": "Ünsal Ünlü - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=_qgxVovRiPc",
-      "pubDate": "2026-12-21T06:01:09.520665+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_qgxVovRiPc/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "uofTPpCG3aU",
-      "title": "Kayıt Dışı İktisat - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=uofTPpCG3aU",
-      "pubDate": "2026-12-21T05:30:58.659510+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uofTPpCG3aU/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "HS_pqHczLcU",
       "title": "Maçtayız - Canlı Yayın",
@@ -51,6 +27,18 @@
   ],
   "videos": [
     {
+      "id": "_qgxVovRiPc",
+      "title": "Anayasa yaşatır, yokluğu öldürür!",
+      "link": "https://www.youtube.com/watch?v=_qgxVovRiPc",
+      "pubDate": "2026-12-21T05:53:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_qgxVovRiPc/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "OrvrLGRY7dg",
       "title": "Kılıçdaroğlu'nun Diyarbakır Ziyareti... Adım Adım \"Millî Mutabakat Hükümeti\"ne | 21 Aralık 2026",
       "link": "https://www.youtube.com/watch?v=OrvrLGRY7dg",
@@ -59,6 +47,18 @@
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "uofTPpCG3aU",
+      "title": "Dolar ve Gram Altın Kaç TL Olursa Mevduatı Geçer?",
+      "link": "https://www.youtube.com/watch?v=uofTPpCG3aU",
+      "pubDate": "2026-12-21T05:23:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uofTPpCG3aU/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -1258,18 +1258,6 @@
       "thumbnail": "https://i.ytimg.com/vi/pt-aWDknWuU/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "2zJQ_3cfsG8",
-      "title": "Uçak geliyo geliyo geliyoooo...",
-      "link": "https://www.youtube.com/watch?v=2zJQ_3cfsG8",
-      "pubDate": "2026-12-17T06:31:51+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2zJQ_3cfsG8/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
