@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T09:01:33.631652+00:00",
+  "generatedAt": "2026-12-21T09:31:00.903389+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "HS_pqHczLcU",
+      "title": "Beşiktaş Hata Yapmadı, Galatasaray ve Fenerbahçe'den 1 Puan, Trabzonspor - Kocaelispor | 10 Kahvesi",
+      "link": "https://www.youtube.com/watch?v=HS_pqHczLcU",
+      "pubDate": "2026-12-21T09:24:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HS_pqHczLcU/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "_T611PUYM-g",
       "title": "Fonda en çok kazananlar, en çok kaybedenler: Asgari Ücret ne olsa derde deva olur? #VerManşeti",
@@ -242,18 +254,6 @@
       "isShort": false
     },
     {
-      "id": "HS_pqHczLcU",
-      "title": "Beşiktaş Hata Yapmadı, Galatasaray ve Fenerbahçe'den 1 Puan, Trabzonspor - Kocaelispor | 10 Kahvesi",
-      "link": "https://www.youtube.com/watch?v=HS_pqHczLcU",
-      "pubDate": "2026-12-20T19:32:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HS_pqHczLcU/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "vpHAeYmJoF8",
       "title": "Arsenal - Manchester United | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
       "link": "https://www.youtube.com/watch?v=vpHAeYmJoF8",
@@ -430,18 +430,6 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "2fN8-6ckiCI",
-      "title": "Türkiye’de belediyeleri kim yönetiyor? Yerel demokrasi neden işlemiyor? | Yeni Arayış",
-      "link": "https://www.youtube.com/watch?v=2fN8-6ckiCI",
-      "pubDate": "2026-12-20T12:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2fN8-6ckiCI/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3676,6 +3664,30 @@
   ],
   "shorts": [
     {
+      "id": "KKG6htwLIt8",
+      "title": "Suat Özçağdaş:“Seçmenin iradesini sattılar, ömür boyu selam vermeyeceğiz” #shorts",
+      "link": "https://www.youtube.com/shorts/KKG6htwLIt8",
+      "pubDate": "2026-12-21T09:15:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KKG6htwLIt8/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "y024P2YvSGc",
+      "title": "🦅 Beşiktaş tribünlerinin keyfi yerinde! #shorts #beşiktaş",
+      "link": "https://www.youtube.com/shorts/y024P2YvSGc",
+      "pubDate": "2026-12-21T09:08:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/y024P2YvSGc/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "1fo-SK3zgQI",
       "title": "Türchen 21: Zwei Weihnachtsfeiertage | Learn German",
       "link": "https://www.youtube.com/shorts/1fo-SK3zgQI",
@@ -3744,18 +3756,6 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "z6O92X8TLJE",
-      "title": "🧿 Alexander Nübel, galibiyetin ardından kızıyla beraber… #shorts #beşiktaş",
-      "link": "https://www.youtube.com/shorts/z6O92X8TLJE",
-      "pubDate": "2026-12-20T18:12:41+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/z6O92X8TLJE/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
