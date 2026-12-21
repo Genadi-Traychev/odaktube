@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:31:08.524256+00:00",
+  "generatedAt": "2026-12-21T19:01:12.463207+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,20 +11,7 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
-    {
-      "id": "o8HVhtTZvLI",
-      "title": "Maçtayız - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=o8HVhtTZvLI",
-      "pubDate": "2026-12-21T13:31:03.265755+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/o8HVhtTZvLI/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    }
-  ],
+  "live": [],
   "videos": [
     {
       "id": "OrvrLGRY7dg",
@@ -107,18 +94,6 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "aaBv-DtwaIY",
-      "title": "Wawrinka'ya Görkemli Veda! Federer Etkisi... WTA ve ATP'de 2026 Ödülleri | beIN Tenis",
-      "link": "https://www.youtube.com/watch?v=aaBv-DtwaIY",
-      "pubDate": "2026-12-21T16:29:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/aaBv-DtwaIY/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -263,6 +238,18 @@
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "o8HVhtTZvLI",
+      "title": "Haftayı Trabzonspor Kapatıyor | Fırtına Canlı | Richarlison | Doğuş Usta, Merve Al, Onur Nizamoğlu",
+      "link": "https://www.youtube.com/watch?v=o8HVhtTZvLI",
+      "pubDate": "2026-12-21T12:44:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/o8HVhtTZvLI/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -766,18 +753,6 @@
       "thumbnail": "https://i.ytimg.com/vi/NMXL6MsC_xg/mqdefault.jpg",
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "pObC3g4s0y0",
-      "title": "Newcastle'in Dönüşü, Bayern Tesislerinde Olay, Mame Mor Faye, Regensburg | Gol Yağmuru #14",
-      "link": "https://www.youtube.com/watch?v=pObC3g4s0y0",
-      "pubDate": "2026-12-19T16:02:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pObC3g4s0y0/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -3628,6 +3603,30 @@
     }
   ],
   "shorts": [
+    {
+      "id": "srnObjhy08Q",
+      "title": "🤔 Hangisi daha sürpriz? | Emre Özcan | Tardini Büfe",
+      "link": "https://www.youtube.com/shorts/srnObjhy08Q",
+      "pubDate": "2026-12-21T19:00:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/srnObjhy08Q/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "fUmDFjEpzkk",
+      "title": "🥅 Tayfur Bingöl'ün kafa vuruşunda top üst direkten auta çıktı #shorts",
+      "link": "https://www.youtube.com/shorts/fUmDFjEpzkk",
+      "pubDate": "2026-12-21T18:33:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fUmDFjEpzkk/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "ohLbYzwETtU",
       "title": "🕺 Bir Trabzonspor taraftarı, müziğin ritmine kendisini kaptırıyor…#shorts",
