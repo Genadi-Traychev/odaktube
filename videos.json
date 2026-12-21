@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T19:01:12.463207+00:00",
+  "generatedAt": "2026-12-21T19:30:59.457062+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,42 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "SGJnjf30cRE",
+      "title": "Manisa FK - Sarıyer | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=SGJnjf30cRE",
+      "pubDate": "2026-12-21T19:21:54+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SGJnjf30cRE/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "s349hb-q_Uc",
+      "title": "Trabzonspor - Kocaelispor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=s349hb-q_Uc",
+      "pubDate": "2026-12-21T19:13:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/s349hb-q_Uc/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "YzuaaAW0muE",
+      "title": "Gulliksen'den Son Dakika Golü! | Trabzonspor - Kocaelispor | Trendyol Süper Lig",
+      "link": "https://www.youtube.com/watch?v=YzuaaAW0muE",
+      "pubDate": "2026-12-21T18:59:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YzuaaAW0muE/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "OrvrLGRY7dg",
       "title": "Kılıçdaroğlu'nun Diyarbakır Ziyareti... Adım Adım \"Millî Mutabakat Hükümeti\"ne | 21 Aralık 2026",
@@ -70,18 +106,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "dKR5VScjpOU",
-      "title": "Mardin 1969 Spor - Pendikspor | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=dKR5VScjpOU",
-      "pubDate": "2026-12-21T16:45:49+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dKR5VScjpOU/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3604,6 +3628,42 @@
   ],
   "shorts": [
     {
+      "id": "s-fbsA8V-S8",
+      "title": "⚽ @mislicom ile maçın golü!🟢⚫ Tobias Gulliksen'in 90+5'te Kocaelispor'a galibiyeti getiren golü!",
+      "link": "https://www.youtube.com/shorts/s-fbsA8V-S8",
+      "pubDate": "2026-12-21T19:11:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/s-fbsA8V-S8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "twz3cVv9Ak8",
+      "title": "Kayırmacılıkla Güven Sağlanır mı?",
+      "link": "https://www.youtube.com/shorts/twz3cVv9Ak8",
+      "pubDate": "2026-12-21T19:06:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/twz3cVv9Ak8/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "6TmMOMjApuY",
+      "title": "🟢⚫️ Kocaelispor takımının galibiyetin ardından yaşadığı sevinç! #shorts #kocaelispor",
+      "link": "https://www.youtube.com/shorts/6TmMOMjApuY",
+      "pubDate": "2026-12-21T19:03:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6TmMOMjApuY/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "srnObjhy08Q",
       "title": "🤔 Hangisi daha sürpriz? | Emre Özcan | Tardini Büfe",
       "link": "https://www.youtube.com/shorts/srnObjhy08Q",
@@ -3676,18 +3736,6 @@
       "isShort": true
     },
     {
-      "id": "GFJ5gTUsFQ0",
-      "title": "🔴🔵 Trabzon’da Mohamed Salah’a ilgi yoğun… #shorts #trabzonspor #salah",
-      "link": "https://www.youtube.com/shorts/GFJ5gTUsFQ0",
-      "pubDate": "2026-12-21T17:20:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GFJ5gTUsFQ0/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "YMfg523QaOA",
       "title": "После операции — обратно в мастерскую! / After Surgery — Back to the Workshop!",
       "link": "https://www.youtube.com/shorts/YMfg523QaOA",
@@ -3696,42 +3744,6 @@
       "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
       "channelName": "Arthur tussik",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "UcDPp-2gOYg",
-      "title": "🙏 Aral Şimşir’in maç önü duası #shorts #trabzonspor",
-      "link": "https://www.youtube.com/shorts/UcDPp-2gOYg",
-      "pubDate": "2026-12-21T16:41:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UcDPp-2gOYg/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "ddfHTotHMeM",
-      "title": "👋 Kocaelisporlu futbolcular, deplasman tribününü selamlıyor! #shorts",
-      "link": "https://www.youtube.com/shorts/ddfHTotHMeM",
-      "pubDate": "2026-12-21T16:40:50+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ddfHTotHMeM/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "PnmtvwV8f0s",
-      "title": "⚡️ İki takım oyuncuları ısınma çalışmaları için sahada!🔴🔵 Trabzonspor x Kocaelispor 🟢⚫#shorts",
-      "link": "https://www.youtube.com/shorts/PnmtvwV8f0s",
-      "pubDate": "2026-12-21T16:39:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PnmtvwV8f0s/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -4440,18 +4452,6 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "jGyZ1912VTI",
-      "title": "Hidayet Türkoğlu’nun Fon Parası | Deniz Zeyrek",
-      "link": "https://www.youtube.com/shorts/jGyZ1912VTI",
-      "pubDate": "2026-12-18T20:50:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jGyZ1912VTI/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
