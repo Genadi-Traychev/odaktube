@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:31:22.630624+00:00",
+  "generatedAt": "2026-12-21T07:01:07.717091+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "jM9fUSoT-5o",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=jM9fUSoT-5o",
+      "pubDate": "2026-12-21T07:01:06.394140+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jM9fUSoT-5o/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "HS_pqHczLcU",
       "title": "Maçtayız - Canlı Yayın",
