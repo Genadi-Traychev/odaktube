@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:31:02.371741+00:00",
+  "generatedAt": "2026-12-21T15:01:19.131053+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "z0fuO_QIWJo",
+      "title": "KNICKS'TE TAKAS ZAMANI MI? | Bucks'a Şok Ceza, Cooper Flagg, Jalen Brunson, Hornets, Raptors, Nets",
+      "link": "https://www.youtube.com/watch?v=z0fuO_QIWJo",
+      "pubDate": "2026-12-21T15:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/z0fuO_QIWJo/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "6GUSJZTUf9k",
+      "title": "Fonda Sinyal Kesen Siyasetçiler Kim? Kılıçdaroğlu'nun Kürtlerle İlişkisinde Utangaçlığı Neden Bitti?",
+      "link": "https://www.youtube.com/watch?v=6GUSJZTUf9k",
+      "pubDate": "2026-12-21T14:56:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6GUSJZTUf9k/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "IKVRYh0IixA",
       "title": "Emeklinin, emekçinin gündemi geçim, AK Partinin gündemi Anayasa | Murat Yetkin",
@@ -58,18 +82,6 @@
       "thumbnail": "https://i.ytimg.com/vi/fuMFz00zE8Q/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "6GUSJZTUf9k",
-      "title": "Fonda Sinyal Kesen Siyasetçiler Kim? Kılıçdaroğlu'nun Kürtlerle İlişkisinde Utangaçlığı Neden Bitti?",
-      "link": "https://www.youtube.com/watch?v=6GUSJZTUf9k",
-      "pubDate": "2026-12-21T13:13:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6GUSJZTUf9k/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -399,30 +411,6 @@
       "isShort": false
     },
     {
-      "id": "rNiAgnChsIE",
-      "title": "Beşiktaş - Çaykur Rizespor Maç Sonu Teknik Direktör Recep Uçar'ın Açıklamaları",
-      "link": "https://www.youtube.com/watch?v=rNiAgnChsIE",
-      "pubDate": "2026-12-20T19:24:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/rNiAgnChsIE/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "XnVV9_ruzqs",
-      "title": "Beşiktaş - Çaykur Rizespor Maç Sonu Teknik Direktör Vincenzo Italiano'nun Açıklamaları",
-      "link": "https://www.youtube.com/watch?v=XnVV9_ruzqs",
-      "pubDate": "2026-12-20T19:21:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XnVV9_ruzqs/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "DExjg6r5Lns",
       "title": "Italiano son 4 yıldır uyuyan devi uyandırdı. #besiktas",
       "link": "https://www.youtube.com/watch?v=DExjg6r5Lns",
@@ -442,18 +430,6 @@
       "thumbnail": "https://i.ytimg.com/vi/oPFXZsjA-Sg/mqdefault.jpg",
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ZPW7rx7AY_M",
-      "title": "Muğlaspor - Keçiörengücü | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=ZPW7rx7AY_M",
-      "pubDate": "2026-12-20T18:36:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ZPW7rx7AY_M/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -1871,18 +1847,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "qwJQO2bcHnM",
-      "title": "WEMBY YİNE FİNALDE KAYIP! | Takasın Kazananı, Paul George, Jayson Tatum, Sürpriz Adaylar, Pistons",
-      "link": "https://www.youtube.com/watch?v=qwJQO2bcHnM",
-      "pubDate": "2026-12-12T12:42:49+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qwJQO2bcHnM/mqdefault.jpg",
-      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
-      "channelName": "NBA Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3677,6 +3641,42 @@
   ],
   "shorts": [
     {
+      "id": "6hYixL9V6nA",
+      "title": "Ümit Özat: \"Emre Belözoğlu, futbol aklına çok inandığım birisi.\" #shorts",
+      "link": "https://www.youtube.com/shorts/6hYixL9V6nA",
+      "pubDate": "2026-12-21T14:25:50+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6hYixL9V6nA/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "rr5cyVVe3Qw",
+      "title": "⚫️⚪️ Beşiktaş’ın 3. golünün saha içinden çekimi! #shorts #beşiktaş",
+      "link": "https://www.youtube.com/shorts/rr5cyVVe3Qw",
+      "pubDate": "2026-12-21T14:24:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/rr5cyVVe3Qw/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Yhzbe9CRDpQ",
+      "title": "Ümit Özat'tan \"Bozkırın Conte'si\" Lakabının Hikayesi #shorts",
+      "link": "https://www.youtube.com/shorts/Yhzbe9CRDpQ",
+      "pubDate": "2026-12-21T14:24:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Yhzbe9CRDpQ/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "QKsxAbRMjO8",
       "title": "Ağlarsan Kimsenin Yüreği Dayanmaz #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
       "link": "https://www.youtube.com/shorts/QKsxAbRMjO8",
@@ -3858,7 +3858,7 @@
     },
     {
       "id": "0e6Hl929kOE",
-      "title": "Ptolemaios ve iki deha",
+      "title": "Ptolemaios ve iki deha | Deniz Zeyrek",
       "link": "https://www.youtube.com/shorts/0e6Hl929kOE",
       "pubDate": "2026-12-21T09:58:47+00:00",
       "thumbnail": "https://i.ytimg.com/vi/0e6Hl929kOE/mqdefault.jpg",
@@ -4277,18 +4277,6 @@
       "isShort": true
     },
     {
-      "id": "D2JQMdlqzbo",
-      "title": "“Eğer Sane’den çıkarsan oraya alacağın adam kulübeden girip can suyu olacak biri olmalı!”",
-      "link": "https://www.youtube.com/shorts/D2JQMdlqzbo",
-      "pubDate": "2026-12-19T13:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/D2JQMdlqzbo/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "Zhdl9cWfs34",
       "title": "Kalbim mi daha çok kırıldı hayallerim mi bilemiyorum…",
       "link": "https://www.youtube.com/shorts/Zhdl9cWfs34",
@@ -4297,6 +4285,18 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "D2JQMdlqzbo",
+      "title": "“Eğer Sane’den çıkarsan oraya alacağın adam kulübeden girip can suyu olacak biri olmalı!”",
+      "link": "https://www.youtube.com/shorts/D2JQMdlqzbo",
+      "pubDate": "2026-12-19T13:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/D2JQMdlqzbo/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
