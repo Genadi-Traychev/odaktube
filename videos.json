@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:31:01.022939+00:00",
+  "generatedAt": "2026-12-21T06:01:09.568705+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,13 +13,13 @@
   ],
   "live": [
     {
-      "id": "OrvrLGRY7dg",
-      "title": "Onur Alp Yılmaz - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=OrvrLGRY7dg",
-      "pubDate": "2026-12-21T05:31:00.846120+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OrvrLGRY7dg/mqdefault.jpg",
-      "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
-      "channelName": "Onur Alp Yılmaz",
+      "id": "_qgxVovRiPc",
+      "title": "Ünsal Ünlü - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=_qgxVovRiPc",
+      "pubDate": "2026-12-21T06:01:09.520665+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_qgxVovRiPc/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
       "isLive": true,
       "isShort": false
@@ -50,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "OrvrLGRY7dg",
+      "title": "Kılıçdaroğlu'nun Diyarbakır Ziyareti... Adım Adım \"Millî Mutabakat Hükümeti\"ne | 21 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=OrvrLGRY7dg",
+      "pubDate": "2026-12-21T05:30:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/OrvrLGRY7dg/mqdefault.jpg",
+      "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
+      "channelName": "Onur Alp Yılmaz",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "2rpjGE3c0KY",
       "title": "Gram Altın 6134 Tl Gümüş 78 TL , ABD de Veriler büyük Fianansal Krizden Bile Kötü ve Faiz Arttıracak",
@@ -1775,18 +1787,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "rH04qvBpT0U",
-      "title": "Darbeli Yıllar: 2021 / Peker İfşaları, Muhalefetin Umutları / Türkiye'nin Son 10 Yılı / İlkan Dalkuç",
-      "link": "https://www.youtube.com/watch?v=rH04qvBpT0U",
-      "pubDate": "2026-12-14T03:55:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/rH04qvBpT0U/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3664,6 +3664,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "SdanEXYh8aU",
+      "title": "Yumuşak et nasıl pişirilir?",
+      "link": "https://www.youtube.com/shorts/SdanEXYh8aU",
+      "pubDate": "2026-12-21T05:43:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SdanEXYh8aU/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "skSzoWDYtVk",
       "title": "@katielynnesharbaugh covers \"Closing Time\" by @Semisonicband",
