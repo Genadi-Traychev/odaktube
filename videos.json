@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T07:54:08.938658+00:00",
+  "generatedAt": "2026-12-21T08:01:05.216140+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -14,13 +14,85 @@
   "live": [],
   "videos": [
     {
+      "id": "jM9fUSoT-5o",
+      "title": "Kemal Kılıçdaroğlu ile Ahmet Türk ziyaretin ardından açıklama yapıyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=jM9fUSoT-5o",
+      "pubDate": "2026-12-21T07:47:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jM9fUSoT-5o/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "nzanbIPCDig",
       "title": "21 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
       "link": "https://www.youtube.com/watch?v=nzanbIPCDig",
-      "pubDate": "2026-12-21T06:42:30+00:00",
+      "pubDate": "2026-12-21T07:46:48+00:00",
       "thumbnail": "https://i.ytimg.com/vi/nzanbIPCDig/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "GPbb-C_4M88",
+      "title": "FJORD | 15 OCAK'TA SİNEMALARDA!",
+      "link": "https://www.youtube.com/watch?v=GPbb-C_4M88",
+      "pubDate": "2026-12-21T07:43:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GPbb-C_4M88/mqdefault.jpg",
+      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
+      "channelName": "Başka Sinema",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "_T611PUYM-g",
+      "title": "Fonda en çok kazananlar, en çok kaybedenler: Asgari Ücret ne olsa derde deva olur? #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=_T611PUYM-g",
+      "pubDate": "2026-12-21T07:27:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_T611PUYM-g/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "uofTPpCG3aU",
+      "title": "Dolar ve Gram Altın Kaç TL Olursa Mevduatı Geçer?",
+      "link": "https://www.youtube.com/watch?v=uofTPpCG3aU",
+      "pubDate": "2026-12-21T07:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uofTPpCG3aU/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "0jTkLwJ71qA",
+      "title": "Tantara | 3. Kısım Fragmanı | Netflix",
+      "link": "https://www.youtube.com/watch?v=0jTkLwJ71qA",
+      "pubDate": "2026-12-21T07:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0jTkLwJ71qA/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "nBVdSjhMWFk",
+      "title": "Kılıçdaroğlu, Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ü ziyaret ediyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=nBVdSjhMWFk",
+      "pubDate": "2026-12-21T06:50:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nBVdSjhMWFk/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -46,18 +118,6 @@
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "uofTPpCG3aU",
-      "title": "Dolar ve Gram Altın Kaç TL Olursa Mevduatı Geçer?",
-      "link": "https://www.youtube.com/watch?v=uofTPpCG3aU",
-      "pubDate": "2026-12-21T05:23:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uofTPpCG3aU/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -147,7 +207,7 @@
     },
     {
       "id": "_aFQ5gq-lKY",
-      "title": "YOL KAZASI! | Galatasaray - Alanyaspor Maç Sonu, Nereye Transfer Gelebilir?",
+      "title": "Mekteb-i Kadim | YOL KAZASI! | Galatasaray - Alanyaspor Maç Sonu, Nereye Transfer Gelebilir?",
       "link": "https://www.youtube.com/watch?v=_aFQ5gq-lKY",
       "pubDate": "2026-12-20T20:00:24+00:00",
       "thumbnail": "https://i.ytimg.com/vi/_aFQ5gq-lKY/mqdefault.jpg",
@@ -177,6 +237,18 @@
       "thumbnail": "https://i.ytimg.com/vi/uXnbc4w-9OE/mqdefault.jpg",
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "HS_pqHczLcU",
+      "title": "Beşiktaş Hata Yapmadı, Galatasaray ve Fenerbahçe'den 1 Puan, Trabzonspor - Kocaelispor | 10 Kahvesi",
+      "link": "https://www.youtube.com/watch?v=HS_pqHczLcU",
+      "pubDate": "2026-12-20T19:32:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HS_pqHczLcU/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -393,18 +465,6 @@
       "thumbnail": "https://i.ytimg.com/vi/SQyBs-eoXiE/mqdefault.jpg",
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "_om1SgBX1bE",
-      "title": "Türkiye’de gazetecilik nereye gidiyor? | Savaşlar, medya ve tanıklık | Bertan Ayduk anlattı",
-      "link": "https://www.youtube.com/watch?v=_om1SgBX1bE",
-      "pubDate": "2026-12-20T10:00:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_om1SgBX1bE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1166,18 +1226,6 @@
       "isShort": false
     },
     {
-      "id": "n2_leXSq1ik",
-      "title": "OSIMHEN MESELESİ! | GALATASARAY - ALANYASPOR | MAÇA DOĞRU",
-      "link": "https://www.youtube.com/watch?v=n2_leXSq1ik",
-      "pubDate": "2026-12-17T16:00:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/n2_leXSq1ik/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "04PaqQCg5uc",
       "title": "Özel bombaladı: Erdoğan s400’de “tükürdüğünü yaladı”. Gürlek fon çetesi reisini koruyor.",
       "link": "https://www.youtube.com/watch?v=04PaqQCg5uc",
@@ -1762,18 +1810,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "3uGi2bHWIEE",
-      "title": "Fonda Vurgun Yiyenler Kartal'dan Ne Mesaj Verdi? Özgür Özel, Dutlulu Krizini Çözdü mü? #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=3uGi2bHWIEE",
-      "pubDate": "2026-12-13T19:58:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3uGi2bHWIEE/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3640,6 +3676,18 @@
   ],
   "shorts": [
     {
+      "id": "U_sv39dV97E",
+      "title": "\"ŞİMDİ BU GÖZLE KORNERİ BİR DAHA İZLEYELİM\"",
+      "link": "https://www.youtube.com/shorts/U_sv39dV97E",
+      "pubDate": "2026-12-21T07:00:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/U_sv39dV97E/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "SdanEXYh8aU",
       "title": "Yumuşak et nasıl pişirilir?",
       "link": "https://www.youtube.com/shorts/SdanEXYh8aU",
@@ -3875,18 +3923,6 @@
       "thumbnail": "https://i.ytimg.com/vi/B5_Tkjw6_eA/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "PJfxYB63wiI",
-      "title": "\"İmamoğlu'nun diploma hamlesini görünce 'Helal olsun' dedim\" | Şaban Sevinç | Konuşmazsak Olmaz",
-      "link": "https://www.youtube.com/shorts/PJfxYB63wiI",
-      "pubDate": "2026-12-20T11:15:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PJfxYB63wiI/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
@@ -4732,18 +4768,6 @@
       "isShort": true
     },
     {
-      "id": "bUz333Mr1Wo",
-      "title": "Soruları şüphelinin sorması normal mi? 📺: Başkaları Adına",
-      "link": "https://www.youtube.com/shorts/bUz333Mr1Wo",
-      "pubDate": "2026-12-16T15:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bUz333Mr1Wo/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "V9T_6BwPByY",
       "title": "Dur Yolcu! #shorts #kuklakabare #dayı",
       "link": "https://www.youtube.com/shorts/V9T_6BwPByY",
@@ -5484,18 +5508,6 @@
       "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
       "channelName": "Bilgin Gökberk",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "g7UVYTgdwLA",
-      "title": "KAĞITTAN KAPLAN / PAPER TIGER | 27 KASIM'DA SİNEMALARDA!",
-      "link": "https://www.youtube.com/shorts/g7UVYTgdwLA",
-      "pubDate": "2026-11-17T08:48:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/g7UVYTgdwLA/mqdefault.jpg",
-      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
-      "channelName": "Başka Sinema",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
