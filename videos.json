@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T17:01:19.343125+00:00",
+  "generatedAt": "2026-12-21T17:31:22.976555+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,54 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-21T17:31:22.975683+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-21T17:31:21.569203+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-21T17:31:21.299519+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-21T17:31:20.786453+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "o8HVhtTZvLI",
       "title": "Maçtayız - Canlı Yayın",
@@ -179,18 +227,6 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "EjHNIYVNKAY",
-      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-21T13:07:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3617,6 +3653,18 @@
   ],
   "shorts": [
     {
+      "id": "YMfg523QaOA",
+      "title": "После операции — обратно в мастерскую! / After Surgery — Back to the Workshop!",
+      "link": "https://www.youtube.com/shorts/YMfg523QaOA",
+      "pubDate": "2026-12-21T17:12:47+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YMfg523QaOA/mqdefault.jpg",
+      "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
+      "channelName": "Arthur tussik",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "UcDPp-2gOYg",
       "title": "🙏 Aral Şimşir’in maç önü duası #shorts #trabzonspor",
       "link": "https://www.youtube.com/shorts/UcDPp-2gOYg",
@@ -5460,18 +5508,6 @@
       "thumbnail": "https://i.ytimg.com/vi/hAJ2sMKVEfI/mqdefault.jpg",
       "channelId": "UCJtUOos_MwJa_Ewii-R3cJA",
       "channelName": "Leila Gharani",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Vsu8zrQh6mQ",
-      "title": "Treatment takes longer: hospital update. Лечение затягивается: новости из больницы.",
-      "link": "https://www.youtube.com/shorts/Vsu8zrQh6mQ",
-      "pubDate": "2026-11-23T10:43:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Vsu8zrQh6mQ/mqdefault.jpg",
-      "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
-      "channelName": "Arthur tussik",
       "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
