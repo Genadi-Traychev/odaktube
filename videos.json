@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:31:03.473220+00:00",
+  "generatedAt": "2026-12-21T16:01:10.932241+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "ziMqOUh8c7c",
+      "title": "''UÇAN 3 ADAM ALMADAN...'' | Süper Lig'de İlk Yarı, Şampiyonluk Şansları, TFF'yi Bekleyen Seçim",
+      "link": "https://www.youtube.com/watch?v=ziMqOUh8c7c",
+      "pubDate": "2026-12-21T15:41:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ziMqOUh8c7c/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "Ab700_ijvrI",
       "title": "Arsenal 3-2 ManU, Richarlison Trabzonspor'da, Liverpool 2-1 Spurs, 5.64 PPDA | Tardini Büfe S8B16",
@@ -442,18 +454,6 @@
       "thumbnail": "https://i.ytimg.com/vi/oPFXZsjA-Sg/mqdefault.jpg",
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "IbZlC-kfx10",
-      "title": "\"VLAHOVIC SADECE GOLCÜ DEĞİL!\" | Beşiktaş 1-0 Çaykur Rizespor İlk Yarı Sonucu, Cerny, İlhan , Mithat",
-      "link": "https://www.youtube.com/watch?v=IbZlC-kfx10",
-      "pubDate": "2026-12-20T17:01:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/IbZlC-kfx10/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -3641,6 +3641,30 @@
   ],
   "shorts": [
     {
+      "id": "_MlZHUZ0hc4",
+      "title": "Dayanamıyorum Vuruyorum #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
+      "link": "https://www.youtube.com/shorts/_MlZHUZ0hc4",
+      "pubDate": "2026-12-21T16:00:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_MlZHUZ0hc4/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "CHKx6KEbDm4",
+      "title": "100 Bin TL Kredi Kartı Borcu 48 Ayda Nasıl 220 Bin TL Oluyor?",
+      "link": "https://www.youtube.com/shorts/CHKx6KEbDm4",
+      "pubDate": "2026-12-21T15:30:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/CHKx6KEbDm4/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "7KHwZW7IuyM",
       "title": "\"ALTYAPININ BU KADAR İŞE YARAMAZ OLMASI BANA GARİP GELİYOR\"",
       "link": "https://www.youtube.com/shorts/7KHwZW7IuyM",
@@ -4217,18 +4241,6 @@
       "isShort": true
     },
     {
-      "id": "P0GwZ5zZ4yM",
-      "title": "Ben Şimdi Yahni Mi Oluyorum? #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
-      "link": "https://www.youtube.com/shorts/P0GwZ5zZ4yM",
-      "pubDate": "2026-12-19T16:00:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/P0GwZ5zZ4yM/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "0YNoGiYQRus",
       "title": "How Much Is 20 lbs of Coins Worth?",
       "link": "https://www.youtube.com/shorts/0YNoGiYQRus",
@@ -4608,18 +4620,6 @@
       "thumbnail": "https://i.ytimg.com/vi/XqPWwCyNVIw/mqdefault.jpg",
       "channelId": "UCxgAuX3XZROujMmGphN_scA",
       "channelName": "Mark Tilbury",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "YKAdbURDX4E",
-      "title": "Etiket Türkiye, fiyat İsviçre mi? Tekstilde ne oldu?",
-      "link": "https://www.youtube.com/shorts/YKAdbURDX4E",
-      "pubDate": "2026-12-17T18:30:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/YKAdbURDX4E/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
