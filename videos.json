@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:01:19.131053+00:00",
+  "generatedAt": "2026-12-21T15:31:03.473220+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "Ab700_ijvrI",
+      "title": "Arsenal 3-2 ManU, Richarlison Trabzonspor'da, Liverpool 2-1 Spurs, 5.64 PPDA | Tardini Büfe S8B16",
+      "link": "https://www.youtube.com/watch?v=Ab700_ijvrI",
+      "pubDate": "2026-12-21T15:00:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ab700_ijvrI/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "z0fuO_QIWJo",
       "title": "KNICKS'TE TAKAS ZAMANI MI? | Bucks'a Şok Ceza, Cooper Flagg, Jalen Brunson, Hornets, Raptors, Nets",
@@ -850,18 +862,6 @@
       "thumbnail": "https://i.ytimg.com/vi/W1BUr_ZaBG4/mqdefault.jpg",
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "HOa0VZIdVKY",
-      "title": "Quiz'in Yankıları, İtalyan Futbolunun Sorunları, Gidilemeyen Konserler, Klose | Socrates FC #17",
-      "link": "https://www.youtube.com/watch?v=HOa0VZIdVKY",
-      "pubDate": "2026-12-19T07:59:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HOa0VZIdVKY/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -3641,6 +3641,18 @@
   ],
   "shorts": [
     {
+      "id": "7KHwZW7IuyM",
+      "title": "\"ALTYAPININ BU KADAR İŞE YARAMAZ OLMASI BANA GARİP GELİYOR\"",
+      "link": "https://www.youtube.com/shorts/7KHwZW7IuyM",
+      "pubDate": "2026-12-21T15:00:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7KHwZW7IuyM/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "6hYixL9V6nA",
       "title": "Ümit Özat: \"Emre Belözoğlu, futbol aklına çok inandığım birisi.\" #shorts",
       "link": "https://www.youtube.com/shorts/6hYixL9V6nA",
@@ -4277,18 +4289,6 @@
       "isShort": true
     },
     {
-      "id": "Zhdl9cWfs34",
-      "title": "Kalbim mi daha çok kırıldı hayallerim mi bilemiyorum…",
-      "link": "https://www.youtube.com/shorts/Zhdl9cWfs34",
-      "pubDate": "2026-12-19T13:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Zhdl9cWfs34/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "D2JQMdlqzbo",
       "title": "“Eğer Sane’den çıkarsan oraya alacağın adam kulübeden girip can suyu olacak biri olmalı!”",
       "link": "https://www.youtube.com/shorts/D2JQMdlqzbo",
@@ -4297,6 +4297,18 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Zhdl9cWfs34",
+      "title": "Kalbim mi daha çok kırıldı hayallerim mi bilemiyorum…",
+      "link": "https://www.youtube.com/shorts/Zhdl9cWfs34",
+      "pubDate": "2026-12-19T13:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Zhdl9cWfs34/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
@@ -4585,18 +4597,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Yynsu4E4LoE",
-      "title": "\"BUNUN CİDDİYE ALINIR BİR TARAFI YOK ZATEN\"",
-      "link": "https://www.youtube.com/shorts/Yynsu4E4LoE",
-      "pubDate": "2026-12-18T06:00:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Yynsu4E4LoE/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
