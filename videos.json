@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:31:07.029411+00:00",
+  "generatedAt": "2026-12-21T14:01:18.532464+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "6GUSJZTUf9k",
-      "title": "İnan Demirel - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=6GUSJZTUf9k",
-      "pubDate": "2026-12-21T13:31:04.175381+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6GUSJZTUf9k/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "o8HVhtTZvLI",
       "title": "Maçtayız - Canlı Yayın",
@@ -38,6 +26,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "AJOAS67Hdqc",
+      "title": "Reha Tanör anlatıyor: Kaç Ayar Benim Burjuvam? | Zeytin Dalı",
+      "link": "https://www.youtube.com/watch?v=AJOAS67Hdqc",
+      "pubDate": "2026-12-21T14:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/AJOAS67Hdqc/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "fuMFz00zE8Q",
+      "title": "YENİ Parti Sözcüsü Salih Uzun, MYK gündemi hakkında basın açıklaması yapıyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=fuMFz00zE8Q",
+      "pubDate": "2026-12-21T13:33:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fuMFz00zE8Q/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "6GUSJZTUf9k",
+      "title": "Fonda Sinyal Kesen Siyasetçiler Kim? Kılıçdaroğlu'nun Kürtlerle İlişkisinde Utangaçlığı Neden Bitti?",
+      "link": "https://www.youtube.com/watch?v=6GUSJZTUf9k",
+      "pubDate": "2026-12-21T13:13:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6GUSJZTUf9k/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "EjHNIYVNKAY",
       "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
@@ -75,18 +99,6 @@
       "isShort": false
     },
     {
-      "id": "fuMFz00zE8Q",
-      "title": "YENİ Parti Sözcüsü Salih Uzun, MYK gündemi hakkında basın açıklaması yapıyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=fuMFz00zE8Q",
-      "pubDate": "2026-12-21T12:34:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fuMFz00zE8Q/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "VslygX4AM7g",
       "title": "Özel ve Kılıçdaroğlu Güneydoğu'da | Türkiye'nin Batı ile ilişkileri | Hafta Başı #CANLI",
       "link": "https://www.youtube.com/watch?v=VslygX4AM7g",
@@ -119,18 +131,6 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "AJOAS67Hdqc",
-      "title": "Reha Tanör anlatıyor: Kaç Ayar Benim Burjuvam? | Zeytin Dalı",
-      "link": "https://www.youtube.com/watch?v=AJOAS67Hdqc",
-      "pubDate": "2026-12-21T09:58:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/AJOAS67Hdqc/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3665,6 +3665,18 @@
   ],
   "shorts": [
     {
+      "id": "4H42EVWpcaY",
+      "title": "Evliysen Yaşamın Boşandığında Başlar! #shorts #kuklakabare #dayı",
+      "link": "https://www.youtube.com/shorts/4H42EVWpcaY",
+      "pubDate": "2026-12-21T13:49:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4H42EVWpcaY/mqdefault.jpg",
+      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
+      "channelName": "Kukla Kabare",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "HcMPdZ9qZBE",
       "title": "Stadyum yerinde mi büyütülmeli yoksa Maltepe'ye mi taşınmalı❓ | 🎤 Selin Kocatürk, taraftara sordu 👀",
       "link": "https://www.youtube.com/shorts/HcMPdZ9qZBE",
@@ -5148,18 +5160,6 @@
       "thumbnail": "https://i.ytimg.com/vi/uTRDCh2nRpE/mqdefault.jpg",
       "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
       "channelName": "RIKODISCO",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "5cevfY98gFY",
-      "title": "Biz de Yıllarca Böyle Ders Verdik! #shorts #kuklakabare #dayı",
-      "link": "https://www.youtube.com/shorts/5cevfY98gFY",
-      "pubDate": "2026-12-12T10:00:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5cevfY98gFY/mqdefault.jpg",
-      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
-      "channelName": "Kukla Kabare",
       "category": "Müzik",
       "isLive": false,
       "isShort": true
