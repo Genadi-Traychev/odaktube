@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T08:01:07.763807+00:00",
+  "generatedAt": "2026-12-22T08:30:56.307183+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -25,18 +25,6 @@
       "isShort": false
     },
     {
-      "id": "S4VGZTXSUKs",
-      "title": "Mirgün Cabas - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=S4VGZTXSUKs",
-      "pubDate": "2026-12-22T08:01:05.640525+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/S4VGZTXSUKs/mqdefault.jpg",
-      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
-      "channelName": "Mirgün Cabas",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
       "id": "KKsNg4SyxjE",
       "title": "Rusen Cakir medyascope - Canlı Yayın",
       "link": "https://www.youtube.com/watch?v=KKsNg4SyxjE",
@@ -50,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "S4VGZTXSUKs",
+      "title": "MİT Raporu Casusluk Davasını Nasıl Etkileyecek? | Şunu Bana Bir Anlat: Selin Nakıpoğlu",
+      "link": "https://www.youtube.com/watch?v=S4VGZTXSUKs",
+      "pubDate": "2026-12-22T08:00:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/S4VGZTXSUKs/mqdefault.jpg",
+      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
+      "channelName": "Mirgün Cabas",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "yUE9d5HoGM4",
       "title": "TELEPATİ | O KONU BİRAZ ŞEY #17 | ÖZGÜR MUMCU",
@@ -647,18 +647,6 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "uXnbc4w-9OE",
-      "title": "\"TRANSFERDE İLK HEDEF SAĞ KANAT!\" | Beşiktaş 3-0 Rizespor, Transfer Çalışmaları, Vlahovic, Cerny",
-      "link": "https://www.youtube.com/watch?v=uXnbc4w-9OE",
-      "pubDate": "2026-12-20T19:35:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uXnbc4w-9OE/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3712,6 +3700,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "hSNd_JDD3Ww",
+      "title": "Şansal Büyüka: ''Cebinizi ve transflerinizi hazırlayın.''",
+      "link": "https://www.youtube.com/shorts/hSNd_JDD3Ww",
+      "pubDate": "2026-12-22T08:07:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hSNd_JDD3Ww/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "vwal1s2CPfU",
       "title": "Bakın Arıcan’ın oğlu annesinin kontrolündeki Halkbank ihalesini alıp nereye sigorta ettirmiş",
