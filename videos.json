@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:01:10.865805+00:00",
+  "generatedAt": "2026-12-22T14:30:57.451665+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "Ar_KsICvcb4",
+      "title": "Daktilo1984 - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=Ar_KsICvcb4",
+      "pubDate": "2026-12-22T14:30:56.083472+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ar_KsICvcb4/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "3kXoWhBoPsE",
       "title": "Stüdyo Recap - Canlı Yayın",
@@ -50,6 +62,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "Dluv04OPwtA",
+      "title": "AB’yle Made in EU” krizi: Ankara ne karşılık verecek? Savcı İmamoğlu’na 377 yıl istedi.",
+      "link": "https://www.youtube.com/watch?v=Dluv04OPwtA",
+      "pubDate": "2026-12-22T14:11:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Dluv04OPwtA/mqdefault.jpg",
+      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
+      "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "QApPJoKXMVg",
+      "title": "Neden Verginin de Vergisini Ödüyoruz? | ÖTV ve KDV",
+      "link": "https://www.youtube.com/watch?v=QApPJoKXMVg",
+      "pubDate": "2026-12-22T14:04:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QApPJoKXMVg/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "xh47WAGG-ow",
+      "title": "Sonra Gözler Görür | Hangisi Yalan | Netflix",
+      "link": "https://www.youtube.com/watch?v=xh47WAGG-ow",
+      "pubDate": "2026-12-22T14:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xh47WAGG-ow/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "hMpKC_F4t50",
       "title": "Mütalaa Sonrası İmamoğlu: 19 Gizli Tanık Yok Edilmiştir, Yaşadıkları Bile Şaibelidir | Asıl Mesele",
@@ -1227,18 +1275,6 @@
       "isShort": false
     },
     {
-      "id": "qK_Ou4jZglk",
-      "title": "Elmas Neden Sudan Pahalı? Fiyatı Kim Belirliyor? | Kerem Cantekin",
-      "link": "https://www.youtube.com/watch?v=qK_Ou4jZglk",
-      "pubDate": "2026-12-18T14:50:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qK_Ou4jZglk/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Ug8cEzBXn3E",
       "title": "Haftaya Bakış (345):  Özel'den sonra Kılıçdaroğlu Güneydoğu'da | Erdoğan G20'den nasıl döndü?",
       "link": "https://www.youtube.com/watch?v=Ug8cEzBXn3E",
@@ -1739,18 +1775,6 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "1UfM0Hc57o4",
-      "title": "S-400 muamması: nereye gönderilecek? Gönderince F-35’ler gelecek mi? | Murat Yetkin",
-      "link": "https://www.youtube.com/watch?v=1UfM0Hc57o4",
-      "pubDate": "2026-12-15T15:15:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1UfM0Hc57o4/mqdefault.jpg",
-      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
-      "channelName": "Murat Yetkin",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3689,6 +3713,30 @@
   ],
   "shorts": [
     {
+      "id": "egNYF31VmxQ",
+      "title": "Düşmana Bile Verilmez! #shorts #kuklakabare #dayı",
+      "link": "https://www.youtube.com/shorts/egNYF31VmxQ",
+      "pubDate": "2026-12-22T14:00:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/egNYF31VmxQ/mqdefault.jpg",
+      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
+      "channelName": "Kukla Kabare",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "_c_w53eC1T0",
+      "title": "Her Şeyini Çıkart #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
+      "link": "https://www.youtube.com/shorts/_c_w53eC1T0",
+      "pubDate": "2026-12-22T14:00:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_c_w53eC1T0/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "WV9_OiwMNwc",
       "title": "Kılıçdaroğlu’nun DEM Parti hesabı ne? | Ruşen Çakır yorumluyor #shorts",
       "link": "https://www.youtube.com/shorts/WV9_OiwMNwc",
@@ -4325,18 +4373,6 @@
       "isShort": true
     },
     {
-      "id": "3tf60cyONOk",
-      "title": "Kolay Gelsin Hiç Rahatsız Olmayın #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
-      "link": "https://www.youtube.com/shorts/3tf60cyONOk",
-      "pubDate": "2026-12-20T14:00:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3tf60cyONOk/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "Vs7Xe_l_eT0",
       "title": "Yeni Gösterimiz Yayında! #shorts #kuklakabare #dayı",
       "link": "https://www.youtube.com/shorts/Vs7Xe_l_eT0",
@@ -4841,18 +4877,6 @@
       "isShort": true
     },
     {
-      "id": "Gofx7yIoSrg",
-      "title": "Mendilsiz izlenmeyecek filmler listemin başında.",
-      "link": "https://www.youtube.com/shorts/Gofx7yIoSrg",
-      "pubDate": "2026-12-17T13:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Gofx7yIoSrg/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "I-MWvhO_li0",
       "title": "Ekrem İmamoğlu’nun diploma mücadelesi seçmende karşılık buluyor mu?",
       "link": "https://www.youtube.com/shorts/I-MWvhO_li0",
@@ -5076,18 +5100,6 @@
       "thumbnail": "https://i.ytimg.com/vi/1SGYzL1VXGM/mqdefault.jpg",
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "4Oe14eyWycI",
-      "title": "Bu Soruyu Soran Kim? #shorts #kuklakabare #dayı",
-      "link": "https://www.youtube.com/shorts/4Oe14eyWycI",
-      "pubDate": "2026-12-14T14:00:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4Oe14eyWycI/mqdefault.jpg",
-      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
-      "channelName": "Kukla Kabare",
       "category": "Müzik",
       "isLive": false,
       "isShort": true
