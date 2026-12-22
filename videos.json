@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:30:59.680498+00:00",
+  "generatedAt": "2026-12-22T16:01:15.209845+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "HtDe992sD78",
+      "title": "To My Fellow Millionaires",
+      "link": "https://www.youtube.com/watch?v=HtDe992sD78",
+      "pubDate": "2026-12-22T15:42:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HtDe992sD78/mqdefault.jpg",
+      "channelId": "UCxgAuX3XZROujMmGphN_scA",
+      "channelName": "Mark Tilbury",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "M9TNhSWtni8",
       "title": "Cihan Ülsen ile söyleşi: \"Kürtler söylenenlere değil pratiğe baktığı için YENİ Parti'yi eleştiriyor\"",
@@ -2571,18 +2583,6 @@
       "isShort": false
     },
     {
-      "id": "ZzDRSxx3zgY",
-      "title": "I Started Again From Scratch Only Following Claude’s Advice",
-      "link": "https://www.youtube.com/watch?v=ZzDRSxx3zgY",
-      "pubDate": "2026-11-16T12:59:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ZzDRSxx3zgY/mqdefault.jpg",
-      "channelId": "UCxgAuX3XZROujMmGphN_scA",
-      "channelName": "Mark Tilbury",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "K-atJ1F113c",
       "title": "biz mi Türkiye Yüzyılı’na girdik, Türkiye Yüzyılı bize mi girdi ?",
       "link": "https://www.youtube.com/watch?v=K-atJ1F113c",
@@ -3701,6 +3701,42 @@
   ],
   "shorts": [
     {
+      "id": "KcYmW9nlY2o",
+      "title": "ÇEKİRGE ÇEKİRGEEEE #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
+      "link": "https://www.youtube.com/shorts/KcYmW9nlY2o",
+      "pubDate": "2026-12-22T16:00:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KcYmW9nlY2o/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "MCnjgYEaQ2s",
+      "title": "Türkiye Avrupa pazarındaki avantajını mı kaybediyor?",
+      "link": "https://www.youtube.com/shorts/MCnjgYEaQ2s",
+      "pubDate": "2026-12-22T16:00:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MCnjgYEaQ2s/mqdefault.jpg",
+      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
+      "channelName": "Stüdyo Recap",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "NsKy7Ekg9TI",
+      "title": "Şifrem o kadar güvende ki ben bile bilmiyorum.",
+      "link": "https://www.youtube.com/shorts/NsKy7Ekg9TI",
+      "pubDate": "2026-12-22T16:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NsKy7Ekg9TI/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "-Zod184V9Fs",
       "title": "Do you Accelaser?",
       "link": "https://www.youtube.com/shorts/-Zod184V9Fs",
@@ -4337,18 +4373,6 @@
       "isShort": true
     },
     {
-      "id": "1BGP2LSvCwI",
-      "title": "At Ekrem Bey'i Kaçırdı #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
-      "link": "https://www.youtube.com/shorts/1BGP2LSvCwI",
-      "pubDate": "2026-12-20T16:00:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1BGP2LSvCwI/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "3Y8wqcTzD_o",
       "title": "Mustafa Öztürk: Allah adamı çarpar ama çarpmıyor",
       "link": "https://www.youtube.com/shorts/3Y8wqcTzD_o",
@@ -4817,18 +4841,6 @@
       "isShort": true
     },
     {
-      "id": "QimFuCtSB0E",
-      "title": "Gitarın girişinden itibaren beni ayağa kaldıran bir sahne.",
-      "link": "https://www.youtube.com/shorts/QimFuCtSB0E",
-      "pubDate": "2026-12-17T17:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QimFuCtSB0E/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "pQ4Y-YdBWJg",
       "title": "Almanya'da temizlik bezinin bile kuralı var",
       "link": "https://www.youtube.com/shorts/pQ4Y-YdBWJg",
@@ -5209,18 +5221,6 @@
       "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
       "channelName": "RIKODISCO",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "inbYG_cjutA",
-      "title": "“Fonda herkes mahkemeye gidecek”",
-      "link": "https://www.youtube.com/shorts/inbYG_cjutA",
-      "pubDate": "2026-12-11T10:00:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/inbYG_cjutA/mqdefault.jpg",
-      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
-      "channelName": "Stüdyo Recap",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
