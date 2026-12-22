@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:30:24.217600+00:00",
+  "generatedAt": "2026-12-22T01:31:00.064922+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -2223,18 +2223,6 @@
       "isShort": false
     },
     {
-      "id": "xt_Vo4cs3qY",
-      "title": "Elif Atabek | Groovy Indie Dance DJ Set | Izmir",
-      "link": "https://www.youtube.com/watch?v=xt_Vo4cs3qY",
-      "pubDate": "2026-12-02T12:00:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xt_Vo4cs3qY/mqdefault.jpg",
-      "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
-      "channelName": "RIKODISCO",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "h8rDiT4rj6Q",
       "title": "Borsa Yatırım Fonları | Bilmeniz Gereken Her Şey",
       "link": "https://www.youtube.com/watch?v=h8rDiT4rj6Q",
@@ -3676,6 +3664,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "X-ybdMFJ4Ls",
+      "title": "The Cursed Club - E1 #movie #series #rave #nightlife #music",
+      "link": "https://www.youtube.com/shorts/X-ybdMFJ4Ls",
+      "pubDate": "2026-12-22T01:09:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/X-ybdMFJ4Ls/mqdefault.jpg",
+      "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
+      "channelName": "RIKODISCO",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "CclGbaIQPPU",
       "title": "⚫⚪ Beşiktaş'ta Dusan Vlahovic etkisi #shorts #beşiktaş #vlahovic",
