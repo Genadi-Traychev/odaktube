@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:01:10.526881+00:00",
+  "generatedAt": "2026-12-22T19:31:00.122992+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,25 +13,13 @@
   ],
   "live": [
     {
-      "id": "POIgV-87UII",
-      "title": "Sports Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=POIgV-87UII",
-      "pubDate": "2026-12-22T17:01:13.671542+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/POIgV-87UII/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "Ar_KsICvcb4",
-      "title": "Daktilo1984 - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=Ar_KsICvcb4",
-      "pubDate": "2026-12-22T14:30:56.083472+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ar_KsICvcb4/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
+      "id": "JTJ2_fx0Jgw",
+      "title": "Hilmi Hacaloğlu - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=JTJ2_fx0Jgw",
+      "pubDate": "2026-12-22T19:30:59.925048+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/JTJ2_fx0Jgw/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
       "isLive": true,
       "isShort": false
@@ -50,6 +38,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "01qVsq8E5Mk",
+      "title": "Almanya'da Halka Erzak Bulundurma Çağrısı! I 22 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=01qVsq8E5Mk",
+      "pubDate": "2026-12-22T19:18:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/01qVsq8E5Mk/mqdefault.jpg",
+      "channelId": "UCMPlontdgRVRzTp47rOef2g",
+      "channelName": "Oktan Erdikmen",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "FFn554eldbs",
+      "title": "Kemal Kılıçdaroğlu ve Özgür Özel'in bölge ziyaretleri: Diyarbakır'da halk ne düşünüyor?",
+      "link": "https://www.youtube.com/watch?v=FFn554eldbs",
+      "pubDate": "2026-12-22T19:00:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/FFn554eldbs/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "i4_WA4Aosn0",
       "title": "DEM Parti nasıl dönüşecek? Türkiye’nin merkez partisi olabilir mi? | Vahap Coşkun | Sağduyu",
@@ -303,6 +315,18 @@
       "isShort": false
     },
     {
+      "id": "Ar_KsICvcb4",
+      "title": "Butlan, Kayyum ve Süreç | Çavuşesku'nun Termometresi #335",
+      "link": "https://www.youtube.com/watch?v=Ar_KsICvcb4",
+      "pubDate": "2026-12-22T14:27:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ar_KsICvcb4/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "Dluv04OPwtA",
       "title": "AB’yle Made in EU” krizi: Ankara ne karşılık verecek? Savcı İmamoğlu’na 377 yıl istedi.",
       "link": "https://www.youtube.com/watch?v=Dluv04OPwtA",
@@ -399,6 +423,18 @@
       "isShort": false
     },
     {
+      "id": "POIgV-87UII",
+      "title": "BEŞİKTAŞ FUZUL - FENERBAHÇE TARFİN MAÇ SONU | Mete Aktaş, Cenk Duruk, Mert Balkan | CANLI",
+      "link": "https://www.youtube.com/watch?v=POIgV-87UII",
+      "pubDate": "2026-12-22T09:01:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/POIgV-87UII/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "A9noqh-PIso",
       "title": "Beşiktaş 3-0 Rizespor, Fırtına 90+5'te Yıkıldı, Sane Çıkmazı, En İyi 11, Orban | Adrese Teslim #16",
       "link": "https://www.youtube.com/watch?v=A9noqh-PIso",
@@ -442,18 +478,6 @@
       "thumbnail": "https://i.ytimg.com/vi/l7Zd-uDtSx0/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "LO3xHc9gcFE",
-      "title": "TFF'de olağanüstü toplantı: Türkiye Futbol Federasyonu açıklama yapıyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=LO3xHc9gcFE",
-      "pubDate": "2026-12-22T07:46:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/LO3xHc9gcFE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1611,18 +1635,6 @@
       "isShort": false
     },
     {
-      "id": "ttdfuE087oo",
-      "title": "Almanya'da AfD Farkı Açıyor! Anketlerde Birinci Parti... I 16 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=ttdfuE087oo",
-      "pubDate": "2026-12-16T18:15:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ttdfuE087oo/mqdefault.jpg",
-      "channelId": "UCMPlontdgRVRzTp47rOef2g",
-      "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "zr-7CEllpVo",
       "title": "Made in Europe! 30 Yıllık Ortaklık Bitiyor mu? & Otomobil Sektörü Ölecek Mi? | Hakan Doğu",
       "link": "https://www.youtube.com/watch?v=zr-7CEllpVo",
@@ -1738,18 +1750,6 @@
       "thumbnail": "https://i.ytimg.com/vi/fuFLwUHaMK8/mqdefault.jpg",
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "MhhZxbWoXBA",
-      "title": "\"Burada Liste Kesinlikle Aramayın\" Adalet Bakanı Akın Gürlek'ten Fon Vurgunu Çıkışı #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=MhhZxbWoXBA",
-      "pubDate": "2026-12-15T20:51:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MhhZxbWoXBA/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3665,6 +3665,18 @@
   ],
   "shorts": [
     {
+      "id": "PSYwznsQc7c",
+      "title": "Milletvekillerinin verileri risk altında mı? Turhan Çömez iddiaları anlattı #shorts",
+      "link": "https://www.youtube.com/shorts/PSYwznsQc7c",
+      "pubDate": "2026-12-22T19:15:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PSYwznsQc7c/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "_fWs4on6SZg",
       "title": "Arabanızın Asıl Sahibi Kim?",
       "link": "https://www.youtube.com/shorts/_fWs4on6SZg",
@@ -3865,18 +3877,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "WV9_OiwMNwc",
-      "title": "Kılıçdaroğlu’nun DEM Parti hesabı ne? | Ruşen Çakır yorumluyor #shorts",
-      "link": "https://www.youtube.com/shorts/WV9_OiwMNwc",
-      "pubDate": "2026-12-22T13:30:50+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WV9_OiwMNwc/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
