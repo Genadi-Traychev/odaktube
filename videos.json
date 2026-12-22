@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:01:15.052056+00:00",
+  "generatedAt": "2026-12-22T15:30:59.680498+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -25,30 +25,6 @@
       "isShort": false
     },
     {
-      "id": "3kXoWhBoPsE",
-      "title": "Stüdyo Recap - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=3kXoWhBoPsE",
-      "pubDate": "2026-12-22T13:01:11.366981+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3kXoWhBoPsE/mqdefault.jpg",
-      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
-      "channelName": "Stüdyo Recap",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "40-fe3r4-AM",
-      "title": "Sports Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=40-fe3r4-AM",
-      "pubDate": "2026-12-22T12:31:14.148169+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/40-fe3r4-AM/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
       "id": "8f4rmy6qz8Y",
       "title": "Saha İçi - Canlı Yayın",
       "link": "https://www.youtube.com/watch?v=8f4rmy6qz8Y",
@@ -62,6 +38,54 @@
     }
   ],
   "videos": [
+    {
+      "id": "M9TNhSWtni8",
+      "title": "Cihan Ülsen ile söyleşi: \"Kürtler söylenenlere değil pratiğe baktığı için YENİ Parti'yi eleştiriyor\"",
+      "link": "https://www.youtube.com/watch?v=M9TNhSWtni8",
+      "pubDate": "2026-12-22T15:25:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/M9TNhSWtni8/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "8z-d6g-61p0",
+      "title": "İrfan Aktan: \"Kılıçdaroğlu'nun Kürtlere ciddi bir özür borcu var\"",
+      "link": "https://www.youtube.com/watch?v=8z-d6g-61p0",
+      "pubDate": "2026-12-22T15:25:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8z-d6g-61p0/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "9rRkF6x9LnA",
+      "title": "BUCKS'IN GELECEĞİ TEHLİKEDE! | Yükselen Yıldız Flagg, Noel'de Devler Sahnede, Wemby Tam Gaz",
+      "link": "https://www.youtube.com/watch?v=9rRkF6x9LnA",
+      "pubDate": "2026-12-22T15:14:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9rRkF6x9LnA/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "gCXzwT4Ak_o",
+      "title": "Ekonomi Kilitlendi Mi? Fon Vurgunu, Tahvil Piyasası & Döviz Kuru | Murat Aysan & Ömer Gencal",
+      "link": "https://www.youtube.com/watch?v=gCXzwT4Ak_o",
+      "pubDate": "2026-12-22T14:58:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gCXzwT4Ak_o/mqdefault.jpg",
+      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
+      "channelName": "Mesele Ekonomi",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "hMpKC_F4t50",
       "title": "Mütalaa Sonrası İmamoğlu: 19 Gizli Tanık Yok Edilmiştir, Yaşadıkları Bile Şaibelidir | Asıl Mesele",
@@ -171,6 +195,18 @@
       "isShort": false
     },
     {
+      "id": "3kXoWhBoPsE",
+      "title": "Fonun Sonu: Çıkmaz Sokak mı? İYİ Parti milletvekili Erhan Usta yanıtlıyor #StüdyoRecap",
+      "link": "https://www.youtube.com/watch?v=3kXoWhBoPsE",
+      "pubDate": "2026-12-22T12:58:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3kXoWhBoPsE/mqdefault.jpg",
+      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
+      "channelName": "Stüdyo Recap",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "sE-r0fHwWC0",
       "title": "''GÖREVE DEVAM EDİYORUZ'' | Beklenen İstifa Gelmedi, Seçim Tarihi Açıklandı | İ. Hacıosmanoğlu, TFF",
       "link": "https://www.youtube.com/watch?v=sE-r0fHwWC0",
@@ -262,6 +298,18 @@
       "thumbnail": "https://i.ytimg.com/vi/A9noqh-PIso/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "40-fe3r4-AM",
+      "title": "KİMİN HAYALLERİ SUYA DÜŞTÜ? | Gündem Özel | Şansal Büyüka, Aydın Cingöz | CANLI",
+      "link": "https://www.youtube.com/watch?v=40-fe3r4-AM",
+      "pubDate": "2026-12-22T08:22:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/40-fe3r4-AM/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -1119,18 +1167,6 @@
       "isShort": false
     },
     {
-      "id": "xRtQn1MQhPA",
-      "title": "Süreci sabote etmek bu kadar kolay mı?",
-      "link": "https://www.youtube.com/watch?v=xRtQn1MQhPA",
-      "pubDate": "2026-12-19T09:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xRtQn1MQhPA/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "wi8yFSSaibE",
       "title": "KİMLER HAK ETMİYOR? | OKC'nin Geleceği, Joel Embiid, Trae Young, Sabonis, Zion Williamson, Ingram",
       "link": "https://www.youtube.com/watch?v=wi8yFSSaibE",
@@ -1282,18 +1318,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Gd4z8RaEkXI/mqdefault.jpg",
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Ug8cEzBXn3E",
-      "title": "Haftaya Bakış (345):  Özel'den sonra Kılıçdaroğlu Güneydoğu'da | Erdoğan G20'den nasıl döndü?",
-      "link": "https://www.youtube.com/watch?v=Ug8cEzBXn3E",
-      "pubDate": "2026-12-18T14:37:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ug8cEzBXn3E/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1775,18 +1799,6 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "RqW4Xb2l9ww",
-      "title": "Merkez Bankası’nın Son Kurşunu Ne? | Dolar Ve Faizde Yeni Plan | Ömer Gencal & Murat Aysan",
-      "link": "https://www.youtube.com/watch?v=RqW4Xb2l9ww",
-      "pubDate": "2026-12-15T14:52:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/RqW4Xb2l9ww/mqdefault.jpg",
-      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
-      "channelName": "Mesele Ekonomi",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -2734,18 +2746,6 @@
       "thumbnail": "https://i.ytimg.com/vi/aP4OhPBvQBo/mqdefault.jpg",
       "channelId": "UCTk5CQ6u178dlZPZ4S18JqA",
       "channelName": "Malzeme Bilimi ve Mekanik Şeyler",
-      "category": "Kaynak Teknolojileri",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "EmNDnQu2aNU",
-      "title": "How Much Faster Is It REALLY? | EufyMake E1 Bidirectional Printing Tested!",
-      "link": "https://www.youtube.com/watch?v=EmNDnQu2aNU",
-      "pubDate": "2026-10-27T14:02:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EmNDnQu2aNU/mqdefault.jpg",
-      "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
-      "channelName": "Laser Engraving 911",
       "category": "Kaynak Teknolojileri",
       "isLive": false,
       "isShort": false
@@ -3700,6 +3700,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "-Zod184V9Fs",
+      "title": "Do you Accelaser?",
+      "link": "https://www.youtube.com/shorts/-Zod184V9Fs",
+      "pubDate": "2026-12-22T15:07:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-Zod184V9Fs/mqdefault.jpg",
+      "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
+      "channelName": "Laser Engraving 911",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "BKiJoEUjORU",
       "title": "🤳 Kocaelispor’un son dakika attığı golün, saha içinden yansıması! #shorts",
@@ -5125,18 +5137,6 @@
       "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
       "channelName": "Arthur tussik",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "3x2gCejE43U",
-      "title": "İlkan Gençgüven: \"Tatum'un son çeyreklerde kendini bulaması bir problem.\"",
-      "link": "https://www.youtube.com/shorts/3x2gCejE43U",
-      "pubDate": "2026-12-13T10:00:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3x2gCejE43U/mqdefault.jpg",
-      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
-      "channelName": "NBA Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
