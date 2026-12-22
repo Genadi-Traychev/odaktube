@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T05:01:26.280811+00:00",
+  "generatedAt": "2026-12-22T06:31:01.048986+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -30,7 +30,7 @@
       "id": "AY1xaYdGo-Y",
       "title": "Ons Altının En Büyük Rakibi Amerikan Dolarıdır, Siber Kriz Yaılıyor Noel Tatilleri İptal Oldu",
       "link": "https://www.youtube.com/watch?v=AY1xaYdGo-Y",
-      "pubDate": "2026-12-22T04:45:34+00:00",
+      "pubDate": "2026-12-22T05:18:57+00:00",
       "thumbnail": "https://i.ytimg.com/vi/AY1xaYdGo-Y/mqdefault.jpg",
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
@@ -4385,18 +4385,6 @@
       "isShort": true
     },
     {
-      "id": "D2JQMdlqzbo",
-      "title": "“Eğer Sane’den çıkarsan oraya alacağın adam kulübeden girip can suyu olacak biri olmalı!”",
-      "link": "https://www.youtube.com/shorts/D2JQMdlqzbo",
-      "pubDate": "2026-12-19T13:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/D2JQMdlqzbo/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "Zhdl9cWfs34",
       "title": "Kalbim mi daha çok kırıldı hayallerim mi bilemiyorum…",
       "link": "https://www.youtube.com/shorts/Zhdl9cWfs34",
@@ -4405,6 +4393,18 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "D2JQMdlqzbo",
+      "title": "“Eğer Sane’den çıkarsan oraya alacağın adam kulübeden girip can suyu olacak biri olmalı!”",
+      "link": "https://www.youtube.com/shorts/D2JQMdlqzbo",
+      "pubDate": "2026-12-19T13:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/D2JQMdlqzbo/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
