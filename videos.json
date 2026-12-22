@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:31:13.445556+00:00",
+  "generatedAt": "2026-12-22T08:01:07.763807+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,30 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "3rYJ8ku3Qq8",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=3rYJ8ku3Qq8",
+      "pubDate": "2026-12-22T08:01:06.150132+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3rYJ8ku3Qq8/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "S4VGZTXSUKs",
+      "title": "Mirgün Cabas - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=S4VGZTXSUKs",
+      "pubDate": "2026-12-22T08:01:05.640525+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/S4VGZTXSUKs/mqdefault.jpg",
+      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
+      "channelName": "Mirgün Cabas",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "KKsNg4SyxjE",
       "title": "Rusen Cakir medyascope - Canlı Yayın",
@@ -26,6 +50,102 @@
     }
   ],
   "videos": [
+    {
+      "id": "yUE9d5HoGM4",
+      "title": "TELEPATİ | O KONU BİRAZ ŞEY #17 | ÖZGÜR MUMCU",
+      "link": "https://www.youtube.com/watch?v=yUE9d5HoGM4",
+      "pubDate": "2026-12-22T08:00:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/yUE9d5HoGM4/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "l7Zd-uDtSx0",
+      "title": "22 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
+      "link": "https://www.youtube.com/watch?v=l7Zd-uDtSx0",
+      "pubDate": "2026-12-22T07:49:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/l7Zd-uDtSx0/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "LO3xHc9gcFE",
+      "title": "TFF'de olağanüstü toplantı: Türkiye Futbol Federasyonu açıklama yapıyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=LO3xHc9gcFE",
+      "pubDate": "2026-12-22T07:46:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/LO3xHc9gcFE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "H2DEOlS-PWM",
+      "title": "Kemal Kılıçdaroğlu, CHP Grup Toplantısı'nda konuşuyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=H2DEOlS-PWM",
+      "pubDate": "2026-12-22T07:36:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/H2DEOlS-PWM/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "g3zRERef0Cg",
+      "title": "Özel ve Kılıçdaroğlu'nun Güneydoğu ziyaretleri | Ruşen Çakır uzman konuklar ile yorumluyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=g3zRERef0Cg",
+      "pubDate": "2026-12-22T07:22:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/g3zRERef0Cg/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "L-bcPOIKpQA",
+      "title": "Liverpool 2-1 Tottenham, 21 Yaş Altı 21 Etkin Topçu, Juventus, De Laurentiis Çıldırdı | Box2Box #15",
+      "link": "https://www.youtube.com/watch?v=L-bcPOIKpQA",
+      "pubDate": "2026-12-22T07:01:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/L-bcPOIKpQA/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "KSg7ZREu5Rk",
+      "title": "Anadolu Efes'ten Kritik Galibiyet, Fenerbahçe Tarfin Zirve Takibini Sürdürdü | Taktik Tahtası #12",
+      "link": "https://www.youtube.com/watch?v=KSg7ZREu5Rk",
+      "pubDate": "2026-12-22T07:00:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KSg7ZREu5Rk/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "_DI2iMu3XJU",
+      "title": "Hedef: Halk destekli BAnayasa!",
+      "link": "https://www.youtube.com/watch?v=_DI2iMu3XJU",
+      "pubDate": "2026-12-22T06:38:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_DI2iMu3XJU/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "AY1xaYdGo-Y",
       "title": "Ons Altının En Büyük Rakibi Amerikan Dolarıdır, Siber Kriz Yaılıyor Noel Tatilleri İptal Oldu",
@@ -147,6 +267,18 @@
       "isShort": false
     },
     {
+      "id": "qC4ZojCpcuc",
+      "title": "Avrupa Bizim Neyimiz Olur? / Prof. Dr. Sinan Alper & İlkan Dalkuç / Biz Ne Yaşıyoruz? #38",
+      "link": "https://www.youtube.com/watch?v=qC4ZojCpcuc",
+      "pubDate": "2026-12-21T20:40:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qC4ZojCpcuc/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "o8HVhtTZvLI",
       "title": "Trabzon'da Şok Son | Trabzonspor 0-1 Kocaelispor, Salah, Franculino, Nwaiwu, Richarlison Hamlesi",
       "link": "https://www.youtube.com/watch?v=o8HVhtTZvLI",
@@ -179,18 +311,6 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "-52Y5loxOcM",
-      "title": "Trabzonspor - Kocaelispor Maç Sonu Yardımcı Antrenör Volkan Kazak'ın Açıklamaları",
-      "link": "https://www.youtube.com/watch?v=-52Y5loxOcM",
-      "pubDate": "2026-12-21T19:46:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-52Y5loxOcM/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -267,18 +387,6 @@
       "isShort": false
     },
     {
-      "id": "7TxHtNRc_80",
-      "title": "Şule Özsoy Boyunsuz: “Yok edilmek istediğimiz süreci meşrulaştıramayız” | Konuşmazsak Olmaz",
-      "link": "https://www.youtube.com/watch?v=7TxHtNRc_80",
-      "pubDate": "2026-12-21T16:00:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/7TxHtNRc_80/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "ziMqOUh8c7c",
       "title": "''UÇAN 3 ADAM ALMADAN...'' | Süper Lig'de İlk Yarı, Şampiyonluk Şansları, TFF'yi Bekleyen Seçim",
       "link": "https://www.youtube.com/watch?v=ziMqOUh8c7c",
@@ -339,30 +447,6 @@
       "isShort": false
     },
     {
-      "id": "AJOAS67Hdqc",
-      "title": "Reha Tanör anlatıyor: Kaç Ayar Benim Burjuvam? | Zeytin Dalı",
-      "link": "https://www.youtube.com/watch?v=AJOAS67Hdqc",
-      "pubDate": "2026-12-21T14:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/AJOAS67Hdqc/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "fuMFz00zE8Q",
-      "title": "YENİ Parti Sözcüsü Salih Uzun, MYK gündemi hakkında basın açıklaması yapıyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=fuMFz00zE8Q",
-      "pubDate": "2026-12-21T13:33:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fuMFz00zE8Q/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "EjHNIYVNKAY",
       "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
       "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
@@ -375,18 +459,6 @@
       "isShort": false
     },
     {
-      "id": "MLM6LS3Csr0",
-      "title": "Özer Kabaş kimdir? Denizlerin ressamının bilinmeyen dünyası | Şehir Hepimizin",
-      "link": "https://www.youtube.com/watch?v=MLM6LS3Csr0",
-      "pubDate": "2026-12-21T13:00:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MLM6LS3Csr0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "yFTzJktjqbo",
       "title": "From Kreuzberg to Karaköy: Türkiye x Germany Conversations|65 Years after the Recruitment Agreement",
       "link": "https://www.youtube.com/watch?v=yFTzJktjqbo",
@@ -394,18 +466,6 @@
       "thumbnail": "https://i.ytimg.com/vi/yFTzJktjqbo/mqdefault.jpg",
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "VslygX4AM7g",
-      "title": "Özel ve Kılıçdaroğlu Güneydoğu'da | Türkiye'nin Batı ile ilişkileri | Hafta Başı #CANLI",
-      "link": "https://www.youtube.com/watch?v=VslygX4AM7g",
-      "pubDate": "2026-12-21T12:02:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VslygX4AM7g/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1251,18 +1311,6 @@
       "isShort": false
     },
     {
-      "id": "9PjMm246ZC0",
-      "title": "Doymuyorlar efendim... doyuramıyoruz!",
-      "link": "https://www.youtube.com/watch?v=9PjMm246ZC0",
-      "pubDate": "2026-12-18T06:33:47+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9PjMm246ZC0/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "kMK_5lUsAKA",
       "title": "Altın 6140 TL, Kredi Kart ve Borcunu Ödemeyen Bayramı,  Seçim Kokusu Kombin, Kermes, Elma Şekeri",
       "link": "https://www.youtube.com/watch?v=kMK_5lUsAKA",
@@ -1330,18 +1378,6 @@
       "thumbnail": "https://i.ytimg.com/vi/hs1kuniiyKY/mqdefault.jpg",
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "UCIFq9KKOv0",
-      "title": "Irak ve İsrail'deki gelişmeler Kürtleri ve Türkiye'deki süreci nasıl etkileyebilir?",
-      "link": "https://www.youtube.com/watch?v=UCIFq9KKOv0",
-      "pubDate": "2026-12-17T19:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UCIFq9KKOv0/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3677,6 +3713,30 @@
   ],
   "shorts": [
     {
+      "id": "vwal1s2CPfU",
+      "title": "Bakın Arıcan’ın oğlu annesinin kontrolündeki Halkbank ihalesini alıp nereye sigorta ettirmiş",
+      "link": "https://www.youtube.com/shorts/vwal1s2CPfU",
+      "pubDate": "2026-12-22T07:47:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vwal1s2CPfU/mqdefault.jpg",
+      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
+      "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "NinRJyHAh08",
+      "title": "Konya'da bina çöktü: Enkazda 2 kişi aranıyor #shorts",
+      "link": "https://www.youtube.com/shorts/NinRJyHAh08",
+      "pubDate": "2026-12-22T07:38:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NinRJyHAh08/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "ZWSWGbS3TFM",
       "title": "Abdullah Avcı'dan Trabzonspor - Kocaelispor Maçı Değerlendirmesi #shorts #trabzonspor #kocaelispor",
       "link": "https://www.youtube.com/shorts/ZWSWGbS3TFM",
@@ -4265,18 +4325,6 @@
       "isShort": true
     },
     {
-      "id": "FsehrkEIg-0",
-      "title": "👬 Kocaelispor - Hull City benzerliği | Erman Yaşar & Emre Özcan | Atıf Bey Sokak",
-      "link": "https://www.youtube.com/shorts/FsehrkEIg-0",
-      "pubDate": "2026-12-19T20:40:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/FsehrkEIg-0/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "LV6zevJTqrQ",
       "title": "Bu ne çay bu ne palamut?",
       "link": "https://www.youtube.com/shorts/LV6zevJTqrQ",
@@ -4757,18 +4805,6 @@
       "isShort": true
     },
     {
-      "id": "wBRPM6S1jxc",
-      "title": "Erdoğan şu an siyaseten zor durumda!",
-      "link": "https://www.youtube.com/shorts/wBRPM6S1jxc",
-      "pubDate": "2026-12-17T12:59:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wBRPM6S1jxc/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "I-MWvhO_li0",
       "title": "Ekrem İmamoğlu’nun diploma mücadelesi seçmende karşılık buluyor mu?",
       "link": "https://www.youtube.com/shorts/I-MWvhO_li0",
@@ -4973,18 +5009,6 @@
       "isShort": true
     },
     {
-      "id": "Ex9DrK0cOE8",
-      "title": "Buraya Nasıl Geldik?'in bu bölümünde futbolun en ikonik forma numarasının tarihini konuşuyoruz.",
-      "link": "https://www.youtube.com/shorts/Ex9DrK0cOE8",
-      "pubDate": "2026-12-15T09:44:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ex9DrK0cOE8/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "a7ApFcf3c6g",
       "title": "Türchen 15: Der Wunschzettel | Learn German",
       "link": "https://www.youtube.com/shorts/a7ApFcf3c6g",
@@ -5057,18 +5081,6 @@
       "isShort": true
     },
     {
-      "id": "HxgUmn58r2o",
-      "title": "Fon krizi bir sis perdesi arkasına saklanmak isteniyor | Murat Yetkin",
-      "link": "https://www.youtube.com/shorts/HxgUmn58r2o",
-      "pubDate": "2026-12-14T10:00:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HxgUmn58r2o/mqdefault.jpg",
-      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
-      "channelName": "Murat Yetkin",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "JrCuPozYZO0",
       "title": "Wrecked Porsche 911 GT2 Rebuilt — Full body repair\\ Разбитый Porsche 911 GT2 — полный ремонт кузова",
       "link": "https://www.youtube.com/shorts/JrCuPozYZO0",
@@ -5110,18 +5122,6 @@
       "link": "https://www.youtube.com/shorts/6wibQledz58",
       "pubDate": "2026-12-13T09:00:24+00:00",
       "thumbnail": "https://i.ytimg.com/vi/6wibQledz58/mqdefault.jpg",
-      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
-      "channelName": "Mirgün Cabas",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "HZ6OAoiZqy8",
-      "title": "Annem Mandolini Ortadan İkiye Kırdı - REDD #REDD #Müzik #Shorts #MirgünCabas",
-      "link": "https://www.youtube.com/shorts/HZ6OAoiZqy8",
-      "pubDate": "2026-12-13T09:00:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HZ6OAoiZqy8/mqdefault.jpg",
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
       "category": "Siyaset/Gündem",
