@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:30:59.048080+00:00",
+  "generatedAt": "2026-12-22T12:01:09.036595+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [
     {
+      "id": "LO3xHc9gcFE",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=LO3xHc9gcFE",
+      "pubDate": "2026-12-22T12:01:07.306005+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/LO3xHc9gcFE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
       "id": "8f4rmy6qz8Y",
       "title": "Saha İçi - Canlı Yayın",
       "link": "https://www.youtube.com/watch?v=8f4rmy6qz8Y",
@@ -20,18 +32,6 @@
       "thumbnail": "https://i.ytimg.com/vi/8f4rmy6qz8Y/mqdefault.jpg",
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "sE-r0fHwWC0",
-      "title": "Sports Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=sE-r0fHwWC0",
-      "pubDate": "2026-12-22T09:01:13.832076+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/sE-r0fHwWC0/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": true,
       "isShort": false
@@ -183,18 +183,6 @@
       "isShort": false
     },
     {
-      "id": "LO3xHc9gcFE",
-      "title": "TFF'de olağanüstü toplantı: Türkiye Futbol Federasyonu açıklama yapıyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=LO3xHc9gcFE",
-      "pubDate": "2026-12-22T07:46:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/LO3xHc9gcFE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "H2DEOlS-PWM",
       "title": "Kemal Kılıçdaroğlu, CHP Grup Toplantısı'nda konuşuyor #CANLI",
       "link": "https://www.youtube.com/watch?v=H2DEOlS-PWM",
@@ -334,6 +322,18 @@
       "thumbnail": "https://i.ytimg.com/vi/dvUFs4HhbY4/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "sE-r0fHwWC0",
+      "title": "TFF'DEN OLAĞANÜSTÜ TOPLANTI SONRASI AÇIKLAMALAR | CANLI | İbrahim Hacıosmanoğlu",
+      "link": "https://www.youtube.com/watch?v=sE-r0fHwWC0",
+      "pubDate": "2026-12-21T23:24:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sE-r0fHwWC0/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": false
