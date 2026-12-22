@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:58:19.270837+00:00",
+  "generatedAt": "2026-12-22T15:01:15.052056+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -83,6 +83,42 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "_NuSvkHZY5Y",
+      "title": "Galatasaray - Alanyaspor | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=_NuSvkHZY5Y",
+      "pubDate": "2026-12-22T14:44:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_NuSvkHZY5Y/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Pj6tho4Mgl4",
+      "title": "Başakşehir - Erzurumspor FK  | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=Pj6tho4Mgl4",
+      "pubDate": "2026-12-22T14:44:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Pj6tho4Mgl4/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "7oXm7ErApV4",
+      "title": "Konyaspor - Eyüpspor | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=7oXm7ErApV4",
+      "pubDate": "2026-12-22T14:44:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7oXm7ErApV4/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -404,42 +440,6 @@
       "link": "https://www.youtube.com/watch?v=cjD7unQ1ueg",
       "pubDate": "2026-12-22T04:00:08+00:00",
       "thumbnail": "https://i.ytimg.com/vi/cjD7unQ1ueg/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "R-wcoCUp4uc",
-      "title": "Trabzonspor - Kocaelispor Maçının Tartışmalı Pozisyonlar | Trio",
-      "link": "https://www.youtube.com/watch?v=R-wcoCUp4uc",
-      "pubDate": "2026-12-22T03:00:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/R-wcoCUp4uc/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ke9RXp2hCjI",
-      "title": "Famalicao - Porto | 15. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
-      "link": "https://www.youtube.com/watch?v=ke9RXp2hCjI",
-      "pubDate": "2026-12-21T23:48:41+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ke9RXp2hCjI/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "dvUFs4HhbY4",
-      "title": "Chelsea - Aston Villa | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=dvUFs4HhbY4",
-      "pubDate": "2026-12-21T23:42:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dvUFs4HhbY4/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -3701,6 +3701,18 @@
   ],
   "shorts": [
     {
+      "id": "BKiJoEUjORU",
+      "title": "🤳 Kocaelispor’un son dakika attığı golün, saha içinden yansıması! #shorts",
+      "link": "https://www.youtube.com/shorts/BKiJoEUjORU",
+      "pubDate": "2026-12-22T14:46:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/BKiJoEUjORU/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "egNYF31VmxQ",
       "title": "Düşmana Bile Verilmez! #shorts #kuklakabare #dayı",
       "link": "https://www.youtube.com/shorts/egNYF31VmxQ",
@@ -3961,18 +3973,6 @@
       "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
       "channelName": "RIKODISCO",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "CclGbaIQPPU",
-      "title": "⚫⚪ Beşiktaş'ta Dusan Vlahovic etkisi #shorts #beşiktaş #vlahovic",
-      "link": "https://www.youtube.com/shorts/CclGbaIQPPU",
-      "pubDate": "2026-12-21T23:33:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CclGbaIQPPU/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
