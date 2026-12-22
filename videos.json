@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:30:58.624454+00:00",
+  "generatedAt": "2026-12-22T14:01:10.865805+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -20,18 +20,6 @@
       "thumbnail": "https://i.ytimg.com/vi/3kXoWhBoPsE/mqdefault.jpg",
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "hMpKC_F4t50",
-      "title": "İnan Demirel - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=hMpKC_F4t50",
-      "pubDate": "2026-12-22T13:01:11.086335+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hMpKC_F4t50/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
       "isLive": true,
       "isShort": false
@@ -62,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "hMpKC_F4t50",
+      "title": "Mütalaa Sonrası İmamoğlu: 19 Gizli Tanık Yok Edilmiştir, Yaşadıkları Bile Şaibelidir | Asıl Mesele",
+      "link": "https://www.youtube.com/watch?v=hMpKC_F4t50",
+      "pubDate": "2026-12-22T12:57:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hMpKC_F4t50/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "sE-r0fHwWC0",
       "title": "''GÖREVE DEVAM EDİYORUZ'' | Beklenen İstifa Gelmedi, Seçim Tarihi Açıklandı | İ. Hacıosmanoğlu, TFF",
@@ -131,18 +131,6 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "i4_WA4Aosn0",
-      "title": "DEM Parti nasıl dönüşecek? Türkiye’nin merkez partisi olabilir mi? | Vahap Coşkun | Sağduyu",
-      "link": "https://www.youtube.com/watch?v=i4_WA4Aosn0",
-      "pubDate": "2026-12-22T09:01:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i4_WA4Aosn0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3700,6 +3688,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "WV9_OiwMNwc",
+      "title": "Kılıçdaroğlu’nun DEM Parti hesabı ne? | Ruşen Çakır yorumluyor #shorts",
+      "link": "https://www.youtube.com/shorts/WV9_OiwMNwc",
+      "pubDate": "2026-12-22T13:30:50+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WV9_OiwMNwc/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "R2eru_WSAfQ",
       "title": "\"Beşiktaş'ın Çok Bariz 3 Tane İhtiyacı Var.\"",
