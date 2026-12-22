@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:30:56.470104+00:00",
+  "generatedAt": "2026-12-22T23:01:13.239441+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "3rYJ8ku3Qq8",
+      "title": "Özgür Özel, YENİ Parti Grup Toplantısı'nda konuşuyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=3rYJ8ku3Qq8",
+      "pubDate": "2026-12-22T22:58:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3rYJ8ku3Qq8/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "raOs32EkOvg",
       "title": "\"OYUNCU İLE YOLLAR AYRILIRSA ŞAŞIRMAM!\" | Emre Belözoğlu, Asensio, Lukaku, Nene, Greenwood, Semedo",
@@ -513,18 +525,6 @@
       "thumbnail": "https://i.ytimg.com/vi/KKsNg4SyxjE/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "g3zRERef0Cg",
-      "title": "Özel ve Kılıçdaroğlu'nun Güneydoğu ziyaretleri | Ruşen Çakır uzman konuklar ile yorumluyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=g3zRERef0Cg",
-      "pubDate": "2026-12-22T07:22:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/g3zRERef0Cg/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
