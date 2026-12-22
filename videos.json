@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T08:30:56.307183+00:00",
+  "generatedAt": "2026-12-22T09:01:14.463350+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,14 +13,14 @@
   ],
   "live": [
     {
-      "id": "3rYJ8ku3Qq8",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=3rYJ8ku3Qq8",
-      "pubDate": "2026-12-22T08:01:06.150132+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3rYJ8ku3Qq8/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
+      "id": "sE-r0fHwWC0",
+      "title": "Sports Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=sE-r0fHwWC0",
+      "pubDate": "2026-12-22T09:01:13.832076+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sE-r0fHwWC0/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
       "isLive": true,
       "isShort": false
     },
@@ -92,6 +92,18 @@
       "link": "https://www.youtube.com/watch?v=H2DEOlS-PWM",
       "pubDate": "2026-12-22T07:36:18+00:00",
       "thumbnail": "https://i.ytimg.com/vi/H2DEOlS-PWM/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "3rYJ8ku3Qq8",
+      "title": "Özgür Özel, YENİ Parti Grup Toplantısı'nda konuşuyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=3rYJ8ku3Qq8",
+      "pubDate": "2026-12-22T07:33:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3rYJ8ku3Qq8/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -3701,6 +3713,18 @@
   ],
   "shorts": [
     {
+      "id": "RBiNft84X4I",
+      "title": "Türchen 22: Die Raunächte | Learn German",
+      "link": "https://www.youtube.com/shorts/RBiNft84X4I",
+      "pubDate": "2026-12-22T09:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/RBiNft84X4I/mqdefault.jpg",
+      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
+      "channelName": "Learn German",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "hSNd_JDD3Ww",
       "title": "Şansal Büyüka: ''Cebinizi ve transflerinizi hazırlayın.''",
       "link": "https://www.youtube.com/shorts/hSNd_JDD3Ww",
@@ -3726,7 +3750,7 @@
     },
     {
       "id": "NinRJyHAh08",
-      "title": "Konya'da bina çöktü: Enkazda 2 kişi aranıyor #shorts",
+      "title": "Konya'da bina çöktü: Enkazda 1 kişi aranıyor #shorts",
       "link": "https://www.youtube.com/shorts/NinRJyHAh08",
       "pubDate": "2026-12-22T07:38:03+00:00",
       "thumbnail": "https://i.ytimg.com/vi/NinRJyHAh08/mqdefault.jpg",
@@ -4081,18 +4105,6 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "oUShRRKwoA0",
-      "title": "Fırat Günayer: \"Baba forvetin olduğu zaman sen bu ligde bir adım öndesin.\"",
-      "link": "https://www.youtube.com/shorts/oUShRRKwoA0",
-      "pubDate": "2026-12-21T09:44:51+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/oUShRRKwoA0/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -5005,18 +5017,6 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "a7ApFcf3c6g",
-      "title": "Türchen 15: Der Wunschzettel | Learn German",
-      "link": "https://www.youtube.com/shorts/a7ApFcf3c6g",
-      "pubDate": "2026-12-15T09:00:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/a7ApFcf3c6g/mqdefault.jpg",
-      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
-      "channelName": "Learn German",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
