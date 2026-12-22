@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:31:04.052329+00:00",
+  "generatedAt": "2026-12-22T18:01:31.037530+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "-wmn0drxGgs",
+      "title": "NEW RELEASE RADAR #46 | Best New Synthwave, Synth-Pop & Electronic Music",
+      "link": "https://www.youtube.com/watch?v=-wmn0drxGgs",
+      "pubDate": "2026-12-22T17:17:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-wmn0drxGgs/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "whgHQ1t_PgE",
       "title": "Meclis'in SMS sistemi kime emanet? Turhan Çömez'den Jet SMS ve Biotekno iddiaları | Netizen",
@@ -3689,6 +3701,18 @@
   ],
   "shorts": [
     {
+      "id": "eC0Gbtg5K8w",
+      "title": "Sonraki bölüm butonunu kırdım sanırım.",
+      "link": "https://www.youtube.com/shorts/eC0Gbtg5K8w",
+      "pubDate": "2026-12-22T18:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/eC0Gbtg5K8w/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "4xs4UV7aJDo",
       "title": "TMO’nun 18 bin ton buğdayı nasıl kayboldu? | Saadettin İnan anlatıyor #shorts",
       "link": "https://www.youtube.com/shorts/4xs4UV7aJDo",
@@ -4793,18 +4817,6 @@
       "isShort": true
     },
     {
-      "id": "wGYJeoT0QuM",
-      "title": "İlk bölümü herkes izlediyse, teorileri konuşmaya başlayalım.",
-      "link": "https://www.youtube.com/shorts/wGYJeoT0QuM",
-      "pubDate": "2026-12-18T13:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wGYJeoT0QuM/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "kujtW7VbHF0",
       "title": "Cengiz Uygur: \"Bu ligi Nijerya'dan takip eden adam Alperen'i ilk 5'e yazmalı mı?\"",
       "link": "https://www.youtube.com/shorts/kujtW7VbHF0",
@@ -5101,18 +5113,6 @@
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "1SGYzL1VXGM",
-      "title": "Redrive. One hell of a ride",
-      "link": "https://www.youtube.com/shorts/1SGYzL1VXGM",
-      "pubDate": "2026-12-14T18:16:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1SGYzL1VXGM/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
