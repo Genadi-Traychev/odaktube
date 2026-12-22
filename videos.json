@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:01:09.036595+00:00",
+  "generatedAt": "2026-12-22T12:31:14.692260+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,14 +13,14 @@
   ],
   "live": [
     {
-      "id": "LO3xHc9gcFE",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=LO3xHc9gcFE",
-      "pubDate": "2026-12-22T12:01:07.306005+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/LO3xHc9gcFE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
+      "id": "40-fe3r4-AM",
+      "title": "Sports Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=40-fe3r4-AM",
+      "pubDate": "2026-12-22T12:31:14.148169+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/40-fe3r4-AM/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
       "isLive": true,
       "isShort": false
     },
@@ -35,21 +35,45 @@
       "category": "Spor",
       "isLive": true,
       "isShort": false
-    },
-    {
-      "id": "KKsNg4SyxjE",
-      "title": "Rusen Cakir medyascope - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=KKsNg4SyxjE",
-      "pubDate": "2026-12-22T07:31:12.550733+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KKsNg4SyxjE/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "sE-r0fHwWC0",
+      "title": "''GÖREVE DEVAM EDİYORUZ'' | Beklenen İstifa Gelmedi, Seçim Tarihi Açıklandı | İ. Hacıosmanoğlu, TFF",
+      "link": "https://www.youtube.com/watch?v=sE-r0fHwWC0",
+      "pubDate": "2026-12-22T12:23:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sE-r0fHwWC0/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "HlANohTMa_s",
+      "title": "TBMM Genel Kurul'u gündemindeki konuları görüşmek üzere toplandı #CANLI",
+      "link": "https://www.youtube.com/watch?v=HlANohTMa_s",
+      "pubDate": "2026-12-22T12:07:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HlANohTMa_s/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "2Skn7PnfLLg",
+      "title": "İBB davasında mütalaa: Yüzlerce yıl hapis istemi | Furkan Karabay & Fırat Fıstık anlatıyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=2Skn7PnfLLg",
+      "pubDate": "2026-12-22T12:02:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2Skn7PnfLLg/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "ySRGYOjWSVw",
       "title": "Beşiktaş 2-3 VakıfBank, Fenerbahçe Sürprizi, Eczacı Reaksiyonu, THY’de Net Oyun | Voleybol Nesli #11",
@@ -123,30 +147,6 @@
       "isShort": false
     },
     {
-      "id": "2Skn7PnfLLg",
-      "title": "İBB davasında mütalaa: Yüzlerce yıl hapis istemi | Furkan Karabay & Fırat Fıstık anlatıyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=2Skn7PnfLLg",
-      "pubDate": "2026-12-22T08:36:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2Skn7PnfLLg/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "40-fe3r4-AM",
-      "title": "TFF'DE KRİTİK SAATLER | Gündem Özel | Şansal Büyüka, Aydın Cingöz | CANLI",
-      "link": "https://www.youtube.com/watch?v=40-fe3r4-AM",
-      "pubDate": "2026-12-22T08:22:44+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/40-fe3r4-AM/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "S4VGZTXSUKs",
       "title": "MİT Raporu Casusluk Davasını Nasıl Etkileyecek? | Şunu Bana Bir Anlat: Selin Nakıpoğlu",
       "link": "https://www.youtube.com/watch?v=S4VGZTXSUKs",
@@ -183,6 +183,18 @@
       "isShort": false
     },
     {
+      "id": "LO3xHc9gcFE",
+      "title": "TFF'de olağanüstü toplantı: Türkiye Futbol Federasyonu açıklama yapıyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=LO3xHc9gcFE",
+      "pubDate": "2026-12-22T07:46:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/LO3xHc9gcFE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "H2DEOlS-PWM",
       "title": "Kemal Kılıçdaroğlu, CHP Grup Toplantısı'nda konuşuyor #CANLI",
       "link": "https://www.youtube.com/watch?v=H2DEOlS-PWM",
@@ -202,6 +214,18 @@
       "thumbnail": "https://i.ytimg.com/vi/3rYJ8ku3Qq8/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "KKsNg4SyxjE",
+      "title": "Özel ve Kılıçdaroğlu'nun Güneydoğu ziyaretleri | Uzman konuklar ile ortak yayın",
+      "link": "https://www.youtube.com/watch?v=KKsNg4SyxjE",
+      "pubDate": "2026-12-22T07:24:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KKsNg4SyxjE/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -322,18 +346,6 @@
       "thumbnail": "https://i.ytimg.com/vi/dvUFs4HhbY4/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "sE-r0fHwWC0",
-      "title": "TFF'DEN OLAĞANÜSTÜ TOPLANTI SONRASI AÇIKLAMALAR | CANLI | İbrahim Hacıosmanoğlu",
-      "link": "https://www.youtube.com/watch?v=sE-r0fHwWC0",
-      "pubDate": "2026-12-21T23:24:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/sE-r0fHwWC0/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -815,18 +827,6 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "MahRuUcQMiw",
-      "title": "34 🏆 Özel Röportaj - Giovanni Guidetti: Hedef Zirvede Kalmak, Takım Kültürü, Zehra Güneş | [SUBS 🇹🇷]",
-      "link": "https://www.youtube.com/watch?v=MahRuUcQMiw",
-      "pubDate": "2026-12-20T11:59:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MahRuUcQMiw/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3713,6 +3713,30 @@
   ],
   "shorts": [
     {
+      "id": "5DTpGsdgTT8",
+      "title": "🗯️ “İnsanlıktan nasibinizi almamışsınız!” | #shorts",
+      "link": "https://www.youtube.com/shorts/5DTpGsdgTT8",
+      "pubDate": "2026-12-22T12:08:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5DTpGsdgTT8/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "5MkakvDL0Ik",
+      "title": "İyi Adamdı #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
+      "link": "https://www.youtube.com/shorts/5MkakvDL0Ik",
+      "pubDate": "2026-12-22T12:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5MkakvDL0Ik/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "r_7S8NzTcNc",
       "title": "Şansal Büyüka: ''Daha önce kaybedeceği puanları Alanyaspor karşısında kaybetti.''",
       "link": "https://www.youtube.com/shorts/r_7S8NzTcNc",
@@ -3852,18 +3876,6 @@
       "thumbnail": "https://i.ytimg.com/vi/vwal1s2CPfU/mqdefault.jpg",
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "NinRJyHAh08",
-      "title": "Konya'da bina çöktü: Enkazda 1 kişi aranıyor #shorts",
-      "link": "https://www.youtube.com/shorts/NinRJyHAh08",
-      "pubDate": "2026-12-22T07:38:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NinRJyHAh08/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
@@ -4333,18 +4345,6 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "dgKkN2U60e8",
-      "title": "Beni Külbastı Yapsanız Olmaz mı? #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
-      "link": "https://www.youtube.com/shorts/dgKkN2U60e8",
-      "pubDate": "2026-12-20T12:01:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dgKkN2U60e8/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
