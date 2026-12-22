@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:31:14.692260+00:00",
+  "generatedAt": "2026-12-22T13:01:12.438284+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,30 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "3kXoWhBoPsE",
+      "title": "Stüdyo Recap - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=3kXoWhBoPsE",
+      "pubDate": "2026-12-22T13:01:11.366981+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3kXoWhBoPsE/mqdefault.jpg",
+      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
+      "channelName": "Stüdyo Recap",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "hMpKC_F4t50",
+      "title": "İnan Demirel - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=hMpKC_F4t50",
+      "pubDate": "2026-12-22T13:01:11.086335+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hMpKC_F4t50/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "40-fe3r4-AM",
       "title": "Sports Digitale - Canlı Yayın",
@@ -1019,18 +1043,6 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "AOVR8SI8Ukg",
-      "title": "Vergiye Otomatik Zam, Emekliye Neden Yok? | Deniz Zeyrek ve Ozan Bingöl",
-      "link": "https://www.youtube.com/watch?v=AOVR8SI8Ukg",
-      "pubDate": "2026-12-19T10:13:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/AOVR8SI8Ukg/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2074,18 +2086,6 @@
       "thumbnail": "https://i.ytimg.com/vi/omUlrEIKyBI/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "kVzcZvAaIsw",
-      "title": "Ankara kulislerinde \"Baskın Seçim\" iddiaları: YENİ Parti'de Manisa örneğinde kopuş tartışması",
-      "link": "https://www.youtube.com/watch?v=kVzcZvAaIsw",
-      "pubDate": "2026-12-10T20:29:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/kVzcZvAaIsw/mqdefault.jpg",
-      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
-      "channelName": "Stüdyo Recap",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3713,6 +3713,30 @@
   ],
   "shorts": [
     {
+      "id": "5OjvDnWGloI",
+      "title": "Chill music for late-night creativity",
+      "link": "https://www.youtube.com/shorts/5OjvDnWGloI",
+      "pubDate": "2026-12-22T13:00:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5OjvDnWGloI/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "a4Zjg68o2xs",
+      "title": "Doğalgazda Tarife Oyunu | Deniz Zeyrek",
+      "link": "https://www.youtube.com/shorts/a4Zjg68o2xs",
+      "pubDate": "2026-12-22T12:40:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/a4Zjg68o2xs/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "5DTpGsdgTT8",
       "title": "🗯️ “İnsanlıktan nasibinizi almamışsınız!” | #shorts",
       "link": "https://www.youtube.com/shorts/5DTpGsdgTT8",
@@ -5220,18 +5244,6 @@
       "thumbnail": "https://i.ytimg.com/vi/L1ye-CYDbh4/mqdefault.jpg",
       "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
       "channelName": "RIKODISCO",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "4D52wuZdLsM",
-      "title": "This is the kind of life I'm working towards",
-      "link": "https://www.youtube.com/shorts/4D52wuZdLsM",
-      "pubDate": "2026-12-10T16:00:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4D52wuZdLsM/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
       "category": "Müzik",
       "isLive": false,
       "isShort": true
