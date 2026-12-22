@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:31:01.629214+00:00",
+  "generatedAt": "2026-12-22T20:50:16.724652+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -14,13 +14,13 @@
   "live": [],
   "videos": [
     {
-      "id": "01qVsq8E5Mk",
-      "title": "Almanya'da Halka Erzak Bulundurma Çağrısı! I 22 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=01qVsq8E5Mk",
-      "pubDate": "2026-12-22T19:18:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/01qVsq8E5Mk/mqdefault.jpg",
-      "channelId": "UCMPlontdgRVRzTp47rOef2g",
-      "channelName": "Oktan Erdikmen",
+      "id": "Ar_KsICvcb4",
+      "title": "Butlan, Kayyum ve Süreç | Çavuşesku'nun Termometresi #335",
+      "link": "https://www.youtube.com/watch?v=Ar_KsICvcb4",
+      "pubDate": "2026-12-22T20:37:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ar_KsICvcb4/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -29,10 +29,22 @@
       "id": "JTJ2_fx0Jgw",
       "title": "Cumhuriyet tarihinde bir ilk: Asgari Ücret açlık sınırının altında kaldı #VerManşeti",
       "link": "https://www.youtube.com/watch?v=JTJ2_fx0Jgw",
-      "pubDate": "2026-12-22T19:14:07+00:00",
+      "pubDate": "2026-12-22T20:32:13+00:00",
       "thumbnail": "https://i.ytimg.com/vi/JTJ2_fx0Jgw/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "01qVsq8E5Mk",
+      "title": "Almanya'da Halka Erzak Bulundurma Çağrısı! I 22 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=01qVsq8E5Mk",
+      "pubDate": "2026-12-22T19:18:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/01qVsq8E5Mk/mqdefault.jpg",
+      "channelId": "UCMPlontdgRVRzTp47rOef2g",
+      "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -298,18 +310,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Ar_KsICvcb4",
-      "title": "Butlan, Kayyum ve Süreç | Çavuşesku'nun Termometresi #335",
-      "link": "https://www.youtube.com/watch?v=Ar_KsICvcb4",
-      "pubDate": "2026-12-22T14:27:49+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ar_KsICvcb4/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
