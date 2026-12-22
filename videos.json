@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:01:30.812024+00:00",
+  "generatedAt": "2026-12-22T00:30:24.217600+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,18 +26,6 @@
     }
   ],
   "videos": [
-    {
-      "id": "ke9RXp2hCjI",
-      "title": "Famalicao - Porto | 15. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
-      "link": "https://www.youtube.com/watch?v=ke9RXp2hCjI",
-      "pubDate": "2026-12-21T23:48:41+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ke9RXp2hCjI/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
     {
       "id": "dvUFs4HhbY4",
       "title": "Chelsea - Aston Villa | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
@@ -3718,6 +3706,18 @@
       "link": "https://www.youtube.com/shorts/KdsMWb1Osuw",
       "pubDate": "2026-12-21T20:28:20+00:00",
       "thumbnail": "https://i.ytimg.com/vi/KdsMWb1Osuw/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "UXPhtEqPwq8",
+      "title": "🟢⚫️ Bitiş düdüğünün ardından Serhat Öztaşdelen, galibiyet golünün sahibi Tobias Gulliksen’e koşuyor!",
+      "link": "https://www.youtube.com/shorts/UXPhtEqPwq8",
+      "pubDate": "2026-12-21T19:30:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UXPhtEqPwq8/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
