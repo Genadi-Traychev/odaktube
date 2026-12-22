@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:01:12.438284+00:00",
+  "generatedAt": "2026-12-22T13:30:58.624454+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -356,6 +356,18 @@
       "link": "https://www.youtube.com/watch?v=R-wcoCUp4uc",
       "pubDate": "2026-12-22T03:00:25+00:00",
       "thumbnail": "https://i.ytimg.com/vi/R-wcoCUp4uc/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ke9RXp2hCjI",
+      "title": "Famalicao - Porto | 15. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
+      "link": "https://www.youtube.com/watch?v=ke9RXp2hCjI",
+      "pubDate": "2026-12-21T23:48:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ke9RXp2hCjI/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -1047,18 +1059,6 @@
       "isShort": false
     },
     {
-      "id": "5Kq_Zd5-uFI",
-      "title": "En Kritik Viraj | Beşiktaş - Ç. Rizespor, Transfer Planlaması, Rrahmani Aranan Profil Mi?",
-      "link": "https://www.youtube.com/watch?v=5Kq_Zd5-uFI",
-      "pubDate": "2026-12-19T09:33:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5Kq_Zd5-uFI/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "TM2dG3powJo",
       "title": "Daha Pahalı Sattı, Daha Az Kazandı! 729 Euro Nereye Gitti?",
       "link": "https://www.youtube.com/watch?v=TM2dG3powJo",
@@ -1247,18 +1247,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Bslv_oZFLmM",
-      "title": "Deniz Yavuzyılmaz'a Özgür Özel de Ulaşamıyor | Belediye Başkanı da Foncu Çıktı | İnan Demirel",
-      "link": "https://www.youtube.com/watch?v=Bslv_oZFLmM",
-      "pubDate": "2026-12-18T14:47:48+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Bslv_oZFLmM/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3713,6 +3701,18 @@
   ],
   "shorts": [
     {
+      "id": "R2eru_WSAfQ",
+      "title": "\"Beşiktaş'ın Çok Bariz 3 Tane İhtiyacı Var.\"",
+      "link": "https://www.youtube.com/shorts/R2eru_WSAfQ",
+      "pubDate": "2026-12-22T13:11:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/R2eru_WSAfQ/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "5OjvDnWGloI",
       "title": "Chill music for late-night creativity",
       "link": "https://www.youtube.com/shorts/5OjvDnWGloI",
@@ -3949,18 +3949,6 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "KdsMWb1Osuw",
-      "title": "⚡ Alenis Vargas, çok hızlı bir koşuyla topu kazanıp golü buluyor! #shorts",
-      "link": "https://www.youtube.com/shorts/KdsMWb1Osuw",
-      "pubDate": "2026-12-21T20:28:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KdsMWb1Osuw/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
