@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:01:06.088520+00:00",
+  "generatedAt": "2026-12-22T20:31:01.629214+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,20 +11,7 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
-    {
-      "id": "raOs32EkOvg",
-      "title": "Sports Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=raOs32EkOvg",
-      "pubDate": "2026-12-22T20:01:05.422850+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/raOs32EkOvg/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    }
-  ],
+  "live": [],
   "videos": [
     {
       "id": "01qVsq8E5Mk",
@@ -418,6 +405,18 @@
       "thumbnail": "https://i.ytimg.com/vi/8f4rmy6qz8Y/mqdefault.jpg",
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "raOs32EkOvg",
+      "title": "FENERBAHÇE'DE TRANSFER HAREKATI! | Aydın Cingöz, Murat Aşık",
+      "link": "https://www.youtube.com/watch?v=raOs32EkOvg",
+      "pubDate": "2026-12-22T09:41:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/raOs32EkOvg/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": false
