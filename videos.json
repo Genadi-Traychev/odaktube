@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:31:00.122992+00:00",
+  "generatedAt": "2026-12-22T20:01:06.088520+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,25 +13,13 @@
   ],
   "live": [
     {
-      "id": "JTJ2_fx0Jgw",
-      "title": "Hilmi Hacaloğlu - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=JTJ2_fx0Jgw",
-      "pubDate": "2026-12-22T19:30:59.925048+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/JTJ2_fx0Jgw/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "8f4rmy6qz8Y",
-      "title": "Saha İçi - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=8f4rmy6qz8Y",
-      "pubDate": "2026-12-22T11:01:10.928368+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8f4rmy6qz8Y/mqdefault.jpg",
-      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
-      "channelName": "Saha İçi",
+      "id": "raOs32EkOvg",
+      "title": "Sports Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=raOs32EkOvg",
+      "pubDate": "2026-12-22T20:01:05.422850+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/raOs32EkOvg/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": true,
       "isShort": false
@@ -46,6 +34,18 @@
       "thumbnail": "https://i.ytimg.com/vi/01qVsq8E5Mk/mqdefault.jpg",
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "JTJ2_fx0Jgw",
+      "title": "Cumhuriyet tarihinde bir ilk: Asgari Ücret açlık sınırının altında kaldı #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=JTJ2_fx0Jgw",
+      "pubDate": "2026-12-22T19:14:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/JTJ2_fx0Jgw/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -411,20 +411,20 @@
       "isShort": false
     },
     {
-      "id": "raOs32EkOvg",
-      "title": "FENERBAHÇE'DE TRANSFER HAREKATI! | Aydın Cingöz, Murat Aşık",
-      "link": "https://www.youtube.com/watch?v=raOs32EkOvg",
-      "pubDate": "2026-12-22T09:41:49+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/raOs32EkOvg/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
+      "id": "8f4rmy6qz8Y",
+      "title": "ŞAMPİYONLUK YARIŞI KIZIŞIYOR! | Devre Arasında Transferler Nasıl Olmalı?",
+      "link": "https://www.youtube.com/watch?v=8f4rmy6qz8Y",
+      "pubDate": "2026-12-22T10:32:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8f4rmy6qz8Y/mqdefault.jpg",
+      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
+      "channelName": "Saha İçi",
       "category": "Spor",
       "isLive": false,
       "isShort": false
     },
     {
       "id": "POIgV-87UII",
-      "title": "BEŞİKTAŞ FUZUL - FENERBAHÇE TARFİN MAÇ SONU | Mete Aktaş, Cenk Duruk, Mert Balkan | CANLI",
+      "title": "\"İLK YARI TAM İSTEDİĞİ GİBİ\" | Beşiktaş Fuzul 71-90 Fenerbahçe Tarfin, Shields, Juzang, Saras, THT",
       "link": "https://www.youtube.com/watch?v=POIgV-87UII",
       "pubDate": "2026-12-22T09:01:08+00:00",
       "thumbnail": "https://i.ytimg.com/vi/POIgV-87UII/mqdefault.jpg",
