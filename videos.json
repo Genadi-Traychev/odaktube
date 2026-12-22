@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:01:06.036723+00:00",
+  "generatedAt": "2026-12-22T21:31:12.091665+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,42 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "raOs32EkOvg",
+      "title": "\"OYUNCU İLE YOLLAR AYRILISA ŞAŞIRMAM!\" | Emre Belözoğlu, Asensio, Lukaku, Nene, Greenwood, Semedo",
+      "link": "https://www.youtube.com/watch?v=raOs32EkOvg",
+      "pubDate": "2026-12-22T21:26:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/raOs32EkOvg/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "nhml2xKmbvs",
+      "title": "Maltepe için Fenerbahçe’ye Eflak ve Boğdan da verilsin!",
+      "link": "https://www.youtube.com/watch?v=nhml2xKmbvs",
+      "pubDate": "2026-12-22T21:08:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nhml2xKmbvs/mqdefault.jpg",
+      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
+      "channelName": "Mert Aydın Spor TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "qC4ZojCpcuc",
+      "title": "Avrupa Bizim Neyimiz Olur? / Prof. Dr. Sinan Alper & İlkan Dalkuç / Biz Ne Yaşıyoruz? #38",
+      "link": "https://www.youtube.com/watch?v=qC4ZojCpcuc",
+      "pubDate": "2026-12-22T21:04:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qC4ZojCpcuc/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "S4VGZTXSUKs",
       "title": "MİT Raporu Casusluk Davasını Nasıl Etkileyecek? | Şunu Bana Bir Anlat: Selin Nakıpoğlu",
@@ -39,7 +75,7 @@
     },
     {
       "id": "JTJ2_fx0Jgw",
-      "title": "Cumhuriyet tarihinde bir ilk: Asgari Ücret açlık sınırının altında kaldı #VerManşeti",
+      "title": "Asgari Ücret mi, Sefalet Ücreti mi? Bu Parayı Verenler Ay Sonunu Getirebilir mi? #VerManşeti",
       "link": "https://www.youtube.com/watch?v=JTJ2_fx0Jgw",
       "pubDate": "2026-12-22T20:32:13+00:00",
       "thumbnail": "https://i.ytimg.com/vi/JTJ2_fx0Jgw/mqdefault.jpg",
@@ -422,18 +458,6 @@
       "isShort": false
     },
     {
-      "id": "raOs32EkOvg",
-      "title": "FENERBAHÇE'DE TRANSFER HAREKATI! | Aydın Cingöz, Murat Aşık",
-      "link": "https://www.youtube.com/watch?v=raOs32EkOvg",
-      "pubDate": "2026-12-22T09:41:49+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/raOs32EkOvg/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "POIgV-87UII",
       "title": "\"İLK YARI TAM İSTEDİĞİ GİBİ\" | Beşiktaş Fuzul 71-90 Fenerbahçe Tarfin, Shields, Juzang, Saras, THT",
       "link": "https://www.youtube.com/watch?v=POIgV-87UII",
@@ -597,18 +621,6 @@
       "thumbnail": "https://i.ytimg.com/vi/KW32TqPVLW0/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "qC4ZojCpcuc",
-      "title": "Avrupa Bizim Neyimiz Olur? / Prof. Dr. Sinan Alper & İlkan Dalkuç / Biz Ne Yaşıyoruz? #38",
-      "link": "https://www.youtube.com/watch?v=qC4ZojCpcuc",
-      "pubDate": "2026-12-21T20:40:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qC4ZojCpcuc/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1846,18 +1858,6 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "10wXyCPqRGQ",
-      "title": "Beşiktaş, sezonun en kötü ilk yarısını oynadı.",
-      "link": "https://www.youtube.com/watch?v=10wXyCPqRGQ",
-      "pubDate": "2026-12-14T19:56:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/10wXyCPqRGQ/mqdefault.jpg",
-      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
-      "channelName": "Mert Aydın Spor TV",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3664,6 +3664,18 @@
   ],
   "shorts": [
     {
+      "id": "TlIzd1Dq5YA",
+      "title": "Next stop: your new favorite artist @NogaErezMusic",
+      "link": "https://www.youtube.com/shorts/TlIzd1Dq5YA",
+      "pubDate": "2026-12-22T21:07:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TlIzd1Dq5YA/mqdefault.jpg",
+      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
+      "channelName": "Sofar Sounds",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "PSYwznsQc7c",
       "title": "Milletvekillerinin verileri risk altında mı? Turhan Çömez iddiaları anlattı #shorts",
       "link": "https://www.youtube.com/shorts/PSYwznsQc7c",
@@ -4612,18 +4624,6 @@
       "isShort": true
     },
     {
-      "id": "Zhdl9cWfs34",
-      "title": "Kalbim mi daha çok kırıldı hayallerim mi bilemiyorum…",
-      "link": "https://www.youtube.com/shorts/Zhdl9cWfs34",
-      "pubDate": "2026-12-19T13:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Zhdl9cWfs34/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "D2JQMdlqzbo",
       "title": "“Eğer Sane’den çıkarsan oraya alacağın adam kulübeden girip can suyu olacak biri olmalı!”",
       "link": "https://www.youtube.com/shorts/D2JQMdlqzbo",
@@ -4632,6 +4632,18 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Zhdl9cWfs34",
+      "title": "Kalbim mi daha çok kırıldı hayallerim mi bilemiyorum…",
+      "link": "https://www.youtube.com/shorts/Zhdl9cWfs34",
+      "pubDate": "2026-12-19T13:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Zhdl9cWfs34/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
@@ -4992,18 +5004,6 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "QJ90ZzjanbE",
-      "title": "@piri-io describes what it was like for one of her early songs to go viral on TikTok.",
-      "link": "https://www.youtube.com/shorts/QJ90ZzjanbE",
-      "pubDate": "2026-12-16T17:00:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QJ90ZzjanbE/mqdefault.jpg",
-      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
-      "channelName": "Sofar Sounds",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
