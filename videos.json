@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:30:56.253664+00:00",
+  "generatedAt": "2026-12-22T11:01:11.604703+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,14 +13,14 @@
   ],
   "live": [
     {
-      "id": "H2DEOlS-PWM",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=H2DEOlS-PWM",
-      "pubDate": "2026-12-22T10:01:24.931050+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/H2DEOlS-PWM/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
+      "id": "8f4rmy6qz8Y",
+      "title": "Saha İçi - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=8f4rmy6qz8Y",
+      "pubDate": "2026-12-22T11:01:10.928368+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8f4rmy6qz8Y/mqdefault.jpg",
+      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
+      "channelName": "Saha İçi",
+      "category": "Spor",
       "isLive": true,
       "isShort": false
     },
@@ -51,6 +51,18 @@
   ],
   "videos": [
     {
+      "id": "kfNHKcL-O1o",
+      "title": "Snow Day | Elegant Chill House for Quiet Focus & Coding",
+      "link": "https://www.youtube.com/watch?v=kfNHKcL-O1o",
+      "pubDate": "2026-12-22T11:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kfNHKcL-O1o/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "raOs32EkOvg",
       "title": "FENERBAHÇE'DE TRANSFER HAREKATI! | Aydın Cingöz, Murat Aşık",
       "link": "https://www.youtube.com/watch?v=raOs32EkOvg",
@@ -59,6 +71,18 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "i4_WA4Aosn0",
+      "title": "DEM Parti nasıl dönüşecek? Türkiye’nin merkez partisi olabilir mi? | Vahap Coşkun | Sağduyu",
+      "link": "https://www.youtube.com/watch?v=i4_WA4Aosn0",
+      "pubDate": "2026-12-22T09:01:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i4_WA4Aosn0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -159,6 +183,18 @@
       "isShort": false
     },
     {
+      "id": "H2DEOlS-PWM",
+      "title": "Kemal Kılıçdaroğlu, CHP Grup Toplantısı'nda konuşuyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=H2DEOlS-PWM",
+      "pubDate": "2026-12-22T07:36:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/H2DEOlS-PWM/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "3rYJ8ku3Qq8",
       "title": "Özgür Özel, YENİ Parti Grup Toplantısı'nda konuşuyor #CANLI",
       "link": "https://www.youtube.com/watch?v=3rYJ8ku3Qq8",
@@ -231,18 +267,6 @@
       "isShort": false
     },
     {
-      "id": "T_3oG8QAMIg",
-      "title": "Cumhurbaşkanı Erdoğan, Kabine Toplantısı'nın ardından açıklama yapıyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=T_3oG8QAMIg",
-      "pubDate": "2026-12-22T05:07:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/T_3oG8QAMIg/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "iTav6ZYvVWE",
       "title": "Kemal Kılıçdaroğlu'nu kim meşrulaştırıyor?",
       "link": "https://www.youtube.com/watch?v=iTav6ZYvVWE",
@@ -250,18 +274,6 @@
       "thumbnail": "https://i.ytimg.com/vi/iTav6ZYvVWE/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "mFoDJIx_lf4",
-      "title": "Kılıçdaroğlu'nu kim meşrulaştırıyor? | Ruşen Çakır yorumluyor",
-      "link": "https://www.youtube.com/watch?v=mFoDJIx_lf4",
-      "pubDate": "2026-12-22T04:30:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mFoDJIx_lf4/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -623,18 +635,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "_qgxVovRiPc",
-      "title": "Anayasa yaşatır, yokluğu öldürür!",
-      "link": "https://www.youtube.com/watch?v=_qgxVovRiPc",
-      "pubDate": "2026-12-21T06:37:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_qgxVovRiPc/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1887,18 +1887,6 @@
       "isShort": false
     },
     {
-      "id": "2-IJxGMTk1U",
-      "title": "İşçi ve emekliler zam beklerken bütçe açığından fazlası faize bakın nasıl gidiyor?",
-      "link": "https://www.youtube.com/watch?v=2-IJxGMTk1U",
-      "pubDate": "2026-12-14T15:06:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2-IJxGMTk1U/mqdefault.jpg",
-      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
-      "channelName": "Murat Yetkin",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "3SU5xSwsgMA",
       "title": "My Top Picks of 2026 – Lasers, Software, UV Printer, Tools & More!",
       "link": "https://www.youtube.com/watch?v=3SU5xSwsgMA",
@@ -2099,18 +2087,6 @@
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "6jvffV4O-Ow",
-      "title": "Blue Serenity | Refined Chill House for Relaxing & Unwinding",
-      "link": "https://www.youtube.com/watch?v=6jvffV4O-Ow",
-      "pubDate": "2026-12-10T11:00:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6jvffV4O-Ow/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3737,6 +3713,66 @@
   ],
   "shorts": [
     {
+      "id": "DOwg7Lscc5k",
+      "title": "Terörsüz Türkiye’de suni tartışmalara çekildik, bakmamız gereken yere bakmıyoruz",
+      "link": "https://www.youtube.com/shorts/DOwg7Lscc5k",
+      "pubDate": "2026-12-22T11:00:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DOwg7Lscc5k/mqdefault.jpg",
+      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
+      "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "LQlRLW1wgBE",
+      "title": "Özlem Zengin'in market fiyatı rahatsızlığı!",
+      "link": "https://www.youtube.com/shorts/LQlRLW1wgBE",
+      "pubDate": "2026-12-22T10:51:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/LQlRLW1wgBE/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "hOUJe8CCuVY",
+      "title": "Yaşanan her şeye \"Beni ilgilendirmiyor\" demek çözüm mü sahiden?",
+      "link": "https://www.youtube.com/shorts/hOUJe8CCuVY",
+      "pubDate": "2026-12-22T10:42:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hOUJe8CCuVY/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "zryUnaLrP84",
+      "title": "Diyarbakır'da taksi şoföründen Kılıçdaroğlu'na tepki: \"Utanmaz adam, kınıyorum\" #shorts",
+      "link": "https://www.youtube.com/shorts/zryUnaLrP84",
+      "pubDate": "2026-12-22T10:35:58+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/zryUnaLrP84/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "i1i6MjrYamo",
+      "title": "Kim sen? Kim ben? Kim öteki?",
+      "link": "https://www.youtube.com/shorts/i1i6MjrYamo",
+      "pubDate": "2026-12-22T10:32:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i1i6MjrYamo/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "oViYP_OYcxg",
       "title": "İlkan Gençgüven: \"Knicks'e artık takas yazmaya başlıyorum.\"",
       "link": "https://www.youtube.com/shorts/oViYP_OYcxg",
@@ -4445,18 +4481,6 @@
       "isShort": true
     },
     {
-      "id": "ZThMeubpAaY",
-      "title": "Vahdettin tartışması üzerinden asıl yapılmaya çalışılan Atatürk'ü tartışılır hale getirmek!",
-      "link": "https://www.youtube.com/shorts/ZThMeubpAaY",
-      "pubDate": "2026-12-19T13:32:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ZThMeubpAaY/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "D2JQMdlqzbo",
       "title": "“Eğer Sane’den çıkarsan oraya alacağın adam kulübeden girip can suyu olacak biri olmalı!”",
       "link": "https://www.youtube.com/shorts/D2JQMdlqzbo",
@@ -4705,18 +4729,6 @@
       "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
       "channelName": "Learn German",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "FtlOZT29AQ0",
-      "title": "Cevdet Bey ve fotoğrafları!",
-      "link": "https://www.youtube.com/shorts/FtlOZT29AQ0",
-      "pubDate": "2026-12-18T08:15:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/FtlOZT29AQ0/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5137,18 +5149,6 @@
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "BLAZeWmpu-0",
-      "title": "ÇİLİNGİR BATRAKOV! | EYÜPSPOR - GALATASARAY MAÇ SONU ANALİZİ!",
-      "link": "https://www.youtube.com/shorts/BLAZeWmpu-0",
-      "pubDate": "2026-12-12T18:45:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BLAZeWmpu-0/mqdefault.jpg",
-      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
-      "channelName": "Saha İçi",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
