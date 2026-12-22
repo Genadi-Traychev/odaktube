@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T09:01:14.463350+00:00",
+  "generatedAt": "2026-12-22T09:31:11.006617+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,66 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-22T09:31:11.005542+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-22T09:31:09.650448+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-22T09:31:09.372382+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "3rYJ8ku3Qq8",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=3rYJ8ku3Qq8",
+      "pubDate": "2026-12-22T09:31:09.237375+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3rYJ8ku3Qq8/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-22T09:31:09.068201+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "sE-r0fHwWC0",
       "title": "Sports Digitale - Canlı Yayın",
@@ -38,6 +98,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "POIgV-87UII",
+      "title": "BEŞİKTAŞ FUZUL - FENERBAHÇE TARFİN MAÇ SONU | Mete Aktaş, Cenk Duruk, Mert Balkan | CANLI",
+      "link": "https://www.youtube.com/watch?v=POIgV-87UII",
+      "pubDate": "2026-12-22T09:01:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/POIgV-87UII/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "A9noqh-PIso",
+      "title": "Beşiktaş 3-0 Rizespor, Fırtına 90+5'te Yıkıldı, Sane Çıkmazı, En İyi 11, Orban | Adrese Teslim #16",
+      "link": "https://www.youtube.com/watch?v=A9noqh-PIso",
+      "pubDate": "2026-12-22T09:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/A9noqh-PIso/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "2Skn7PnfLLg",
+      "title": "İBB davasında mütalaa: Yüzlerce yıl hapis istemi | Furkan Karabay & Fırat Fıstık anlatıyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=2Skn7PnfLLg",
+      "pubDate": "2026-12-22T08:36:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2Skn7PnfLLg/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "S4VGZTXSUKs",
       "title": "MİT Raporu Casusluk Davasını Nasıl Etkileyecek? | Şunu Bana Bir Anlat: Selin Nakıpoğlu",
@@ -92,18 +188,6 @@
       "link": "https://www.youtube.com/watch?v=H2DEOlS-PWM",
       "pubDate": "2026-12-22T07:36:18+00:00",
       "thumbnail": "https://i.ytimg.com/vi/H2DEOlS-PWM/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "3rYJ8ku3Qq8",
-      "title": "Özgür Özel, YENİ Parti Grup Toplantısı'nda konuşuyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=3rYJ8ku3Qq8",
-      "pubDate": "2026-12-22T07:33:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3rYJ8ku3Qq8/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -351,18 +435,6 @@
       "isShort": false
     },
     {
-      "id": "H5mHqg4ahsw",
-      "title": "Kayyım hukuki mi, siyasi mi? Son nokta Bakan'dan | Kılıçdaroğlu ve toplumsal meşruiyet | 8. Gün",
-      "link": "https://www.youtube.com/watch?v=H5mHqg4ahsw",
-      "pubDate": "2026-12-21T18:00:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/H5mHqg4ahsw/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Sx6R1RC1PII",
       "title": "Kırıl(a)mayacağını Düşündüğümüz Rekorlar | Açık Konuşalım #7",
       "link": "https://www.youtube.com/watch?v=Sx6R1RC1PII",
@@ -455,18 +527,6 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "EjHNIYVNKAY",
-      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-21T13:07:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -815,18 +875,6 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "m6om2SKfWCs",
-      "title": "Özel Röportaj: Tuncay Duran, \"Patlayıcı Servis\", Challenger Şampiyonluğu, Tek El Backhand | 0-40",
-      "link": "https://www.youtube.com/watch?v=m6om2SKfWCs",
-      "pubDate": "2026-12-20T08:00:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/m6om2SKfWCs/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3713,6 +3761,18 @@
   ],
   "shorts": [
     {
+      "id": "7BVnenKcD0E",
+      "title": "Şansal Büyüka: ''Beşiktaş şampiyonluğu kaybederse tek sebebi...''",
+      "link": "https://www.youtube.com/shorts/7BVnenKcD0E",
+      "pubDate": "2026-12-22T09:30:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7BVnenKcD0E/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "RBiNft84X4I",
       "title": "Türchen 22: Die Raunächte | Learn German",
       "link": "https://www.youtube.com/shorts/RBiNft84X4I",
@@ -4061,18 +4121,6 @@
       "isShort": true
     },
     {
-      "id": "wTnMSwwd9Hw",
-      "title": "Sercan Dikme: \"Saha içinde lider hocadır.\"",
-      "link": "https://www.youtube.com/shorts/wTnMSwwd9Hw",
-      "pubDate": "2026-12-21T11:15:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wTnMSwwd9Hw/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "YPa4CzeDhlo",
       "title": "Demir Leydi Neslihan Demir'den genç voleybolculara taktikler!",
       "link": "https://www.youtube.com/shorts/YPa4CzeDhlo",
@@ -4080,18 +4128,6 @@
       "thumbnail": "https://i.ytimg.com/vi/YPa4CzeDhlo/mqdefault.jpg",
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "3a2NvpeFWio",
-      "title": "Bülent Timurlenk: \"Bildiğim kadarıyla takımın adı Galatasaray, 'Osimhenspor' değil!\"",
-      "link": "https://www.youtube.com/shorts/3a2NvpeFWio",
-      "pubDate": "2026-12-21T10:30:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3a2NvpeFWio/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": true
