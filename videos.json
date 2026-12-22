@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:30:57.790544+00:00",
+  "generatedAt": "2026-12-22T17:01:14.162308+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "POIgV-87UII",
+      "title": "Sports Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=POIgV-87UII",
+      "pubDate": "2026-12-22T17:01:13.671542+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/POIgV-87UII/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "Ar_KsICvcb4",
       "title": "Daktilo1984 - Canlı Yayın",
@@ -38,6 +50,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "1DYth4v5rRA",
+      "title": "Elime El Değmeyen Bir Kızım | Hababam Sınıfı Dokuz Doğuruyor",
+      "link": "https://www.youtube.com/watch?v=1DYth4v5rRA",
+      "pubDate": "2026-12-22T17:00:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1DYth4v5rRA/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "WawaxricW_k",
+      "title": "Her Ay Altın Alınır mı?",
+      "link": "https://www.youtube.com/watch?v=WawaxricW_k",
+      "pubDate": "2026-12-22T16:59:58+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WawaxricW_k/mqdefault.jpg",
+      "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
+      "channelName": "İYİ GELİR",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "40-fe3r4-AM",
+      "title": "\"BENCE ADAY OLAMAYACAK\" | TFF, İbrahim Hacıosmanoğlu, MHK, Dursun Özbek, Aziz Yıldırım, 4 Büyükler",
+      "link": "https://www.youtube.com/watch?v=40-fe3r4-AM",
+      "pubDate": "2026-12-22T16:38:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/40-fe3r4-AM/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "3kXoWhBoPsE",
       "title": "Fonun Sonu: Çıkmaz Sokak mı? İYİ Parti milletvekili Erhan Usta yanıtlıyor #StüdyoRecap",
@@ -327,18 +375,6 @@
       "isShort": false
     },
     {
-      "id": "POIgV-87UII",
-      "title": "BEŞİKTAŞ FUZUL - FENERBAHÇE TARFİN MAÇ SONU | Mete Aktaş, Cenk Duruk, Mert Balkan | CANLI",
-      "link": "https://www.youtube.com/watch?v=POIgV-87UII",
-      "pubDate": "2026-12-22T09:01:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/POIgV-87UII/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "A9noqh-PIso",
       "title": "Beşiktaş 3-0 Rizespor, Fırtına 90+5'te Yıkıldı, Sane Çıkmazı, En İyi 11, Orban | Adrese Teslim #16",
       "link": "https://www.youtube.com/watch?v=A9noqh-PIso",
@@ -346,18 +382,6 @@
       "thumbnail": "https://i.ytimg.com/vi/A9noqh-PIso/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "40-fe3r4-AM",
-      "title": "KİMİN HAYALLERİ SUYA DÜŞTÜ? | Gündem Özel | Şansal Büyüka, Aydın Cingöz | CANLI",
-      "link": "https://www.youtube.com/watch?v=40-fe3r4-AM",
-      "pubDate": "2026-12-22T08:22:44+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/40-fe3r4-AM/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -899,18 +923,6 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "aS6i4OxM8BU",
-      "title": "Tüm Lütfü Tellioğlu Anları (Şener Şen) | Türkiye'nin Stratejik Dehası: LÜTFÜ",
-      "link": "https://www.youtube.com/watch?v=aS6i4OxM8BU",
-      "pubDate": "2026-12-20T17:00:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/aS6i4OxM8BU/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -2367,18 +2379,6 @@
       "isShort": false
     },
     {
-      "id": "I896CfVS9rg",
-      "title": "Borsa İstanbul Yükselirse Her Hisse Kazandırır Mı?",
-      "link": "https://www.youtube.com/watch?v=I896CfVS9rg",
-      "pubDate": "2026-11-26T16:30:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/I896CfVS9rg/mqdefault.jpg",
-      "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
-      "channelName": "İYİ GELİR",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "ag922cMIx70",
       "title": "The Most Dangerous Excel User",
       "link": "https://www.youtube.com/watch?v=ag922cMIx70",
@@ -3689,6 +3689,18 @@
   ],
   "shorts": [
     {
+      "id": "HMKVzpAS8y8",
+      "title": "🔥 EuroLeague’de Beşiktaş x Fenerbahçe derbisi! | #shorts",
+      "link": "https://www.youtube.com/shorts/HMKVzpAS8y8",
+      "pubDate": "2026-12-22T16:33:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HMKVzpAS8y8/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "qZVMMtPK6j4",
       "title": "Şule Özsoy Boyunsuz'dan Kılıçdaroğlu'nun ziyaretlerine tepki: \"Kabul etmemeleri gerekirdi\" #shorts",
       "link": "https://www.youtube.com/shorts/qZVMMtPK6j4",
@@ -4069,18 +4081,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "4sDSXd7HaPE",
-      "title": "🔴🔵 Richarlison Trabzonspor'da | Emre Özcan | Tardini Büfe",
-      "link": "https://www.youtube.com/shorts/4sDSXd7HaPE",
-      "pubDate": "2026-12-21T17:21:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4sDSXd7HaPE/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
