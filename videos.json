@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:01:31.037530+00:00",
+  "generatedAt": "2026-12-22T18:31:17.165854+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,54 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-22T18:31:17.165039+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-22T18:31:15.506440+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-22T18:31:15.495086+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-22T18:31:14.829924+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "POIgV-87UII",
       "title": "Sports Digitale - Canlı Yayın",
@@ -50,6 +98,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "i4_WA4Aosn0",
+      "title": "DEM Parti nasıl dönüşecek? Türkiye’nin merkez partisi olabilir mi? | Vahap Coşkun | Sağduyu",
+      "link": "https://www.youtube.com/watch?v=i4_WA4Aosn0",
+      "pubDate": "2026-12-22T18:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i4_WA4Aosn0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "-wmn0drxGgs",
       "title": "NEW RELEASE RADAR #46 | Best New Synthwave, Synth-Pop & Electronic Music",
@@ -344,18 +404,6 @@
       "link": "https://www.youtube.com/watch?v=HlANohTMa_s",
       "pubDate": "2026-12-22T12:07:32+00:00",
       "thumbnail": "https://i.ytimg.com/vi/HlANohTMa_s/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "2Skn7PnfLLg",
-      "title": "İBB davasında mütalaa: Yüzlerce yıl hapis istemi | Furkan Karabay & Fırat Fıstık anlatıyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=2Skn7PnfLLg",
-      "pubDate": "2026-12-22T12:02:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2Skn7PnfLLg/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -731,18 +779,6 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "EjHNIYVNKAY",
-      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-21T13:07:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -1235,18 +1271,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "j9lOnfvUtcI",
-      "title": "Prof. Dr. Mustafa Öztürk Anlattı: Fon Vurgunu İktidarı Götürmez",
-      "link": "https://www.youtube.com/watch?v=j9lOnfvUtcI",
-      "pubDate": "2026-12-19T05:00:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/j9lOnfvUtcI/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3700,6 +3724,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "-Mm3jzFITGw",
+      "title": "Ekrem İmamoğlu: 19 gizli tanık yok edilmiştir",
+      "link": "https://www.youtube.com/shorts/-Mm3jzFITGw",
+      "pubDate": "2026-12-22T18:11:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-Mm3jzFITGw/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "eC0Gbtg5K8w",
       "title": "Sonraki bölüm butonunu kırdım sanırım.",
