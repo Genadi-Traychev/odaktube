@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:01:11.604703+00:00",
+  "generatedAt": "2026-12-22T11:30:59.048080+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "ySRGYOjWSVw",
+      "title": "Beşiktaş 2-3 VakıfBank, Fenerbahçe Sürprizi, Eczacı Reaksiyonu, THY’de Net Oyun | Voleybol Nesli #11",
+      "link": "https://www.youtube.com/watch?v=ySRGYOjWSVw",
+      "pubDate": "2026-12-22T11:00:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ySRGYOjWSVw/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "kfNHKcL-O1o",
       "title": "Snow Day | Elegant Chill House for Quiet Focus & Coding",
@@ -827,18 +839,6 @@
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "g05IqLbF954",
-      "title": "NBA’i NBA Yapan Sözleşme: Salary Cap I NBA Mitleri S2B9",
-      "link": "https://www.youtube.com/watch?v=g05IqLbF954",
-      "pubDate": "2026-12-20T10:00:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/g05IqLbF954/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3713,6 +3713,18 @@
   ],
   "shorts": [
     {
+      "id": "r_7S8NzTcNc",
+      "title": "Şansal Büyüka: ''Daha önce kaybedeceği puanları Alanyaspor karşısında kaybetti.''",
+      "link": "https://www.youtube.com/shorts/r_7S8NzTcNc",
+      "pubDate": "2026-12-22T11:17:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/r_7S8NzTcNc/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "DOwg7Lscc5k",
       "title": "Terörsüz Türkiye’de suni tartışmalara çekildik, bakmamız gereken yere bakmıyoruz",
       "link": "https://www.youtube.com/shorts/DOwg7Lscc5k",
@@ -4033,18 +4045,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "HcMPdZ9qZBE",
-      "title": "Stadyum yerinde mi büyütülmeli yoksa Maltepe'ye mi taşınmalı❓ | 🎤 Selin Kocatürk, taraftara sordu 👀",
-      "link": "https://www.youtube.com/shorts/HcMPdZ9qZBE",
-      "pubDate": "2026-12-21T13:15:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HcMPdZ9qZBE/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
