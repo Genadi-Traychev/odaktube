@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:01:14.162308+00:00",
+  "generatedAt": "2026-12-22T17:31:04.052329+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "whgHQ1t_PgE",
+      "title": "Meclis'in SMS sistemi kime emanet? Turhan Çömez'den Jet SMS ve Biotekno iddiaları | Netizen",
+      "link": "https://www.youtube.com/watch?v=whgHQ1t_PgE",
+      "pubDate": "2026-12-22T17:00:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/whgHQ1t_PgE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "1DYth4v5rRA",
       "title": "Elime El Değmeyen Bir Kızım | Hababam Sınıfı Dokuz Doğuruyor",
@@ -435,18 +447,6 @@
       "isShort": false
     },
     {
-      "id": "H2DEOlS-PWM",
-      "title": "Kemal Kılıçdaroğlu, CHP Grup Toplantısı'nda konuşuyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=H2DEOlS-PWM",
-      "pubDate": "2026-12-22T07:36:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/H2DEOlS-PWM/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "KKsNg4SyxjE",
       "title": "Özel ve Kılıçdaroğlu'nun Güneydoğu ziyaretleri | Uzman konuklar ile ortak yayın",
       "link": "https://www.youtube.com/watch?v=KKsNg4SyxjE",
@@ -532,7 +532,7 @@
     },
     {
       "id": "D6ujJG8iMcg",
-      "title": "FON VURGUNUNDA “SİNYAL KESİCİ SİYASETÇİ” KİM? DOĞALGAZ FATURALARINDA SKANDAL AÇIKLAMA | Deniz Zeyrek",
+      "title": "Doğalgaz faturalarıyla ilgili skandal açıklama! Kombi Gelir Düzeyi Seçiyor mu? | Deniz Zeyrek",
       "link": "https://www.youtube.com/watch?v=D6ujJG8iMcg",
       "pubDate": "2026-12-22T04:00:14+00:00",
       "thumbnail": "https://i.ytimg.com/vi/D6ujJG8iMcg/mqdefault.jpg",
@@ -3689,6 +3689,54 @@
   ],
   "shorts": [
     {
+      "id": "4xs4UV7aJDo",
+      "title": "TMO’nun 18 bin ton buğdayı nasıl kayboldu? | Saadettin İnan anlatıyor #shorts",
+      "link": "https://www.youtube.com/shorts/4xs4UV7aJDo",
+      "pubDate": "2026-12-22T17:15:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4xs4UV7aJDo/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "TTKQRdMBOWY",
+      "title": "🤔 Peki siz yılbaşını nasıl kutluyorsunuz?",
+      "link": "https://www.youtube.com/shorts/TTKQRdMBOWY",
+      "pubDate": "2026-12-22T17:13:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TTKQRdMBOWY/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "2BKC9welVrE",
+      "title": "Some people journal. @piri.io_ writes songs. ✍️🎶",
+      "link": "https://www.youtube.com/shorts/2BKC9welVrE",
+      "pubDate": "2026-12-22T17:00:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2BKC9welVrE/mqdefault.jpg",
+      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
+      "channelName": "Sofar Sounds",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "lWQnPEa0LX0",
+      "title": "50 Bin Liralık Telefonun Ne Kadarı Vergi?",
+      "link": "https://www.youtube.com/shorts/lWQnPEa0LX0",
+      "pubDate": "2026-12-22T17:00:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lWQnPEa0LX0/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "HMKVzpAS8y8",
       "title": "🔥 EuroLeague’de Beşiktaş x Fenerbahçe derbisi! | #shorts",
       "link": "https://www.youtube.com/shorts/HMKVzpAS8y8",
@@ -3912,18 +3960,6 @@
       "thumbnail": "https://i.ytimg.com/vi/hOUJe8CCuVY/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "zryUnaLrP84",
-      "title": "Diyarbakır'da taksi şoföründen Kılıçdaroğlu'na tepki: \"Utanmaz adam, kınıyorum\" #shorts",
-      "link": "https://www.youtube.com/shorts/zryUnaLrP84",
-      "pubDate": "2026-12-22T10:35:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/zryUnaLrP84/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
@@ -4685,18 +4721,6 @@
       "isShort": true
     },
     {
-      "id": "FfT74iv0-y8",
-      "title": "Geliriniz İki Katına Çıksa Bir Çocuk Daha Düşünür müydünüz?",
-      "link": "https://www.youtube.com/shorts/FfT74iv0-y8",
-      "pubDate": "2026-12-18T17:30:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/FfT74iv0-y8/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "jxUMIjg1034",
       "title": "Türkiye’nin otomotivde “Made in Europe” damgası almasını Fransa mı engelledi?",
       "link": "https://www.youtube.com/shorts/jxUMIjg1034",
@@ -5033,18 +5057,6 @@
       "isShort": true
     },
     {
-      "id": "EwhXPmMuOME",
-      "title": "What's your guilty pleasure song?! We won't tell anyone 🤫😂",
-      "link": "https://www.youtube.com/shorts/EwhXPmMuOME",
-      "pubDate": "2026-12-16T00:43:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EwhXPmMuOME/mqdefault.jpg",
-      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
-      "channelName": "Sofar Sounds",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "ybWy-THgMgI",
       "title": "Memleket Sahipsiz Kaldı! Dünya Kaosun Eşiğinde, Türkiye Made in Europe'un Dışında | Özge Öner",
       "link": "https://www.youtube.com/shorts/ybWy-THgMgI",
@@ -5076,18 +5088,6 @@
       "thumbnail": "https://i.ytimg.com/vi/oRowFm5QsRo/mqdefault.jpg",
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "BIVrztTk48A",
-      "title": "🤔 Peki siz burçlara inanıyor musunuz?",
-      "link": "https://www.youtube.com/shorts/BIVrztTk48A",
-      "pubDate": "2026-12-15T10:00:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BIVrztTk48A/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
       "category": "Spor",
       "isLive": false,
       "isShort": true
