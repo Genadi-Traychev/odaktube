@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T09:31:11.006617+00:00",
+  "generatedAt": "2026-12-22T10:01:26.404258+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,62 +13,14 @@
   ],
   "live": [
     {
-      "id": "EjHNIYVNKAY",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-22T09:31:11.005542+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "GQ6t0cq2n2c",
-      "title": "ARZU FİLM - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
-      "pubDate": "2026-12-22T09:31:09.650448+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "i7UpPgxfZZ8",
-      "title": "beIN SPORTS Türkiye - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
-      "pubDate": "2026-12-22T09:31:09.372382+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "3rYJ8ku3Qq8",
+      "id": "H2DEOlS-PWM",
       "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=3rYJ8ku3Qq8",
-      "pubDate": "2026-12-22T09:31:09.237375+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3rYJ8ku3Qq8/mqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=H2DEOlS-PWM",
+      "pubDate": "2026-12-22T10:01:24.931050+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/H2DEOlS-PWM/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "qlxf_LuCQxU",
-      "title": "NOTE. - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
-      "pubDate": "2026-12-22T09:31:09.068201+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
       "isLive": true,
       "isShort": false
     },
@@ -98,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "raOs32EkOvg",
+      "title": "FENERBAHÇE'DE TRANSFER HAREKATI! | Aydın Cingöz, Murat Aşık",
+      "link": "https://www.youtube.com/watch?v=raOs32EkOvg",
+      "pubDate": "2026-12-22T09:41:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/raOs32EkOvg/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "POIgV-87UII",
       "title": "BEŞİKTAŞ FUZUL - FENERBAHÇE TARFİN MAÇ SONU | Mete Aktaş, Cenk Duruk, Mert Balkan | CANLI",
@@ -183,11 +147,11 @@
       "isShort": false
     },
     {
-      "id": "H2DEOlS-PWM",
-      "title": "Kemal Kılıçdaroğlu, CHP Grup Toplantısı'nda konuşuyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=H2DEOlS-PWM",
-      "pubDate": "2026-12-22T07:36:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/H2DEOlS-PWM/mqdefault.jpg",
+      "id": "3rYJ8ku3Qq8",
+      "title": "Özgür Özel, YENİ Parti Grup Toplantısı'nda konuşuyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=3rYJ8ku3Qq8",
+      "pubDate": "2026-12-22T07:33:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3rYJ8ku3Qq8/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -527,6 +491,18 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-21T13:07:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -4057,18 +4033,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "6eKaN5vYcnc",
-      "title": "Bülent Timurlenk: \"Bu adamlarla iyi futbol oynanmaz.\"",
-      "link": "https://www.youtube.com/shorts/6eKaN5vYcnc",
-      "pubDate": "2026-12-21T12:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6eKaN5vYcnc/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
