@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:30:58.224826+00:00",
+  "generatedAt": "2026-12-22T05:01:26.280811+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "AY1xaYdGo-Y",
+      "title": "Ons Altının En Büyük Rakibi Amerikan Dolarıdır, Siber Kriz Yaılıyor Noel Tatilleri İptal Oldu",
+      "link": "https://www.youtube.com/watch?v=AY1xaYdGo-Y",
+      "pubDate": "2026-12-22T04:45:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/AY1xaYdGo-Y/mqdefault.jpg",
+      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
+      "channelName": "Cihat E. Çiçek",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "iTav6ZYvVWE",
+      "title": "Kemal Kılıçdaroğlu'nu kim meşrulaştırıyor?",
+      "link": "https://www.youtube.com/watch?v=iTav6ZYvVWE",
+      "pubDate": "2026-12-22T04:30:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/iTav6ZYvVWE/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "D6ujJG8iMcg",
       "title": "FON VURGUNUNDA “SİNYAL KESİCİ SİYASETÇİ” KİM? DOĞALGAZ FATURALARINDA SKANDAL AÇIKLAMA | Deniz Zeyrek",
@@ -1419,18 +1443,6 @@
       "isShort": false
     },
     {
-      "id": "BxqcMSUZZN0",
-      "title": "İmamoğlu ve Özel'in Kürtleri kaybetmeme çabaları",
-      "link": "https://www.youtube.com/watch?v=BxqcMSUZZN0",
-      "pubDate": "2026-12-17T04:30:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BxqcMSUZZN0/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "fhjnQooELmg",
       "title": "Cem Onat Kat & Yağmur Tüm & Ali Tüm / Tattoo Studio Live #13",
       "link": "https://www.youtube.com/watch?v=fhjnQooELmg",
@@ -1847,18 +1859,6 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "vooYCorb0yI",
-      "title": "Dünkü Leşber Toplantısından, instagram,face,whatsapp kapuut",
-      "link": "https://www.youtube.com/watch?v=vooYCorb0yI",
-      "pubDate": "2026-12-14T05:54:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vooYCorb0yI/mqdefault.jpg",
-      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
-      "channelName": "Cihat E. Çiçek",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
