@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:50:16.724652+00:00",
+  "generatedAt": "2026-12-22T21:01:06.036723+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "S4VGZTXSUKs",
+      "title": "MİT Raporu Casusluk Davasını Nasıl Etkileyecek? | Şunu Bana Bir Anlat: Selin Nakıpoğlu",
+      "link": "https://www.youtube.com/watch?v=S4VGZTXSUKs",
+      "pubDate": "2026-12-22T21:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/S4VGZTXSUKs/mqdefault.jpg",
+      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
+      "channelName": "Mirgün Cabas",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "Ar_KsICvcb4",
       "title": "Butlan, Kayyum ve Süreç | Çavuşesku'nun Termometresi #335",
@@ -442,18 +454,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "S4VGZTXSUKs",
-      "title": "MİT Raporu Casusluk Davasını Nasıl Etkileyecek? | Şunu Bana Bir Anlat: Selin Nakıpoğlu",
-      "link": "https://www.youtube.com/watch?v=S4VGZTXSUKs",
-      "pubDate": "2026-12-22T08:00:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/S4VGZTXSUKs/mqdefault.jpg",
-      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
-      "channelName": "Mirgün Cabas",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -4612,18 +4612,6 @@
       "isShort": true
     },
     {
-      "id": "D2JQMdlqzbo",
-      "title": "“Eğer Sane’den çıkarsan oraya alacağın adam kulübeden girip can suyu olacak biri olmalı!”",
-      "link": "https://www.youtube.com/shorts/D2JQMdlqzbo",
-      "pubDate": "2026-12-19T13:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/D2JQMdlqzbo/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "Zhdl9cWfs34",
       "title": "Kalbim mi daha çok kırıldı hayallerim mi bilemiyorum…",
       "link": "https://www.youtube.com/shorts/Zhdl9cWfs34",
@@ -4632,6 +4620,18 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "D2JQMdlqzbo",
+      "title": "“Eğer Sane’den çıkarsan oraya alacağın adam kulübeden girip can suyu olacak biri olmalı!”",
+      "link": "https://www.youtube.com/shorts/D2JQMdlqzbo",
+      "pubDate": "2026-12-19T13:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/D2JQMdlqzbo/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
