@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:01:07.490201+00:00",
+  "generatedAt": "2026-12-23T19:31:03.954712+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -20,30 +20,6 @@
       "thumbnail": "https://i.ytimg.com/vi/hTD-wEtMZXg/mqdefault.jpg",
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "OE2rcEE7_Pk",
-      "title": "BORGES TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=OE2rcEE7_Pk",
-      "pubDate": "2026-12-23T13:31:02.305566+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OE2rcEE7_Pk/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "PyW1rZVvhw0",
-      "title": "Eski Açık - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=PyW1rZVvhw0",
-      "pubDate": "2026-12-23T08:01:08.192465+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PyW1rZVvhw0/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
       "category": "Spor",
       "isLive": true,
       "isShort": false
@@ -255,6 +231,18 @@
       "isShort": false
     },
     {
+      "id": "OE2rcEE7_Pk",
+      "title": "GALATASARAY - MUŞ SPOR MAÇ SONU CANLI YAYIN I ORHAN ULUCA",
+      "link": "https://www.youtube.com/watch?v=OE2rcEE7_Pk",
+      "pubDate": "2026-12-23T13:18:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/OE2rcEE7_Pk/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "kD36K1Hvwo0",
       "title": "HYPERFOCUS | Dark Electronic Music to Keep You Locked In",
       "link": "https://www.youtube.com/watch?v=kD36K1Hvwo0",
@@ -287,18 +275,6 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "tHGePx-JOUo",
-      "title": "Merdan Yanardağ’a tahliye talebi | İmamoğlu savunma yapacak #CANLI",
-      "link": "https://www.youtube.com/watch?v=tHGePx-JOUo",
-      "pubDate": "2026-12-23T11:15:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tHGePx-JOUo/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -370,6 +346,18 @@
       "thumbnail": "https://i.ytimg.com/vi/wvo81D_quHM/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "PyW1rZVvhw0",
+      "title": "GALATASARAY vs MUŞ SPOR MAÇ SONU | Eski Açık",
+      "link": "https://www.youtube.com/watch?v=PyW1rZVvhw0",
+      "pubDate": "2026-12-23T07:57:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PyW1rZVvhw0/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -3652,6 +3640,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "KwvYyCfR8ps",
+      "title": "Clint Eastwood’un ardından: Hollywood’un efsane ismi nasıl bir sanatçıydı? | Aslı Tunç #shorts",
+      "link": "https://www.youtube.com/shorts/KwvYyCfR8ps",
+      "pubDate": "2026-12-23T19:15:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KwvYyCfR8ps/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "0Iim5zxrCYM",
       "title": "Dolar %20 Artar, Ons %20 Düşerse Gram Altın Ne Olur?",
