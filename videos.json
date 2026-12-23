@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:01:12.421241+00:00",
+  "generatedAt": "2026-12-23T17:31:03.237843+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -62,6 +62,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "-EbL4E9Kpf0",
+      "title": "Yavru Kurtlarım - Hababam Sınıfı Tatilde",
+      "link": "https://www.youtube.com/watch?v=-EbL4E9Kpf0",
+      "pubDate": "2026-12-23T17:00:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-EbL4E9Kpf0/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "nrhok6UBCXY",
+      "title": "İslamcılık nasıl değişti? “Mücahitlikten Müteahhitliğe” İslamcılığın 50 yılı | Dünya Alem",
+      "link": "https://www.youtube.com/watch?v=nrhok6UBCXY",
+      "pubDate": "2026-12-23T17:00:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nrhok6UBCXY/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "9DG2baelWgA",
+      "title": "Beşiktaş - Çaykur Rizespor | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=9DG2baelWgA",
+      "pubDate": "2026-12-23T17:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9DG2baelWgA/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "K0AQrqJDD_A",
       "title": "İsrail iç savaşa mı gidiyor? ABD Küba'ya saldıracak mı? | Transatlantik #CANLI",
@@ -311,18 +347,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "4waZgVoq4mk",
-      "title": "Erdoğan AKP Grup Toplantısı'nda konuşuyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=4waZgVoq4mk",
-      "pubDate": "2026-12-23T08:22:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4waZgVoq4mk/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -911,18 +935,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "DmlZPjb8S58",
-      "title": "Damat Seni Bir Yerden Gözüm Isırıyor - Süt Kardeşler",
-      "link": "https://www.youtube.com/watch?v=DmlZPjb8S58",
-      "pubDate": "2026-12-21T17:00:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DmlZPjb8S58/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -4021,18 +4033,6 @@
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "tc37oIaHu8E",
-      "title": "🟡🔴 Lucas Torreira'nın golünde Galatasaray'ın hareketliliği #shorts #beinteknik",
-      "link": "https://www.youtube.com/shorts/tc37oIaHu8E",
-      "pubDate": "2026-12-23T06:37:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tc37oIaHu8E/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
