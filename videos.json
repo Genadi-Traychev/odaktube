@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:30:59.690820+00:00",
+  "generatedAt": "2026-12-23T15:46:53.906850+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "1mt4GpsOt6k",
-      "title": "Hilmi Hacaloğlu - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=1mt4GpsOt6k",
-      "pubDate": "2026-12-23T15:30:59.305015+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1mt4GpsOt6k/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "62qBWe_8PG0",
       "title": "Daktilo1984 - Canlı Yayın",
@@ -106,6 +94,18 @@
       "thumbnail": "https://i.ytimg.com/vi/96GMy2TAhKI/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "1mt4GpsOt6k",
+      "title": "Casusluk Davasında İmamoğlu Ne Dedi? Silivri'den Son Gelişmeler #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=1mt4GpsOt6k",
+      "pubDate": "2026-12-23T15:03:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1mt4GpsOt6k/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
