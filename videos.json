@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:46:53.906850+00:00",
+  "generatedAt": "2026-12-23T16:01:15.105657+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -1174,18 +1174,6 @@
       "thumbnail": "https://i.ytimg.com/vi/SQyBs-eoXiE/mqdefault.jpg",
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "TAmYZhsqLy4",
-      "title": "Bahçeli Özgür Özel'in \"Keşke\" Çağrısını Duyar mı? Yeni Parti'nin Fon Raporundan Ne Çıkar?",
-      "link": "https://www.youtube.com/watch?v=TAmYZhsqLy4",
-      "pubDate": "2026-12-20T08:42:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TAmYZhsqLy4/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3653,6 +3641,42 @@
   ],
   "shorts": [
     {
+      "id": "kPt7TKVALPQ",
+      "title": "Kolera Olabilir mi? #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
+      "link": "https://www.youtube.com/shorts/kPt7TKVALPQ",
+      "pubDate": "2026-12-23T16:00:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kPt7TKVALPQ/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "B3Z9DB9AQ-I",
+      "title": "Merdan Yanardağ bunları size söyledi",
+      "link": "https://www.youtube.com/shorts/B3Z9DB9AQ-I",
+      "pubDate": "2026-12-23T15:54:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/B3Z9DB9AQ-I/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "CCC-GM9t5fY",
+      "title": "Fon Vurgununu Unutturmak İçin Emekliye Ek Zam Gelecek Mi? | Erdal Sağlam",
+      "link": "https://www.youtube.com/shorts/CCC-GM9t5fY",
+      "pubDate": "2026-12-23T15:50:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/CCC-GM9t5fY/mqdefault.jpg",
+      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
+      "channelName": "Mesele Ekonomi",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "hDTQVdpjzHw",
       "title": "100 Gram Altın Duruyor. 5,5 Aylık Kira Nereye Gitti?",
       "link": "https://www.youtube.com/shorts/hDTQVdpjzHw",
@@ -4409,18 +4433,6 @@
       "isShort": true
     },
     {
-      "id": "_MlZHUZ0hc4",
-      "title": "Dayanamıyorum Vuruyorum #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
-      "link": "https://www.youtube.com/shorts/_MlZHUZ0hc4",
-      "pubDate": "2026-12-21T16:00:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_MlZHUZ0hc4/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "7KHwZW7IuyM",
       "title": "\"ALTYAPININ BU KADAR İŞE YARAMAZ OLMASI BANA GARİP GELİYOR\"",
       "link": "https://www.youtube.com/shorts/7KHwZW7IuyM",
@@ -5149,18 +5161,6 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "ybWy-THgMgI",
-      "title": "Memleket Sahipsiz Kaldı! Dünya Kaosun Eşiğinde, Türkiye Made in Europe'un Dışında | Özge Öner",
-      "link": "https://www.youtube.com/shorts/ybWy-THgMgI",
-      "pubDate": "2026-12-15T18:30:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ybWy-THgMgI/mqdefault.jpg",
-      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
-      "channelName": "Mesele Ekonomi",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
