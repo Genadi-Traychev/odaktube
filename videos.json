@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:01:30.304816+00:00",
+  "generatedAt": "2026-12-23T11:31:01.392180+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,54 +13,6 @@
   ],
   "live": [
     {
-      "id": "EjHNIYVNKAY",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-23T11:01:30.304146+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "GQ6t0cq2n2c",
-      "title": "ARZU FİLM - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
-      "pubDate": "2026-12-23T11:01:29.057474+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "i7UpPgxfZZ8",
-      "title": "beIN SPORTS Türkiye - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
-      "pubDate": "2026-12-23T11:01:28.905876+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "qlxf_LuCQxU",
-      "title": "NOTE. - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
-      "pubDate": "2026-12-23T11:01:28.461931+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
       "id": "PyW1rZVvhw0",
       "title": "Eski Açık - Canlı Yayın",
       "link": "https://www.youtube.com/watch?v=PyW1rZVvhw0",
@@ -71,21 +23,33 @@
       "category": "Spor",
       "isLive": true,
       "isShort": false
-    },
-    {
-      "id": "lovhLTYhfGs",
-      "title": "Peki - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=lovhLTYhfGs",
-      "pubDate": "2026-12-23T07:01:06.396309+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lovhLTYhfGs/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "kKn2OpItBh4",
+      "title": "25 YEARS PLANETA TV * 25 години ПЛАНЕТА ТВ I spot 2026",
+      "link": "https://www.youtube.com/watch?v=kKn2OpItBh4",
+      "pubDate": "2026-12-23T11:24:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kKn2OpItBh4/mqdefault.jpg",
+      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
+      "channelName": "PlanetaOfficial",
+      "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "tHGePx-JOUo",
+      "title": "Merdan Yanardağ’a tahliye talebi | İmamoğlu savunma yapacak #CANLI",
+      "link": "https://www.youtube.com/watch?v=tHGePx-JOUo",
+      "pubDate": "2026-12-23T11:15:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tHGePx-JOUo/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "zEZrAYzS5-s",
       "title": "Holiday Joy | Warm Chill House for a Cozy & Creative Day",
@@ -95,6 +59,18 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "dmMux2-QZcQ",
+      "title": "Gençlerbirliği - Çorum FK | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=dmMux2-QZcQ",
+      "pubDate": "2026-12-23T11:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dmMux2-QZcQ/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -195,18 +171,6 @@
       "isShort": false
     },
     {
-      "id": "tHGePx-JOUo",
-      "title": "Merdan Yanardağ’a tahliye talebi | İmamoğlu savunma yapacak #CANLI",
-      "link": "https://www.youtube.com/watch?v=tHGePx-JOUo",
-      "pubDate": "2026-12-23T07:21:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tHGePx-JOUo/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "PfX5ecpW1tY",
       "title": "Altında Gerçekten 220 Milyar Dolar mı Kaybettik? 🔴 CANLI",
       "link": "https://www.youtube.com/watch?v=PfX5ecpW1tY",
@@ -215,6 +179,18 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "lovhLTYhfGs",
+      "title": "Cem Onat Kat & Nurullah Aydın & Mr. Can / Tattoo Studio Live #14",
+      "link": "https://www.youtube.com/watch?v=lovhLTYhfGs",
+      "pubDate": "2026-12-23T06:54:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lovhLTYhfGs/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -284,18 +260,6 @@
       "link": "https://www.youtube.com/watch?v=HlANohTMa_s",
       "pubDate": "2026-12-23T03:29:22+00:00",
       "thumbnail": "https://i.ytimg.com/vi/HlANohTMa_s/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "g3zRERef0Cg",
-      "title": "Özel ve Kılıçdaroğlu'nun Güneydoğu ziyaretleri | Ruşen Çakır uzman konuklar ile yorumluyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=g3zRERef0Cg",
-      "pubDate": "2026-12-23T01:51:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/g3zRERef0Cg/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -615,18 +579,6 @@
       "isShort": false
     },
     {
-      "id": "7oXm7ErApV4",
-      "title": "Konyaspor - Eyüpspor | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=7oXm7ErApV4",
-      "pubDate": "2026-12-22T14:44:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/7oXm7ErApV4/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Dluv04OPwtA",
       "title": "AB’yle Made in EU” krizi: Ankara ne karşılık verecek? Savcı İmamoğlu’na 377 yıl istedi.",
       "link": "https://www.youtube.com/watch?v=Dluv04OPwtA",
@@ -911,6 +863,18 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-21T13:07:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3701,6 +3665,18 @@
   ],
   "shorts": [
     {
+      "id": "INwJgk1zfSc",
+      "title": "Erdoğan, İmamoğlu’nun diplomasını hedef aldı: “Tezgahtan paketleyip kargoyla göndermişler” #shorts",
+      "link": "https://www.youtube.com/shorts/INwJgk1zfSc",
+      "pubDate": "2026-12-23T11:15:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/INwJgk1zfSc/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "7RzMgS_qREE",
       "title": "Şansal Büyüka: ''Görevde direnmek doğru bir karar değil.''",
       "link": "https://www.youtube.com/shorts/7RzMgS_qREE",
@@ -4709,18 +4685,6 @@
       "isShort": true
     },
     {
-      "id": "D2JQMdlqzbo",
-      "title": "“Eğer Sane’den çıkarsan oraya alacağın adam kulübeden girip can suyu olacak biri olmalı!”",
-      "link": "https://www.youtube.com/shorts/D2JQMdlqzbo",
-      "pubDate": "2026-12-19T13:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/D2JQMdlqzbo/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "Zhdl9cWfs34",
       "title": "Kalbim mi daha çok kırıldı hayallerim mi bilemiyorum…",
       "link": "https://www.youtube.com/shorts/Zhdl9cWfs34",
@@ -4729,6 +4693,18 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "D2JQMdlqzbo",
+      "title": "“Eğer Sane’den çıkarsan oraya alacağın adam kulübeden girip can suyu olacak biri olmalı!”",
+      "link": "https://www.youtube.com/shorts/D2JQMdlqzbo",
+      "pubDate": "2026-12-19T13:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/D2JQMdlqzbo/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -5617,18 +5593,6 @@
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "jDAgZ8FNcoc",
-      "title": "Vaya - Koziruvash ili hvarchish; #shorts",
-      "link": "https://www.youtube.com/shorts/jDAgZ8FNcoc",
-      "pubDate": "2026-10-27T11:00:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jDAgZ8FNcoc/mqdefault.jpg",
-      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
-      "channelName": "PlanetaOfficial",
-      "category": "Diğer",
       "isLive": false,
       "isShort": true
     },
