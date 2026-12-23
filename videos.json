@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:01:14.939973+00:00",
+  "generatedAt": "2026-12-23T13:31:04.811083+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,30 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "96GMy2TAhKI",
+      "title": "İnan Demirel - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=96GMy2TAhKI",
+      "pubDate": "2026-12-23T13:31:03.606154+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/96GMy2TAhKI/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "OE2rcEE7_Pk",
+      "title": "BORGES TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=OE2rcEE7_Pk",
+      "pubDate": "2026-12-23T13:31:02.305566+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/OE2rcEE7_Pk/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "K0AQrqJDD_A",
       "title": "Medyascope TV - Canlı Yayın",
@@ -671,18 +695,6 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "l7Zd-uDtSx0",
-      "title": "22 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
-      "link": "https://www.youtube.com/watch?v=l7Zd-uDtSx0",
-      "pubDate": "2026-12-22T07:49:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/l7Zd-uDtSx0/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3629,6 +3641,18 @@
   ],
   "shorts": [
     {
+      "id": "gcDwsUgNsDI",
+      "title": "Adı Casusluk Davası ama kime, neye, neyle... belli değil!",
+      "link": "https://www.youtube.com/shorts/gcDwsUgNsDI",
+      "pubDate": "2026-12-23T13:14:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gcDwsUgNsDI/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "CBPSZ5srH60",
       "title": "Usta: “Yolsuzluğu çözelim derken de yolsuzluk yapılıyor”",
       "link": "https://www.youtube.com/shorts/CBPSZ5srH60",
@@ -4697,18 +4721,6 @@
       "isShort": true
     },
     {
-      "id": "XC8LihwpEQE",
-      "title": "Doğalgaz faturalarına isyan",
-      "link": "https://www.youtube.com/shorts/XC8LihwpEQE",
-      "pubDate": "2026-12-19T14:56:44+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XC8LihwpEQE/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "pqUHP4fCOOs",
       "title": "Türkiye'nin Değeri Erdoğan'dan da Muhalefetten de Bağımsız.",
       "link": "https://www.youtube.com/shorts/pqUHP4fCOOs",
@@ -4849,18 +4861,6 @@
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "MtgD00AUcvE",
-      "title": "\"SENİN LİGİN YETİŞTİRİCİ BİR LİG DEĞİL\"",
-      "link": "https://www.youtube.com/shorts/MtgD00AUcvE",
-      "pubDate": "2026-12-18T15:00:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MtgD00AUcvE/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
