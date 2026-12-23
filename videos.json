@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:31:16.360474+00:00",
+  "generatedAt": "2026-12-23T17:01:12.421241+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -62,6 +62,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "K0AQrqJDD_A",
+      "title": "İsrail iç savaşa mı gidiyor? ABD Küba'ya saldıracak mı? | Transatlantik #CANLI",
+      "link": "https://www.youtube.com/watch?v=K0AQrqJDD_A",
+      "pubDate": "2026-12-23T16:42:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/K0AQrqJDD_A/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "yVQFZMZXD4M",
+      "title": "Transatlantik: İsrail iç savaşa mı gidiyor? ABD Küba'ya saldıracak mı? Yaklaşan Fransa seçimleri",
+      "link": "https://www.youtube.com/watch?v=yVQFZMZXD4M",
+      "pubDate": "2026-12-23T16:41:54+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/yVQFZMZXD4M/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "rd_WTNjaLP4",
       "title": "BES Fonunuzu 5 Dakikada Kontrol Edin",
@@ -190,30 +214,6 @@
       "thumbnail": "https://i.ytimg.com/vi/zZMFxRss0nA/mqdefault.jpg",
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "yVQFZMZXD4M",
-      "title": "İsrail iç savaşa mı gidiyor? ABD Küba'ya saldıracak mı?",
-      "link": "https://www.youtube.com/watch?v=yVQFZMZXD4M",
-      "pubDate": "2026-12-23T11:52:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/yVQFZMZXD4M/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "K0AQrqJDD_A",
-      "title": "İsrail iç savaşa mı gidiyor? ABD Küba'ya saldıracak mı? | Transatlantik #CANLI",
-      "link": "https://www.youtube.com/watch?v=K0AQrqJDD_A",
-      "pubDate": "2026-12-23T11:50:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/K0AQrqJDD_A/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1071,18 +1071,6 @@
       "isShort": false
     },
     {
-      "id": "431gNoXY3rQ",
-      "title": "Özlem Zengin: Fiyatlar çarpıyor! Fon listesi açıklansın! Meclis boş, tweet atmak kolay! Deniz Zeyrek",
-      "link": "https://www.youtube.com/watch?v=431gNoXY3rQ",
-      "pubDate": "2026-12-21T04:00:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/431gNoXY3rQ/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "8vPHhBF7iJU",
       "title": "Italiano Sunar | Beşiktaş 3-0 Ç. Rizespor | Sinan Yılmaz, Enes Güntekin, Ersin İleri, Taylan Kılıç",
       "link": "https://www.youtube.com/watch?v=8vPHhBF7iJU",
@@ -1727,18 +1715,6 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "fYwJFsC8CDM",
-      "title": "NEW RELEASE RADAR #45 | Best New Synthwave, Synth-Pop & Electronic Music",
-      "link": "https://www.youtube.com/watch?v=fYwJFsC8CDM",
-      "pubDate": "2026-12-16T23:00:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fYwJFsC8CDM/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3653,6 +3629,42 @@
   ],
   "shorts": [
     {
+      "id": "d5nAlzXaA48",
+      "title": "Gelinin babasından beşibiryerde, Spor Bakanlığı’ndan ada! #shorts",
+      "link": "https://www.youtube.com/shorts/d5nAlzXaA48",
+      "pubDate": "2026-12-23T17:00:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/d5nAlzXaA48/mqdefault.jpg",
+      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
+      "channelName": "Mert Aydın Spor TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "pR7xRIbrj9g",
+      "title": "12 Days of Synthmas #80s #retro",
+      "link": "https://www.youtube.com/shorts/pR7xRIbrj9g",
+      "pubDate": "2026-12-23T16:49:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pR7xRIbrj9g/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "BxJKBu1SSP4",
+      "title": "‘Made in Europe’ Diplomatik Başarısızlık",
+      "link": "https://www.youtube.com/shorts/BxJKBu1SSP4",
+      "pubDate": "2026-12-23T16:35:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/BxJKBu1SSP4/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "kPt7TKVALPQ",
       "title": "Kolera Olabilir mi? #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
       "link": "https://www.youtube.com/shorts/kPt7TKVALPQ",
@@ -5149,18 +5161,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "UXnB9w01dkg",
-      "title": "Italiano temposu yoktu sahada. #shorts",
-      "link": "https://www.youtube.com/shorts/UXnB9w01dkg",
-      "pubDate": "2026-12-16T08:00:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UXnB9w01dkg/mqdefault.jpg",
-      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
-      "channelName": "Mert Aydın Spor TV",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
