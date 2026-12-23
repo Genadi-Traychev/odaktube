@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:01:06.838679+00:00",
+  "generatedAt": "2026-12-23T07:31:15.763371+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "0W9z8vq3gr4",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=0W9z8vq3gr4",
+      "pubDate": "2026-12-23T07:31:14.022302+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0W9z8vq3gr4/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "lovhLTYhfGs",
       "title": "Peki - Canlı Yayın",
@@ -34,6 +46,18 @@
       "thumbnail": "https://i.ytimg.com/vi/PfX5ecpW1tY/mqdefault.jpg",
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "qx2De7IyK9c",
+      "title": "Saat 16.30 Verisi,Pirinç Yatırımı Yılın En Çok Kazandıranı Oldu,Asgeri Ücretlinin Ederi 1.22 Milyon",
+      "link": "https://www.youtube.com/watch?v=qx2De7IyK9c",
+      "pubDate": "2026-12-23T05:46:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qx2De7IyK9c/mqdefault.jpg",
+      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
+      "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
@@ -1871,18 +1895,6 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "F0UrorkvBsg",
-      "title": "Dolar Endeksi Tavanda, Avustralya Sattı, Çin Kağıt Altın Oyununa Uyandı",
-      "link": "https://www.youtube.com/watch?v=F0UrorkvBsg",
-      "pubDate": "2026-12-15T05:34:49+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/F0UrorkvBsg/mqdefault.jpg",
-      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
-      "channelName": "Cihat E. Çiçek",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
