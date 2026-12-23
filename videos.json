@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:01:10.923740+00:00",
+  "generatedAt": "2026-12-23T06:30:55.687803+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,21 +11,32 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
-    {
-      "id": "PfX5ecpW1tY",
-      "title": "Kayıt Dışı İktisat - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=PfX5ecpW1tY",
-      "pubDate": "2026-12-23T06:01:08.583955+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PfX5ecpW1tY/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": true,
-      "isShort": false
-    }
-  ],
+  "live": [],
   "videos": [
+    {
+      "id": "5Gg4fuAOV18",
+      "title": "Ve savcı mütalaasını da açıkladı: Tepeden tırnağa siyasi bir dava | Ruşen Çakır yorumluyor",
+      "link": "https://www.youtube.com/watch?v=5Gg4fuAOV18",
+      "pubDate": "2026-12-23T04:30:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5Gg4fuAOV18/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ek8dbiRvs7M",
+      "title": "Ve savcı mütalaasını da açıkladı: Tepeden tırnağa siyasi bir dava",
+      "link": "https://www.youtube.com/watch?v=ek8dbiRvs7M",
+      "pubDate": "2026-12-23T04:30:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ek8dbiRvs7M/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "A0cYfOv44M8",
       "title": "36 BİN 521: ASGARİ ÜCRET AZAMİ YOKSULLUK! ASGARİ ZAMMI DOĞALGAZ FATURASINA GİDECEK! - Deniz Zeyrek",
@@ -34,6 +45,18 @@
       "thumbnail": "https://i.ytimg.com/vi/A0cYfOv44M8/mqdefault.jpg",
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "HlANohTMa_s",
+      "title": "TBMM Genel Kurul'u gündemindeki konuları görüşmek üzere toplandı #CANLI",
+      "link": "https://www.youtube.com/watch?v=HlANohTMa_s",
+      "pubDate": "2026-12-23T03:29:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HlANohTMa_s/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -190,30 +213,6 @@
       "thumbnail": "https://i.ytimg.com/vi/01qVsq8E5Mk/mqdefault.jpg",
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "FFn554eldbs",
-      "title": "Kemal Kılıçdaroğlu ve Özgür Özel'in bölge ziyaretleri: Diyarbakır'da halk ne düşünüyor?",
-      "link": "https://www.youtube.com/watch?v=FFn554eldbs",
-      "pubDate": "2026-12-22T19:00:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/FFn554eldbs/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "i4_WA4Aosn0",
-      "title": "DEM Parti nasıl dönüşecek? Türkiye’nin merkez partisi olabilir mi? | Vahap Coşkun | Sağduyu",
-      "link": "https://www.youtube.com/watch?v=i4_WA4Aosn0",
-      "pubDate": "2026-12-22T18:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i4_WA4Aosn0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -814,18 +813,6 @@
       "thumbnail": "https://i.ytimg.com/vi/yFTzJktjqbo/mqdefault.jpg",
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "8ghfQRm9H68",
-      "title": "Hafta Başı (111): Özel ve Kılıçdaroğlu Güneydoğu'da | Türkiye'nin Batı ile ilişkileri",
-      "link": "https://www.youtube.com/watch?v=8ghfQRm9H68",
-      "pubDate": "2026-12-21T11:44:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8ghfQRm9H68/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3689,6 +3676,18 @@
   ],
   "shorts": [
     {
+      "id": "Bz2hMvTZOWk",
+      "title": "2027 asgari ücret belli oldu: Yüzde 30 zamla 36 bin 521 TL! #shorts",
+      "link": "https://www.youtube.com/shorts/Bz2hMvTZOWk",
+      "pubDate": "2026-12-23T06:23:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Bz2hMvTZOWk/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "aCDUNk9Q7B0",
       "title": "Aynı Ekmeğe Aynı Vergiyi Ödemek Adil mi?",
       "link": "https://www.youtube.com/shorts/aCDUNk9Q7B0",
@@ -3769,18 +3768,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "4xs4UV7aJDo",
-      "title": "TMO’nun 18 bin ton buğdayı nasıl kayboldu? | Saadettin İnan anlatıyor #shorts",
-      "link": "https://www.youtube.com/shorts/4xs4UV7aJDo",
-      "pubDate": "2026-12-22T17:15:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4xs4UV7aJDo/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
