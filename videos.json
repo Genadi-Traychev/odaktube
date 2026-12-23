@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:30:57.885030+00:00",
+  "generatedAt": "2026-12-23T10:01:11.066766+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -39,6 +39,18 @@
   ],
   "videos": [
     {
+      "id": "H4Lzo8K5feY",
+      "title": "Silivri Casusluk Davasından Son Gelişmeler: İmamoğlu ne dedi  Yanardağ tahliye olur mu? #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=H4Lzo8K5feY",
+      "pubDate": "2026-12-23T09:54:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/H4Lzo8K5feY/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "wvo81D_quHM",
       "title": "Sporting CP - Estoril | 15. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
       "link": "https://www.youtube.com/watch?v=wvo81D_quHM",
@@ -58,18 +70,6 @@
       "thumbnail": "https://i.ytimg.com/vi/4waZgVoq4mk/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "H4Lzo8K5feY",
-      "title": "Silivri Casusluk Davasından Son Gelişmeler: İmamoğlu ne dedi  Yanardağ tahliye olur mu? #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=H4Lzo8K5feY",
-      "pubDate": "2026-12-23T08:10:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/H4Lzo8K5feY/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -112,7 +112,7 @@
     },
     {
       "id": "tHGePx-JOUo",
-      "title": "Casusluk davasında dördüncü celse başladı! | Medyascope ekibi Silivri'den aktarıyor #CANLI",
+      "title": "Merdan Yanardağ’a tahliye talebi | İmamoğlu savunma yapacak #CANLI",
       "link": "https://www.youtube.com/watch?v=tHGePx-JOUo",
       "pubDate": "2026-12-23T07:21:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/tHGePx-JOUo/mqdefault.jpg",
@@ -226,18 +226,6 @@
       "thumbnail": "https://i.ytimg.com/vi/KKsNg4SyxjE/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "LO3xHc9gcFE",
-      "title": "TFF'de olağanüstü toplantı: Türkiye Futbol Federasyonu açıklama yapıyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=LO3xHc9gcFE",
-      "pubDate": "2026-12-23T00:32:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/LO3xHc9gcFE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3700,6 +3688,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "L2XG-o4k7GE",
+      "title": "Trump: “Erdoğan benim tarafımda ve dolayısıyla İsrail’in de tarafında” #shorts",
+      "link": "https://www.youtube.com/shorts/L2XG-o4k7GE",
+      "pubDate": "2026-12-23T09:52:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/L2XG-o4k7GE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "6PUPE41rqZI",
       "title": "Zenginler ve Yoksullar | Deniz Zeyrek",
