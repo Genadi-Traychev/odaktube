@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:01:09.443038+00:00",
+  "generatedAt": "2026-12-23T08:30:57.111347+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,30 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "H4Lzo8K5feY",
+      "title": "Hilmi Hacaloğlu - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=H4Lzo8K5feY",
+      "pubDate": "2026-12-23T08:30:56.736393+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/H4Lzo8K5feY/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "4waZgVoq4mk",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=4waZgVoq4mk",
+      "pubDate": "2026-12-23T08:30:55.797170+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4waZgVoq4mk/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "PyW1rZVvhw0",
       "title": "Eski Açık - Canlı Yayın",
@@ -38,6 +62,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "wvo81D_quHM",
+      "title": "Sporting CP - Estoril | 15. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
+      "link": "https://www.youtube.com/watch?v=wvo81D_quHM",
+      "pubDate": "2026-12-23T08:29:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wvo81D_quHM/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "POIgV-87UII",
       "title": "\"İLK YARI TAM İSTEDİĞİ GİBİ\" | Beşiktaş Fuzul 71-90 Fenerbahçe Tarfin, Shields, Juzang, Saras, THT",
@@ -215,18 +251,6 @@
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "H2DEOlS-PWM",
-      "title": "Kemal Kılıçdaroğlu, CHP Grup Toplantısı'nda konuşuyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=H2DEOlS-PWM",
-      "pubDate": "2026-12-22T23:35:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/H2DEOlS-PWM/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1690,18 +1714,6 @@
       "thumbnail": "https://i.ytimg.com/vi/HyhPgXHZ9L4/mqdefault.jpg",
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ATwnTZwRZ9A",
-      "title": "Fon Vurgunu Bitmeden Yeni Kriz: Ya Made in Europe Türkiye'yi dışlarsa? #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=ATwnTZwRZ9A",
-      "pubDate": "2026-12-16T20:09:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ATwnTZwRZ9A/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -4129,18 +4141,6 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "ZWSWGbS3TFM",
-      "title": "Abdullah Avcı'dan Trabzonspor - Kocaelispor Maçı Değerlendirmesi #shorts #trabzonspor #kocaelispor",
-      "link": "https://www.youtube.com/shorts/ZWSWGbS3TFM",
-      "pubDate": "2026-12-22T04:00:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ZWSWGbS3TFM/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
