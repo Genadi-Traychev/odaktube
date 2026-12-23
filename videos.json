@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T22:01:03.803136+00:00",
+  "generatedAt": "2026-12-23T22:30:59.720670+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -14,6 +14,18 @@
   "live": [],
   "videos": [
     {
+      "id": "4waZgVoq4mk",
+      "title": "Erdoğan AKP Grup Toplantısı'nda konuşuyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=4waZgVoq4mk",
+      "pubDate": "2026-12-23T22:08:58+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4waZgVoq4mk/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "-wmn0drxGgs",
       "title": "NEW RELEASE RADAR #46 | Best New Synthwave, Synth-Pop & Electronic Music",
       "link": "https://www.youtube.com/watch?v=-wmn0drxGgs",
@@ -26,8 +38,20 @@
       "isShort": false
     },
     {
+      "id": "Db5gNprtVAA",
+      "title": "Wacky Submission Wednesdays with Dan | Electronic Music Submissions | RetroSynth Radio 12/23/2026",
+      "link": "https://www.youtube.com/watch?v=Db5gNprtVAA",
+      "pubDate": "2026-12-23T21:57:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Db5gNprtVAA/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "PyW1rZVvhw0",
-      "title": "GALATASARAY vs MUŞ SPOR MAÇ SONU | Eski Açık",
+      "title": "İLK TRANSFER KİM OLUR, ENDRICK GELİR Mİ? | Galatasaray vs Muş Spor Maç Sonu | Eski Açık",
       "link": "https://www.youtube.com/watch?v=PyW1rZVvhw0",
       "pubDate": "2026-12-23T21:11:11+00:00",
       "thumbnail": "https://i.ytimg.com/vi/PyW1rZVvhw0/mqdefault.jpg",
@@ -1689,18 +1713,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Y1O0pQdaw-4/mqdefault.jpg",
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "v1TKott1mhw",
-      "title": "Wacky Submission Wednesday's with Dan | Electronic Music Submissions | RetroSynth Radio 12/16/2026",
-      "link": "https://www.youtube.com/watch?v=v1TKott1mhw",
-      "pubDate": "2026-12-17T10:55:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/v1TKott1mhw/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
       "category": "Müzik",
       "isLive": false,
       "isShort": false
@@ -3792,18 +3804,6 @@
       "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
       "channelName": "Laser Engraving 911",
       "category": "Kaynak Teknolojileri",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "O64WrrpQZKU",
-      "title": "Şule Özsoy Boyunsuz: “Bizi yok etmek istedikleri bir süreci niye meşrulaştıralım?” #shorts",
-      "link": "https://www.youtube.com/shorts/O64WrrpQZKU",
-      "pubDate": "2026-12-23T14:15:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/O64WrrpQZKU/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
