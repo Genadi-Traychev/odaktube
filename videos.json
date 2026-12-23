@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:01:16.339282+00:00",
+  "generatedAt": "2026-12-23T12:31:06.949795+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -274,18 +274,6 @@
       "thumbnail": "https://i.ytimg.com/vi/A0cYfOv44M8/mqdefault.jpg",
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "HlANohTMa_s",
-      "title": "TBMM Genel Kurul'u gündemindeki konuları görüşmek üzere toplandı #CANLI",
-      "link": "https://www.youtube.com/watch?v=HlANohTMa_s",
-      "pubDate": "2026-12-23T03:29:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HlANohTMa_s/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3665,6 +3653,18 @@
   ],
   "shorts": [
     {
+      "id": "K2VsfDbBWgM",
+      "title": "Turhan Çömez'den TBMM'nin SMS sistemine tepki: \"İnsan hakkı ihlali\" #shorts",
+      "link": "https://www.youtube.com/shorts/K2VsfDbBWgM",
+      "pubDate": "2026-12-23T12:15:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/K2VsfDbBWgM/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "R6OcRVoVuH8",
       "title": "Halk Isınamazken 1.100 Odalı Saray Yükseliyordu",
       "link": "https://www.youtube.com/shorts/R6OcRVoVuH8",
@@ -3673,6 +3673,18 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "bmApdt4_wmQ",
+      "title": "İleride Verebilirsiniz #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
+      "link": "https://www.youtube.com/shorts/bmApdt4_wmQ",
+      "pubDate": "2026-12-23T12:00:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bmApdt4_wmQ/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -4357,18 +4369,6 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "4UHYRnA9kLQ",
-      "title": "Nerede Bu Yahninin Soğanı? #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
-      "link": "https://www.youtube.com/shorts/4UHYRnA9kLQ",
-      "pubDate": "2026-12-21T12:00:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4UHYRnA9kLQ/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
