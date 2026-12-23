@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:31:03.237843+00:00",
+  "generatedAt": "2026-12-23T18:01:07.318824+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -743,18 +743,6 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "QApPJoKXMVg",
-      "title": "Neden Verginin de Vergisini Ödüyoruz? | ÖTV ve KDV",
-      "link": "https://www.youtube.com/watch?v=QApPJoKXMVg",
-      "pubDate": "2026-12-22T14:04:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QApPJoKXMVg/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -3640,6 +3628,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "0Iim5zxrCYM",
+      "title": "Dolar %20 Artar, Ons %20 Düşerse Gram Altın Ne Olur?",
+      "link": "https://www.youtube.com/shorts/0Iim5zxrCYM",
+      "pubDate": "2026-12-23T17:45:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0Iim5zxrCYM/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "d5nAlzXaA48",
       "title": "Gelinin babasından beşibiryerde, Spor Bakanlığı’ndan ada! #shorts",
