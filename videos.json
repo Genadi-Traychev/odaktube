@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:31:01.564331+00:00",
+  "generatedAt": "2026-12-23T15:01:09.461340+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,30 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-23T15:01:09.460600+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "62qBWe_8PG0",
+      "title": "Daktilo1984 - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=62qBWe_8PG0",
+      "pubDate": "2026-12-23T15:01:08.189164+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/62qBWe_8PG0/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "hTD-wEtMZXg",
       "title": "Saha İçi - Canlı Yayın",
@@ -74,6 +98,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "gIpAd925QY4",
+      "title": "Chaby Ağzıyla Araba Çekti | Mınçıka #15",
+      "link": "https://www.youtube.com/watch?v=gIpAd925QY4",
+      "pubDate": "2026-12-23T15:00:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gIpAd925QY4/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "hf-gNHsGAq4",
+      "title": "Murat Yetkin: Erdoğan’dan Kılıçdaroğlu’na “organik muhalefet” desteği: bir bu eksikti",
+      "link": "https://www.youtube.com/watch?v=hf-gNHsGAq4",
+      "pubDate": "2026-12-23T14:26:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hf-gNHsGAq4/mqdefault.jpg",
+      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
+      "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "XiR8gygHPnU",
       "title": "‘’ÜÇ BÜYÜKLERİN HAKKI YENİYOR’’ | Kim Bu ‘Emre Bello’? | Berkan ve Yalan Dünya | Aziz Yıldırım",
@@ -544,7 +592,7 @@
     },
     {
       "id": "HtDe992sD78",
-      "title": "To My Fellow Millionaires",
+      "title": "We Need to Talk",
       "link": "https://www.youtube.com/watch?v=HtDe992sD78",
       "pubDate": "2026-12-22T15:42:48+00:00",
       "thumbnail": "https://i.ytimg.com/vi/HtDe992sD78/mqdefault.jpg",
@@ -887,18 +935,6 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "EjHNIYVNKAY",
-      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-21T13:07:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -1719,30 +1755,6 @@
       "isShort": false
     },
     {
-      "id": "UXPuZZul-tM",
-      "title": "Yılbaşı kutlamak “overrated” mıdır? | Mınçıka #14",
-      "link": "https://www.youtube.com/watch?v=UXPuZZul-tM",
-      "pubDate": "2026-12-16T15:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UXPuZZul-tM/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "0YN89bxSzHQ",
-      "title": "Hırant Dink cinayetinde 20 yıl sonra yeni iddialar. Soruşturma yeniden açılmalı. | Murat Yetkin",
-      "link": "https://www.youtube.com/watch?v=0YN89bxSzHQ",
-      "pubDate": "2026-12-16T13:02:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0YN89bxSzHQ/mqdefault.jpg",
-      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
-      "channelName": "Murat Yetkin",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "1Kl0kO13cY0",
       "title": "Escape | Beautiful Chill Music for Slowing Down",
       "link": "https://www.youtube.com/watch?v=1Kl0kO13cY0",
@@ -2110,18 +2122,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Fyj477srO60/mqdefault.jpg",
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "heVTX-ri2mE",
-      "title": "Dış Politikanın Muhasebesi | Çavuşesku'nun Termometresi #333",
-      "link": "https://www.youtube.com/watch?v=heVTX-ri2mE",
-      "pubDate": "2026-12-08T19:21:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/heVTX-ri2mE/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
