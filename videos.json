@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:31:00.722039+00:00",
+  "generatedAt": "2026-12-23T19:01:07.490201+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "gef2aiUZOwk",
+      "title": "Almanya'da Marketler 3 Gün Kapalı! Noel Tatili ve Hafta Sonu Birleşiyor... I 23 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=gef2aiUZOwk",
+      "pubDate": "2026-12-23T18:27:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gef2aiUZOwk/mqdefault.jpg",
+      "channelId": "UCMPlontdgRVRzTp47rOef2g",
+      "channelName": "Oktan Erdikmen",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "wIYzfGPiKp8",
       "title": "Neden bu kadar kaygılı, yalnız ve mutsuzuz? Toplum hastalanıyor mu? | Yeni Arayış",
@@ -5041,18 +5053,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "OETKam77YO0",
-      "title": "ATİAD Come2gether",
-      "link": "https://www.youtube.com/shorts/OETKam77YO0",
-      "pubDate": "2026-12-17T13:55:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OETKam77YO0/mqdefault.jpg",
-      "channelId": "UCMPlontdgRVRzTp47rOef2g",
-      "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
