@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:31:06.949795+00:00",
+  "generatedAt": "2026-12-23T13:01:14.939973+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "K0AQrqJDD_A",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=K0AQrqJDD_A",
+      "pubDate": "2026-12-23T13:01:12.672649+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/K0AQrqJDD_A/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "yVQFZMZXD4M",
       "title": "Rusen Cakir medyascope - Canlı Yayın",
@@ -38,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "kD36K1Hvwo0",
+      "title": "HYPERFOCUS | Dark Electronic Music to Keep You Locked In",
+      "link": "https://www.youtube.com/watch?v=kD36K1Hvwo0",
+      "pubDate": "2026-12-23T12:41:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kD36K1Hvwo0/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "zZMFxRss0nA",
       "title": "Tarladan Sofraya - Yemek, Kültür ve Siyaset Söyleşileri",
@@ -239,18 +263,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "5Gg4fuAOV18",
-      "title": "Ve savcı mütalaasını da açıkladı: Tepeden tırnağa siyasi bir dava | Ruşen Çakır yorumluyor",
-      "link": "https://www.youtube.com/watch?v=5Gg4fuAOV18",
-      "pubDate": "2026-12-23T04:30:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5Gg4fuAOV18/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -563,30 +575,6 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "_NuSvkHZY5Y",
-      "title": "Galatasaray - Alanyaspor | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=_NuSvkHZY5Y",
-      "pubDate": "2026-12-22T14:44:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_NuSvkHZY5Y/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Pj6tho4Mgl4",
-      "title": "Başakşehir - Erzurumspor FK  | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=Pj6tho4Mgl4",
-      "pubDate": "2026-12-22T14:44:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Pj6tho4Mgl4/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1883,18 +1871,6 @@
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "4obpD4aTlSU",
-      "title": "music for intense coding & vibe coding | pomodoro 50/10",
-      "link": "https://www.youtube.com/watch?v=4obpD4aTlSU",
-      "pubDate": "2026-12-14T17:58:51+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4obpD4aTlSU/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3653,6 +3629,66 @@
   ],
   "shorts": [
     {
+      "id": "CBPSZ5srH60",
+      "title": "Usta: “Yolsuzluğu çözelim derken de yolsuzluk yapılıyor”",
+      "link": "https://www.youtube.com/shorts/CBPSZ5srH60",
+      "pubDate": "2026-12-23T13:00:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/CBPSZ5srH60/mqdefault.jpg",
+      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
+      "channelName": "Stüdyo Recap",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "AC8iM6SP684",
+      "title": "6. sezon öncesi hatırlaman gereken 6 detay.",
+      "link": "https://www.youtube.com/shorts/AC8iM6SP684",
+      "pubDate": "2026-12-23T12:45:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/AC8iM6SP684/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "VTRC8LTZ5Cg",
+      "title": "Murat Aşık: ''Gol şansı yok yüksek bir oyuncu.''",
+      "link": "https://www.youtube.com/shorts/VTRC8LTZ5Cg",
+      "pubDate": "2026-12-23T12:45:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VTRC8LTZ5Cg/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "1diZvs50hKE",
+      "title": "🦅 Dusan Vlahovic, rekorlarına devam ediyor #İstatistikBankası",
+      "link": "https://www.youtube.com/shorts/1diZvs50hKE",
+      "pubDate": "2026-12-23T12:43:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1diZvs50hKE/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "P6Gqr07Xl1U",
+      "title": "🟡🔵 Fenerbahçe Başkan Vekili Barış Göktürk, görevlerinden istifa ettiğini açıkladı #shorts",
+      "link": "https://www.youtube.com/shorts/P6Gqr07Xl1U",
+      "pubDate": "2026-12-23T12:40:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/P6Gqr07Xl1U/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "K2VsfDbBWgM",
       "title": "Turhan Çömez'den TBMM'nin SMS sistemine tepki: \"İnsan hakkı ihlali\" #shorts",
       "link": "https://www.youtube.com/shorts/K2VsfDbBWgM",
@@ -4177,18 +4213,6 @@
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "7BVnenKcD0E",
-      "title": "Şansal Büyüka: ''Beşiktaş şampiyonluğu kaybederse tek sebebi...''",
-      "link": "https://www.youtube.com/shorts/7BVnenKcD0E",
-      "pubDate": "2026-12-22T09:30:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/7BVnenKcD0E/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -4877,18 +4901,6 @@
       "isShort": true
     },
     {
-      "id": "BABBXdMClrI",
-      "title": "Yılda bir kez giyilen o kazakların zamanı geldi.",
-      "link": "https://www.youtube.com/shorts/BABBXdMClrI",
-      "pubDate": "2026-12-18T14:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BABBXdMClrI/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "kujtW7VbHF0",
       "title": "Cengiz Uygur: \"Bu ligi Nijerya'dan takip eden adam Alperen'i ilk 5'e yazmalı mı?\"",
       "link": "https://www.youtube.com/shorts/kujtW7VbHF0",
@@ -5245,18 +5257,6 @@
       "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
       "channelName": "RIKODISCO",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "pcwe4NgYaQM",
-      "title": "Fon krizinin sorumlusu kim?",
-      "link": "https://www.youtube.com/shorts/pcwe4NgYaQM",
-      "pubDate": "2026-12-12T09:00:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pcwe4NgYaQM/mqdefault.jpg",
-      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
-      "channelName": "Stüdyo Recap",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
