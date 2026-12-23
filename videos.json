@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:01:09.461340+00:00",
+  "generatedAt": "2026-12-23T15:30:59.690820+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,14 +13,14 @@
   ],
   "live": [
     {
-      "id": "EjHNIYVNKAY",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-23T15:01:09.460600+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
+      "id": "1mt4GpsOt6k",
+      "title": "Hilmi Hacaloğlu - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=1mt4GpsOt6k",
+      "pubDate": "2026-12-23T15:30:59.305015+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1mt4GpsOt6k/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
       "isLive": true,
       "isShort": false
     },
@@ -99,6 +99,42 @@
   ],
   "videos": [
     {
+      "id": "96GMy2TAhKI",
+      "title": "Trump Bombanın Pimini Çekti | Silivri'den Güzel Haber Bekliyoruz | Asıl Mesele-Canlı",
+      "link": "https://www.youtube.com/watch?v=96GMy2TAhKI",
+      "pubDate": "2026-12-23T15:06:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/96GMy2TAhKI/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "_uZEUKSrzAc",
+      "title": "Samsunspor - Gaziantep FK | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=_uZEUKSrzAc",
+      "pubDate": "2026-12-23T15:00:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_uZEUKSrzAc/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "TKaKYTr0e0Q",
+      "title": "3 Cisim Problemi | 2. Sezon | Resmi Fragman | Netflix",
+      "link": "https://www.youtube.com/watch?v=TKaKYTr0e0Q",
+      "pubDate": "2026-12-23T15:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TKaKYTr0e0Q/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "gIpAd925QY4",
       "title": "Chaby Ağzıyla Araba Çekti | Mınçıka #15",
       "link": "https://www.youtube.com/watch?v=gIpAd925QY4",
@@ -131,18 +167,6 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "96GMy2TAhKI",
-      "title": "Trump Bombanın Pimini Çekti | Silivri'den Güzel Haber Bekliyoruz | Asıl Mesele-Canlı",
-      "link": "https://www.youtube.com/watch?v=96GMy2TAhKI",
-      "pubDate": "2026-12-23T13:03:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/96GMy2TAhKI/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -298,18 +322,6 @@
       "thumbnail": "https://i.ytimg.com/vi/VHbMcJJSIvE/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "0W9z8vq3gr4",
-      "title": "Müsavat Dervişoğlu, İYİ Parti Grup Toplantısı'nda konuşuyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=0W9z8vq3gr4",
-      "pubDate": "2026-12-23T07:27:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0W9z8vq3gr4/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -935,6 +947,18 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-21T13:07:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -1655,18 +1679,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "VOhpNItQWao",
-      "title": "Meclis'te \"Millet aç aç\" Sesleri: Seçim Yılı mı Geliyor? #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=VOhpNItQWao",
-      "pubDate": "2026-12-17T10:22:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VOhpNItQWao/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2679,18 +2691,6 @@
       "isShort": false
     },
     {
-      "id": "wDNLoW7KVVs",
-      "title": "I Tested ALL 4 Lasers! | xTool X1 Full Review and Deep Dive",
-      "link": "https://www.youtube.com/watch?v=wDNLoW7KVVs",
-      "pubDate": "2026-10-29T01:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wDNLoW7KVVs/mqdefault.jpg",
-      "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
-      "channelName": "Laser Engraving 911",
-      "category": "Kaynak Teknolojileri",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "aP4OhPBvQBo",
       "title": "Termodinamiğin 2. Kanunu: Carnot Çevrimi | Malzeme Termodinamiği",
       "link": "https://www.youtube.com/watch?v=aP4OhPBvQBo",
@@ -3653,6 +3653,42 @@
   ],
   "shorts": [
     {
+      "id": "hDTQVdpjzHw",
+      "title": "100 Gram Altın Duruyor. 5,5 Aylık Kira Nereye Gitti?",
+      "link": "https://www.youtube.com/shorts/hDTQVdpjzHw",
+      "pubDate": "2026-12-23T15:30:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hDTQVdpjzHw/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "b9_dE1JeXmE",
+      "title": "Clint Eastwood, 96 yaşında hayatını kaybetti #shorts",
+      "link": "https://www.youtube.com/shorts/b9_dE1JeXmE",
+      "pubDate": "2026-12-23T15:15:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/b9_dE1JeXmE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "ecR_tb9Le2M",
+      "title": "Get Rich, Black Engravings With This Simple Trick!",
+      "link": "https://www.youtube.com/shorts/ecR_tb9Le2M",
+      "pubDate": "2026-12-23T15:07:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ecR_tb9Le2M/mqdefault.jpg",
+      "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
+      "channelName": "Laser Engraving 911",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "O64WrrpQZKU",
       "title": "Şule Özsoy Boyunsuz: “Bizi yok etmek istedikleri bir süreci niye meşrulaştıralım?” #shorts",
       "link": "https://www.youtube.com/shorts/O64WrrpQZKU",
@@ -4133,18 +4169,6 @@
       "isShort": true
     },
     {
-      "id": "BKiJoEUjORU",
-      "title": "🤳 Kocaelispor’un son dakika attığı golün, saha içinden yansıması! #shorts",
-      "link": "https://www.youtube.com/shorts/BKiJoEUjORU",
-      "pubDate": "2026-12-22T14:46:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BKiJoEUjORU/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "egNYF31VmxQ",
       "title": "Düşmana Bile Verilmez! #shorts #kuklakabare #dayı",
       "link": "https://www.youtube.com/shorts/egNYF31VmxQ",
@@ -4369,18 +4393,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "0K76fwztLPk",
-      "title": "Dolar ve Gram Altın Kaç TL Olursa 32 Günlük Mevduatı Geçer?",
-      "link": "https://www.youtube.com/shorts/0K76fwztLPk",
-      "pubDate": "2026-12-21T17:45:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0K76fwztLPk/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
@@ -4777,18 +4789,6 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Zhdl9cWfs34",
-      "title": "Kalbim mi daha çok kırıldı hayallerim mi bilemiyorum…",
-      "link": "https://www.youtube.com/shorts/Zhdl9cWfs34",
-      "pubDate": "2026-12-19T13:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Zhdl9cWfs34/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
