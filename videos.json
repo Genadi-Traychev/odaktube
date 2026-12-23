@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:31:15.763371+00:00",
+  "generatedAt": "2026-12-23T07:50:49.888957+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "0W9z8vq3gr4",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=0W9z8vq3gr4",
-      "pubDate": "2026-12-23T07:31:14.022302+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0W9z8vq3gr4/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "lovhLTYhfGs",
       "title": "Peki - Canlı Yayın",
