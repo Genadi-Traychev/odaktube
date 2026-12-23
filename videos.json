@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:01:11.153156+00:00",
+  "generatedAt": "2026-12-23T14:31:01.564331+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -21,18 +21,6 @@
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
       "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "96GMy2TAhKI",
-      "title": "İnan Demirel - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=96GMy2TAhKI",
-      "pubDate": "2026-12-23T13:31:03.606154+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/96GMy2TAhKI/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": true,
       "isShort": false
     },
@@ -86,6 +74,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "XiR8gygHPnU",
+      "title": "‘’ÜÇ BÜYÜKLERİN HAKKI YENİYOR’’ | Kim Bu ‘Emre Bello’? | Berkan ve Yalan Dünya | Aziz Yıldırım",
+      "link": "https://www.youtube.com/watch?v=XiR8gygHPnU",
+      "pubDate": "2026-12-23T14:00:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XiR8gygHPnU/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "96GMy2TAhKI",
+      "title": "Trump Bombanın Pimini Çekti | Silivri'den Güzel Haber Bekliyoruz | Asıl Mesele-Canlı",
+      "link": "https://www.youtube.com/watch?v=96GMy2TAhKI",
+      "pubDate": "2026-12-23T13:03:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/96GMy2TAhKI/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "kD36K1Hvwo0",
       "title": "HYPERFOCUS | Dark Electronic Music to Keep You Locked In",
@@ -3641,6 +3653,18 @@
   ],
   "shorts": [
     {
+      "id": "O64WrrpQZKU",
+      "title": "Şule Özsoy Boyunsuz: “Bizi yok etmek istedikleri bir süreci niye meşrulaştıralım?” #shorts",
+      "link": "https://www.youtube.com/shorts/O64WrrpQZKU",
+      "pubDate": "2026-12-23T14:15:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/O64WrrpQZKU/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "l5iHsgESU3M",
       "title": "Teke Gibi Kokan Ergenler! #shorts #kuklakabare #dayı",
       "link": "https://www.youtube.com/shorts/l5iHsgESU3M",
@@ -3661,6 +3685,30 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "5poxjbJ4sQo",
+      "title": "Asgari Ücretli Nereden Kıssın?",
+      "link": "https://www.youtube.com/shorts/5poxjbJ4sQo",
+      "pubDate": "2026-12-23T14:00:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5poxjbJ4sQo/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "l1BZEtEUxbo",
+      "title": "Altın Sayarken Türkü Söylenmez #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
+      "link": "https://www.youtube.com/shorts/l1BZEtEUxbo",
+      "pubDate": "2026-12-23T14:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/l1BZEtEUxbo/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -3913,18 +3961,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Bz2hMvTZOWk",
-      "title": "2027 asgari ücret belli oldu: Yüzde 30 zamla 36 bin 521 TL! #shorts",
-      "link": "https://www.youtube.com/shorts/Bz2hMvTZOWk",
-      "pubDate": "2026-12-23T06:23:44+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Bz2hMvTZOWk/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4193,18 +4229,6 @@
       "isShort": true
     },
     {
-      "id": "r_7S8NzTcNc",
-      "title": "Şansal Büyüka: ''Daha önce kaybedeceği puanları Alanyaspor karşısında kaybetti.''",
-      "link": "https://www.youtube.com/shorts/r_7S8NzTcNc",
-      "pubDate": "2026-12-22T11:17:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/r_7S8NzTcNc/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "DOwg7Lscc5k",
       "title": "Terörsüz Türkiye’de suni tartışmalara çekildik, bakmamız gereken yere bakmıyoruz",
       "link": "https://www.youtube.com/shorts/DOwg7Lscc5k",
@@ -4385,18 +4409,6 @@
       "isShort": true
     },
     {
-      "id": "CHKx6KEbDm4",
-      "title": "100 Bin TL Kredi Kartı Borcu 48 Ayda Nasıl 220 Bin TL Oluyor?",
-      "link": "https://www.youtube.com/shorts/CHKx6KEbDm4",
-      "pubDate": "2026-12-21T15:30:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CHKx6KEbDm4/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "7KHwZW7IuyM",
       "title": "\"ALTYAPININ BU KADAR İŞE YARAMAZ OLMASI BANA GARİP GELİYOR\"",
       "link": "https://www.youtube.com/shorts/7KHwZW7IuyM",
@@ -4405,18 +4417,6 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "QKsxAbRMjO8",
-      "title": "Ağlarsan Kimsenin Yüreği Dayanmaz #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
-      "link": "https://www.youtube.com/shorts/QKsxAbRMjO8",
-      "pubDate": "2026-12-21T14:00:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QKsxAbRMjO8/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
