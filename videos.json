@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:30:58.706782+00:00",
+  "generatedAt": "2026-12-23T21:01:07.357219+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,21 +11,32 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
-    {
-      "id": "hTD-wEtMZXg",
-      "title": "Saha İçi - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=hTD-wEtMZXg",
-      "pubDate": "2026-12-23T14:01:10.403330+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hTD-wEtMZXg/mqdefault.jpg",
-      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
-      "channelName": "Saha İçi",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    }
-  ],
+  "live": [],
   "videos": [
+    {
+      "id": "OE2rcEE7_Pk",
+      "title": "GALATASARAY - MUŞ SPOR MAÇ SONU CANLI YAYIN I ORHAN ULUCA",
+      "link": "https://www.youtube.com/watch?v=OE2rcEE7_Pk",
+      "pubDate": "2026-12-23T20:41:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/OE2rcEE7_Pk/mqdefault.jpg",
+      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
+      "channelName": "BORGES TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "0W9z8vq3gr4",
+      "title": "Müsavat Dervişoğlu, İYİ Parti Grup Toplantısı'nda konuşuyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=0W9z8vq3gr4",
+      "pubDate": "2026-12-23T20:32:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0W9z8vq3gr4/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "gef2aiUZOwk",
       "title": "Almanya'da Marketler 3 Gün Kapalı! Noel Tatili ve Hafta Sonu Birleşiyor... I 23 Aralık 2026",
@@ -231,13 +242,13 @@
       "isShort": false
     },
     {
-      "id": "OE2rcEE7_Pk",
-      "title": "GALATASARAY - MUŞ SPOR MAÇ SONU CANLI YAYIN I ORHAN ULUCA",
-      "link": "https://www.youtube.com/watch?v=OE2rcEE7_Pk",
-      "pubDate": "2026-12-23T13:18:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OE2rcEE7_Pk/mqdefault.jpg",
-      "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
-      "channelName": "BORGES TV",
+      "id": "hTD-wEtMZXg",
+      "title": "GALATASARAY - MUŞSPOR MAÇ SONU! | Oyuncuların Performansları Nasıldı?",
+      "link": "https://www.youtube.com/watch?v=hTD-wEtMZXg",
+      "pubDate": "2026-12-23T13:37:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hTD-wEtMZXg/mqdefault.jpg",
+      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
+      "channelName": "Saha İçi",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -3925,18 +3936,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "K2VsfDbBWgM",
-      "title": "Turhan Çömez'den TBMM'nin SMS sistemine tepki: \"İnsan hakkı ihlali\" #shorts",
-      "link": "https://www.youtube.com/shorts/K2VsfDbBWgM",
-      "pubDate": "2026-12-23T12:15:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/K2VsfDbBWgM/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
