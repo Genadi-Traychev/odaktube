@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:01:11.066766+00:00",
+  "generatedAt": "2026-12-23T10:31:06.462613+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -47,6 +47,30 @@
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ewR8BDVcb6s",
+      "title": "Trendyol 1. Lig'de 19. Haftanın Bütün Golleri | 2026/27",
+      "link": "https://www.youtube.com/watch?v=ewR8BDVcb6s",
+      "pubDate": "2026-12-23T09:53:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ewR8BDVcb6s/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "VeT6YXEfh7I",
+      "title": "İngiltere Premier League'de 16. Haftanın Bütün Golleri | 2026/27",
+      "link": "https://www.youtube.com/watch?v=VeT6YXEfh7I",
+      "pubDate": "2026-12-23T09:46:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VeT6YXEfh7I/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -543,18 +567,6 @@
       "isShort": false
     },
     {
-      "id": "8eGqKXTaynY",
-      "title": "Arsenal'in Zaferi, Manzambi & Alysson, Cody Gakpo, Donnarumma'dan Hata | Premier Express #15",
-      "link": "https://www.youtube.com/watch?v=8eGqKXTaynY",
-      "pubDate": "2026-12-22T14:32:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8eGqKXTaynY/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Dluv04OPwtA",
       "title": "AB’yle Made in EU” krizi: Ankara ne karşılık verecek? Savcı İmamoğlu’na 377 yıl istedi.",
       "link": "https://www.youtube.com/watch?v=Dluv04OPwtA",
@@ -670,18 +682,6 @@
       "thumbnail": "https://i.ytimg.com/vi/L-bcPOIKpQA/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "KSg7ZREu5Rk",
-      "title": "Anadolu Efes'ten Kritik Galibiyet, Fenerbahçe Tarfin Zirve Takibini Sürdürdü | Taktik Tahtası #12",
-      "link": "https://www.youtube.com/watch?v=KSg7ZREu5Rk",
-      "pubDate": "2026-12-22T07:00:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KSg7ZREu5Rk/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -2415,18 +2415,6 @@
       "isShort": false
     },
     {
-      "id": "T0Wa2x33x4E",
-      "title": "BİR ARADA YALNIZ | 4 ARALIK'TA SİNEMALARDA!",
-      "link": "https://www.youtube.com/watch?v=T0Wa2x33x4E",
-      "pubDate": "2026-11-23T09:42:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/T0Wa2x33x4E/mqdefault.jpg",
-      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
-      "channelName": "Başka Sinema",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "duS756El1GA",
       "title": "‛Türk’ün marka değerinin en düşük olduğu ülke !",
       "link": "https://www.youtube.com/watch?v=duS756El1GA",
@@ -3688,6 +3676,42 @@
     }
   ],
   "shorts": [
+    {
+      "id": "LjXxTUxziJ4",
+      "title": "NAZİK CANAVAR / GENTLE MONSTER | 1 OCAK'TA SİNEMALARDA!",
+      "link": "https://www.youtube.com/shorts/LjXxTUxziJ4",
+      "pubDate": "2026-12-23T10:19:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/LjXxTUxziJ4/mqdefault.jpg",
+      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
+      "channelName": "Başka Sinema",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "063TwOrW38s",
+      "title": "NAZİK CANAVAR / GENTLE MONSTER | 1 OCAK'TA SİNEMALARDA!",
+      "link": "https://www.youtube.com/shorts/063TwOrW38s",
+      "pubDate": "2026-12-23T10:18:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/063TwOrW38s/mqdefault.jpg",
+      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
+      "channelName": "Başka Sinema",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Cy_UUHnmVXs",
+      "title": "NAZİK CANAVAR / GENTLE MONSTER | 1 OCAK'TA SİNEMALARDA!",
+      "link": "https://www.youtube.com/shorts/Cy_UUHnmVXs",
+      "pubDate": "2026-12-23T10:18:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Cy_UUHnmVXs/mqdefault.jpg",
+      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
+      "channelName": "Başka Sinema",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "L2XG-o4k7GE",
       "title": "Trump: “Erdoğan benim tarafımda ve dolayısıyla İsrail’in de tarafında” #shorts",
@@ -5389,30 +5413,6 @@
       "channelId": "UCJtUOos_MwJa_Ewii-R3cJA",
       "channelName": "Leila Gharani",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "ebhk10oPw6E",
-      "title": "HAYALET ŞARKISI / GHOST SONG | 11 ARALIK'TA SİNEMALARDA!",
-      "link": "https://www.youtube.com/shorts/ebhk10oPw6E",
-      "pubDate": "2026-11-30T08:31:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ebhk10oPw6E/mqdefault.jpg",
-      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
-      "channelName": "Başka Sinema",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "nofM6TOFY9M",
-      "title": "HAYALET ŞARKISI / GHOST SONG | 11 ARALIK'TA SİNEMALARDA!",
-      "link": "https://www.youtube.com/shorts/nofM6TOFY9M",
-      "pubDate": "2026-11-30T08:29:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nofM6TOFY9M/mqdefault.jpg",
-      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
-      "channelName": "Başka Sinema",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
