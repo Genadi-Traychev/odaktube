@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:30:57.111347+00:00",
+  "generatedAt": "2026-12-23T09:30:57.885030+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,30 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "H4Lzo8K5feY",
-      "title": "Hilmi Hacaloğlu - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=H4Lzo8K5feY",
-      "pubDate": "2026-12-23T08:30:56.736393+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/H4Lzo8K5feY/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "4waZgVoq4mk",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=4waZgVoq4mk",
-      "pubDate": "2026-12-23T08:30:55.797170+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4waZgVoq4mk/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "PyW1rZVvhw0",
       "title": "Eski Açık - Canlı Yayın",
@@ -71,6 +47,30 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "4waZgVoq4mk",
+      "title": "Erdoğan AKP Grup Toplantısı'nda konuşuyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=4waZgVoq4mk",
+      "pubDate": "2026-12-23T08:22:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4waZgVoq4mk/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "H4Lzo8K5feY",
+      "title": "Silivri Casusluk Davasından Son Gelişmeler: İmamoğlu ne dedi  Yanardağ tahliye olur mu? #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=H4Lzo8K5feY",
+      "pubDate": "2026-12-23T08:10:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/H4Lzo8K5feY/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -699,18 +699,6 @@
       "isShort": false
     },
     {
-      "id": "_DI2iMu3XJU",
-      "title": "Hedef: Halk destekli BAnayasa!",
-      "link": "https://www.youtube.com/watch?v=_DI2iMu3XJU",
-      "pubDate": "2026-12-22T06:38:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_DI2iMu3XJU/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "AY1xaYdGo-Y",
       "title": "Ons Altının En Büyük Rakibi Amerikan Dolarıdır, Siber Kriz Yaılıyor Noel Tatilleri İptal Oldu",
       "link": "https://www.youtube.com/watch?v=AY1xaYdGo-Y",
@@ -1091,18 +1079,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "XoJMhYwiNXk",
-      "title": "Bir Fatih Bir Atatürk. BAŞKA DEHA GELMEMİŞ | Deniz Zeyrek - Celal Şengör - Bülent Özükan",
-      "link": "https://www.youtube.com/watch?v=XoJMhYwiNXk",
-      "pubDate": "2026-12-20T14:00:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XoJMhYwiNXk/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3725,6 +3701,42 @@
   ],
   "shorts": [
     {
+      "id": "6PUPE41rqZI",
+      "title": "Zenginler ve Yoksullar | Deniz Zeyrek",
+      "link": "https://www.youtube.com/shorts/6PUPE41rqZI",
+      "pubDate": "2026-12-23T09:09:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6PUPE41rqZI/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "RolqPsSjehU",
+      "title": "Türchen 23: Silvester | Learn German",
+      "link": "https://www.youtube.com/shorts/RolqPsSjehU",
+      "pubDate": "2026-12-23T09:00:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/RolqPsSjehU/mqdefault.jpg",
+      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
+      "channelName": "Learn German",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "y4ICRmzReJg",
+      "title": "Yaşadığımız her şeyin tek suçlusu var!",
+      "link": "https://www.youtube.com/shorts/y4ICRmzReJg",
+      "pubDate": "2026-12-23T08:48:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/y4ICRmzReJg/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "tc37oIaHu8E",
       "title": "Galatasaray'ın Alanyaspor'a Attığı Golün Analizi #shorts #beinteknik",
       "link": "https://www.youtube.com/shorts/tc37oIaHu8E",
@@ -5041,18 +5053,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Cqs-4GSB-Vw",
-      "title": "Türchen 16: Der Weihnachtsbaum | Learn German",
-      "link": "https://www.youtube.com/shorts/Cqs-4GSB-Vw",
-      "pubDate": "2026-12-16T09:00:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Cqs-4GSB-Vw/mqdefault.jpg",
-      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
-      "channelName": "Learn German",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
