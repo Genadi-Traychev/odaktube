@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:01:07.357219+00:00",
+  "generatedAt": "2026-12-23T21:19:12.618649+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "PyW1rZVvhw0",
+      "title": "GALATASARAY vs MUŞ SPOR MAÇ SONU | Eski Açık",
+      "link": "https://www.youtube.com/watch?v=PyW1rZVvhw0",
+      "pubDate": "2026-12-23T21:11:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PyW1rZVvhw0/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "OE2rcEE7_Pk",
       "title": "GALATASARAY - MUŞ SPOR MAÇ SONU CANLI YAYIN I ORHAN ULUCA",
@@ -357,18 +369,6 @@
       "thumbnail": "https://i.ytimg.com/vi/wvo81D_quHM/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "PyW1rZVvhw0",
-      "title": "GALATASARAY vs MUŞ SPOR MAÇ SONU | Eski Açık",
-      "link": "https://www.youtube.com/watch?v=PyW1rZVvhw0",
-      "pubDate": "2026-12-23T07:57:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PyW1rZVvhw0/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
       "category": "Spor",
       "isLive": false,
       "isShort": false
