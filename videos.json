@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:50:49.888957+00:00",
+  "generatedAt": "2026-12-23T08:01:09.443038+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "PyW1rZVvhw0",
+      "title": "Eski Açık - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=PyW1rZVvhw0",
+      "pubDate": "2026-12-23T08:01:08.192465+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PyW1rZVvhw0/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "lovhLTYhfGs",
       "title": "Peki - Canlı Yayın",
@@ -27,6 +39,54 @@
   ],
   "videos": [
     {
+      "id": "POIgV-87UII",
+      "title": "\"İLK YARI TAM İSTEDİĞİ GİBİ\" | Beşiktaş Fuzul 71-90 Fenerbahçe Tarfin, Shields, Juzang, Saras, THT",
+      "link": "https://www.youtube.com/watch?v=POIgV-87UII",
+      "pubDate": "2026-12-23T07:52:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/POIgV-87UII/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "VHbMcJJSIvE",
+      "title": "23 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
+      "link": "https://www.youtube.com/watch?v=VHbMcJJSIvE",
+      "pubDate": "2026-12-23T07:39:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VHbMcJJSIvE/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "0W9z8vq3gr4",
+      "title": "Müsavat Dervişoğlu, İYİ Parti Grup Toplantısı'nda konuşuyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=0W9z8vq3gr4",
+      "pubDate": "2026-12-23T07:27:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0W9z8vq3gr4/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "tHGePx-JOUo",
+      "title": "Casusluk davasında dördüncü celse başladı! | Medyascope ekibi Silivri'den aktarıyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=tHGePx-JOUo",
+      "pubDate": "2026-12-23T07:21:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tHGePx-JOUo/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "PfX5ecpW1tY",
       "title": "Altında Gerçekten 220 Milyar Dolar mı Kaybettik? 🔴 CANLI",
       "link": "https://www.youtube.com/watch?v=PfX5ecpW1tY",
@@ -35,6 +95,18 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "cv6PLl2VZ4Y",
+      "title": "4 aç birleşirse 1 yoksul ediyor artık!",
+      "link": "https://www.youtube.com/watch?v=cv6PLl2VZ4Y",
+      "pubDate": "2026-12-23T06:31:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/cv6PLl2VZ4Y/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -152,18 +224,6 @@
       "link": "https://www.youtube.com/watch?v=H2DEOlS-PWM",
       "pubDate": "2026-12-22T23:35:46+00:00",
       "thumbnail": "https://i.ytimg.com/vi/H2DEOlS-PWM/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "3rYJ8ku3Qq8",
-      "title": "Özgür Özel, YENİ Parti Grup Toplantısı'nda konuşuyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=3rYJ8ku3Qq8",
-      "pubDate": "2026-12-22T22:58:44+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3rYJ8ku3Qq8/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -555,18 +615,6 @@
       "isShort": false
     },
     {
-      "id": "POIgV-87UII",
-      "title": "\"İLK YARI TAM İSTEDİĞİ GİBİ\" | Beşiktaş Fuzul 71-90 Fenerbahçe Tarfin, Shields, Juzang, Saras, THT",
-      "link": "https://www.youtube.com/watch?v=POIgV-87UII",
-      "pubDate": "2026-12-22T09:01:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/POIgV-87UII/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "A9noqh-PIso",
       "title": "Beşiktaş 3-0 Rizespor, Fırtına 90+5'te Yıkıldı, Sane Çıkmazı, En İyi 11, Orban | Adrese Teslim #16",
       "link": "https://www.youtube.com/watch?v=A9noqh-PIso",
@@ -671,18 +719,6 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "cjD7unQ1ueg",
-      "title": "Beşiktaş'ta Italiano Farkı, Batrakov Etkisi, Fenerbahçe'de 3-5-2 Tercihi, Trabzonspor'un Aldığı Risk",
-      "link": "https://www.youtube.com/watch?v=cjD7unQ1ueg",
-      "pubDate": "2026-12-22T04:00:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/cjD7unQ1ueg/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -886,18 +922,6 @@
       "thumbnail": "https://i.ytimg.com/vi/_T611PUYM-g/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "nzanbIPCDig",
-      "title": "21 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
-      "link": "https://www.youtube.com/watch?v=nzanbIPCDig",
-      "pubDate": "2026-12-21T07:46:48+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nzanbIPCDig/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1799,18 +1823,6 @@
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "fuFLwUHaMK8",
-      "title": "2026: Yapay Zekanın Ergenlik Yılı / Prof. Dr. Sinan Alper & İlkan Dalkuç / Biz Ne Yaşıyoruz? #37",
-      "link": "https://www.youtube.com/watch?v=fuFLwUHaMK8",
-      "pubDate": "2026-12-15T21:06:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fuFLwUHaMK8/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3701,6 +3713,18 @@
   ],
   "shorts": [
     {
+      "id": "tc37oIaHu8E",
+      "title": "Galatasaray'ın Alanyaspor'a Attığı Golün Analizi #shorts #beinteknik",
+      "link": "https://www.youtube.com/shorts/tc37oIaHu8E",
+      "pubDate": "2026-12-23T06:37:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tc37oIaHu8E/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "Bz2hMvTZOWk",
       "title": "2027 asgari ücret belli oldu: Yüzde 30 zamla 36 bin 521 TL! #shorts",
       "link": "https://www.youtube.com/shorts/Bz2hMvTZOWk",
@@ -3733,18 +3757,6 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "PSYwznsQc7c",
-      "title": "Milletvekillerinin verileri risk altında mı? Turhan Çömez iddiaları anlattı #shorts",
-      "link": "https://www.youtube.com/shorts/PSYwznsQc7c",
-      "pubDate": "2026-12-22T19:15:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PSYwznsQc7c/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4337,18 +4349,6 @@
       "isShort": true
     },
     {
-      "id": "rrHSP4QJgX4",
-      "title": "Anayasa uygulanmazsa hiçbirimiz güvende olamayız!",
-      "link": "https://www.youtube.com/shorts/rrHSP4QJgX4",
-      "pubDate": "2026-12-21T11:30:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/rrHSP4QJgX4/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "YPa4CzeDhlo",
       "title": "Demir Leydi Neslihan Demir'den genç voleybolculara taktikler!",
       "link": "https://www.youtube.com/shorts/YPa4CzeDhlo",
@@ -4657,18 +4657,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "XgalU6mLxLE",
-      "title": "“Şampiyonlar Ligi’nde ilk 8’de güçlendirme yapacağın yerlerden biri stoper rotasyonu olmalı!”",
-      "link": "https://www.youtube.com/shorts/XgalU6mLxLE",
-      "pubDate": "2026-12-19T12:00:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XgalU6mLxLE/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
