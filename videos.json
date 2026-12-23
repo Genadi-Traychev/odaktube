@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:31:04.811083+00:00",
+  "generatedAt": "2026-12-23T14:01:11.153156+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "hTD-wEtMZXg",
+      "title": "Saha İçi - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=hTD-wEtMZXg",
+      "pubDate": "2026-12-23T14:01:10.403330+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hTD-wEtMZXg/mqdefault.jpg",
+      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
+      "channelName": "Saha İçi",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "96GMy2TAhKI",
       "title": "İnan Demirel - Canlı Yayın",
@@ -1935,18 +1947,6 @@
       "isShort": false
     },
     {
-      "id": "J5UyFvW2M-k",
-      "title": "EYÜPSPOR - GALATASARAY MAÇ SONU | AEK Maçı, Sonrasındaki Olaylar, Transfer Nasıl Olmalı?",
-      "link": "https://www.youtube.com/watch?v=J5UyFvW2M-k",
-      "pubDate": "2026-12-13T18:01:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/J5UyFvW2M-k/mqdefault.jpg",
-      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
-      "channelName": "Saha İçi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "kuo1xwwkL6g",
       "title": "Broken Beats & Afro-Latin Flavours with Pladedamen",
       "link": "https://www.youtube.com/watch?v=kuo1xwwkL6g",
@@ -3641,6 +3641,42 @@
   ],
   "shorts": [
     {
+      "id": "l5iHsgESU3M",
+      "title": "Teke Gibi Kokan Ergenler! #shorts #kuklakabare #dayı",
+      "link": "https://www.youtube.com/shorts/l5iHsgESU3M",
+      "pubDate": "2026-12-23T14:00:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/l5iHsgESU3M/mqdefault.jpg",
+      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
+      "channelName": "Kukla Kabare",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "m_u5HWiZGlg",
+      "title": "TFF başkanından Kurtlar Vadisi’nden çıkma bir açıklama geldi.  #shorts",
+      "link": "https://www.youtube.com/shorts/m_u5HWiZGlg",
+      "pubDate": "2026-12-23T14:00:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/m_u5HWiZGlg/mqdefault.jpg",
+      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
+      "channelName": "Mert Aydın Spor TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "KcVenJTiuLc",
+      "title": "Çok iyi taktikmiş, denemem lazım.",
+      "link": "https://www.youtube.com/shorts/KcVenJTiuLc",
+      "pubDate": "2026-12-23T13:45:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KcVenJTiuLc/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "gcDwsUgNsDI",
       "title": "Adı Casusluk Davası ama kime, neye, neyle... belli değil!",
       "link": "https://www.youtube.com/shorts/gcDwsUgNsDI",
@@ -3870,7 +3906,7 @@
     },
     {
       "id": "tc37oIaHu8E",
-      "title": "Galatasaray'ın Alanyaspor'a Attığı Golün Analizi #shorts #beinteknik",
+      "title": "🟡🔴 Lucas Torreira'nın golünde Galatasaray'ın hareketliliği #shorts #beinteknik",
       "link": "https://www.youtube.com/shorts/tc37oIaHu8E",
       "pubDate": "2026-12-23T06:37:35+00:00",
       "thumbnail": "https://i.ytimg.com/vi/tc37oIaHu8E/mqdefault.jpg",
@@ -4757,18 +4793,6 @@
       "isShort": true
     },
     {
-      "id": "57SsP3gYaTw",
-      "title": "Hikayemi beğenmeyen arkadaşlarımı darlayışım.",
-      "link": "https://www.youtube.com/shorts/57SsP3gYaTw",
-      "pubDate": "2026-12-19T11:30:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/57SsP3gYaTw/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "_WcK5Lr-Ki4",
       "title": "🎙️ “Antrenörlerin Bir Şeyleri Farklı Göstermesine Bayılıyorum.”",
       "link": "https://www.youtube.com/shorts/_WcK5Lr-Ki4",
@@ -5137,30 +5161,6 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "imzfr6H_M20",
-      "title": "Particilik Dayı'nın İşi! #shorts #kuklakabare #dayı",
-      "link": "https://www.youtube.com/shorts/imzfr6H_M20",
-      "pubDate": "2026-12-15T14:00:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/imzfr6H_M20/mqdefault.jpg",
-      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
-      "channelName": "Kukla Kabare",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "oRowFm5QsRo",
-      "title": "Kıvılcımı Kante yaktı. #shorts",
-      "link": "https://www.youtube.com/shorts/oRowFm5QsRo",
-      "pubDate": "2026-12-15T11:00:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/oRowFm5QsRo/mqdefault.jpg",
-      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
-      "channelName": "Mert Aydın Spor TV",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
