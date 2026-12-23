@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:21:46.528266+00:00",
+  "generatedAt": "2026-12-23T02:01:04.859307+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,30 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "g3zRERef0Cg",
+      "title": "Özel ve Kılıçdaroğlu'nun Güneydoğu ziyaretleri | Ruşen Çakır uzman konuklar ile yorumluyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=g3zRERef0Cg",
+      "pubDate": "2026-12-23T01:51:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/g3zRERef0Cg/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "KKsNg4SyxjE",
+      "title": "Özel ve Kılıçdaroğlu'nun Güneydoğu ziyaretleri | Uzman konuklar ile ortak yayın",
+      "link": "https://www.youtube.com/watch?v=KKsNg4SyxjE",
+      "pubDate": "2026-12-23T01:51:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KKsNg4SyxjE/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "LO3xHc9gcFE",
       "title": "TFF'de olağanüstü toplantı: Türkiye Futbol Federasyonu açıklama yapıyor #CANLI",
@@ -178,18 +202,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "whgHQ1t_PgE",
-      "title": "Meclis'in SMS sistemi kime emanet? Turhan Çömez'den Jet SMS ve Biotekno iddiaları | Netizen",
-      "link": "https://www.youtube.com/watch?v=whgHQ1t_PgE",
-      "pubDate": "2026-12-22T17:00:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/whgHQ1t_PgE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -525,18 +537,6 @@
       "thumbnail": "https://i.ytimg.com/vi/l7Zd-uDtSx0/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "KKsNg4SyxjE",
-      "title": "Özel ve Kılıçdaroğlu'nun Güneydoğu ziyaretleri | Uzman konuklar ile ortak yayın",
-      "link": "https://www.youtube.com/watch?v=KKsNg4SyxjE",
-      "pubDate": "2026-12-22T07:24:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KKsNg4SyxjE/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
