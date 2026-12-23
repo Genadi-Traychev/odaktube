@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:30:58.103550+00:00",
+  "generatedAt": "2026-12-23T06:01:10.923740+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,7 +11,20 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "PfX5ecpW1tY",
+      "title": "Kayıt Dışı İktisat - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=PfX5ecpW1tY",
+      "pubDate": "2026-12-23T06:01:08.583955+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PfX5ecpW1tY/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
     {
       "id": "A0cYfOv44M8",
@@ -4572,18 +4585,6 @@
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "TKiBZBV9uJQ",
-      "title": "2.230 € İndirim Yapınca Nasıl 729 € Daha Fazla Kazanırsınız? #shorts",
-      "link": "https://www.youtube.com/shorts/TKiBZBV9uJQ",
-      "pubDate": "2026-12-19T17:30:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TKiBZBV9uJQ/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
