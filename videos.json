@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:01:07.318824+00:00",
+  "generatedAt": "2026-12-23T18:31:00.722039+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "62qBWe_8PG0",
-      "title": "Daktilo1984 - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=62qBWe_8PG0",
-      "pubDate": "2026-12-23T15:01:08.189164+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/62qBWe_8PG0/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "hTD-wEtMZXg",
       "title": "Saha İçi - Canlı Yayın",
@@ -62,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "wIYzfGPiKp8",
+      "title": "Neden bu kadar kaygılı, yalnız ve mutsuzuz? Toplum hastalanıyor mu? | Yeni Arayış",
+      "link": "https://www.youtube.com/watch?v=wIYzfGPiKp8",
+      "pubDate": "2026-12-23T18:00:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wIYzfGPiKp8/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "-EbL4E9Kpf0",
       "title": "Yavru Kurtlarım - Hababam Sınıfı Tatilde",
@@ -203,6 +203,18 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "62qBWe_8PG0",
+      "title": "Made in Europe ve Türk Sanayisi | Çiğdem Nas, Can Selçuki | Özel Yayın",
+      "link": "https://www.youtube.com/watch?v=62qBWe_8PG0",
+      "pubDate": "2026-12-23T14:51:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/62qBWe_8PG0/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3937,18 +3949,6 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "INwJgk1zfSc",
-      "title": "Erdoğan, İmamoğlu’nun diplomasını hedef aldı: “Tezgahtan paketleyip kargoyla göndermişler” #shorts",
-      "link": "https://www.youtube.com/shorts/INwJgk1zfSc",
-      "pubDate": "2026-12-23T11:15:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/INwJgk1zfSc/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
