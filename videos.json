@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:01:13.239441+00:00",
+  "generatedAt": "2026-12-23T00:01:17.179361+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,30 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "8f4rmy6qz8Y",
+      "title": "ŞAMPİYONLUK YARIŞI KIZIŞIYOR! | Devre Arasında Transferler Nasıl Olmalı?",
+      "link": "https://www.youtube.com/watch?v=8f4rmy6qz8Y",
+      "pubDate": "2026-12-22T23:40:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8f4rmy6qz8Y/mqdefault.jpg",
+      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
+      "channelName": "Saha İçi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "H2DEOlS-PWM",
+      "title": "Kemal Kılıçdaroğlu, CHP Grup Toplantısı'nda konuşuyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=H2DEOlS-PWM",
+      "pubDate": "2026-12-22T23:35:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/H2DEOlS-PWM/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "3rYJ8ku3Qq8",
       "title": "Özgür Özel, YENİ Parti Grup Toplantısı'nda konuşuyor #CANLI",
@@ -422,18 +446,6 @@
       "isShort": false
     },
     {
-      "id": "HlANohTMa_s",
-      "title": "TBMM Genel Kurul'u gündemindeki konuları görüşmek üzere toplandı #CANLI",
-      "link": "https://www.youtube.com/watch?v=HlANohTMa_s",
-      "pubDate": "2026-12-22T12:07:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HlANohTMa_s/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "ySRGYOjWSVw",
       "title": "Beşiktaş 2-3 VakıfBank, Fenerbahçe Sürprizi, Eczacı Reaksiyonu, THY’de Net Oyun | Voleybol Nesli #11",
       "link": "https://www.youtube.com/watch?v=ySRGYOjWSVw",
@@ -454,18 +466,6 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "8f4rmy6qz8Y",
-      "title": "ŞAMPİYONLUK YARIŞI KIZIŞIYOR! | Devre Arasında Transferler Nasıl Olmalı?",
-      "link": "https://www.youtube.com/watch?v=8f4rmy6qz8Y",
-      "pubDate": "2026-12-22T10:32:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8f4rmy6qz8Y/mqdefault.jpg",
-      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
-      "channelName": "Saha İçi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
