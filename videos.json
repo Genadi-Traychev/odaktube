@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:31:01.392180+00:00",
+  "generatedAt": "2026-12-23T12:01:16.339282+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "yVQFZMZXD4M",
+      "title": "Rusen Cakir medyascope - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=yVQFZMZXD4M",
+      "pubDate": "2026-12-23T12:01:15.464371+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/yVQFZMZXD4M/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "PyW1rZVvhw0",
       "title": "Eski Açık - Canlı Yayın",
@@ -26,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "zZMFxRss0nA",
+      "title": "Tarladan Sofraya - Yemek, Kültür ve Siyaset Söyleşileri",
+      "link": "https://www.youtube.com/watch?v=zZMFxRss0nA",
+      "pubDate": "2026-12-23T11:56:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/zZMFxRss0nA/mqdefault.jpg",
+      "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
+      "channelName": "Istanbul Policy Center",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "kKn2OpItBh4",
       "title": "25 YEARS PLANETA TV * 25 години ПЛАНЕТА ТВ I spot 2026",
@@ -711,18 +735,6 @@
       "isShort": false
     },
     {
-      "id": "iTav6ZYvVWE",
-      "title": "Kemal Kılıçdaroğlu'nu kim meşrulaştırıyor?",
-      "link": "https://www.youtube.com/watch?v=iTav6ZYvVWE",
-      "pubDate": "2026-12-22T04:30:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/iTav6ZYvVWE/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "D6ujJG8iMcg",
       "title": "Doğalgaz faturalarıyla ilgili skandal açıklama! Kombi Gelir Düzeyi Seçiyor mu? | Deniz Zeyrek",
       "link": "https://www.youtube.com/watch?v=D6ujJG8iMcg",
@@ -935,18 +947,6 @@
       "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
       "channelName": "Başka Sinema",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "uofTPpCG3aU",
-      "title": "Dolar ve Gram Altın Kaç TL Olursa Mevduatı Geçer?",
-      "link": "https://www.youtube.com/watch?v=uofTPpCG3aU",
-      "pubDate": "2026-12-21T07:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uofTPpCG3aU/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -3665,6 +3665,30 @@
   ],
   "shorts": [
     {
+      "id": "R6OcRVoVuH8",
+      "title": "Halk Isınamazken 1.100 Odalı Saray Yükseliyordu",
+      "link": "https://www.youtube.com/shorts/R6OcRVoVuH8",
+      "pubDate": "2026-12-23T12:00:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/R6OcRVoVuH8/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "UfnQ27HBrts",
+      "title": "Şansal Büyüka: ''Seçilirse yürekten kutlayacağım.''",
+      "link": "https://www.youtube.com/shorts/UfnQ27HBrts",
+      "pubDate": "2026-12-23T11:45:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UfnQ27HBrts/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "INwJgk1zfSc",
       "title": "Erdoğan, İmamoğlu’nun diplomasını hedef aldı: “Tezgahtan paketleyip kargoyla göndermişler” #shorts",
       "link": "https://www.youtube.com/shorts/INwJgk1zfSc",
@@ -4165,18 +4189,6 @@
       "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
       "channelName": "Learn German",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "hSNd_JDD3Ww",
-      "title": "Şansal Büyüka: ''Cebinizi ve transflerinizi hazırlayın.''",
-      "link": "https://www.youtube.com/shorts/hSNd_JDD3Ww",
-      "pubDate": "2026-12-22T08:07:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hSNd_JDD3Ww/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -4685,18 +4697,6 @@
       "isShort": true
     },
     {
-      "id": "Zhdl9cWfs34",
-      "title": "Kalbim mi daha çok kırıldı hayallerim mi bilemiyorum…",
-      "link": "https://www.youtube.com/shorts/Zhdl9cWfs34",
-      "pubDate": "2026-12-19T13:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Zhdl9cWfs34/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "D2JQMdlqzbo",
       "title": "“Eğer Sane’den çıkarsan oraya alacağın adam kulübeden girip can suyu olacak biri olmalı!”",
       "link": "https://www.youtube.com/shorts/D2JQMdlqzbo",
@@ -4705,6 +4705,18 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Zhdl9cWfs34",
+      "title": "Kalbim mi daha çok kırıldı hayallerim mi bilemiyorum…",
+      "link": "https://www.youtube.com/shorts/Zhdl9cWfs34",
+      "pubDate": "2026-12-19T13:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Zhdl9cWfs34/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
@@ -5362,18 +5374,6 @@
       "link": "https://www.youtube.com/shorts/g8Gt0EN3yxs",
       "pubDate": "2026-12-04T12:34:24+00:00",
       "thumbnail": "https://i.ytimg.com/vi/g8Gt0EN3yxs/mqdefault.jpg",
-      "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
-      "channelName": "Istanbul Policy Center",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "4bVqoOjuyOM",
-      "title": "COP31'de başkanlıklar sivil toplumla nasıl çalıştı? | Ümit Şahin",
-      "link": "https://www.youtube.com/shorts/4bVqoOjuyOM",
-      "pubDate": "2026-12-03T14:37:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4bVqoOjuyOM/mqdefault.jpg",
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
       "category": "Siyaset/Gündem",
