@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T09:31:00.390867+00:00",
+  "generatedAt": "2026-12-24T10:01:07.136425+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,13 +11,26 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "balTQLlW7W0",
+      "title": "Sports Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=balTQLlW7W0",
+      "pubDate": "2026-12-24T10:01:06.738651+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/balTQLlW7W0/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
     {
       "id": "kij9GlwVWpk",
       "title": "Gazetecileri hedef almıştı: TGS, Emrullah Turanlı'yı protesto ediyor #CANLI",
       "link": "https://www.youtube.com/watch?v=kij9GlwVWpk",
-      "pubDate": "2026-12-24T09:17:18+00:00",
+      "pubDate": "2026-12-24T09:55:43+00:00",
       "thumbnail": "https://i.ytimg.com/vi/kij9GlwVWpk/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
@@ -706,18 +719,6 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "40-fe3r4-AM",
-      "title": "\"BENCE ADAY OLAMAYACAK\" | TFF, İbrahim Hacıosmanoğlu, MHK, Dursun Özbek, Aziz Yıldırım, 4 Büyükler",
-      "link": "https://www.youtube.com/watch?v=40-fe3r4-AM",
-      "pubDate": "2026-12-22T16:38:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/40-fe3r4-AM/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
