@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T23:01:06.565219+00:00",
+  "generatedAt": "2026-12-24T01:30:53.925415+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "lovhLTYhfGs",
+      "title": "Cem Onat Kat & Nurullah Aydın & Mr. Can / Tattoo Studio Live #14",
+      "link": "https://www.youtube.com/watch?v=lovhLTYhfGs",
+      "pubDate": "2026-12-24T01:07:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lovhLTYhfGs/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "hTD-wEtMZXg",
       "title": "GALATASARAY - MUŞSPOR MAÇ SONU! | Oyuncuların Performansları Nasıldı?",
@@ -442,18 +454,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "lovhLTYhfGs",
-      "title": "Cem Onat Kat & Nurullah Aydın & Mr. Can / Tattoo Studio Live #14",
-      "link": "https://www.youtube.com/watch?v=lovhLTYhfGs",
-      "pubDate": "2026-12-23T06:54:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lovhLTYhfGs/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
