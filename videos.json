@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:31:03.758753+00:00",
+  "generatedAt": "2026-12-24T19:01:28.321724+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "exWE6aSI6uc",
+      "title": "Sabahattin Ali | Kuyucaklı Yusuf  | Cumhuriyet’in Edebiyatı #17",
+      "link": "https://www.youtube.com/watch?v=exWE6aSI6uc",
+      "pubDate": "2026-12-24T19:00:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/exWE6aSI6uc/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "TiHR0AnP-AQ",
+      "title": "Trabzonspor'un Yeni Transferi Richarlison'un Golleri! | İngiltere Premier League 2025/2026",
+      "link": "https://www.youtube.com/watch?v=TiHR0AnP-AQ",
+      "pubDate": "2026-12-24T18:22:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TiHR0AnP-AQ/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ZKtpf1azR14",
+      "title": "Mercedes C400 AMG İncelemesi | beIN GARAJ",
+      "link": "https://www.youtube.com/watch?v=ZKtpf1azR14",
+      "pubDate": "2026-12-24T18:21:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZKtpf1azR14/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "SU77vQzXrOU",
       "title": "Avrupa'da Salgın Alarmı! Almanya’da Bir Haftada 8,5 Milyon Hasta... I 24 Aralık 2026",
@@ -551,18 +587,6 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "_uZEUKSrzAc",
-      "title": "Samsunspor - Gaziantep FK | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=_uZEUKSrzAc",
-      "pubDate": "2026-12-23T15:00:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_uZEUKSrzAc/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1443,18 +1467,6 @@
       "isShort": false
     },
     {
-      "id": "NMXL6MsC_xg",
-      "title": "GALATASARAY vs ALANYASPOR MAÇ ÖNÜ | Eski Açık",
-      "link": "https://www.youtube.com/watch?v=NMXL6MsC_xg",
-      "pubDate": "2026-12-19T16:02:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NMXL6MsC_xg/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "6p_yf-o-C_I",
       "title": "GALATASARAY - ALANYASPOR MAÇ ÖNÜ CANLI YAYIN I ORHAN ULUCA",
       "link": "https://www.youtube.com/watch?v=6p_yf-o-C_I",
@@ -2086,18 +2098,6 @@
       "thumbnail": "https://i.ytimg.com/vi/rWpFd672gDc/mqdefault.jpg",
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "dXBTToA_Jus",
-      "title": "İran-ABD Savaşında Nerede Kalmıştık? | Reza Talebi | Özel Yayın",
-      "link": "https://www.youtube.com/watch?v=dXBTToA_Jus",
-      "pubDate": "2026-12-11T07:09:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dXBTToA_Jus/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3629,6 +3629,30 @@
   ],
   "shorts": [
     {
+      "id": "MdFL2-XGCd8",
+      "title": "\"Hepimiz çıkalım diyelim ki tamam sensin.\"",
+      "link": "https://www.youtube.com/shorts/MdFL2-XGCd8",
+      "pubDate": "2026-12-24T19:00:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MdFL2-XGCd8/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "q9l-aLTOho8",
+      "title": "Yapay Zekâ İşinizi Yapabilir mi? 4 Soruda Test Edin",
+      "link": "https://www.youtube.com/shorts/q9l-aLTOho8",
+      "pubDate": "2026-12-24T18:45:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/q9l-aLTOho8/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "QI3ydn8mKTg",
       "title": "Meclis’in SMS ihalesinde soru işaretleri: Turhan Çömez açıkladı #shorts",
       "link": "https://www.youtube.com/shorts/QI3ydn8mKTg",
@@ -4157,18 +4181,6 @@
       "isShort": true
     },
     {
-      "id": "1diZvs50hKE",
-      "title": "🦅 Dusan Vlahovic, rekorlarına devam ediyor #İstatistikBankası",
-      "link": "https://www.youtube.com/shorts/1diZvs50hKE",
-      "pubDate": "2026-12-23T12:43:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1diZvs50hKE/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "R6OcRVoVuH8",
       "title": "Halk Isınamazken 1.100 Odalı Saray Yükseliyordu",
       "link": "https://www.youtube.com/shorts/R6OcRVoVuH8",
@@ -4285,18 +4297,6 @@
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "aCDUNk9Q7B0",
-      "title": "Aynı Ekmeğe Aynı Vergiyi Ödemek Adil mi?",
-      "link": "https://www.youtube.com/shorts/aCDUNk9Q7B0",
-      "pubDate": "2026-12-23T04:00:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/aCDUNk9Q7B0/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
