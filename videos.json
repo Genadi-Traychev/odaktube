@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:01:08.991252+00:00",
+  "generatedAt": "2026-12-24T15:31:18.794280+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -27,6 +27,54 @@
   ],
   "videos": [
     {
+      "id": "t44q01hn1hY",
+      "title": "Mahkemelere Kim Karışabiliyor, Kim Karışamıyor? | Asıl Mesele",
+      "link": "https://www.youtube.com/watch?v=t44q01hn1hY",
+      "pubDate": "2026-12-24T15:09:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/t44q01hn1hY/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "8CPmthxZ7N8",
+      "title": "''GOLLERİNE SEVİNDİĞİME PİŞMANIM'' | Galatasaray Tutkusu, Survivor, İcardi, Melo, İlişki Kriterleri",
+      "link": "https://www.youtube.com/watch?v=8CPmthxZ7N8",
+      "pubDate": "2026-12-24T15:02:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8CPmthxZ7N8/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "0m1DYUnmh7E",
+      "title": "Türkiye'den bakınca Ahmed eş-Şara'nın 2 yıllık bilançosu | Sedat Ergin anlatıyor",
+      "link": "https://www.youtube.com/watch?v=0m1DYUnmh7E",
+      "pubDate": "2026-12-24T15:00:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0m1DYUnmh7E/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Vgq2LaOCT_M",
+      "title": "Sedat Ergin ile söyleşi: Türkiye'den bakınca Ahmed eş-Şara'nın iki yılının bilançosu",
+      "link": "https://www.youtube.com/watch?v=Vgq2LaOCT_M",
+      "pubDate": "2026-12-24T15:00:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Vgq2LaOCT_M/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "avZYab7bfl4",
       "title": "Yapay Zekâ Önce Hangi Meslekleri Etkileyecek? İşinizi 4 Soruda Test Edin",
       "link": "https://www.youtube.com/watch?v=avZYab7bfl4",
@@ -35,18 +83,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "t44q01hn1hY",
-      "title": "Mahkemelere Kim Karışabiliyor, Yeniden Refah Partisi'nde Dayak İddiaları | Asıl Mesele",
-      "link": "https://www.youtube.com/watch?v=t44q01hn1hY",
-      "pubDate": "2026-12-24T14:12:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/t44q01hn1hY/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -291,18 +327,6 @@
       "isShort": false
     },
     {
-      "id": "4waZgVoq4mk",
-      "title": "Erdoğan AKP Grup Toplantısı'nda konuşuyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=4waZgVoq4mk",
-      "pubDate": "2026-12-23T22:08:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4waZgVoq4mk/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "-wmn0drxGgs",
       "title": "NEW RELEASE RADAR #46 | Best New Synthwave, Synth-Pop & Electronic Music",
       "link": "https://www.youtube.com/watch?v=-wmn0drxGgs",
@@ -347,18 +371,6 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "0W9z8vq3gr4",
-      "title": "Müsavat Dervişoğlu, İYİ Parti Grup Toplantısı'nda konuşuyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=0W9z8vq3gr4",
-      "pubDate": "2026-12-23T20:32:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0W9z8vq3gr4/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -598,18 +610,6 @@
       "thumbnail": "https://i.ytimg.com/vi/VeT6YXEfh7I/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "POIgV-87UII",
-      "title": "\"İLK YARI TAM İSTEDİĞİ GİBİ\" | Beşiktaş Fuzul 71-90 Fenerbahçe Tarfin, Shields, Juzang, Saras, THT",
-      "link": "https://www.youtube.com/watch?v=POIgV-87UII",
-      "pubDate": "2026-12-23T07:52:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/POIgV-87UII/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -860,18 +860,6 @@
       "link": "https://www.youtube.com/watch?v=M9TNhSWtni8",
       "pubDate": "2026-12-22T15:25:39+00:00",
       "thumbnail": "https://i.ytimg.com/vi/M9TNhSWtni8/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "8z-d6g-61p0",
-      "title": "İrfan Aktan: \"Kılıçdaroğlu'nun Kürtlere ciddi bir özür borcu var\"",
-      "link": "https://www.youtube.com/watch?v=8z-d6g-61p0",
-      "pubDate": "2026-12-22T15:25:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8z-d6g-61p0/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
@@ -3629,6 +3617,30 @@
   ],
   "shorts": [
     {
+      "id": "_BMU-bY4W_c",
+      "title": "Şule Özsoy Boyunsuz'dan CHP yorumu: \"Majestelerinin muhalefeti\" #shorts",
+      "link": "https://www.youtube.com/shorts/_BMU-bY4W_c",
+      "pubDate": "2026-12-24T15:15:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_BMU-bY4W_c/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "DHRmOKNsM-k",
+      "title": "Gözyaşım pıt.",
+      "link": "https://www.youtube.com/shorts/DHRmOKNsM-k",
+      "pubDate": "2026-12-24T15:00:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DHRmOKNsM-k/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "BxHAkjctITg",
       "title": "Maçlarda trafik oluyor diyenler AVM yapıldığında ne diyecek? #shorts",
       "link": "https://www.youtube.com/shorts/BxHAkjctITg",
@@ -4573,18 +4585,6 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "3Suc5JGjAqw",
-      "title": "Ekran neden buğulandı anlayan var mı? 🥲",
-      "link": "https://www.youtube.com/shorts/3Suc5JGjAqw",
-      "pubDate": "2026-12-21T12:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3Suc5JGjAqw/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
