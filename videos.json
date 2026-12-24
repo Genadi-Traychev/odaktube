@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:30:59.178391+00:00",
+  "generatedAt": "2026-12-24T14:01:09.179943+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -536,18 +536,6 @@
       "link": "https://www.youtube.com/watch?v=VeT6YXEfh7I",
       "pubDate": "2026-12-23T09:46:20+00:00",
       "thumbnail": "https://i.ytimg.com/vi/VeT6YXEfh7I/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "wvo81D_quHM",
-      "title": "Sporting CP - Estoril | 15. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
-      "link": "https://www.youtube.com/watch?v=wvo81D_quHM",
-      "pubDate": "2026-12-23T08:29:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wvo81D_quHM/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -1511,18 +1499,6 @@
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "GXAh8hI02IY",
-      "title": "Kral çıplak! Nafile şampiyonluk hesaplarına son! #fenerbahce",
-      "link": "https://www.youtube.com/watch?v=GXAh8hI02IY",
-      "pubDate": "2026-12-18T20:27:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GXAh8hI02IY/mqdefault.jpg",
-      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
-      "channelName": "Mert Aydın Spor TV",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3604,6 +3580,30 @@
     }
   ],
   "shorts": [
+    {
+      "id": "BxHAkjctITg",
+      "title": "Maçlarda trafik oluyor diyenler AVM yapıldığında ne diyecek? #shorts",
+      "link": "https://www.youtube.com/shorts/BxHAkjctITg",
+      "pubDate": "2026-12-24T14:00:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/BxHAkjctITg/mqdefault.jpg",
+      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
+      "channelName": "Mert Aydın Spor TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "hD3oe8xyoyA",
+      "title": "🔙 Richarlison'un Tottenham formasıyla attığı nefis gol! #shorts #trabzonspor #richarlison",
+      "link": "https://www.youtube.com/shorts/hD3oe8xyoyA",
+      "pubDate": "2026-12-24T13:24:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hD3oe8xyoyA/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "CR9tlAUc-Bw",
       "title": "Sen Erkeğim Değil Misin? #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
