@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:01:11.436218+00:00",
+  "generatedAt": "2026-12-24T17:31:09.256273+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "fQINDWE4GOo",
+      "title": "Bedavaya Büyük Abdest mi Olur Baba - Kibar Feyzo",
+      "link": "https://www.youtube.com/watch?v=fQINDWE4GOo",
+      "pubDate": "2026-12-24T17:00:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fQINDWE4GOo/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "4g4YCmvufRw",
       "title": "HOŞ GELDİN LAS VEGAS! | Alperen Şengün, 76ers, Phoenix Suns, Booker, Durant, Noel Maçları, Ömer Aşık",
@@ -311,18 +323,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "2yeq2ZYhaok",
-      "title": "Hüseyin Gün: Yerli ve milli bir casus | Ruşen Çakır yorumluyor",
-      "link": "https://www.youtube.com/watch?v=2yeq2ZYhaok",
-      "pubDate": "2026-12-24T04:30:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2yeq2ZYhaok/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -791,18 +791,6 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "1DYth4v5rRA",
-      "title": "Elime El Değmeyen Bir Kızım | Hababam Sınıfı Dokuz Doğuruyor",
-      "link": "https://www.youtube.com/watch?v=1DYth4v5rRA",
-      "pubDate": "2026-12-22T17:00:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1DYth4v5rRA/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -3617,8 +3605,20 @@
   ],
   "shorts": [
     {
+      "id": "6IbhbJa9wEU",
+      "title": "Kayyım konusunda AKP ile MHP arasında görüş ayrılığı var mı? Vahap Coşkun yanıtlıyor #shorts",
+      "link": "https://www.youtube.com/shorts/6IbhbJa9wEU",
+      "pubDate": "2026-12-24T17:15:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6IbhbJa9wEU/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "gvmasj2AWyk",
-      "title": "Yapay Zekâ Gençlerin İlk İş Kapısını mı Kapatıyor?",
+      "title": "Yapay Zeka Gençlerin İş Bulmasını Nasıl Engelliyor?  #yapayzeka",
       "link": "https://www.youtube.com/shorts/gvmasj2AWyk",
       "pubDate": "2026-12-24T16:45:28+00:00",
       "thumbnail": "https://i.ytimg.com/vi/gvmasj2AWyk/mqdefault.jpg",
