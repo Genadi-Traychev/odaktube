@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:01:07.743245+00:00",
+  "generatedAt": "2026-12-24T05:01:09.575437+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "_8lM8s3NO1k",
+      "title": "Hüseyin Gün: Yerli ve milli bir casus",
+      "link": "https://www.youtube.com/watch?v=_8lM8s3NO1k",
+      "pubDate": "2026-12-24T04:30:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_8lM8s3NO1k/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "lovhLTYhfGs",
       "title": "Cem Onat Kat & Nurullah Aydın & Mr. Can / Tattoo Studio Live #14",
@@ -765,18 +777,6 @@
       "thumbnail": "https://i.ytimg.com/vi/hMpKC_F4t50/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "AY10NHBFBSU",
-      "title": "Gözde Şeker, Özel ve Kılıçdaroğlu'nun ziyaretlerine bölgenin nasıl baktığını anlattı",
-      "link": "https://www.youtube.com/watch?v=AY10NHBFBSU",
-      "pubDate": "2026-12-22T14:48:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/AY10NHBFBSU/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
