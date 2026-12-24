@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:01:12.550833+00:00",
+  "generatedAt": "2026-12-24T11:31:10.734710+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "eOZnNIbn1Zg",
+      "title": "Daktilo1984 - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=eOZnNIbn1Zg",
+      "pubDate": "2026-12-24T11:31:09.613798+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/eOZnNIbn1Zg/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "balTQLlW7W0",
       "title": "Sports Digitale - Canlı Yayın",
@@ -26,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "4uBItVs7AGs",
+      "title": "Wacky Submission Wednesdays with Dan | Electronic Music Submissions | RetroSynth Radio 12/23/2026",
+      "link": "https://www.youtube.com/watch?v=4uBItVs7AGs",
+      "pubDate": "2026-12-24T11:22:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4uBItVs7AGs/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "e0y2CbkduIQ",
       "title": "Sweet Harmony | Smooth Chill House for a Gentle & Focused Day",
@@ -551,18 +575,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "cv6PLl2VZ4Y",
-      "title": "4 aç birleşirse 1 yoksul ediyor artık!",
-      "link": "https://www.youtube.com/watch?v=cv6PLl2VZ4Y",
-      "pubDate": "2026-12-23T06:31:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/cv6PLl2VZ4Y/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1359,18 +1371,6 @@
       "isShort": false
     },
     {
-      "id": "4uBItVs7AGs",
-      "title": "Wacky Submission Wednesdays with Dan | Electronic Music Submissions | RetroSynth Radio 12/23/2026",
-      "link": "https://www.youtube.com/watch?v=4uBItVs7AGs",
-      "pubDate": "2026-12-19T18:02:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4uBItVs7AGs/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "g5NdNCbA82Y",
       "title": "GALATASARAY - ALANYASPOR DEVRE ARASI CANLI YAYIN I ORHAN ULUCA",
       "link": "https://www.youtube.com/watch?v=g5NdNCbA82Y",
@@ -2084,18 +2084,6 @@
       "link": "https://www.youtube.com/watch?v=dXBTToA_Jus",
       "pubDate": "2026-12-11T07:09:38+00:00",
       "thumbnail": "https://i.ytimg.com/vi/dXBTToA_Jus/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "omUlrEIKyBI",
-      "title": "Dış Politikanın Z Raporu | Aydın Selcen | İkili Görüş #116",
-      "link": "https://www.youtube.com/watch?v=omUlrEIKyBI",
-      "pubDate": "2026-12-11T03:44:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/omUlrEIKyBI/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
@@ -3629,6 +3617,30 @@
   ],
   "shorts": [
     {
+      "id": "FI7qugSPrQ4",
+      "title": "👏 Harden’dan ahde vefa… | #shorts",
+      "link": "https://www.youtube.com/shorts/FI7qugSPrQ4",
+      "pubDate": "2026-12-24T11:28:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/FI7qugSPrQ4/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "ev-NUJ4RwF0",
+      "title": "İsrail demedi, İsmail dedi Trump!",
+      "link": "https://www.youtube.com/shorts/ev-NUJ4RwF0",
+      "pubDate": "2026-12-24T11:20:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ev-NUJ4RwF0/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "JYed_hVLOIs",
       "title": "Erdoğan'a göre en iyi muhalefet, olmayan muhalefet!",
       "link": "https://www.youtube.com/shorts/JYed_hVLOIs",
@@ -4465,18 +4477,6 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "srnObjhy08Q",
-      "title": "🤔 Hangisi daha sürpriz? | Emre Özcan | Tardini Büfe",
-      "link": "https://www.youtube.com/shorts/srnObjhy08Q",
-      "pubDate": "2026-12-21T19:00:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/srnObjhy08Q/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
