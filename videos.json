@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:30:54.444015+00:00",
+  "generatedAt": "2026-12-24T21:01:03.272651+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -30,11 +30,23 @@
       "id": "rNCeDP93fQs",
       "title": "Fon Vurgununun Yüz Kara Günü: Soruşturmada Hangi Ayak Eksik #VerManşeti",
       "link": "https://www.youtube.com/watch?v=rNCeDP93fQs",
-      "pubDate": "2026-12-24T19:25:09+00:00",
+      "pubDate": "2026-12-24T20:57:10+00:00",
       "thumbnail": "https://i.ytimg.com/vi/rNCeDP93fQs/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "balTQLlW7W0",
+      "title": "\"LİGİN İKİNCİ YARISINDA KADRODA OLMAMALI!\" | Ara Transfer Planı, Lukaku, Vedat, Kerem, Asensio, Ake",
+      "link": "https://www.youtube.com/watch?v=balTQLlW7W0",
+      "pubDate": "2026-12-24T20:41:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/balTQLlW7W0/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -359,18 +371,6 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "balTQLlW7W0",
-      "title": "TRANSFER LİSTESİNDE KİMLER VAR? | İbrahim Yavuz, Aydın Cingöz",
-      "link": "https://www.youtube.com/watch?v=balTQLlW7W0",
-      "pubDate": "2026-12-24T09:32:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/balTQLlW7W0/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
