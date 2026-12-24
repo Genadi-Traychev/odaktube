@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:31:18.196873+00:00",
+  "generatedAt": "2026-12-24T11:01:12.550833+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "e0y2CbkduIQ",
+      "title": "Sweet Harmony | Smooth Chill House for a Gentle & Focused Day",
+      "link": "https://www.youtube.com/watch?v=e0y2CbkduIQ",
+      "pubDate": "2026-12-24T11:00:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/e0y2CbkduIQ/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "kij9GlwVWpk",
       "title": "Gazetecileri hedef almıştı: TGS, Emrullah Turanlı'yı protesto ediyor #CANLI",
@@ -1959,18 +1971,6 @@
       "isShort": false
     },
     {
-      "id": "i2ObO3qo81s",
-      "title": "Cozy Moments | Elegant Chill House for a Calm & Productive Day",
-      "link": "https://www.youtube.com/watch?v=i2ObO3qo81s",
-      "pubDate": "2026-12-14T11:00:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i2ObO3qo81s/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "kuo1xwwkL6g",
       "title": "Broken Beats & Afro-Latin Flavours with Pladedamen",
       "link": "https://www.youtube.com/watch?v=kuo1xwwkL6g",
@@ -3629,6 +3629,30 @@
   ],
   "shorts": [
     {
+      "id": "JYed_hVLOIs",
+      "title": "Erdoğan'a göre en iyi muhalefet, olmayan muhalefet!",
+      "link": "https://www.youtube.com/shorts/JYed_hVLOIs",
+      "pubDate": "2026-12-24T10:49:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/JYed_hVLOIs/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "qqyLOaeGHrE",
+      "title": "Daha organik bir muhalefet istiyorsan pamuk lazım!",
+      "link": "https://www.youtube.com/shorts/qqyLOaeGHrE",
+      "pubDate": "2026-12-24T10:47:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qqyLOaeGHrE/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "I5Ez1lDAtxE",
       "title": "Bülent Timurlenk: \"Herkes haddini bilecek!\"",
       "link": "https://www.youtube.com/shorts/I5Ez1lDAtxE",
@@ -4368,30 +4392,6 @@
       "thumbnail": "https://i.ytimg.com/vi/DOwg7Lscc5k/mqdefault.jpg",
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "LQlRLW1wgBE",
-      "title": "Özlem Zengin'in market fiyatı rahatsızlığı!",
-      "link": "https://www.youtube.com/shorts/LQlRLW1wgBE",
-      "pubDate": "2026-12-22T10:51:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/LQlRLW1wgBE/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "hOUJe8CCuVY",
-      "title": "Yaşanan her şeye \"Beni ilgilendirmiyor\" demek çözüm mü sahiden?",
-      "link": "https://www.youtube.com/shorts/hOUJe8CCuVY",
-      "pubDate": "2026-12-22T10:42:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hOUJe8CCuVY/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
