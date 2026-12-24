@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:01:09.179943+00:00",
+  "generatedAt": "2026-12-24T14:31:00.721940+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "eOZnNIbn1Zg",
-      "title": "Daktilo1984 - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=eOZnNIbn1Zg",
-      "pubDate": "2026-12-24T11:31:09.613798+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/eOZnNIbn1Zg/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "balTQLlW7W0",
       "title": "Sports Digitale - Canlı Yayın",
@@ -38,6 +26,54 @@
     }
   ],
   "videos": [
+    {
+      "id": "t44q01hn1hY",
+      "title": "Mahkemelere Kim Karışabiliyor, Yeniden Refah Partisi'nde Dayak İddiaları | Asıl Mesele",
+      "link": "https://www.youtube.com/watch?v=t44q01hn1hY",
+      "pubDate": "2026-12-24T14:12:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/t44q01hn1hY/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "WqrHEtwSbcI",
+      "title": "İLK YARIDAN ÇIKAN DERSLER | Gift Orban, Kerem & Lukaku, Yerli Transfer, Barış Göktürk, Oosterwolde",
+      "link": "https://www.youtube.com/watch?v=WqrHEtwSbcI",
+      "pubDate": "2026-12-24T14:07:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WqrHEtwSbcI/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Ifzujw-3UcE",
+      "title": "Feyza Akınerdem: \"Siyasi iktidar CHP'den bir alternatif çıkarmak istiyor\"",
+      "link": "https://www.youtube.com/watch?v=Ifzujw-3UcE",
+      "pubDate": "2026-12-24T14:00:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ifzujw-3UcE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "4cN6oJ1Iti0",
+      "title": "Fenerbahçe Durdurulamıyor, Beşiktaş ve Efes Nasıl Toparlanır?, Sezon Ortası Ödülleri | EuroStep #14",
+      "link": "https://www.youtube.com/watch?v=4cN6oJ1Iti0",
+      "pubDate": "2026-12-24T14:00:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4cN6oJ1Iti0/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "9acOgjQhA1A",
       "title": "Erdoğan S- 400 topunu atınca Milli Savunma konuştu ama muamma sürüyor",
@@ -71,6 +107,18 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "eOZnNIbn1Zg",
+      "title": "Made in Türkiye: Bir Dış Politika | Aydın Selcen | İkili Görüş #118",
+      "link": "https://www.youtube.com/watch?v=eOZnNIbn1Zg",
+      "pubDate": "2026-12-24T11:15:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/eOZnNIbn1Zg/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -922,18 +970,6 @@
       "thumbnail": "https://i.ytimg.com/vi/yUE9d5HoGM4/mqdefault.jpg",
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "L-bcPOIKpQA",
-      "title": "Liverpool 2-1 Tottenham, 21 Yaş Altı 21 Etkin Topçu, Juventus, De Laurentiis Çıldırdı | Box2Box #15",
-      "link": "https://www.youtube.com/watch?v=L-bcPOIKpQA",
-      "pubDate": "2026-12-22T07:01:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/L-bcPOIKpQA/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -3593,6 +3629,30 @@
       "isShort": true
     },
     {
+      "id": "q50S-lXOr0s",
+      "title": "Himmet'ten Kaçış 101 Dersi #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
+      "link": "https://www.youtube.com/shorts/q50S-lXOr0s",
+      "pubDate": "2026-12-24T14:00:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/q50S-lXOr0s/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "KsOdC450Fv0",
+      "title": "Kırklar Yakın Gözlük Kullanın! #shorts #kuklakabare #dayı",
+      "link": "https://www.youtube.com/shorts/KsOdC450Fv0",
+      "pubDate": "2026-12-24T14:00:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KsOdC450Fv0/mqdefault.jpg",
+      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
+      "channelName": "Kukla Kabare",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "hD3oe8xyoyA",
       "title": "🔙 Richarlison'un Tottenham formasıyla attığı nefis gol! #shorts #trabzonspor #richarlison",
       "link": "https://www.youtube.com/shorts/hD3oe8xyoyA",
@@ -3781,18 +3841,6 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "KwvYyCfR8ps",
-      "title": "Clint Eastwood’un ardından: Hollywood’un efsane ismi nasıl bir sanatçıydı? | Aslı Tunç #shorts",
-      "link": "https://www.youtube.com/shorts/KwvYyCfR8ps",
-      "pubDate": "2026-12-23T19:15:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KwvYyCfR8ps/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4337,18 +4385,6 @@
       "isShort": true
     },
     {
-      "id": "_c_w53eC1T0",
-      "title": "Her Şeyini Çıkart #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
-      "link": "https://www.youtube.com/shorts/_c_w53eC1T0",
-      "pubDate": "2026-12-22T14:00:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_c_w53eC1T0/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "R2eru_WSAfQ",
       "title": "\"Beşiktaş'ın Çok Bariz 3 Tane İhtiyacı Var.\"",
       "link": "https://www.youtube.com/shorts/R2eru_WSAfQ",
@@ -4733,18 +4769,6 @@
       "isShort": true
     },
     {
-      "id": "q2MGZsB2pts",
-      "title": "Hapisteki foncular isim veriyor",
-      "link": "https://www.youtube.com/shorts/q2MGZsB2pts",
-      "pubDate": "2026-12-20T12:40:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/q2MGZsB2pts/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "B5_Tkjw6_eA",
       "title": "İkili hukuk, ikili finans, ikili bütçe: Fon krizinin gösterdiği gerçeği Bahadır Özgür, anlatıyor",
       "link": "https://www.youtube.com/shorts/B5_Tkjw6_eA",
@@ -4836,18 +4860,6 @@
       "thumbnail": "https://i.ytimg.com/vi/D2JQMdlqzbo/mqdefault.jpg",
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "_WcK5Lr-Ki4",
-      "title": "🎙️ “Antrenörlerin Bir Şeyleri Farklı Göstermesine Bayılıyorum.”",
-      "link": "https://www.youtube.com/shorts/_WcK5Lr-Ki4",
-      "pubDate": "2026-12-19T09:58:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_WcK5Lr-Ki4/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
       "category": "Spor",
       "isLive": false,
       "isShort": true
@@ -5161,18 +5173,6 @@
       "channelId": "UCxgAuX3XZROujMmGphN_scA",
       "channelName": "Mark Tilbury",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "V9T_6BwPByY",
-      "title": "Dur Yolcu! #shorts #kuklakabare #dayı",
-      "link": "https://www.youtube.com/shorts/V9T_6BwPByY",
-      "pubDate": "2026-12-16T14:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/V9T_6BwPByY/mqdefault.jpg",
-      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
-      "channelName": "Kukla Kabare",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
