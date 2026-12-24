@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T08:01:04.678211+00:00",
+  "generatedAt": "2026-12-24T08:31:02.114396+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "xqSr2b4qE9Y",
+      "title": "Merdan Yanardağ tahliye edildi: “Gece Silivri’de zor geçer”",
+      "link": "https://www.youtube.com/watch?v=xqSr2b4qE9Y",
+      "pubDate": "2026-12-24T08:04:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xqSr2b4qE9Y/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "EH98r72mDyA",
       "title": "24 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
@@ -309,18 +321,6 @@
       "thumbnail": "https://i.ytimg.com/vi/1mt4GpsOt6k/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "qWpG60PS_ls",
-      "title": "Kim, nasıl siyaset yapıyor? Özgür Özel ve Kemal Kılıçdaroğlu’nun bölge ziyaretleri | 5 Soru 10 Cevap",
-      "link": "https://www.youtube.com/watch?v=qWpG60PS_ls",
-      "pubDate": "2026-12-23T16:00:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qWpG60PS_ls/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
