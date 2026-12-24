@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:01:07.136425+00:00",
+  "generatedAt": "2026-12-24T10:31:18.196873+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -615,18 +615,6 @@
       "isShort": false
     },
     {
-      "id": "raOs32EkOvg",
-      "title": "\"OYUNCU İLE YOLLAR AYRILIRSA ŞAŞIRMAM!\" | Emre Belözoğlu, Asensio, Lukaku, Nene, Greenwood, Semedo",
-      "link": "https://www.youtube.com/watch?v=raOs32EkOvg",
-      "pubDate": "2026-12-22T21:26:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/raOs32EkOvg/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "nhml2xKmbvs",
       "title": "Maltepe için Fenerbahçe’ye Eflak ve Boğdan da verilsin!",
       "link": "https://www.youtube.com/watch?v=nhml2xKmbvs",
@@ -1138,18 +1126,6 @@
       "thumbnail": "https://i.ytimg.com/vi/GPbb-C_4M88/mqdefault.jpg",
       "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
       "channelName": "Başka Sinema",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "0jTkLwJ71qA",
-      "title": "Tantara | 3. Kısım Fragmanı | Netflix",
-      "link": "https://www.youtube.com/watch?v=0jTkLwJ71qA",
-      "pubDate": "2026-12-21T07:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0jTkLwJ71qA/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
       "category": "Müzik",
       "isLive": false,
       "isShort": false
@@ -3652,6 +3628,30 @@
     }
   ],
   "shorts": [
+    {
+      "id": "I5Ez1lDAtxE",
+      "title": "Bülent Timurlenk: \"Herkes haddini bilecek!\"",
+      "link": "https://www.youtube.com/shorts/I5Ez1lDAtxE",
+      "pubDate": "2026-12-24T10:15:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/I5Ez1lDAtxE/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "aBu2YW1q8Ng",
+      "title": "Haftalık limitler kontrol edildi mi?",
+      "link": "https://www.youtube.com/shorts/aBu2YW1q8Ng",
+      "pubDate": "2026-12-24T10:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/aBu2YW1q8Ng/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "sq1sg_QXCe8",
       "title": "Bülent Timurlenk: \"Hayatı 'Kurtlar Vadisi' dizisi sanıyor.\"",
