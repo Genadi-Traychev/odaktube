@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T05:01:09.575437+00:00",
+  "generatedAt": "2026-12-24T05:30:57.141624+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "NzkL7j9aUg8",
+      "title": "Gram Altın 6166 TL Ons 3640 Dolares,  Ülkelerde Nakit İştipleri Başladı İsmi Lazım Değil  Yayılıyor",
+      "link": "https://www.youtube.com/watch?v=NzkL7j9aUg8",
+      "pubDate": "2026-12-24T05:17:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NzkL7j9aUg8/mqdefault.jpg",
+      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
+      "channelName": "Cihat E. Çiçek",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "_8lM8s3NO1k",
       "title": "Hüseyin Gün: Yerli ve milli bir casus",
@@ -1822,18 +1834,6 @@
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "cubH4ZTcT9o",
-      "title": "Altın 3700 USD, Borsalar sıfır, ÖTV su yok size, KANADA PANİK, İstanbul Anadolu",
-      "link": "https://www.youtube.com/watch?v=cubH4ZTcT9o",
-      "pubDate": "2026-12-16T05:15:51+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/cubH4ZTcT9o/mqdefault.jpg",
-      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
-      "channelName": "Cihat E. Çiçek",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
