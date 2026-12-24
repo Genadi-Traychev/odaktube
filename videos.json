@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T08:48:22.954650+00:00",
+  "generatedAt": "2026-12-24T09:01:10.232385+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -1798,18 +1798,6 @@
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "XmpX8-y_wsw",
-      "title": "Meetings auf Deutsch: sicher auftreten & mitreden | (B2–C1) | Folge 13",
-      "link": "https://www.youtube.com/watch?v=XmpX8-y_wsw",
-      "pubDate": "2026-12-16T18:40:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XmpX8-y_wsw/mqdefault.jpg",
-      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
-      "channelName": "Learn German",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -3675,6 +3663,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "ClrYDKkTwOk",
+      "title": "Türchen 24: Heilige Drei Könige | Learn German",
+      "link": "https://www.youtube.com/shorts/ClrYDKkTwOk",
+      "pubDate": "2026-12-24T09:00:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ClrYDKkTwOk/mqdefault.jpg",
+      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
+      "channelName": "Learn German",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "wt9tdmp_Wks",
       "title": "Merdan Yanardağ Silivri’den nasıl uğurlandığını anlattı: “Kapılara vurarak uğurladılar” #shorts",
