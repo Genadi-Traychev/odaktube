@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:31:06.444120+00:00",
+  "generatedAt": "2026-12-24T13:30:59.178391+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "9acOgjQhA1A",
+      "title": "Erdoğan S- 400 topunu atınca Milli Savunma konuştu ama muamma sürüyor",
+      "link": "https://www.youtube.com/watch?v=9acOgjQhA1A",
+      "pubDate": "2026-12-24T12:54:50+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9acOgjQhA1A/mqdefault.jpg",
+      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
+      "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "4rEtm99BOus",
       "title": "Türkiye İçin Karar Ve Seferberlik Zamanı! & Tedrici Aşınma: Kriz Yok, Peki Ne Var? | Evren Balta",
@@ -1691,18 +1703,6 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "04PaqQCg5uc",
-      "title": "Özel bombaladı: Erdoğan s400’de “tükürdüğünü yaladı”. Gürlek fon çetesi reisini koruyor.",
-      "link": "https://www.youtube.com/watch?v=04PaqQCg5uc",
-      "pubDate": "2026-12-17T13:59:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/04PaqQCg5uc/mqdefault.jpg",
-      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
-      "channelName": "Murat Yetkin",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
