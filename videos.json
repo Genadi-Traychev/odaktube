@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:01:03.135003+00:00",
+  "generatedAt": "2026-12-24T18:31:03.758753+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -27,13 +27,37 @@
   ],
   "videos": [
     {
+      "id": "SU77vQzXrOU",
+      "title": "Avrupa'da Salgın Alarmı! Almanya’da Bir Haftada 8,5 Milyon Hasta... I 24 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=SU77vQzXrOU",
+      "pubDate": "2026-12-24T18:10:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SU77vQzXrOU/mqdefault.jpg",
+      "channelId": "UCMPlontdgRVRzTp47rOef2g",
+      "channelName": "Oktan Erdikmen",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "xyMsNKb4gRI",
-      "title": "Burak Bilgehan Özpek ile söyleşi: CHP, YENİ Parti, DEM Partı: Kim, ne ölçüde",
+      "title": "Burak Bilgehan Özpek ile söyleşi: CHP, YENİ Parti, DEM Partı: Kim, ne ölçüde muhalif?",
       "link": "https://www.youtube.com/watch?v=xyMsNKb4gRI",
       "pubDate": "2026-12-24T18:00:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/xyMsNKb4gRI/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "csSIrejPhCc",
+      "title": "CHP, YENİ Parti, DEM Parti: Kim, ne ölçüde muhalif? | Burak Bilgehan Özpek anlatıyor",
+      "link": "https://www.youtube.com/watch?v=csSIrejPhCc",
+      "pubDate": "2026-12-24T18:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/csSIrejPhCc/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -284,18 +308,6 @@
       "link": "https://www.youtube.com/watch?v=kij9GlwVWpk",
       "pubDate": "2026-12-24T09:55:43+00:00",
       "thumbnail": "https://i.ytimg.com/vi/kij9GlwVWpk/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "xqSr2b4qE9Y",
-      "title": "Merdan Yanardağ tahliye edildi: “Gece Silivri’de zor geçer”",
-      "link": "https://www.youtube.com/watch?v=xqSr2b4qE9Y",
-      "pubDate": "2026-12-24T08:04:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xqSr2b4qE9Y/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -3617,6 +3629,18 @@
   ],
   "shorts": [
     {
+      "id": "QI3ydn8mKTg",
+      "title": "Meclis’in SMS ihalesinde soru işaretleri: Turhan Çömez açıkladı #shorts",
+      "link": "https://www.youtube.com/shorts/QI3ydn8mKTg",
+      "pubDate": "2026-12-24T18:15:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QI3ydn8mKTg/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "6IbhbJa9wEU",
       "title": "Kayyım konusunda AKP ile MHP arasında görüş ayrılığı var mı? Vahap Coşkun yanıtlıyor #shorts",
       "link": "https://www.youtube.com/shorts/6IbhbJa9wEU",
@@ -3865,18 +3889,6 @@
       "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
       "channelName": "Learn German",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "wt9tdmp_Wks",
-      "title": "Merdan Yanardağ Silivri’den nasıl uğurlandığını anlattı: “Kapılara vurarak uğurladılar” #shorts",
-      "link": "https://www.youtube.com/shorts/wt9tdmp_Wks",
-      "pubDate": "2026-12-24T08:19:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wt9tdmp_Wks/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5041,18 +5053,6 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "pQ4Y-YdBWJg",
-      "title": "Almanya'da temizlik bezinin bile kuralı var",
-      "link": "https://www.youtube.com/shorts/pQ4Y-YdBWJg",
-      "pubDate": "2026-12-17T16:40:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pQ4Y-YdBWJg/mqdefault.jpg",
-      "channelId": "UCMPlontdgRVRzTp47rOef2g",
-      "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
