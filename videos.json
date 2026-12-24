@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T08:31:02.114396+00:00",
+  "generatedAt": "2026-12-24T08:48:22.954650+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -274,18 +274,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "K0AQrqJDD_A",
-      "title": "İsrail iç savaşa mı gidiyor? ABD Küba'ya saldıracak mı? | Transatlantik #CANLI",
-      "link": "https://www.youtube.com/watch?v=K0AQrqJDD_A",
-      "pubDate": "2026-12-23T16:42:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/K0AQrqJDD_A/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3687,6 +3675,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "wt9tdmp_Wks",
+      "title": "Merdan Yanardağ Silivri’den nasıl uğurlandığını anlattı: “Kapılara vurarak uğurladılar” #shorts",
+      "link": "https://www.youtube.com/shorts/wt9tdmp_Wks",
+      "pubDate": "2026-12-24T08:19:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wt9tdmp_Wks/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "U90lh6PPhzQ",
       "title": "Sorun ne Kadıköy ne de Maltepe! #shorts",
