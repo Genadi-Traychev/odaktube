@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:27:38.961320+00:00",
+  "generatedAt": "2026-12-24T17:01:11.436218+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "4g4YCmvufRw",
+      "title": "HOŞ GELDİN LAS VEGAS! | Alperen Şengün, 76ers, Phoenix Suns, Booker, Durant, Noel Maçları, Ömer Aşık",
+      "link": "https://www.youtube.com/watch?v=4g4YCmvufRw",
+      "pubDate": "2026-12-24T17:00:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4g4YCmvufRw/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "WztDwtarb04",
       "title": "Richarlison Trabzonspor'da, Klopp'un Soru İşareti, Chelsea Kayıp, Boxing Day | Atıf Bey Sokak #17",
@@ -1935,18 +1947,6 @@
       "isShort": false
     },
     {
-      "id": "tR4hqNzycmw",
-      "title": "CAVALIERS'IN GELECEĞİ PARLAK MI? | Mitchell & Harden, Wolf & Nets, Embiid, Curry, Miller, Wembanyama",
-      "link": "https://www.youtube.com/watch?v=tR4hqNzycmw",
-      "pubDate": "2026-12-14T15:37:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tR4hqNzycmw/mqdefault.jpg",
-      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
-      "channelName": "NBA Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "3SU5xSwsgMA",
       "title": "My Top Picks of 2026 – Lasers, Software, UV Printer, Tools & More!",
       "link": "https://www.youtube.com/watch?v=3SU5xSwsgMA",
@@ -3617,6 +3617,18 @@
   ],
   "shorts": [
     {
+      "id": "gvmasj2AWyk",
+      "title": "Yapay Zekâ Gençlerin İlk İş Kapısını mı Kapatıyor?",
+      "link": "https://www.youtube.com/shorts/gvmasj2AWyk",
+      "pubDate": "2026-12-24T16:45:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gvmasj2AWyk/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "yhRqO1ScPLA",
       "title": "“Galatasaray’ın sol stoper alacağını düşünmüyorum.”",
       "link": "https://www.youtube.com/shorts/yhRqO1ScPLA",
@@ -4285,18 +4297,6 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "_fWs4on6SZg",
-      "title": "Arabanızın Asıl Sahibi Kim?",
-      "link": "https://www.youtube.com/shorts/_fWs4on6SZg",
-      "pubDate": "2026-12-22T18:45:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_fWs4on6SZg/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
