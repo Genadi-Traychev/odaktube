@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:01:09.839723+00:00",
+  "generatedAt": "2026-12-24T16:27:38.961320+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "WztDwtarb04",
+      "title": "Richarlison Trabzonspor'da, Klopp'un Soru İşareti, Chelsea Kayıp, Boxing Day | Atıf Bey Sokak #17",
+      "link": "https://www.youtube.com/watch?v=WztDwtarb04",
+      "pubDate": "2026-12-24T16:06:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WztDwtarb04/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "XGD3oOOJlwU",
       "title": "Taraftar Bu Hafta Almanya'da | Taraftar 2026/2027 #21",
@@ -947,18 +959,6 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "A9noqh-PIso",
-      "title": "Beşiktaş 3-0 Rizespor, Fırtına 90+5'te Yıkıldı, Sane Çıkmazı, En İyi 11, Orban | Adrese Teslim #16",
-      "link": "https://www.youtube.com/watch?v=A9noqh-PIso",
-      "pubDate": "2026-12-22T09:00:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/A9noqh-PIso/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3617,6 +3617,30 @@
   ],
   "shorts": [
     {
+      "id": "yhRqO1ScPLA",
+      "title": "“Galatasaray’ın sol stoper alacağını düşünmüyorum.”",
+      "link": "https://www.youtube.com/shorts/yhRqO1ScPLA",
+      "pubDate": "2026-12-24T16:08:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/yhRqO1ScPLA/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "nrADI8pJEU0",
+      "title": "Dayanamıyorum Eminem #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
+      "link": "https://www.youtube.com/shorts/nrADI8pJEU0",
+      "pubDate": "2026-12-24T16:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nrADI8pJEU0/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "pZkx1KMbLYo",
       "title": "Emekliye Refah Payı Belli Oldu",
       "link": "https://www.youtube.com/shorts/pZkx1KMbLYo",
@@ -4349,18 +4373,6 @@
       "isShort": true
     },
     {
-      "id": "KcYmW9nlY2o",
-      "title": "ÇEKİRGE ÇEKİRGEEEE #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
-      "link": "https://www.youtube.com/shorts/KcYmW9nlY2o",
-      "pubDate": "2026-12-22T16:00:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KcYmW9nlY2o/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "MCnjgYEaQ2s",
       "title": "Türkiye Avrupa pazarındaki avantajını mı kaybediyor?",
       "link": "https://www.youtube.com/shorts/MCnjgYEaQ2s",
@@ -4849,18 +4861,6 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "D2JQMdlqzbo",
-      "title": "“Eğer Sane’den çıkarsan oraya alacağın adam kulübeden girip can suyu olacak biri olmalı!”",
-      "link": "https://www.youtube.com/shorts/D2JQMdlqzbo",
-      "pubDate": "2026-12-19T13:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/D2JQMdlqzbo/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
