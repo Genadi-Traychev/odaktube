@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:01:28.321724+00:00",
+  "generatedAt": "2026-12-24T19:30:54.022484+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,14 +13,14 @@
   ],
   "live": [
     {
-      "id": "balTQLlW7W0",
-      "title": "Sports Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=balTQLlW7W0",
-      "pubDate": "2026-12-24T10:01:06.738651+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/balTQLlW7W0/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
+      "id": "rNCeDP93fQs",
+      "title": "Hilmi Hacaloğlu - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=rNCeDP93fQs",
+      "pubDate": "2026-12-24T19:30:53.627018+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/rNCeDP93fQs/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
       "isLive": true,
       "isShort": false
     }
@@ -347,6 +347,18 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "balTQLlW7W0",
+      "title": "TRANSFER LİSTESİNDE KİMLER VAR? | İbrahim Yavuz, Aydın Cingöz",
+      "link": "https://www.youtube.com/watch?v=balTQLlW7W0",
+      "pubDate": "2026-12-24T09:32:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/balTQLlW7W0/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1395,18 +1407,6 @@
       "isShort": false
     },
     {
-      "id": "Tg7kncSnUcE",
-      "title": "Tayfun Kahraman'ın İsyanı: \"Beni Öldürmeye Çalıştığınızı Biliyorum\" #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=Tg7kncSnUcE",
-      "pubDate": "2026-12-19T21:18:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Tg7kncSnUcE/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "wjtxUFhPLcw",
       "title": "Ciddiyetsizliğin Bedeli | Galatasaray 1-1 Alanyaspor | Sinan Yılmaz, Koray Koç, Ersin İleri, HHA",
       "link": "https://www.youtube.com/watch?v=wjtxUFhPLcw",
@@ -1858,30 +1858,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ohp2jqxePtw/mqdefault.jpg",
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Ce9s8dbOnN4",
-      "title": "İLK DEVRENİN ENLERİ! | Süper Lig'de Öne Çıkanlar, Oyuncu Performansları",
-      "link": "https://www.youtube.com/watch?v=Ce9s8dbOnN4",
-      "pubDate": "2026-12-15T22:49:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ce9s8dbOnN4/mqdefault.jpg",
-      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
-      "channelName": "Saha İçi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "I8WghjhSAKQ",
-      "title": "NATO ve BM Sonrası G-20 | Çavuşesku'nun Termometresi #334",
-      "link": "https://www.youtube.com/watch?v=I8WghjhSAKQ",
-      "pubDate": "2026-12-15T20:16:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/I8WghjhSAKQ/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3628,6 +3604,30 @@
     }
   ],
   "shorts": [
+    {
+      "id": "Nj39R3xC0Is",
+      "title": "Cumhuriyet'in Edebiyatı, Sabahattin Ali Bölümüyle ŞİMDİ YAYINDA!",
+      "link": "https://www.youtube.com/shorts/Nj39R3xC0Is",
+      "pubDate": "2026-12-24T19:09:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Nj39R3xC0Is/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "7IZTXvuvCe0",
+      "title": "🧠 Galatasaray’ın Kullanamadığı Değer! #işbirliği",
+      "link": "https://www.youtube.com/shorts/7IZTXvuvCe0",
+      "pubDate": "2026-12-24T19:00:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7IZTXvuvCe0/mqdefault.jpg",
+      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
+      "channelName": "Saha İçi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "MdFL2-XGCd8",
       "title": "\"Hepimiz çıkalım diyelim ki tamam sensin.\"",
