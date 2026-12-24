@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:01:10.774982+00:00",
+  "generatedAt": "2026-12-24T12:31:06.444120+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "4rEtm99BOus",
+      "title": "Türkiye İçin Karar Ve Seferberlik Zamanı! & Tedrici Aşınma: Kriz Yok, Peki Ne Var? | Evren Balta",
+      "link": "https://www.youtube.com/watch?v=4rEtm99BOus",
+      "pubDate": "2026-12-24T12:23:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4rEtm99BOus/mqdefault.jpg",
+      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
+      "channelName": "Mesele Ekonomi",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "4uBItVs7AGs",
       "title": "Wacky Submission Wednesdays with Dan | Electronic Music Submissions | RetroSynth Radio 12/23/2026",
@@ -1679,18 +1691,6 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "rhfBobFBf-Q",
-      "title": "Ekonomi Çorbaya Döndü! | Erken Zamlar, Doğalgaz Tarifesi, Asgari Ücret | Erdal Sağlam, Semih Sakallı",
-      "link": "https://www.youtube.com/watch?v=rhfBobFBf-Q",
-      "pubDate": "2026-12-17T16:09:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/rhfBobFBf-Q/mqdefault.jpg",
-      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
-      "channelName": "Mesele Ekonomi",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -3605,6 +3605,18 @@
   ],
   "shorts": [
     {
+      "id": "CR9tlAUc-Bw",
+      "title": "Sen Erkeğim Değil Misin? #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
+      "link": "https://www.youtube.com/shorts/CR9tlAUc-Bw",
+      "pubDate": "2026-12-24T12:00:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/CR9tlAUc-Bw/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "FI7qugSPrQ4",
       "title": "👏 Harden’dan ahde vefa… | #shorts",
       "link": "https://www.youtube.com/shorts/FI7qugSPrQ4",
@@ -4381,18 +4393,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "5MkakvDL0Ik",
-      "title": "İyi Adamdı #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
-      "link": "https://www.youtube.com/shorts/5MkakvDL0Ik",
-      "pubDate": "2026-12-22T12:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5MkakvDL0Ik/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
