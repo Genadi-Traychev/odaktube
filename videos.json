@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:31:18.794280+00:00",
+  "generatedAt": "2026-12-24T16:01:09.839723+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "XGD3oOOJlwU",
+      "title": "Taraftar Bu Hafta Almanya'da | Taraftar 2026/2027 #21",
+      "link": "https://www.youtube.com/watch?v=XGD3oOOJlwU",
+      "pubDate": "2026-12-24T15:43:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XGD3oOOJlwU/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "eOZnNIbn1Zg",
+      "title": "Made in Türkiye: Bir Dış Politika | Aydın Selcen | İkili Görüş #118",
+      "link": "https://www.youtube.com/watch?v=eOZnNIbn1Zg",
+      "pubDate": "2026-12-24T15:34:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/eOZnNIbn1Zg/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "pJHNTiY2zJU",
+      "title": "Trabzonspor - Kocaelispor | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "link": "https://www.youtube.com/watch?v=pJHNTiY2zJU",
+      "pubDate": "2026-12-24T15:30:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pJHNTiY2zJU/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "t44q01hn1hY",
       "title": "Mahkemelere Kim Karışabiliyor, Kim Karışamıyor? | Asıl Mesele",
@@ -155,18 +191,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "eOZnNIbn1Zg",
-      "title": "Made in Türkiye: Bir Dış Politika | Aydın Selcen | İkili Görüş #118",
-      "link": "https://www.youtube.com/watch?v=eOZnNIbn1Zg",
-      "pubDate": "2026-12-24T11:15:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/eOZnNIbn1Zg/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -587,30 +611,6 @@
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ewR8BDVcb6s",
-      "title": "Trendyol 1. Lig'de 19. Haftanın Bütün Golleri | 2026/27",
-      "link": "https://www.youtube.com/watch?v=ewR8BDVcb6s",
-      "pubDate": "2026-12-23T09:53:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ewR8BDVcb6s/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "VeT6YXEfh7I",
-      "title": "İngiltere Premier League'de 16. Haftanın Bütün Golleri | 2026/27",
-      "link": "https://www.youtube.com/watch?v=VeT6YXEfh7I",
-      "pubDate": "2026-12-23T09:46:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VeT6YXEfh7I/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3617,6 +3617,18 @@
   ],
   "shorts": [
     {
+      "id": "pZkx1KMbLYo",
+      "title": "Emekliye Refah Payı Belli Oldu",
+      "link": "https://www.youtube.com/shorts/pZkx1KMbLYo",
+      "pubDate": "2026-12-24T15:49:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pZkx1KMbLYo/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "_BMU-bY4W_c",
       "title": "Şule Özsoy Boyunsuz'dan CHP yorumu: \"Majestelerinin muhalefeti\" #shorts",
       "link": "https://www.youtube.com/shorts/_BMU-bY4W_c",
@@ -4585,18 +4597,6 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "EacVa6xttis",
-      "title": "En Büyük Banknot Bir Damacanaya Yetmiyor | Deniz Zeyrek",
-      "link": "https://www.youtube.com/shorts/EacVa6xttis",
-      "pubDate": "2026-12-21T11:53:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EacVa6xttis/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
