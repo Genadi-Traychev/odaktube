@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:31:00.721940+00:00",
+  "generatedAt": "2026-12-24T15:01:08.991252+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "avZYab7bfl4",
+      "title": "Yapay Zekâ Önce Hangi Meslekleri Etkileyecek? İşinizi 4 Soruda Test Edin",
+      "link": "https://www.youtube.com/watch?v=avZYab7bfl4",
+      "pubDate": "2026-12-24T14:47:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/avZYab7bfl4/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "t44q01hn1hY",
       "title": "Mahkemelere Kim Karışabiliyor, Yeniden Refah Partisi'nde Dayak İddiaları | Asıl Mesele",
@@ -4297,18 +4309,6 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "lWQnPEa0LX0",
-      "title": "50 Bin Liralık Telefonun Ne Kadarı Vergi?",
-      "link": "https://www.youtube.com/shorts/lWQnPEa0LX0",
-      "pubDate": "2026-12-22T17:00:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lWQnPEa0LX0/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
