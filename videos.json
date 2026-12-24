@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T09:01:10.232385+00:00",
+  "generatedAt": "2026-12-24T09:31:00.390867+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "kij9GlwVWpk",
+      "title": "Gazetecileri hedef almıştı: TGS, Emrullah Turanlı'yı protesto ediyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=kij9GlwVWpk",
+      "pubDate": "2026-12-24T09:17:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kij9GlwVWpk/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "xqSr2b4qE9Y",
       "title": "Merdan Yanardağ tahliye edildi: “Gece Silivri’de zor geçer”",
@@ -250,18 +262,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "nrhok6UBCXY",
-      "title": "İslamcılık nasıl değişti? “Mücahitlikten Müteahhitliğe” İslamcılığın 50 yılı | Dünya Alem",
-      "link": "https://www.youtube.com/watch?v=nrhok6UBCXY",
-      "pubDate": "2026-12-23T17:00:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nrhok6UBCXY/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -862,18 +862,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "sE-r0fHwWC0",
-      "title": "''GÖREVE DEVAM EDİYORUZ'' | Beklenen İstifa Gelmedi, Seçim Tarihi Açıklandı | İ. Hacıosmanoğlu, TFF",
-      "link": "https://www.youtube.com/watch?v=sE-r0fHwWC0",
-      "pubDate": "2026-12-22T12:23:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/sE-r0fHwWC0/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3663,6 +3651,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "sq1sg_QXCe8",
+      "title": "Bülent Timurlenk: \"Hayatı 'Kurtlar Vadisi' dizisi sanıyor.\"",
+      "link": "https://www.youtube.com/shorts/sq1sg_QXCe8",
+      "pubDate": "2026-12-24T09:15:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sq1sg_QXCe8/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "ClrYDKkTwOk",
       "title": "Türchen 24: Heilige Drei Könige | Learn German",
