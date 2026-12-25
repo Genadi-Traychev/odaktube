@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:01:07.574907+00:00",
+  "generatedAt": "2026-12-25T14:31:12.099405+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,90 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-25T14:31:12.098475+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "IPfAluVN9TI",
+      "title": "Rusen Cakir medyascope - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=IPfAluVN9TI",
+      "pubDate": "2026-12-25T14:31:11.256648+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/IPfAluVN9TI/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "iRi58Tqk3f4",
+      "title": "İnan Demirel - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=iRi58Tqk3f4",
+      "pubDate": "2026-12-25T14:31:10.970510+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/iRi58Tqk3f4/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-25T14:31:10.870185+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-25T14:31:10.560836+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "uqkyTTuUzGk",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=uqkyTTuUzGk",
+      "pubDate": "2026-12-25T14:31:10.338230+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uqkyTTuUzGk/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-25T14:31:10.166154+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "SXrnP-KHqSk",
       "title": "Sports Digitale - Canlı Yayın",
@@ -26,6 +110,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "LznwNojVyZ0",
+      "title": "Kredi ve Kart Borcu Olanlar: Başvurmadan Önce İzleyin",
+      "link": "https://www.youtube.com/watch?v=LznwNojVyZ0",
+      "pubDate": "2026-12-25T14:30:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/LznwNojVyZ0/mqdefault.jpg",
+      "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
+      "channelName": "Kendine Milyoner",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "vANrei2JEP4",
+      "title": "ALPEREN RAKİP TANIMIYOR! | Las Vegas & Seattle, Jason Tatum, Celtics, Cooper Flagg, Klay Thompson",
+      "link": "https://www.youtube.com/watch?v=vANrei2JEP4",
+      "pubDate": "2026-12-25T14:21:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vANrei2JEP4/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "r0-AMI_zhho",
       "title": "KESİN AYRILIYORLAR! Endrick mi Abraham mı? Galatasaray Transfer Gündemi | Parçalı",
@@ -87,6 +195,18 @@
       "isShort": false
     },
     {
+      "id": "2Sa7uF1qUIs",
+      "title": "“Kürt sokağında Kılıçdaroğlu’na öfke, Özgür Özel’e sitem var” | Açık Oturum",
+      "link": "https://www.youtube.com/watch?v=2Sa7uF1qUIs",
+      "pubDate": "2026-12-25T12:20:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2Sa7uF1qUIs/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "tkkKiY_L_P4",
       "title": "''EKSİKLER VE GİDECEKLER BELLİ'' | Stoper ve Sağ Kanat Takviyesi, İlk Yarıdan Öne Çıkanlar, Foden",
       "link": "https://www.youtube.com/watch?v=tkkKiY_L_P4",
@@ -95,18 +215,6 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "iRi58Tqk3f4",
-      "title": "Fatma Betül'ün Bilinmeyen 3. Vurgunu Çıktı , Bilal Erdoğan Kremlin'de | İnan Demirel | Asıl Mesele",
-      "link": "https://www.youtube.com/watch?v=iRi58Tqk3f4",
-      "pubDate": "2026-12-25T12:15:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/iRi58Tqk3f4/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -171,18 +279,6 @@
       "isShort": false
     },
     {
-      "id": "IPfAluVN9TI",
-      "title": "Haftaya Bakış: \"Mutabakat içinde rekabet\"in anlamı | CHP ve YENİ Parti'nin Kürt sorunuyla sınavı",
-      "link": "https://www.youtube.com/watch?v=IPfAluVN9TI",
-      "pubDate": "2026-12-25T08:47:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/IPfAluVN9TI/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "OcjNMTHUxN8",
       "title": "Ne olurdu Fenerbahçe, Erzincan’a, Galatasaray, Muş’a gitseydi?",
       "link": "https://www.youtube.com/watch?v=OcjNMTHUxN8",
@@ -191,18 +287,6 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "uqkyTTuUzGk",
-      "title": "\"Mutabakat içinde rekabet\"in anlamı | CHP ve YENİ Parti'nin Kürt sorunuyla sınavı #CANLI",
-      "link": "https://www.youtube.com/watch?v=uqkyTTuUzGk",
-      "pubDate": "2026-12-25T07:51:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uqkyTTuUzGk/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -370,18 +454,6 @@
       "thumbnail": "https://i.ytimg.com/vi/xyMsNKb4gRI/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "csSIrejPhCc",
-      "title": "CHP, YENİ Parti, DEM Parti: Kim, ne ölçüde muhalif? | Burak Bilgehan Özpek anlatıyor",
-      "link": "https://www.youtube.com/watch?v=csSIrejPhCc",
-      "pubDate": "2026-12-24T18:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/csSIrejPhCc/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1323,18 +1395,6 @@
       "isShort": false
     },
     {
-      "id": "EjHNIYVNKAY",
-      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-21T13:07:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "yFTzJktjqbo",
       "title": "From Kreuzberg to Karaköy: Türkiye x Germany Conversations|65 Years after the Recruitment Agreement",
       "link": "https://www.youtube.com/watch?v=yFTzJktjqbo",
@@ -1804,25 +1864,13 @@
     },
     {
       "id": "lg345YHJWok",
-      "title": "37 dk'da Mukavemet Hazırlık Sorularıyla Finale Hazırlan",
+      "title": "37 dk'da Mukavemet Finaline Hazırlan!",
       "link": "https://www.youtube.com/watch?v=lg345YHJWok",
       "pubDate": "2026-12-17T16:30:08+00:00",
       "thumbnail": "https://i.ytimg.com/vi/lg345YHJWok/mqdefault.jpg",
       "channelId": "UCTk5CQ6u178dlZPZ4S18JqA",
       "channelName": "Malzeme Bilimi ve Mekanik Şeyler",
       "category": "Kaynak Teknolojileri",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "QRcFGpp_v7A",
-      "title": "NUGGETS'TAN TAKAS HAMLESİ! | Alperen'in İlk 5 İhtimali, Nikola Jokic, LeBron James, Luka Doncic",
-      "link": "https://www.youtube.com/watch?v=QRcFGpp_v7A",
-      "pubDate": "2026-12-17T16:30:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QRcFGpp_v7A/mqdefault.jpg",
-      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
-      "channelName": "NBA Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -2614,18 +2662,6 @@
       "thumbnail": "https://i.ytimg.com/vi/4lsu1xWK1do/mqdefault.jpg",
       "channelId": "UCDXjfL7ABWPaF9PHlOnbZxQ",
       "channelName": "Finansal Özgürlük Yolcusu",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "_hqTdpGGeZE",
-      "title": "Finansal Özgürlük Ne Zaman Başlar? Çok Para Kazanmak Özgürlük mü?",
-      "link": "https://www.youtube.com/watch?v=_hqTdpGGeZE",
-      "pubDate": "2026-10-30T14:30:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_hqTdpGGeZE/mqdefault.jpg",
-      "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
-      "channelName": "Kendine Milyoner",
       "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
@@ -3605,6 +3641,30 @@
   ],
   "shorts": [
     {
+      "id": "jRlpZJp6XG8",
+      "title": "From kasabasında hayatta kalma rehberi.",
+      "link": "https://www.youtube.com/shorts/jRlpZJp6XG8",
+      "pubDate": "2026-12-25T14:30:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jRlpZJp6XG8/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "rD0kDjovuZE",
+      "title": "Mansur Yavaş'tan \"Belediye başkanlarının AKP’ye transferi\" sorusuna cevap #shorts",
+      "link": "https://www.youtube.com/shorts/rD0kDjovuZE",
+      "pubDate": "2026-12-25T14:07:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/rD0kDjovuZE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "jg1KDoBtUIU",
       "title": "Dört Kişi Bir Yatağa Sıkışırız #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
       "link": "https://www.youtube.com/shorts/jg1KDoBtUIU",
@@ -3613,6 +3673,30 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "b-WW6iM-OdI",
+      "title": "Erdoğan'ın kırmızı çizgileriyle mutabakat olur mu? Ruşen Çakır yorumluyor #shorts",
+      "link": "https://www.youtube.com/shorts/b-WW6iM-OdI",
+      "pubDate": "2026-12-25T14:00:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/b-WW6iM-OdI/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "tAkz5HHc_Lc",
+      "title": "Kulise Bekleriz! #shorts #kuklakabare #dayı",
+      "link": "https://www.youtube.com/shorts/tAkz5HHc_Lc",
+      "pubDate": "2026-12-25T14:00:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tAkz5HHc_Lc/mqdefault.jpg",
+      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
+      "channelName": "Kukla Kabare",
+      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
@@ -3829,30 +3913,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "QI3ydn8mKTg",
-      "title": "Meclis’in SMS ihalesinde soru işaretleri: Turhan Çömez açıkladı #shorts",
-      "link": "https://www.youtube.com/shorts/QI3ydn8mKTg",
-      "pubDate": "2026-12-24T18:15:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QI3ydn8mKTg/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "6IbhbJa9wEU",
-      "title": "Kayyım konusunda AKP ile MHP arasında görüş ayrılığı var mı? Vahap Coşkun yanıtlıyor #shorts",
-      "link": "https://www.youtube.com/shorts/6IbhbJa9wEU",
-      "pubDate": "2026-12-24T17:15:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6IbhbJa9wEU/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4457,18 +4517,6 @@
       "isShort": true
     },
     {
-      "id": "NsKy7Ekg9TI",
-      "title": "Şifrem o kadar güvende ki ben bile bilmiyorum.",
-      "link": "https://www.youtube.com/shorts/NsKy7Ekg9TI",
-      "pubDate": "2026-12-22T16:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NsKy7Ekg9TI/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "-Zod184V9Fs",
       "title": "Do you Accelaser?",
       "link": "https://www.youtube.com/shorts/-Zod184V9Fs",
@@ -5064,18 +5112,6 @@
       "thumbnail": "https://i.ytimg.com/vi/uSbihDCCI5U/mqdefault.jpg",
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "GV8ycTUtOfY",
-      "title": "Dayıcık! #shorts #kuklakabare #dayı",
-      "link": "https://www.youtube.com/shorts/GV8ycTUtOfY",
-      "pubDate": "2026-12-17T14:00:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GV8ycTUtOfY/mqdefault.jpg",
-      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
-      "channelName": "Kukla Kabare",
       "category": "Müzik",
       "isLive": false,
       "isShort": true
