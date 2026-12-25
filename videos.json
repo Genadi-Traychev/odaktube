@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T07:31:00.818610+00:00",
+  "generatedAt": "2026-12-25T08:01:05.916014+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -27,10 +27,34 @@
   ],
   "videos": [
     {
+      "id": "OcjNMTHUxN8",
+      "title": "Ne olurdu Fenerbahçe, Erzincan’a, Galatasaray, Muş’a gitseydi?",
+      "link": "https://www.youtube.com/watch?v=OcjNMTHUxN8",
+      "pubDate": "2026-12-25T08:00:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/OcjNMTHUxN8/mqdefault.jpg",
+      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
+      "channelName": "Mert Aydın Spor TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Dy7m07CXyus",
+      "title": "Aralık 2026, serbest uçuş/ dertleşme",
+      "link": "https://www.youtube.com/watch?v=Dy7m07CXyus",
+      "pubDate": "2026-12-25T07:31:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Dy7m07CXyus/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "jkDgt4yQLMo",
       "title": "Dolar 61,67 TL’ye Çıkarsa 100 Bin Liranıza Ne Olur? | 2027",
       "link": "https://www.youtube.com/watch?v=jkDgt4yQLMo",
-      "pubDate": "2026-12-25T05:24:38+00:00",
+      "pubDate": "2026-12-25T07:02:42+00:00",
       "thumbnail": "https://i.ytimg.com/vi/jkDgt4yQLMo/mqdefault.jpg",
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
@@ -795,18 +819,6 @@
       "isShort": false
     },
     {
-      "id": "VHbMcJJSIvE",
-      "title": "23 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
-      "link": "https://www.youtube.com/watch?v=VHbMcJJSIvE",
-      "pubDate": "2026-12-23T07:39:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VHbMcJJSIvE/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "qx2De7IyK9c",
       "title": "Saat 16.30 Verisi,Pirinç Yatırımı Yılın En Çok Kazandıranı Oldu,Asgeri Ücretlinin Ederi 1.22 Milyon",
       "link": "https://www.youtube.com/watch?v=qx2De7IyK9c",
@@ -1451,18 +1463,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "djleHB2vQbo",
-      "title": "Galatasaray her değişiklikle daha geriye gitti.",
-      "link": "https://www.youtube.com/watch?v=djleHB2vQbo",
-      "pubDate": "2026-12-19T19:57:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/djleHB2vQbo/mqdefault.jpg",
-      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
-      "channelName": "Mert Aydın Spor TV",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -4234,18 +4234,6 @@
       "link": "https://www.youtube.com/shorts/UfnQ27HBrts",
       "pubDate": "2026-12-23T11:45:37+00:00",
       "thumbnail": "https://i.ytimg.com/vi/UfnQ27HBrts/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "7RzMgS_qREE",
-      "title": "Şansal Büyüka: ''Görevde direnmek doğru bir karar değil.''",
-      "link": "https://www.youtube.com/shorts/7RzMgS_qREE",
-      "pubDate": "2026-12-23T10:38:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/7RzMgS_qREE/mqdefault.jpg",
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
