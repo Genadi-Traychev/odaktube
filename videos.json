@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T07:01:04.392363+00:00",
+  "generatedAt": "2026-12-25T07:31:00.818610+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,7 +11,20 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "tkkKiY_L_P4",
+      "title": "Sports Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=tkkKiY_L_P4",
+      "pubDate": "2026-12-25T07:31:00.439674+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tkkKiY_L_P4/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
     {
       "id": "jkDgt4yQLMo",
