@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:01:06.263827+00:00",
+  "generatedAt": "2026-12-25T06:31:10.421449+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,30 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "Dy7m07CXyus",
-      "title": "Ünsal Ünlü - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=Dy7m07CXyus",
-      "pubDate": "2026-12-25T06:01:06.262671+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Dy7m07CXyus/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "jkDgt4yQLMo",
-      "title": "Kayıt Dışı İktisat - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=jkDgt4yQLMo",
-      "pubDate": "2026-12-25T05:30:56.019546+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jkDgt4yQLMo/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "vKm8vYY1lDo",
       "title": "Maçtayız - Canlı Yayın",
@@ -50,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "kFMTJ3azEAI",
+      "title": "\"Yenikapı ruhu\" ve \"iç cepheyi tahkim\"den \"mutabakat içinde rekabet\"e",
+      "link": "https://www.youtube.com/watch?v=kFMTJ3azEAI",
+      "pubDate": "2026-12-25T04:30:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kFMTJ3azEAI/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "rNCeDP93fQs",
       "title": "Fon Vurgununun Yüz Kara Günü: Soruşturmada Hangi Ayak Eksik #VerManşeti",
@@ -947,18 +935,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "VDw3dOF4v-k",
-      "title": "Murat Somer: \"Hem barış, hem demokrasi isteyen YENİ Parti ile DEM Parti ortak bir dil oluşturmalı\"",
-      "link": "https://www.youtube.com/watch?v=VDw3dOF4v-k",
-      "pubDate": "2026-12-22T15:53:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VDw3dOF4v-k/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
