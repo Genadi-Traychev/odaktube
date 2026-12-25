@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:31:10.785924+00:00",
+  "generatedAt": "2026-12-25T08:57:47.162326+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,62 +13,26 @@
   ],
   "live": [
     {
-      "id": "EjHNIYVNKAY",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-25T08:31:10.761682+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
+      "id": "Gr9IY_reQbw",
+      "title": "Hilmi Hacaloğlu - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=Gr9IY_reQbw",
+      "pubDate": "2026-12-25T08:57:46.885758+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Gr9IY_reQbw/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
       "isLive": true,
       "isShort": false
     },
     {
-      "id": "GQ6t0cq2n2c",
-      "title": "ARZU FİLM - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
-      "pubDate": "2026-12-25T08:31:09.432724+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "i7UpPgxfZZ8",
-      "title": "beIN SPORTS Türkiye - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
-      "pubDate": "2026-12-25T08:31:09.258577+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "qlxf_LuCQxU",
-      "title": "NOTE. - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
-      "pubDate": "2026-12-25T08:31:09.022343+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "vKm8vYY1lDo",
-      "title": "Maçtayız - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=vKm8vYY1lDo",
-      "pubDate": "2026-12-25T08:31:08.517256+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vKm8vYY1lDo/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
+      "id": "IPfAluVN9TI",
+      "title": "Rusen Cakir medyascope - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=IPfAluVN9TI",
+      "pubDate": "2026-12-25T08:57:46.346187+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/IPfAluVN9TI/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
       "isLive": true,
       "isShort": false
     },
@@ -207,6 +171,18 @@
       "isShort": false
     },
     {
+      "id": "vKm8vYY1lDo",
+      "title": "Türkiye Kupası Maçları, Transfer Gündemi Hareketleniyor, Yılın Sonuna Doğru | 10 Kahvesi",
+      "link": "https://www.youtube.com/watch?v=vKm8vYY1lDo",
+      "pubDate": "2026-12-24T20:20:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vKm8vYY1lDo/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "exWE6aSI6uc",
       "title": "Sabahattin Ali | Kuyucaklı Yusuf  | Cumhuriyet’in Edebiyatı #17",
       "link": "https://www.youtube.com/watch?v=exWE6aSI6uc",
@@ -286,6 +262,18 @@
       "thumbnail": "https://i.ytimg.com/vi/z5ylIrSuj_w/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "SXrnP-KHqSk",
+      "title": "TRANSFER PERDESİ AÇILIYOR! | Kaya Çilingiroğlu, Aydın Cingöz",
+      "link": "https://www.youtube.com/watch?v=SXrnP-KHqSk",
+      "pubDate": "2026-12-24T17:30:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SXrnP-KHqSk/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -1023,18 +1011,6 @@
       "isShort": false
     },
     {
-      "id": "9ynq9-AykAU",
-      "title": "Feyza Akınerdem: \"Siyasi iktidar CHP'den bir alternatif çıkarmak istiyor\"",
-      "link": "https://www.youtube.com/watch?v=9ynq9-AykAU",
-      "pubDate": "2026-12-22T16:12:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9ynq9-AykAU/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "BdZoPr3yddc",
       "title": "NBA’in Gary Trent Cezası, Cooper Flagg, Doncic’in Formu, Durant’in Kariyeri I Amerikan Mutfak #25",
       "link": "https://www.youtube.com/watch?v=BdZoPr3yddc",
@@ -1283,6 +1259,18 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-21T13:07:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -4265,18 +4253,6 @@
       "isShort": true
     },
     {
-      "id": "UfnQ27HBrts",
-      "title": "Şansal Büyüka: ''Seçilirse yürekten kutlayacağım.''",
-      "link": "https://www.youtube.com/shorts/UfnQ27HBrts",
-      "pubDate": "2026-12-23T11:45:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UfnQ27HBrts/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "LjXxTUxziJ4",
       "title": "NAZİK CANAVAR / GENTLE MONSTER | 1 OCAK'TA SİNEMALARDA!",
       "link": "https://www.youtube.com/shorts/LjXxTUxziJ4",
@@ -4825,18 +4801,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "B5_Tkjw6_eA",
-      "title": "İkili hukuk, ikili finans, ikili bütçe: Fon krizinin gösterdiği gerçeği Bahadır Özgür, anlatıyor",
-      "link": "https://www.youtube.com/shorts/B5_Tkjw6_eA",
-      "pubDate": "2026-12-20T11:40:51+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/B5_Tkjw6_eA/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
