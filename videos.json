@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:01:03.961966+00:00",
+  "generatedAt": "2026-12-25T01:01:06.876561+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-25T01:01:05.048019+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "vKm8vYY1lDo",
       "title": "Maçtayız - Canlı Yayın",
