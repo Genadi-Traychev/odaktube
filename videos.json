@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:01:06.798191+00:00",
+  "generatedAt": "2026-12-25T19:31:09.755094+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "dzhUZrnIzgk",
+      "title": "Hull City'nin Golcü Futbolcusu Oli McBurnie Özel Röportajı",
+      "link": "https://www.youtube.com/watch?v=dzhUZrnIzgk",
+      "pubDate": "2026-12-25T19:04:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dzhUZrnIzgk/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "YUQYA3hFvzo",
+      "title": "YENİ Parti ve DEM Parti ortak bir dil oluşturabilecek mi? | Murat Somer",
+      "link": "https://www.youtube.com/watch?v=YUQYA3hFvzo",
+      "pubDate": "2026-12-25T19:00:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YUQYA3hFvzo/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "1ht3IO4Ji3E",
+      "title": "ÖZET | Bahçeşehir Koleji - Trabzonspor | Türkiye Sigorta Basketbol Süper Ligi",
+      "link": "https://www.youtube.com/watch?v=1ht3IO4Ji3E",
+      "pubDate": "2026-12-25T18:59:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1ht3IO4Ji3E/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "UNF3VyCyrc8",
       "title": "İnorganik rejimin organik muhalefeti | 25 Aralık 2026",
@@ -214,18 +250,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ipWM5r0Mli8/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Diww6stMDK0",
-      "title": "Merdan Yanardağ'ın seslenişi | İmamoğlu'nun diploma davası | Fırat Fıstık & Furkan Karabay",
-      "link": "https://www.youtube.com/watch?v=Diww6stMDK0",
-      "pubDate": "2026-12-25T13:00:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Diww6stMDK0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -575,18 +599,6 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "pJHNTiY2zJU",
-      "title": "Trabzonspor - Kocaelispor | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=pJHNTiY2zJU",
-      "pubDate": "2026-12-24T15:30:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pJHNTiY2zJU/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -4045,18 +4057,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "hD3oe8xyoyA",
-      "title": "🔙 Richarlison'un Tottenham formasıyla attığı nefis gol! #shorts #trabzonspor #richarlison",
-      "link": "https://www.youtube.com/shorts/hD3oe8xyoyA",
-      "pubDate": "2026-12-24T13:24:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hD3oe8xyoyA/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
