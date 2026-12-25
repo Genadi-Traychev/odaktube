@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:30:58.290602+00:00",
+  "generatedAt": "2026-12-25T11:01:08.590393+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "PzP0SVZUggk",
+      "title": "Warm Wishes | Mellow Chill House for Steady Focus & Creative Flow",
+      "link": "https://www.youtube.com/watch?v=PzP0SVZUggk",
+      "pubDate": "2026-12-25T11:00:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PzP0SVZUggk/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "XamN4-adwnc",
+      "title": "2027 Çileli Ve Çirkef Bir Sene Olacak! | İflaslar & İşsizlik | Atilla Yeşilada",
+      "link": "https://www.youtube.com/watch?v=XamN4-adwnc",
+      "pubDate": "2026-12-25T10:27:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XamN4-adwnc/mqdefault.jpg",
+      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
+      "channelName": "Mesele Ekonomi",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "Gr9IY_reQbw",
       "title": "Diploma Davasında İmamoğlu Müdafa Soyadının Neden Değiştiğini Açıkladı: \"Namusuma Dil Uzatmayın\"",
@@ -1695,18 +1719,6 @@
       "isShort": false
     },
     {
-      "id": "SzFrho2Y4Es",
-      "title": "Made In Europe Felaketi Mi, Fırsat Mı? & Asıl Tehdit Yapay Zeka! | Atilla Yeşilada",
-      "link": "https://www.youtube.com/watch?v=SzFrho2Y4Es",
-      "pubDate": "2026-12-18T12:06:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/SzFrho2Y4Es/mqdefault.jpg",
-      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
-      "channelName": "Mesele Ekonomi",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "b5zsW7ikvtQ",
       "title": "Slow Morning | Refined Chill House Grooves for Focus, Coding & Flow",
       "link": "https://www.youtube.com/watch?v=b5zsW7ikvtQ",
@@ -1930,18 +1942,6 @@
       "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "m3qm4kSoB1E",
-      "title": "Cozy Glow | Elegant Chill House for Mindful Focus & Coding",
-      "link": "https://www.youtube.com/watch?v=m3qm4kSoB1E",
-      "pubDate": "2026-12-15T11:00:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/m3qm4kSoB1E/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
       "category": "Müzik",
       "isLive": false,
       "isShort": false
