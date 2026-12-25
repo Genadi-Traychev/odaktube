@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:01:26.991210+00:00",
+  "generatedAt": "2026-12-25T13:30:57.892237+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,66 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "EjHNIYVNKAY",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-25T13:01:26.990323+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "ipWM5r0Mli8",
-      "title": "Hilmi Hacaloğlu - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=ipWM5r0Mli8",
-      "pubDate": "2026-12-25T13:01:26.688142+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ipWM5r0Mli8/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "GQ6t0cq2n2c",
-      "title": "ARZU FİLM - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
-      "pubDate": "2026-12-25T13:01:25.707511+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "i7UpPgxfZZ8",
-      "title": "beIN SPORTS Türkiye - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
-      "pubDate": "2026-12-25T13:01:25.407294+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "qlxf_LuCQxU",
-      "title": "NOTE. - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
-      "pubDate": "2026-12-25T13:01:25.006939+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "SXrnP-KHqSk",
       "title": "Sports Digitale - Canlı Yayın",
@@ -123,6 +63,30 @@
   ],
   "videos": [
     {
+      "id": "ipWM5r0Mli8",
+      "title": "Ekrem İmamoğlu'ndan \"Bu Düzen Değişecek, O Işığı Görüyorum\" Çıkışı: \"YÖK de Kapatılacak\" #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=ipWM5r0Mli8",
+      "pubDate": "2026-12-25T13:25:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ipWM5r0Mli8/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Diww6stMDK0",
+      "title": "Merdan Yanardağ'ın seslenişi | İmamoğlu'nun diploma davası | Fırat Fıstık & Furkan Karabay",
+      "link": "https://www.youtube.com/watch?v=Diww6stMDK0",
+      "pubDate": "2026-12-25T13:00:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Diww6stMDK0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "Ml7tV8mcg_Y",
       "title": "Murat Yetkin: - İmamoğlu: askerliğimi de iptal edin / S-400’ler gerçekten Endonezya yolcusu mu?",
       "link": "https://www.youtube.com/watch?v=Ml7tV8mcg_Y",
@@ -152,18 +116,6 @@
       "link": "https://www.youtube.com/watch?v=0tpNzqrW-SA",
       "pubDate": "2026-12-25T11:42:53+00:00",
       "thumbnail": "https://i.ytimg.com/vi/0tpNzqrW-SA/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Diww6stMDK0",
-      "title": "Merdan Yanardağ'ın seslenişi | İmamoğlu'nun diploma davası | Fırat Fıstık & Furkan Karabay",
-      "link": "https://www.youtube.com/watch?v=Diww6stMDK0",
-      "pubDate": "2026-12-25T11:02:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Diww6stMDK0/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -1355,6 +1307,18 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-21T13:07:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
