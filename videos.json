@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:32:31.429639+00:00",
+  "generatedAt": "2026-12-25T17:01:12.161404+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "VFC1Yue_rlA",
+      "title": "Selçuk Mızraklı’dan Demirtaş mesajı, Kılıçdaroğlu tepkilerine yanıt | Bi'de Buradan Bak",
+      "link": "https://www.youtube.com/watch?v=VFC1Yue_rlA",
+      "pubDate": "2026-12-25T17:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VFC1Yue_rlA/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "vINnuJavXFs",
+      "title": "Şaban Yargılanıyor - Hababam Sınıfı Tatilde",
+      "link": "https://www.youtube.com/watch?v=vINnuJavXFs",
+      "pubDate": "2026-12-25T17:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vINnuJavXFs/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "QymzXuFmTsk",
       "title": "🎅 Noel Maçları: NYK-SAS, BOS-MIA, LAL-PHI, MIN-OKC, GSW-DEN I Amerikan Mutfak #26",
@@ -815,18 +839,6 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "-EbL4E9Kpf0",
-      "title": "Yavru Kurtlarım - Hababam Sınıfı Tatilde",
-      "link": "https://www.youtube.com/watch?v=-EbL4E9Kpf0",
-      "pubDate": "2026-12-23T17:00:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-EbL4E9Kpf0/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -3757,18 +3769,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "zxkGygKQShg",
-      "title": "Gazeteci Tuğba Tekerek ve Kaos GL yöneticileri 101 gün sonra tahliye edildi #shorts",
-      "link": "https://www.youtube.com/shorts/zxkGygKQShg",
-      "pubDate": "2026-12-25T11:34:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/zxkGygKQShg/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
