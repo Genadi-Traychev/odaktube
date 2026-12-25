@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T09:30:56.050583+00:00",
+  "generatedAt": "2026-12-25T10:01:06.083965+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "C2AI1td2sZk",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=C2AI1td2sZk",
+      "pubDate": "2026-12-25T10:01:04.577125+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/C2AI1td2sZk/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "IPfAluVN9TI",
       "title": "Rusen Cakir medyascope - Canlı Yayın",
@@ -39,6 +51,18 @@
   ],
   "videos": [
     {
+      "id": "Gr9IY_reQbw",
+      "title": "Diploma Davasında İmamoğlu Müdafa Soyadının Neden Değiştiğini Açıkladı: \"Namusuma Dil Uzatmayın\"",
+      "link": "https://www.youtube.com/watch?v=Gr9IY_reQbw",
+      "pubDate": "2026-12-25T09:33:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Gr9IY_reQbw/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "vKm8vYY1lDo",
       "title": "Türkiye Kupası Maçları, Transfer Gündemi Hareketleniyor, Yılın Sonuna Doğru | 10 Kahvesi",
       "link": "https://www.youtube.com/watch?v=vKm8vYY1lDo",
@@ -47,18 +71,6 @@
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Gr9IY_reQbw",
-      "title": "Diploma Davasında İmamoğlu Müdafa Soyadının Neden Değiştiğini Açıkladı: \"Namusuma Dil Uzatmayın\"",
-      "link": "https://www.youtube.com/watch?v=Gr9IY_reQbw",
-      "pubDate": "2026-12-25T08:34:44+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Gr9IY_reQbw/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3605,6 +3617,18 @@
   ],
   "shorts": [
     {
+      "id": "5OepM_h4XGk",
+      "title": "İbrahim Yavuz: \"Lukaku mental olarak da çok geriye gitmiş.\"",
+      "link": "https://www.youtube.com/shorts/5OepM_h4XGk",
+      "pubDate": "2026-12-25T09:44:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5OepM_h4XGk/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "YLRHwNXMZd8",
       "title": "Las Vegas'ın yeni takımına isim önerileriniz neler?",
       "link": "https://www.youtube.com/shorts/YLRHwNXMZd8",
@@ -3888,18 +3912,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ev-NUJ4RwF0/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "bZndezKh8VE",
-      "title": "Ruşen Çakır’dan casusluk davası yorumu: “Çok uyduruk bir filmi bize seyrettiriyorlar” #shorts",
-      "link": "https://www.youtube.com/shorts/bZndezKh8VE",
-      "pubDate": "2026-12-24T11:18:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bZndezKh8VE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
@@ -4225,18 +4237,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "VTRC8LTZ5Cg",
-      "title": "Murat Aşık: ''Gol şansı yok yüksek bir oyuncu.''",
-      "link": "https://www.youtube.com/shorts/VTRC8LTZ5Cg",
-      "pubDate": "2026-12-23T12:45:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VTRC8LTZ5Cg/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
