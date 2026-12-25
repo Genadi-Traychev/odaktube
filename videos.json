@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T02:01:05.365443+00:00",
+  "generatedAt": "2026-12-25T05:30:57.876585+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,30 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "UNF3VyCyrc8",
+      "title": "Onur Alp Yılmaz - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=UNF3VyCyrc8",
+      "pubDate": "2026-12-25T05:30:57.805391+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UNF3VyCyrc8/mqdefault.jpg",
+      "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
+      "channelName": "Onur Alp Yılmaz",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "jkDgt4yQLMo",
+      "title": "Kayıt Dışı İktisat - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=jkDgt4yQLMo",
+      "pubDate": "2026-12-25T05:30:56.019546+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jkDgt4yQLMo/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "vKm8vYY1lDo",
       "title": "Maçtayız - Canlı Yayın",
