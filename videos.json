@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:01:04.573351+00:00",
+  "generatedAt": "2026-12-25T12:30:57.222348+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,30 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "SXrnP-KHqSk",
+      "title": "Sports Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=SXrnP-KHqSk",
+      "pubDate": "2026-12-25T12:30:56.855320+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SXrnP-KHqSk/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "iRi58Tqk3f4",
+      "title": "İnan Demirel - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=iRi58Tqk3f4",
+      "pubDate": "2026-12-25T12:30:56.402145+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/iRi58Tqk3f4/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "uqkyTTuUzGk",
       "title": "Medyascope TV - Canlı Yayın",
@@ -38,6 +62,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "tkkKiY_L_P4",
+      "title": "2026 YILI BEŞİKTAŞ İÇİN NASIL GEÇTİ? | Siyahla Beyaz | Fırat Günayer, Sercan Dikme | Canlı",
+      "link": "https://www.youtube.com/watch?v=tkkKiY_L_P4",
+      "pubDate": "2026-12-25T12:18:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tkkKiY_L_P4/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "0tpNzqrW-SA",
       "title": "Ekrem İmamoğlu savunmasında ne dedi? | Ali Deniz Çakır ve Furkan Karabay Silivri'den aktarıyor",
@@ -207,18 +243,6 @@
       "isShort": false
     },
     {
-      "id": "tkkKiY_L_P4",
-      "title": "2026 YILI BEŞİKTAŞ İÇİN NASIL GEÇTİ? | Siyahla Beyaz | Fırat Günayer, Sercan Dikme | Canlı",
-      "link": "https://www.youtube.com/watch?v=tkkKiY_L_P4",
-      "pubDate": "2026-12-24T21:16:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tkkKiY_L_P4/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "rNCeDP93fQs",
       "title": "Fon Vurgununun Yüz Kara Günü: Soruşturmada Hangi Ayak Eksik #VerManşeti",
       "link": "https://www.youtube.com/watch?v=rNCeDP93fQs",
@@ -322,18 +346,6 @@
       "thumbnail": "https://i.ytimg.com/vi/z5ylIrSuj_w/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "SXrnP-KHqSk",
-      "title": "TRANSFER PERDESİ AÇILIYOR! | Kaya Çilingiroğlu, Aydın Cingöz",
-      "link": "https://www.youtube.com/watch?v=SXrnP-KHqSk",
-      "pubDate": "2026-12-24T17:30:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/SXrnP-KHqSk/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -4764,18 +4776,6 @@
       "thumbnail": "https://i.ytimg.com/vi/d2JmbA9Z42U/mqdefault.jpg",
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "3Y8wqcTzD_o",
-      "title": "Mustafa Öztürk: Allah adamı çarpar ama çarpmıyor",
-      "link": "https://www.youtube.com/shorts/3Y8wqcTzD_o",
-      "pubDate": "2026-12-20T14:45:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3Y8wqcTzD_o/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
