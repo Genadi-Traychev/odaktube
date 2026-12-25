@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:30:57.222348+00:00",
+  "generatedAt": "2026-12-25T13:01:26.991210+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,66 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-25T13:01:26.990323+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "ipWM5r0Mli8",
+      "title": "Hilmi Hacaloğlu - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=ipWM5r0Mli8",
+      "pubDate": "2026-12-25T13:01:26.688142+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ipWM5r0Mli8/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-25T13:01:25.707511+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-25T13:01:25.407294+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-25T13:01:25.006939+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "SXrnP-KHqSk",
       "title": "Sports Digitale - Canlı Yayın",
@@ -63,8 +123,20 @@
   ],
   "videos": [
     {
+      "id": "Ml7tV8mcg_Y",
+      "title": "Murat Yetkin: - İmamoğlu: askerliğimi de iptal edin / S-400’ler gerçekten Endonezya yolcusu mu?",
+      "link": "https://www.youtube.com/watch?v=Ml7tV8mcg_Y",
+      "pubDate": "2026-12-25T12:34:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ml7tV8mcg_Y/mqdefault.jpg",
+      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
+      "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "tkkKiY_L_P4",
-      "title": "2026 YILI BEŞİKTAŞ İÇİN NASIL GEÇTİ? | Siyahla Beyaz | Fırat Günayer, Sercan Dikme | Canlı",
+      "title": "''EKSİKLER VE GİDECEKLER BELLİ'' | Stoper ve Sağ Kanat Takviyesi, İlk Yarıdan Öne Çıkanlar, Foden",
       "link": "https://www.youtube.com/watch?v=tkkKiY_L_P4",
       "pubDate": "2026-12-25T12:18:33+00:00",
       "thumbnail": "https://i.ytimg.com/vi/tkkKiY_L_P4/mqdefault.jpg",
@@ -1287,18 +1359,6 @@
       "isShort": false
     },
     {
-      "id": "EjHNIYVNKAY",
-      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-21T13:07:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "yFTzJktjqbo",
       "title": "From Kreuzberg to Karaköy: Türkiye x Germany Conversations|65 Years after the Recruitment Agreement",
       "link": "https://www.youtube.com/watch?v=yFTzJktjqbo",
@@ -1331,18 +1391,6 @@
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "_T611PUYM-g",
-      "title": "Fonda en çok kazananlar, en çok kaybedenler: Asgari Ücret ne olsa derde deva olur? #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=_T611PUYM-g",
-      "pubDate": "2026-12-21T08:27:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_T611PUYM-g/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1679,18 +1727,6 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Gd4z8RaEkXI",
-      "title": "Yine Erişah Arıcan, yine sessizlik | Murat Yetkin",
-      "link": "https://www.youtube.com/watch?v=Gd4z8RaEkXI",
-      "pubDate": "2026-12-18T15:10:40+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Gd4z8RaEkXI/mqdefault.jpg",
-      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
-      "channelName": "Murat Yetkin",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3605,6 +3641,18 @@
   ],
   "shorts": [
     {
+      "id": "BhikwPajwNc",
+      "title": "Evde 400 Bin TL Tutmanın Bir Yıllık Bedeli Ne?",
+      "link": "https://www.youtube.com/shorts/BhikwPajwNc",
+      "pubDate": "2026-12-25T12:25:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/BhikwPajwNc/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "AZP0gCJW3jY",
       "title": "O İş Olmadan Yakalanırsak #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
       "link": "https://www.youtube.com/shorts/AZP0gCJW3jY",
@@ -4201,18 +4249,6 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "5poxjbJ4sQo",
-      "title": "Asgari Ücretli Nereden Kıssın?",
-      "link": "https://www.youtube.com/shorts/5poxjbJ4sQo",
-      "pubDate": "2026-12-23T14:00:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5poxjbJ4sQo/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
