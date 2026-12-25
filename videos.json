@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:31:12.099405+00:00",
+  "generatedAt": "2026-12-25T15:01:03.812057+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,86 +13,14 @@
   ],
   "live": [
     {
-      "id": "EjHNIYVNKAY",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-25T14:31:12.098475+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "IPfAluVN9TI",
-      "title": "Rusen Cakir medyascope - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=IPfAluVN9TI",
-      "pubDate": "2026-12-25T14:31:11.256648+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/IPfAluVN9TI/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "iRi58Tqk3f4",
-      "title": "İnan Demirel - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=iRi58Tqk3f4",
-      "pubDate": "2026-12-25T14:31:10.970510+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/iRi58Tqk3f4/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "GQ6t0cq2n2c",
-      "title": "ARZU FİLM - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
-      "pubDate": "2026-12-25T14:31:10.870185+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "i7UpPgxfZZ8",
-      "title": "beIN SPORTS Türkiye - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
-      "pubDate": "2026-12-25T14:31:10.560836+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
+      "id": "UVwh0U7igH4",
+      "title": "Maçtayız - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=UVwh0U7igH4",
+      "pubDate": "2026-12-25T15:01:01.818582+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UVwh0U7igH4/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
       "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "uqkyTTuUzGk",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=uqkyTTuUzGk",
-      "pubDate": "2026-12-25T14:31:10.338230+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uqkyTTuUzGk/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "qlxf_LuCQxU",
-      "title": "NOTE. - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
-      "pubDate": "2026-12-25T14:31:10.166154+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
       "isLive": true,
       "isShort": false
     },
@@ -110,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "iRi58Tqk3f4",
+      "title": "Fatma Betül'ün Bilinmeyen 3. Vurgunu Çıktı , Bilal Erdoğan Kremlin'de | İnan Demirel | Asıl Mesele",
+      "link": "https://www.youtube.com/watch?v=iRi58Tqk3f4",
+      "pubDate": "2026-12-25T14:49:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/iRi58Tqk3f4/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "LznwNojVyZ0",
       "title": "Kredi ve Kart Borcu Olanlar: Başvurmadan Önce İzleyin",
@@ -279,6 +219,18 @@
       "isShort": false
     },
     {
+      "id": "IPfAluVN9TI",
+      "title": "Haftaya Bakış: \"Mutabakat içinde rekabet\"in anlamı | CHP ve YENİ Parti'nin Kürt sorunuyla sınavı",
+      "link": "https://www.youtube.com/watch?v=IPfAluVN9TI",
+      "pubDate": "2026-12-25T08:47:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/IPfAluVN9TI/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "OcjNMTHUxN8",
       "title": "Ne olurdu Fenerbahçe, Erzincan’a, Galatasaray, Muş’a gitseydi?",
       "link": "https://www.youtube.com/watch?v=OcjNMTHUxN8",
@@ -287,6 +239,18 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "uqkyTTuUzGk",
+      "title": "\"Mutabakat içinde rekabet\"in anlamı | CHP ve YENİ Parti'nin Kürt sorunuyla sınavı #CANLI",
+      "link": "https://www.youtube.com/watch?v=uqkyTTuUzGk",
+      "pubDate": "2026-12-25T07:51:54+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uqkyTTuUzGk/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1395,6 +1359,18 @@
       "isShort": false
     },
     {
+      "id": "EjHNIYVNKAY",
+      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-21T13:07:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "yFTzJktjqbo",
       "title": "From Kreuzberg to Karaköy: Türkiye x Germany Conversations|65 Years after the Recruitment Agreement",
       "link": "https://www.youtube.com/watch?v=yFTzJktjqbo",
@@ -1864,7 +1840,7 @@
     },
     {
       "id": "lg345YHJWok",
-      "title": "37 dk'da Mukavemet Finaline Hazırlan!",
+      "title": "37 dk'da Mukavemet Hazırlık Sorularıyla Finale Hazırlan",
       "link": "https://www.youtube.com/watch?v=lg345YHJWok",
       "pubDate": "2026-12-17T16:30:08+00:00",
       "thumbnail": "https://i.ytimg.com/vi/lg345YHJWok/mqdefault.jpg",
