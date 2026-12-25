@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:30:59.742480+00:00",
+  "generatedAt": "2026-12-25T12:01:04.573351+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "0tpNzqrW-SA",
+      "title": "Ekrem İmamoğlu savunmasında ne dedi? | Ali Deniz Çakır ve Furkan Karabay Silivri'den aktarıyor",
+      "link": "https://www.youtube.com/watch?v=0tpNzqrW-SA",
+      "pubDate": "2026-12-25T11:42:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0tpNzqrW-SA/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "Diww6stMDK0",
       "title": "Merdan Yanardağ'ın seslenişi | İmamoğlu'nun diploma davası | Fırat Fıstık & Furkan Karabay",
@@ -431,18 +443,6 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "0m1DYUnmh7E",
-      "title": "Türkiye'den bakınca Ahmed eş-Şara'nın 2 yıllık bilançosu | Sedat Ergin anlatıyor",
-      "link": "https://www.youtube.com/watch?v=0m1DYUnmh7E",
-      "pubDate": "2026-12-24T15:00:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0m1DYUnmh7E/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3593,6 +3593,30 @@
   ],
   "shorts": [
     {
+      "id": "AZP0gCJW3jY",
+      "title": "O İş Olmadan Yakalanırsak #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
+      "link": "https://www.youtube.com/shorts/AZP0gCJW3jY",
+      "pubDate": "2026-12-25T12:00:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/AZP0gCJW3jY/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "zxkGygKQShg",
+      "title": "Gazeteci Tuğba Tekerek ve Kaos GL yöneticileri 101 gün sonra tahliye edildi #shorts",
+      "link": "https://www.youtube.com/shorts/zxkGygKQShg",
+      "pubDate": "2026-12-25T11:34:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/zxkGygKQShg/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "KlE2I3mZN7Y",
       "title": "İbrahim Yavuz: \"Fenerbahçe'nin ikinci yarı planları içinde Asensio'nun olduğunu düşünmüyorum.\"",
       "link": "https://www.youtube.com/shorts/KlE2I3mZN7Y",
@@ -3816,18 +3840,6 @@
       "thumbnail": "https://i.ytimg.com/vi/pZkx1KMbLYo/mqdefault.jpg",
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "_BMU-bY4W_c",
-      "title": "Şule Özsoy Boyunsuz'dan CHP yorumu: \"Majestelerinin muhalefeti\" #shorts",
-      "link": "https://www.youtube.com/shorts/_BMU-bY4W_c",
-      "pubDate": "2026-12-24T15:15:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_BMU-bY4W_c/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
@@ -4249,18 +4261,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "bmApdt4_wmQ",
-      "title": "İleride Verebilirsiniz #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
-      "link": "https://www.youtube.com/shorts/bmApdt4_wmQ",
-      "pubDate": "2026-12-23T12:00:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bmApdt4_wmQ/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
