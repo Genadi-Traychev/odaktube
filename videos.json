@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:01:05.916014+00:00",
+  "generatedAt": "2026-12-25T08:31:10.785924+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,66 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-25T08:31:10.761682+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-25T08:31:09.432724+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-25T08:31:09.258577+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-25T08:31:09.022343+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "vKm8vYY1lDo",
+      "title": "Maçtayız - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=vKm8vYY1lDo",
+      "pubDate": "2026-12-25T08:31:08.517256+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vKm8vYY1lDo/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "tkkKiY_L_P4",
       "title": "Sports Digitale - Canlı Yayın",
@@ -142,18 +202,6 @@
       "thumbnail": "https://i.ytimg.com/vi/balTQLlW7W0/mqdefault.jpg",
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "vKm8vYY1lDo",
-      "title": "Türkiye Kupası Maçları, Transfer Gündemi Hareketleniyor, Yılın Sonuna Doğru | 10 Kahvesi",
-      "link": "https://www.youtube.com/watch?v=vKm8vYY1lDo",
-      "pubDate": "2026-12-24T20:20:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vKm8vYY1lDo/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -1239,18 +1287,6 @@
       "isShort": false
     },
     {
-      "id": "EjHNIYVNKAY",
-      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-21T13:07:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "yFTzJktjqbo",
       "title": "From Kreuzberg to Karaköy: Türkiye x Germany Conversations|65 Years after the Recruitment Agreement",
       "link": "https://www.youtube.com/watch?v=yFTzJktjqbo",
@@ -1463,18 +1499,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "W2Yzk-6b8O0",
-      "title": "CİDDİYETSİZLİK Mİ BECERİKSİZLİK Mİ? | Galatasaray vs Alanyaspor Maç Sonu | Eski Açık",
-      "link": "https://www.youtube.com/watch?v=W2Yzk-6b8O0",
-      "pubDate": "2026-12-19T19:42:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/W2Yzk-6b8O0/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1883,18 +1907,6 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "HxoTTU38lw0",
-      "title": "BOOKER TARİHE GEÇTİ! | Curry & Coward Düellosu, Flagg MVP Yolunda, Pacers - Pistons Kavgası, LaMelo",
-      "link": "https://www.youtube.com/watch?v=HxoTTU38lw0",
-      "pubDate": "2026-12-15T17:22:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HxoTTU38lw0/mqdefault.jpg",
-      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
-      "channelName": "NBA Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3604,6 +3616,30 @@
     }
   ],
   "shorts": [
+    {
+      "id": "YLRHwNXMZd8",
+      "title": "Las Vegas'ın yeni takımına isim önerileriniz neler?",
+      "link": "https://www.youtube.com/shorts/YLRHwNXMZd8",
+      "pubDate": "2026-12-25T08:29:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YLRHwNXMZd8/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "8wAzPja9f2c",
+      "title": "\"Galatasaray’ın kadrodaki yedekleri toparlaması lazım.\"",
+      "link": "https://www.youtube.com/shorts/8wAzPja9f2c",
+      "pubDate": "2026-12-25T08:20:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8wAzPja9f2c/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "nh0IThyffK0",
       "title": "Almanya bizim gibisini bulamaz",
