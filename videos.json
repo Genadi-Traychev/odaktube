@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:01:08.590393+00:00",
+  "generatedAt": "2026-12-25T11:30:59.742480+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -35,21 +35,21 @@
       "category": "Siyaset/Gündem",
       "isLive": true,
       "isShort": false
-    },
-    {
-      "id": "tkkKiY_L_P4",
-      "title": "Sports Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=tkkKiY_L_P4",
-      "pubDate": "2026-12-25T07:31:00.439674+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tkkKiY_L_P4/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "Diww6stMDK0",
+      "title": "Merdan Yanardağ'ın seslenişi | İmamoğlu'nun diploma davası | Fırat Fıstık & Furkan Karabay",
+      "link": "https://www.youtube.com/watch?v=Diww6stMDK0",
+      "pubDate": "2026-12-25T11:02:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Diww6stMDK0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "PzP0SVZUggk",
       "title": "Warm Wishes | Mellow Chill House for Steady Focus & Creative Flow",
@@ -191,6 +191,18 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "tkkKiY_L_P4",
+      "title": "2026 YILI BEŞİKTAŞ İÇİN NASIL GEÇTİ? | Siyahla Beyaz | Fırat Günayer, Sercan Dikme | Canlı",
+      "link": "https://www.youtube.com/watch?v=tkkKiY_L_P4",
+      "pubDate": "2026-12-24T21:16:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tkkKiY_L_P4/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -467,18 +479,6 @@
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Ifzujw-3UcE",
-      "title": "Feyza Akınerdem: \"Siyasi iktidar CHP'den bir alternatif çıkarmak istiyor\"",
-      "link": "https://www.youtube.com/watch?v=Ifzujw-3UcE",
-      "pubDate": "2026-12-24T14:00:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ifzujw-3UcE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -819,18 +819,6 @@
       "isShort": false
     },
     {
-      "id": "XiR8gygHPnU",
-      "title": "‘’ÜÇ BÜYÜKLERİN HAKKI YENİYOR’’ | Kim Bu ‘Emre Bello’? | Berkan ve Yalan Dünya | Aziz Yıldırım",
-      "link": "https://www.youtube.com/watch?v=XiR8gygHPnU",
-      "pubDate": "2026-12-23T14:00:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XiR8gygHPnU/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "kD36K1Hvwo0",
       "title": "HYPERFOCUS | Dark Electronic Music to Keep You Locked In",
       "link": "https://www.youtube.com/watch?v=kD36K1Hvwo0",
@@ -1115,18 +1103,6 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "xh47WAGG-ow",
-      "title": "Sonra Gözler Görür | Hangisi Yalan | Netflix",
-      "link": "https://www.youtube.com/watch?v=xh47WAGG-ow",
-      "pubDate": "2026-12-22T14:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xh47WAGG-ow/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3617,6 +3593,42 @@
   ],
   "shorts": [
     {
+      "id": "KlE2I3mZN7Y",
+      "title": "İbrahim Yavuz: \"Fenerbahçe'nin ikinci yarı planları içinde Asensio'nun olduğunu düşünmüyorum.\"",
+      "link": "https://www.youtube.com/shorts/KlE2I3mZN7Y",
+      "pubDate": "2026-12-25T11:00:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KlE2I3mZN7Y/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "zyLltgTUXKE",
+      "title": "“Deniz Gül hoşumuza gidecek her şeyi yapıyor ama ihtiyaç olan hiçbir şeyi yapamıyor!”",
+      "link": "https://www.youtube.com/shorts/zyLltgTUXKE",
+      "pubDate": "2026-12-25T11:00:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/zyLltgTUXKE/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "vg3R8I0psTk",
+      "title": "Şimdi bu kader değil de ne?",
+      "link": "https://www.youtube.com/shorts/vg3R8I0psTk",
+      "pubDate": "2026-12-25T11:00:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vg3R8I0psTk/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "5OepM_h4XGk",
       "title": "İbrahim Yavuz: \"Lukaku mental olarak da çok geriye gitmiş.\"",
       "link": "https://www.youtube.com/shorts/5OepM_h4XGk",
@@ -4740,18 +4752,6 @@
       "thumbnail": "https://i.ytimg.com/vi/a9xMxXHQ0NQ/mqdefault.jpg",
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "SOyfbXeFbGk",
-      "title": "“Okan Hoca’nın talepleri artık iki hafta önceden farklı!”",
-      "link": "https://www.youtube.com/shorts/SOyfbXeFbGk",
-      "pubDate": "2026-12-20T17:00:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/SOyfbXeFbGk/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
       "category": "Spor",
       "isLive": false,
       "isShort": true
