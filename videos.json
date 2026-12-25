@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:31:10.421449+00:00",
+  "generatedAt": "2026-12-25T07:01:04.392363+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,21 +11,44 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
-    {
-      "id": "vKm8vYY1lDo",
-      "title": "Maçtayız - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=vKm8vYY1lDo",
-      "pubDate": "2026-12-24T20:30:52.223090+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vKm8vYY1lDo/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    }
-  ],
+  "live": [],
   "videos": [
+    {
+      "id": "jkDgt4yQLMo",
+      "title": "Dolar 61,67 TL’ye Çıkarsa 100 Bin Liranıza Ne Olur? | 2027",
+      "link": "https://www.youtube.com/watch?v=jkDgt4yQLMo",
+      "pubDate": "2026-12-25T05:24:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jkDgt4yQLMo/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "UNF3VyCyrc8",
+      "title": "İnorganik rejimin organik muhalefeti | 25 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=UNF3VyCyrc8",
+      "pubDate": "2026-12-25T05:16:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UNF3VyCyrc8/mqdefault.jpg",
+      "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
+      "channelName": "Onur Alp Yılmaz",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "tVbGnhxeFBQ",
+      "title": "\"Yenikapı ruhu\" ve \"iç cepheyi tahkim\"den \"mutabakat içinde rekabet\"e | Ruşen Çakır yorumluyor",
+      "link": "https://www.youtube.com/watch?v=tVbGnhxeFBQ",
+      "pubDate": "2026-12-25T04:30:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tVbGnhxeFBQ/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "kFMTJ3azEAI",
       "title": "\"Yenikapı ruhu\" ve \"iç cepheyi tahkim\"den \"mutabakat içinde rekabet\"e",
@@ -35,6 +58,30 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "b1MFSbOGQSc",
+      "title": "Vatandaşların % 40’ı Ekonomide Yaşanan Sorunları Kimsenin Çözemeyeceğini Düşünüyor | Deniz Zeyrek",
+      "link": "https://www.youtube.com/watch?v=b1MFSbOGQSc",
+      "pubDate": "2026-12-25T04:00:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/b1MFSbOGQSc/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "bR1udPzgqSc",
+      "title": "Noel Tatili Gram Altın 6100 TL, Limit Tehir, Kas Yok Meme Verelim, Şşştt Endonezya, Siber Sessuzluk",
+      "link": "https://www.youtube.com/watch?v=bR1udPzgqSc",
+      "pubDate": "2026-12-25T04:00:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bR1udPzgqSc/mqdefault.jpg",
+      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
+      "channelName": "Cihat E. Çiçek",
+      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -58,6 +105,18 @@
       "thumbnail": "https://i.ytimg.com/vi/balTQLlW7W0/mqdefault.jpg",
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "vKm8vYY1lDo",
+      "title": "Türkiye Kupası Maçları, Transfer Gündemi Hareketleniyor, Yılın Sonuna Doğru | 10 Kahvesi",
+      "link": "https://www.youtube.com/watch?v=vKm8vYY1lDo",
+      "pubDate": "2026-12-24T20:20:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vKm8vYY1lDo/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -371,18 +430,6 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "kij9GlwVWpk",
-      "title": "Gazetecileri hedef almıştı: TGS, Emrullah Turanlı'yı protesto ediyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=kij9GlwVWpk",
-      "pubDate": "2026-12-24T09:55:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/kij9GlwVWpk/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -747,18 +794,6 @@
       "isShort": false
     },
     {
-      "id": "PfX5ecpW1tY",
-      "title": "Altında Gerçekten 220 Milyar Dolar mı Kaybettik? 🔴 CANLI",
-      "link": "https://www.youtube.com/watch?v=PfX5ecpW1tY",
-      "pubDate": "2026-12-23T06:57:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PfX5ecpW1tY/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "qx2De7IyK9c",
       "title": "Saat 16.30 Verisi,Pirinç Yatırımı Yılın En Çok Kazandıranı Oldu,Asgeri Ücretlinin Ederi 1.22 Milyon",
       "link": "https://www.youtube.com/watch?v=qx2De7IyK9c",
@@ -1007,18 +1042,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ySRGYOjWSVw",
-      "title": "Beşiktaş 2-3 VakıfBank, Fenerbahçe Sürprizi, Eczacı Reaksiyonu, THY’de Net Oyun | Voleybol Nesli #11",
-      "link": "https://www.youtube.com/watch?v=ySRGYOjWSVw",
-      "pubDate": "2026-12-22T11:00:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ySRGYOjWSVw/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1779,30 +1802,6 @@
       "isShort": false
     },
     {
-      "id": "2RUFrnQ6fWA",
-      "title": "Gram 6160 TL, Kule Tanımlanamayan Bir Dev Obje Çarpacaktı, Hürmüz Malum, Türkiye AB Misilleme Vakti",
-      "link": "https://www.youtube.com/watch?v=2RUFrnQ6fWA",
-      "pubDate": "2026-12-17T06:11:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2RUFrnQ6fWA/mqdefault.jpg",
-      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
-      "channelName": "Cihat E. Çiçek",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "fhjnQooELmg",
-      "title": "Cem Onat Kat & Yağmur Tüm & Ali Tüm / Tattoo Studio Live #13",
-      "link": "https://www.youtube.com/watch?v=fhjnQooELmg",
-      "pubDate": "2026-12-17T01:34:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fhjnQooELmg/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "HyhPgXHZ9L4",
       "title": "Özel'in Mardin Ziyareti, İmamoğlu'nun Röportajı | 16 Aralık 2026",
       "link": "https://www.youtube.com/watch?v=HyhPgXHZ9L4",
@@ -2182,18 +2181,6 @@
       "thumbnail": "https://i.ytimg.com/vi/a7u6Qrs1NEM/mqdefault.jpg",
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "VPAdfMm1pxk",
-      "title": "İmamoğlu'nun diploması geçerli mi?  | 4 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=VPAdfMm1pxk",
-      "pubDate": "2026-12-04T18:45:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VPAdfMm1pxk/mqdefault.jpg",
-      "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
-      "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3605,6 +3592,42 @@
   ],
   "shorts": [
     {
+      "id": "nh0IThyffK0",
+      "title": "Almanya bizim gibisini bulamaz",
+      "link": "https://www.youtube.com/shorts/nh0IThyffK0",
+      "pubDate": "2026-12-25T06:52:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nh0IThyffK0/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "P4ZfTM7bjKM",
+      "title": "🦅 Salih Özcan | #shorts",
+      "link": "https://www.youtube.com/shorts/P4ZfTM7bjKM",
+      "pubDate": "2026-12-25T06:30:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/P4ZfTM7bjKM/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "I3K3OOB--0k",
+      "title": "“Oku, Masa Başı Bir İş Bul” Hâlâ İyi Bir Tavsiye mi?",
+      "link": "https://www.youtube.com/shorts/I3K3OOB--0k",
+      "pubDate": "2026-12-25T04:15:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/I3K3OOB--0k/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "Nj39R3xC0Is",
       "title": "Cumhuriyet'in Edebiyatı, Sabahattin Ali Bölümüyle ŞİMDİ YAYINDA!",
       "link": "https://www.youtube.com/shorts/Nj39R3xC0Is",
@@ -4181,18 +4204,6 @@
       "isShort": true
     },
     {
-      "id": "R6OcRVoVuH8",
-      "title": "Halk Isınamazken 1.100 Odalı Saray Yükseliyordu",
-      "link": "https://www.youtube.com/shorts/R6OcRVoVuH8",
-      "pubDate": "2026-12-23T12:00:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/R6OcRVoVuH8/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "bmApdt4_wmQ",
       "title": "İleride Verebilirsiniz #hababamsınıfıtatilde #kemalsunal #münirözkul #adilenaşit #şenerşen",
       "link": "https://www.youtube.com/shorts/bmApdt4_wmQ",
@@ -4549,18 +4560,6 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "twz3cVv9Ak8",
-      "title": "Kayırmacılıkla Güven Sağlanır mı?",
-      "link": "https://www.youtube.com/shorts/twz3cVv9Ak8",
-      "pubDate": "2026-12-21T19:06:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/twz3cVv9Ak8/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
