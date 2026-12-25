@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:31:09.755094+00:00",
+  "generatedAt": "2026-12-25T20:01:01.822987+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "Nddx1blBGuc",
+      "title": "Mansur Yavaş'tan Özgür Özel'e ziyaret: YENİ Parti kararını açıkladı",
+      "link": "https://www.youtube.com/watch?v=Nddx1blBGuc",
+      "pubDate": "2026-12-25T19:30:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Nddx1blBGuc/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "dzhUZrnIzgk",
       "title": "Hull City'nin Golcü Futbolcusu Oli McBurnie Özel Röportajı",
@@ -574,18 +586,6 @@
       "thumbnail": "https://i.ytimg.com/vi/WztDwtarb04/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "XGD3oOOJlwU",
-      "title": "Taraftar Bu Hafta Almanya'da | Taraftar 2026/2027 #21",
-      "link": "https://www.youtube.com/watch?v=XGD3oOOJlwU",
-      "pubDate": "2026-12-24T15:43:44+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XGD3oOOJlwU/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -3629,6 +3629,18 @@
   ],
   "shorts": [
     {
+      "id": "lw3eMgA1moU",
+      "title": "Oli McBurnie'den Acun Ilıcalı Sözleri #shorts #hullcity",
+      "link": "https://www.youtube.com/shorts/lw3eMgA1moU",
+      "pubDate": "2026-12-25T19:37:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lw3eMgA1moU/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "05Lh48Ca3lM",
       "title": "Fon mağdurlarına kötü haber",
       "link": "https://www.youtube.com/shorts/05Lh48Ca3lM",
@@ -3733,18 +3745,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "b-WW6iM-OdI",
-      "title": "Erdoğan'ın kırmızı çizgileriyle mutabakat olur mu? Ruşen Çakır yorumluyor #shorts",
-      "link": "https://www.youtube.com/shorts/b-WW6iM-OdI",
-      "pubDate": "2026-12-25T14:00:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/b-WW6iM-OdI/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
