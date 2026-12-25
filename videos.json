@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:57:47.162326+00:00",
+  "generatedAt": "2026-12-25T09:30:56.050583+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "Gr9IY_reQbw",
-      "title": "Hilmi Hacaloğlu - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=Gr9IY_reQbw",
-      "pubDate": "2026-12-25T08:57:46.885758+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Gr9IY_reQbw/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "IPfAluVN9TI",
       "title": "Rusen Cakir medyascope - Canlı Yayın",
@@ -50,6 +38,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "vKm8vYY1lDo",
+      "title": "Türkiye Kupası Maçları, Transfer Gündemi Hareketleniyor, Yılın Sonuna Doğru | 10 Kahvesi",
+      "link": "https://www.youtube.com/watch?v=vKm8vYY1lDo",
+      "pubDate": "2026-12-25T09:27:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vKm8vYY1lDo/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Gr9IY_reQbw",
+      "title": "Diploma Davasında İmamoğlu Müdafa Soyadının Neden Değiştiğini Açıkladı: \"Namusuma Dil Uzatmayın\"",
+      "link": "https://www.youtube.com/watch?v=Gr9IY_reQbw",
+      "pubDate": "2026-12-25T08:34:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Gr9IY_reQbw/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "OcjNMTHUxN8",
       "title": "Ne olurdu Fenerbahçe, Erzincan’a, Galatasaray, Muş’a gitseydi?",
@@ -166,18 +178,6 @@
       "thumbnail": "https://i.ytimg.com/vi/balTQLlW7W0/mqdefault.jpg",
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "vKm8vYY1lDo",
-      "title": "Türkiye Kupası Maçları, Transfer Gündemi Hareketleniyor, Yılın Sonuna Doğru | 10 Kahvesi",
-      "link": "https://www.youtube.com/watch?v=vKm8vYY1lDo",
-      "pubDate": "2026-12-24T20:20:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vKm8vYY1lDo/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
       "category": "Spor",
       "isLive": false,
       "isShort": false
