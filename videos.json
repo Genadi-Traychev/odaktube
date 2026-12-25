@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:01:04.465726+00:00",
+  "generatedAt": "2026-12-25T16:31:11.079513+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "QymzXuFmTsk",
+      "title": "🎅 Noel Maçları: NYK-SAS, BOS-MIA, LAL-PHI, MIN-OKC, GSW-DEN I Amerikan Mutfak #26",
+      "link": "https://www.youtube.com/watch?v=QymzXuFmTsk",
+      "pubDate": "2026-12-25T15:59:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QymzXuFmTsk/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "iRi58Tqk3f4",
       "title": "Fatma Betül'ün Bilinmeyen 3. Vurgunu Çıktı , Bilal Erdoğan Kremlin'de | İnan Demirel | Asıl Mesele",
@@ -130,6 +142,18 @@
       "thumbnail": "https://i.ytimg.com/vi/Ml7tV8mcg_Y/mqdefault.jpg",
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "17UoySNONzw",
+      "title": "Niçin uyuruz? Uykunun beynimiz ve hayatımız üzerindeki etkileri | Matthew Walker | Eksik Olan",
+      "link": "https://www.youtube.com/watch?v=17UoySNONzw",
+      "pubDate": "2026-12-25T12:22:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/17UoySNONzw/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -286,18 +310,6 @@
       "thumbnail": "https://i.ytimg.com/vi/UNF3VyCyrc8/mqdefault.jpg",
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "tVbGnhxeFBQ",
-      "title": "\"Yenikapı ruhu\" ve \"iç cepheyi tahkim\"den \"mutabakat içinde rekabet\"e | Ruşen Çakır yorumluyor",
-      "link": "https://www.youtube.com/watch?v=tVbGnhxeFBQ",
-      "pubDate": "2026-12-25T04:30:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tVbGnhxeFBQ/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3605,6 +3617,18 @@
   ],
   "shorts": [
     {
+      "id": "o3E4CwRpdHo",
+      "title": "Which Countries Celebrate Christmas? 🎄🤯 World’s Christmas Map 🗺️",
+      "link": "https://www.youtube.com/shorts/o3E4CwRpdHo",
+      "pubDate": "2026-12-25T16:05:40+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/o3E4CwRpdHo/mqdefault.jpg",
+      "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
+      "channelName": "GeoGlobeTales",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "KMztwz9yK5I",
       "title": "Yavuklusunu Kaçıran Napar!? #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
       "link": "https://www.youtube.com/shorts/KMztwz9yK5I",
@@ -4537,18 +4561,6 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "5DTpGsdgTT8",
-      "title": "🗯️ “İnsanlıktan nasibinizi almamışsınız!” | #shorts",
-      "link": "https://www.youtube.com/shorts/5DTpGsdgTT8",
-      "pubDate": "2026-12-22T12:08:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5DTpGsdgTT8/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -5590,18 +5602,6 @@
       "link": "https://www.youtube.com/shorts/fkAESEp1ZiA",
       "pubDate": "2026-10-28T21:02:06+00:00",
       "thumbnail": "https://i.ytimg.com/vi/fkAESEp1ZiA/mqdefault.jpg",
-      "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
-      "channelName": "GeoGlobeTales",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "iZS0b9U9UPs",
-      "title": "The World’s Longest Fence 🤯🇦🇺 Australia’s Dingo Fence 🐕",
-      "link": "https://www.youtube.com/shorts/iZS0b9U9UPs",
-      "pubDate": "2026-10-25T21:56:41+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/iZS0b9U9UPs/mqdefault.jpg",
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
       "category": "Akademik & Mühendislik",
