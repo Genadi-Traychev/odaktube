@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:30:57.892237+00:00",
+  "generatedAt": "2026-12-25T14:01:07.574907+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -23,45 +23,33 @@
       "category": "Spor",
       "isLive": true,
       "isShort": false
-    },
-    {
-      "id": "iRi58Tqk3f4",
-      "title": "İnan Demirel - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=iRi58Tqk3f4",
-      "pubDate": "2026-12-25T12:30:56.402145+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/iRi58Tqk3f4/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "uqkyTTuUzGk",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=uqkyTTuUzGk",
-      "pubDate": "2026-12-25T10:30:56.438749+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uqkyTTuUzGk/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "IPfAluVN9TI",
-      "title": "Rusen Cakir medyascope - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=IPfAluVN9TI",
-      "pubDate": "2026-12-25T08:57:46.346187+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/IPfAluVN9TI/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "r0-AMI_zhho",
+      "title": "KESİN AYRILIYORLAR! Endrick mi Abraham mı? Galatasaray Transfer Gündemi | Parçalı",
+      "link": "https://www.youtube.com/watch?v=r0-AMI_zhho",
+      "pubDate": "2026-12-25T13:51:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/r0-AMI_zhho/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ZOQ-LImuUWo",
+      "title": "Cold Outside, Calm Inside | Deep Chill Music for Work",
+      "link": "https://www.youtube.com/watch?v=ZOQ-LImuUWo",
+      "pubDate": "2026-12-25T13:33:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZOQ-LImuUWo/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "ipWM5r0Mli8",
       "title": "Ekrem İmamoğlu'ndan \"Bu Düzen Değişecek, O Işığı Görüyorum\" Çıkışı: \"YÖK de Kapatılacak\" #VerManşeti",
@@ -107,6 +95,18 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "iRi58Tqk3f4",
+      "title": "Fatma Betül'ün Bilinmeyen 3. Vurgunu Çıktı , Bilal Erdoğan Kremlin'de | İnan Demirel | Asıl Mesele",
+      "link": "https://www.youtube.com/watch?v=iRi58Tqk3f4",
+      "pubDate": "2026-12-25T12:15:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/iRi58Tqk3f4/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -171,6 +171,18 @@
       "isShort": false
     },
     {
+      "id": "IPfAluVN9TI",
+      "title": "Haftaya Bakış: \"Mutabakat içinde rekabet\"in anlamı | CHP ve YENİ Parti'nin Kürt sorunuyla sınavı",
+      "link": "https://www.youtube.com/watch?v=IPfAluVN9TI",
+      "pubDate": "2026-12-25T08:47:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/IPfAluVN9TI/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "OcjNMTHUxN8",
       "title": "Ne olurdu Fenerbahçe, Erzincan’a, Galatasaray, Muş’a gitseydi?",
       "link": "https://www.youtube.com/watch?v=OcjNMTHUxN8",
@@ -179,6 +191,18 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "uqkyTTuUzGk",
+      "title": "\"Mutabakat içinde rekabet\"in anlamı | CHP ve YENİ Parti'nin Kürt sorunuyla sınavı #CANLI",
+      "link": "https://www.youtube.com/watch?v=uqkyTTuUzGk",
+      "pubDate": "2026-12-25T07:51:54+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uqkyTTuUzGk/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1179,18 +1203,6 @@
       "isShort": false
     },
     {
-      "id": "D6ujJG8iMcg",
-      "title": "Doğalgaz faturalarıyla ilgili skandal açıklama! Kombi Gelir Düzeyi Seçiyor mu? | Deniz Zeyrek",
-      "link": "https://www.youtube.com/watch?v=D6ujJG8iMcg",
-      "pubDate": "2026-12-22T04:00:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/D6ujJG8iMcg/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "KW32TqPVLW0",
       "title": "İBB Davasında Mütalaa: İmamoğlu'na Kaç Yıl Hapis İsteniyor? Örgüt Şemasında Kim Eksik? #VerManşeti",
       "link": "https://www.youtube.com/watch?v=KW32TqPVLW0",
@@ -1919,18 +1931,6 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "vvp9Cudv1pQ",
-      "title": "NEO TOKYO | Retro Cyberpunk Vibes | Synthwave Music",
-      "link": "https://www.youtube.com/watch?v=vvp9Cudv1pQ",
-      "pubDate": "2026-12-15T13:13:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vvp9Cudv1pQ/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3605,6 +3605,42 @@
   ],
   "shorts": [
     {
+      "id": "jg1KDoBtUIU",
+      "title": "Dört Kişi Bir Yatağa Sıkışırız #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
+      "link": "https://www.youtube.com/shorts/jg1KDoBtUIU",
+      "pubDate": "2026-12-25T14:00:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jg1KDoBtUIU/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "jSW_k8pn-JY",
+      "title": "Fon Krizinin Reel Sektöre Etkisi | Deniz Zeyrek",
+      "link": "https://www.youtube.com/shorts/jSW_k8pn-JY",
+      "pubDate": "2026-12-25T13:51:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jSW_k8pn-JY/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "bkPfw5F_7I8",
+      "title": "Fırat Günayer: \"Beşiktaş şampiyonluk yarışına girerse diğer takımlara benzemez yalnız.\"",
+      "link": "https://www.youtube.com/shorts/bkPfw5F_7I8",
+      "pubDate": "2026-12-25T13:38:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bkPfw5F_7I8/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "BhikwPajwNc",
       "title": "Evde 400 Bin TL Tutmanın Bir Yıllık Bedeli Ne?",
       "link": "https://www.youtube.com/shorts/BhikwPajwNc",
@@ -4013,18 +4049,6 @@
       "isShort": true
     },
     {
-      "id": "sq1sg_QXCe8",
-      "title": "Bülent Timurlenk: \"Hayatı 'Kurtlar Vadisi' dizisi sanıyor.\"",
-      "link": "https://www.youtube.com/shorts/sq1sg_QXCe8",
-      "pubDate": "2026-12-24T09:15:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/sq1sg_QXCe8/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "ClrYDKkTwOk",
       "title": "Türchen 24: Heilige Drei Könige | Learn German",
       "link": "https://www.youtube.com/shorts/ClrYDKkTwOk",
@@ -4213,18 +4237,6 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "l1BZEtEUxbo",
-      "title": "Altın Sayarken Türkü Söylenmez #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
-      "link": "https://www.youtube.com/shorts/l1BZEtEUxbo",
-      "pubDate": "2026-12-23T14:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/l1BZEtEUxbo/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -4777,18 +4789,6 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "1GPKilJ1864",
-      "title": "\"Ya Nhaga Ya Ugochukwu İkisinden Biri Gidecek.\"",
-      "link": "https://www.youtube.com/shorts/1GPKilJ1864",
-      "pubDate": "2026-12-20T14:26:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1GPKilJ1864/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
