@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:30:57.279849+00:00",
+  "generatedAt": "2026-12-25T18:01:05.475800+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "s00QXkMxvbY",
+      "title": "İdris Baluken ile söyleşi: Kürt siyasi hareketi YENİ Parti ve CHP'ye nasıl bakıyor?",
+      "link": "https://www.youtube.com/watch?v=s00QXkMxvbY",
+      "pubDate": "2026-12-25T18:00:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/s00QXkMxvbY/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "2Sa7uF1qUIs",
+      "title": "“Kürt sokağında Kılıçdaroğlu’na öfke, Özgür Özel’e sitem var” | Açık Oturum",
+      "link": "https://www.youtube.com/watch?v=2Sa7uF1qUIs",
+      "pubDate": "2026-12-25T18:00:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2Sa7uF1qUIs/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "VFC1Yue_rlA",
       "title": "Selçuk Mızraklı’dan Demirtaş mesajı, Kılıçdaroğlu tepkilerine yanıt | Bi'de Buradan Bak",
@@ -200,18 +224,6 @@
       "link": "https://www.youtube.com/watch?v=17UoySNONzw",
       "pubDate": "2026-12-25T12:22:34+00:00",
       "thumbnail": "https://i.ytimg.com/vi/17UoySNONzw/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "2Sa7uF1qUIs",
-      "title": "“Kürt sokağında Kılıçdaroğlu’na öfke, Özgür Özel’e sitem var” | Açık Oturum",
-      "link": "https://www.youtube.com/watch?v=2Sa7uF1qUIs",
-      "pubDate": "2026-12-25T12:20:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2Sa7uF1qUIs/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -1030,18 +1042,6 @@
       "thumbnail": "https://i.ytimg.com/vi/A0cYfOv44M8/mqdefault.jpg",
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "KKsNg4SyxjE",
-      "title": "Özel ve Kılıçdaroğlu'nun Güneydoğu ziyaretleri | Uzman konuklar ile ortak yayın",
-      "link": "https://www.youtube.com/watch?v=KKsNg4SyxjE",
-      "pubDate": "2026-12-23T01:51:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KKsNg4SyxjE/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
