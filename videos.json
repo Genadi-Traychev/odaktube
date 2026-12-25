@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:31:02.203356+00:00",
+  "generatedAt": "2026-12-25T19:01:06.798191+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -23,21 +23,21 @@
       "category": "Spor",
       "isLive": true,
       "isShort": false
-    },
-    {
-      "id": "SXrnP-KHqSk",
-      "title": "Sports Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=SXrnP-KHqSk",
-      "pubDate": "2026-12-25T12:30:56.855320+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/SXrnP-KHqSk/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "UNF3VyCyrc8",
+      "title": "İnorganik rejimin organik muhalefeti | 25 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=UNF3VyCyrc8",
+      "pubDate": "2026-12-25T18:31:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UNF3VyCyrc8/mqdefault.jpg",
+      "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
+      "channelName": "Onur Alp Yılmaz",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "VE9ju2-dzas",
       "title": "Almanya'da 2027'de Her Şey Değişiyor! Maaşlar, Emeklilik, Çocuk Parası ve Yeni Zamlar 25 Aralık 2026",
@@ -172,7 +172,7 @@
     },
     {
       "id": "vANrei2JEP4",
-      "title": "ALPEREN RAKİP TANIMIYOR! | Las Vegas & Seattle, Jason Tatum, Celtics, Cooper Flagg, Klay Thompson",
+      "title": "ALPEREN RAKİP TANIMIYOR! | Las Vegas & Seattle, Jayson Tatum, Celtics, Cooper Flagg, Klay Thompson",
       "link": "https://www.youtube.com/watch?v=vANrei2JEP4",
       "pubDate": "2026-12-25T14:21:18+00:00",
       "thumbnail": "https://i.ytimg.com/vi/vANrei2JEP4/mqdefault.jpg",
@@ -363,18 +363,6 @@
       "isShort": false
     },
     {
-      "id": "UNF3VyCyrc8",
-      "title": "İnorganik rejimin organik muhalefeti | 25 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=UNF3VyCyrc8",
-      "pubDate": "2026-12-25T05:16:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UNF3VyCyrc8/mqdefault.jpg",
-      "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
-      "channelName": "Onur Alp Yılmaz",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "kFMTJ3azEAI",
       "title": "\"Yenikapı ruhu\" ve \"iç cepheyi tahkim\"den \"mutabakat içinde rekabet\"e",
       "link": "https://www.youtube.com/watch?v=kFMTJ3azEAI",
@@ -502,6 +490,18 @@
       "thumbnail": "https://i.ytimg.com/vi/z5ylIrSuj_w/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "SXrnP-KHqSk",
+      "title": "TRANSFER PERDESİ AÇILIYOR! | Kaya Çilingiroğlu, Aydın Cingöz",
+      "link": "https://www.youtube.com/watch?v=SXrnP-KHqSk",
+      "pubDate": "2026-12-24T17:30:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SXrnP-KHqSk/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": false
