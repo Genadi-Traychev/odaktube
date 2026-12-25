@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:31:11.079513+00:00",
+  "generatedAt": "2026-12-25T16:32:31.429639+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -827,18 +827,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "9DG2baelWgA",
-      "title": "Beşiktaş - Çaykur Rizespor | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
-      "link": "https://www.youtube.com/watch?v=9DG2baelWgA",
-      "pubDate": "2026-12-23T17:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9DG2baelWgA/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3616,6 +3604,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "ltGIRU75EK0",
+      "title": "✨ Samuel Eto'o, gelişine vurarak fileleri havalandırıyor! #shorts #beinarşiv",
+      "link": "https://www.youtube.com/shorts/ltGIRU75EK0",
+      "pubDate": "2026-12-25T16:11:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ltGIRU75EK0/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "o3E4CwRpdHo",
       "title": "Which Countries Celebrate Christmas? 🎄🤯 World’s Christmas Map 🗺️",
