@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:31:04.123032+00:00",
+  "generatedAt": "2026-12-26T11:01:06.489478+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "KJi7PIFT3UI",
+      "title": "NBA'DE GEÇEN SENE NELER YAŞANDI? | Cengiz Uygur, İlker Sırt, İlkan Gençgüven | Overtime CANLI",
+      "link": "https://www.youtube.com/watch?v=KJi7PIFT3UI",
+      "pubDate": "2026-12-26T10:53:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KJi7PIFT3UI/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "17UoySNONzw",
       "title": "Niçin uyuruz? Uykunun beynimiz ve hayatımız üzerindeki etkileri | Matthew Walker | Eksik Olan",
@@ -346,18 +358,6 @@
       "thumbnail": "https://i.ytimg.com/vi/UVwh0U7igH4/mqdefault.jpg",
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "KJi7PIFT3UI",
-      "title": "NBA'DE GEÇEN SENE NELER YAŞANDI? | Cengiz Uygur, İlker Sırt, İlkan Gençgüven | Overtime CANLI",
-      "link": "https://www.youtube.com/watch?v=KJi7PIFT3UI",
-      "pubDate": "2026-12-25T14:36:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KJi7PIFT3UI/mqdefault.jpg",
-      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
-      "channelName": "NBA Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": false
