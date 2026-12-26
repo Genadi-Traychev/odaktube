@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:31:15.430416+00:00",
+  "generatedAt": "2026-12-26T09:01:03.702279+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -160,7 +160,7 @@
     },
     {
       "id": "SXrnP-KHqSk",
-      "title": "\"ŞAMPİYONLUĞUN EN BÜYÜK ADAYLARINDA BİRİ...\" Fenerbahçe, Galatasaray, Beşiktaş, Italiano,   Osimhen",
+      "title": "\"ŞAMPİYONLUĞUN EN BÜYÜK ADAYLARINDAN BİRİ...\" Fenerbahçe, Galatasaray, Beşiktaş, Italiano, Osimhen",
       "link": "https://www.youtube.com/watch?v=SXrnP-KHqSk",
       "pubDate": "2026-12-25T20:24:38+00:00",
       "thumbnail": "https://i.ytimg.com/vi/SXrnP-KHqSk/mqdefault.jpg",
@@ -695,18 +695,6 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "8CPmthxZ7N8",
-      "title": "''GOLLERİNE SEVİNDİĞİME PİŞMANIM'' | Galatasaray Tutkusu, Survivor, İcardi, Melo, İlişki Kriterleri",
-      "link": "https://www.youtube.com/watch?v=8CPmthxZ7N8",
-      "pubDate": "2026-12-24T15:02:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8CPmthxZ7N8/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3665,6 +3653,30 @@
   ],
   "shorts": [
     {
+      "id": "gZCGNn01gFg",
+      "title": "Afşin Hatipoğlu: Bu iktidarla mücadele için şart",
+      "link": "https://www.youtube.com/shorts/gZCGNn01gFg",
+      "pubDate": "2026-12-26T09:00:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gZCGNn01gFg/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "ta13S2RNI80",
+      "title": "Kaya Çilingiroğlu: \"Şampiyonluğun en büyük adaylarından biri.\"",
+      "link": "https://www.youtube.com/shorts/ta13S2RNI80",
+      "pubDate": "2026-12-26T08:40:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ta13S2RNI80/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "h5xVjhiY8Qo",
       "title": "🧐 Manchester United Premier Lig’de Kalabilecek Mi?",
       "link": "https://www.youtube.com/shorts/h5xVjhiY8Qo",
@@ -4489,18 +4501,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "-Mm3jzFITGw",
-      "title": "Ekrem İmamoğlu: 19 gizli tanık yok edilmiştir",
-      "link": "https://www.youtube.com/shorts/-Mm3jzFITGw",
-      "pubDate": "2026-12-22T18:11:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-Mm3jzFITGw/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
