@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T20:30:59.098624+00:00",
+  "generatedAt": "2026-12-26T21:01:07.270417+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "xjTy7jZbLxw",
+      "title": "ÖZET | Glint Çayırova Belediyespor - Anadolu Efes | Türkiye Sigorta Basketbol Süper Ligi",
+      "link": "https://www.youtube.com/watch?v=xjTy7jZbLxw",
+      "pubDate": "2026-12-26T20:41:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xjTy7jZbLxw/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "wNY9zpM1nwA",
       "title": "Hull City - Liverpool | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
@@ -79,30 +91,6 @@
       "link": "https://www.youtube.com/watch?v=00bl_i1t9Bw",
       "pubDate": "2026-12-26T18:07:15+00:00",
       "thumbnail": "https://i.ytimg.com/vi/00bl_i1t9Bw/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "kLdksEc6tlI",
-      "title": "Tottenham - Bournemouth | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=kLdksEc6tlI",
-      "pubDate": "2026-12-26T17:35:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/kLdksEc6tlI/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "gBLfsHLIyo4",
-      "title": "Fulham - Brighton | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=gBLfsHLIyo4",
-      "pubDate": "2026-12-26T17:31:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gBLfsHLIyo4/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -3615,6 +3603,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "56QfUCLV3Ik",
+      "title": "🗣️ Liverpool'un yıldızı Dominik Szoboszlai, maçın ardından Arda Vatansever'in sorularını yanıtladı",
+      "link": "https://www.youtube.com/shorts/56QfUCLV3Ik",
+      "pubDate": "2026-12-26T20:36:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/56QfUCLV3Ik/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "6_lIdCvvBKg",
       "title": "🧠 Futbol neye evrildi? | Erman Yaşar & Emre Özcan | Atıf Bey Sokak",
