@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:01:24.480993+00:00",
+  "generatedAt": "2026-12-26T18:31:01.429345+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -35,21 +35,45 @@
       "category": "Spor",
       "isLive": true,
       "isShort": false
-    },
-    {
-      "id": "aR36MayQ7p4",
-      "title": "Sports Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=aR36MayQ7p4",
-      "pubDate": "2026-12-26T08:01:04.967385+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/aR36MayQ7p4/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "RSiROvzEP_Y",
+      "title": "ÖZET | Beşiktaş Fuzul - Körfez Basket | Türkiye Sigorta Basketbol Süper Ligi",
+      "link": "https://www.youtube.com/watch?v=RSiROvzEP_Y",
+      "pubDate": "2026-12-26T18:19:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/RSiROvzEP_Y/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "O3Y2HyFY46g",
+      "title": "Everton - Sunderland  | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "link": "https://www.youtube.com/watch?v=O3Y2HyFY46g",
+      "pubDate": "2026-12-26T18:12:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/O3Y2HyFY46g/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "00bl_i1t9Bw",
+      "title": "Ipswich Town - Brentford | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "link": "https://www.youtube.com/watch?v=00bl_i1t9Bw",
+      "pubDate": "2026-12-26T18:07:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/00bl_i1t9Bw/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "kLdksEc6tlI",
       "title": "Tottenham - Bournemouth | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
@@ -395,6 +419,18 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "aR36MayQ7p4",
+      "title": "SEZONUN İLK YARISINDA GALATASARAY! | Bülent Timurlenk, Şansal Büyüka, Berkay Tokgöz",
+      "link": "https://www.youtube.com/watch?v=aR36MayQ7p4",
+      "pubDate": "2026-12-25T16:51:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/aR36MayQ7p4/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3629,30 +3665,6 @@
       "isShort": true
     },
     {
-      "id": "LsAdzTe6ZQI",
-      "title": "🏟️ Hull City x Liverpool mücadelesi öncesi MKM Stadyumu! #shorts #hullcity #liverpool",
-      "link": "https://www.youtube.com/shorts/LsAdzTe6ZQI",
-      "pubDate": "2026-12-26T16:32:47+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/LsAdzTe6ZQI/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "1lGXnf2qV7Y",
-      "title": "✨ Maxim De Cuyper topun üstünden atlıyor, Jack Hinshelwood golü buluyor! #shorts",
-      "link": "https://www.youtube.com/shorts/1lGXnf2qV7Y",
-      "pubDate": "2026-12-26T16:18:41+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1lGXnf2qV7Y/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "McBnkBSAxFM",
       "title": "Which Country Gets the Most Snow? ❄️🤯 Snowier Than the North Pole 🥶",
       "link": "https://www.youtube.com/shorts/McBnkBSAxFM",
@@ -3673,18 +3685,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "ws4avZ6OBCc",
-      "title": "Acun Ilıcalı, Liverpool mücadelesi öncesinde Arda Vatansever'in sorularını yanıtladı #shorts",
-      "link": "https://www.youtube.com/shorts/ws4avZ6OBCc",
-      "pubDate": "2026-12-26T15:59:50+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ws4avZ6OBCc/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -3737,18 +3737,6 @@
       "isShort": true
     },
     {
-      "id": "NxhIA_sGKD0",
-      "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
-      "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
-      "pubDate": "2026-12-26T14:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NxhIA_sGKD0/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "DbZUhDWU52g",
       "title": "Odaya kapatıp hepsini darbetmiş",
       "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
@@ -3757,6 +3745,18 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "NxhIA_sGKD0",
+      "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
+      "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
+      "pubDate": "2026-12-26T14:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NxhIA_sGKD0/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
