@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T23:01:13.390441+00:00",
+  "generatedAt": "2026-12-26T23:04:41.917820+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,18 +13,6 @@
   ],
   "live": [],
   "videos": [
-    {
-      "id": "Mr4RnVpBJ_c",
-      "title": "Newcastle United - Manchester City | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=Mr4RnVpBJ_c",
-      "pubDate": "2026-12-26T22:48:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Mr4RnVpBJ_c/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
     {
       "id": "9EhWkYw5d0Q",
       "title": "2026'nın Enleri, Balon 11, En İyi Devre Arası Transferleri | Sinan Yılmaz, Merve Al, Ersin İleri",
@@ -91,6 +79,18 @@
       "link": "https://www.youtube.com/watch?v=RSiROvzEP_Y",
       "pubDate": "2026-12-26T18:19:31+00:00",
       "thumbnail": "https://i.ytimg.com/vi/RSiROvzEP_Y/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "O3Y2HyFY46g",
+      "title": "Everton - Sunderland  | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "link": "https://www.youtube.com/watch?v=O3Y2HyFY46g",
+      "pubDate": "2026-12-26T18:12:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/O3Y2HyFY46g/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
