@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T02:30:58.822993+00:00",
+  "generatedAt": "2026-12-26T03:01:07.905257+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "uqkyTTuUzGk",
+      "title": "\"Mutabakat içinde rekabet\"in anlamı | CHP ve YENİ Parti'nin Kürt sorunuyla sınavı #CANLI",
+      "link": "https://www.youtube.com/watch?v=uqkyTTuUzGk",
+      "pubDate": "2026-12-26T02:46:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uqkyTTuUzGk/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "IPfAluVN9TI",
+      "title": "Haftaya Bakış (346): \"Mutabakat içinde rekabet\"in anlamı, CHP ve YENİ Parti'nin Kürt sorunu sınavı",
+      "link": "https://www.youtube.com/watch?v=IPfAluVN9TI",
+      "pubDate": "2026-12-26T02:37:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/IPfAluVN9TI/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "SXrnP-KHqSk",
       "title": "\"ŞAMPİYONLUĞUN EN BÜYÜK ADAYLARINDA BİRİ...\" Fenerbahçe, Galatasaray, Beşiktaş, Italiano,   Osimhen",
@@ -375,18 +399,6 @@
       "isShort": false
     },
     {
-      "id": "IPfAluVN9TI",
-      "title": "Haftaya Bakış (346): \"Mutabakat içinde rekabet\"in anlamı, CHP ve YENİ Parti'nin Kürt sorunu sınavı",
-      "link": "https://www.youtube.com/watch?v=IPfAluVN9TI",
-      "pubDate": "2026-12-25T08:47:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/IPfAluVN9TI/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "OcjNMTHUxN8",
       "title": "Ne olurdu Fenerbahçe, Erzincan’a, Galatasaray, Muş’a gitseydi?",
       "link": "https://www.youtube.com/watch?v=OcjNMTHUxN8",
@@ -395,18 +407,6 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "uqkyTTuUzGk",
-      "title": "\"Mutabakat içinde rekabet\"in anlamı | CHP ve YENİ Parti'nin Kürt sorunuyla sınavı #CANLI",
-      "link": "https://www.youtube.com/watch?v=uqkyTTuUzGk",
-      "pubDate": "2026-12-25T07:51:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uqkyTTuUzGk/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
