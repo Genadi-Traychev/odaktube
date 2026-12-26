@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:01:12.045507+00:00",
+  "generatedAt": "2026-12-26T10:31:04.123032+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "_Tho-PoBrMo",
+      "title": "Socrates Dergi - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=_Tho-PoBrMo",
+      "pubDate": "2026-12-26T10:31:04.058574+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_Tho-PoBrMo/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "aR36MayQ7p4",
       "title": "Sports Digitale - Canlı Yayın",
@@ -26,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "17UoySNONzw",
+      "title": "Niçin uyuruz? Uykunun beynimiz ve hayatımız üzerindeki etkileri | Matthew Walker | Eksik Olan",
+      "link": "https://www.youtube.com/watch?v=17UoySNONzw",
+      "pubDate": "2026-12-26T10:00:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/17UoySNONzw/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "gWXBEIqS-7I",
       "title": "Ekrem İmamoğlu soruyor: \"Çözüm süreci yürüyor mu?\"",
@@ -255,18 +279,6 @@
       "isShort": false
     },
     {
-      "id": "0HxABsdvGS8",
-      "title": "İdris Baluken anlatıyor: Kürt siyasi hareketi YENİ Parti ve CHP'ye nasıl bakıyor?",
-      "link": "https://www.youtube.com/watch?v=0HxABsdvGS8",
-      "pubDate": "2026-12-25T18:00:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0HxABsdvGS8/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "s00QXkMxvbY",
       "title": "İdris Baluken ile söyleşi: Kürt siyasi hareketi YENİ Parti ve CHP'ye nasıl bakıyor?",
       "link": "https://www.youtube.com/watch?v=s00QXkMxvbY",
@@ -274,18 +286,6 @@
       "thumbnail": "https://i.ytimg.com/vi/s00QXkMxvbY/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "2Sa7uF1qUIs",
-      "title": "“Kürt sokağında Kılıçdaroğlu’na öfke, Özgür Özel’e sitem var” | Açık Oturum",
-      "link": "https://www.youtube.com/watch?v=2Sa7uF1qUIs",
-      "pubDate": "2026-12-25T18:00:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2Sa7uF1qUIs/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3617,6 +3617,18 @@
   ],
   "shorts": [
     {
+      "id": "5uBgeMUs-EE",
+      "title": "Meclis'in SMS mesajlarında kullandığı JetSMS platformunun arkasından hangi şirket çıktı? #shorts",
+      "link": "https://www.youtube.com/shorts/5uBgeMUs-EE",
+      "pubDate": "2026-12-26T10:15:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5uBgeMUs-EE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "fBzcyGUHGBY",
       "title": "Kaya Çilingiroğlu: \"Osimhen, Galatasaray'ın başına büyük ihtimalle sıkıntı oldu.\"",
       "link": "https://www.youtube.com/shorts/fBzcyGUHGBY",
@@ -4537,18 +4549,6 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "HMKVzpAS8y8",
-      "title": "🔥 EuroLeague’de Beşiktaş x Fenerbahçe derbisi! | #shorts",
-      "link": "https://www.youtube.com/shorts/HMKVzpAS8y8",
-      "pubDate": "2026-12-22T16:33:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HMKVzpAS8y8/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
