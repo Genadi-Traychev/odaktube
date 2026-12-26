@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:01:10.722031+00:00",
+  "generatedAt": "2026-12-26T17:31:03.783818+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "_Tho-PoBrMo",
+      "title": "United, Balık Felsefesi, Grip Salgını, İngiltere'de Deniz Görmeyenler, Çoban Matı | Gol Yağmuru #15",
+      "link": "https://www.youtube.com/watch?v=_Tho-PoBrMo",
+      "pubDate": "2026-12-26T17:20:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_Tho-PoBrMo/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "tETAkslW7UI",
+      "title": "Bizim Kim Olduğumuzu Biliyor Musunuz? - Yalancı Yarim",
+      "link": "https://www.youtube.com/watch?v=tETAkslW7UI",
+      "pubDate": "2026-12-26T17:00:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tETAkslW7UI/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "uvBeIKAEMbE",
       "title": "İrfan Aktan: \"Kılıçdaroğlu'nun Kürtlere ciddi bir özür borcu var\"",
@@ -178,18 +202,6 @@
       "thumbnail": "https://i.ytimg.com/vi/KJi7PIFT3UI/mqdefault.jpg",
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "_Tho-PoBrMo",
-      "title": "🔴 CANLI | 2026'nın Özeti, Birleşik Krallık'ta Maç Yoğunluğu, İkon Yamal, Dunesday | Gol Yağmuru #15",
-      "link": "https://www.youtube.com/watch?v=_Tho-PoBrMo",
-      "pubDate": "2026-12-26T10:16:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_Tho-PoBrMo/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -671,18 +683,6 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "fQINDWE4GOo",
-      "title": "Bedavaya Büyük Abdest mi Olur Baba - Kibar Feyzo",
-      "link": "https://www.youtube.com/watch?v=fQINDWE4GOo",
-      "pubDate": "2026-12-24T17:00:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fQINDWE4GOo/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -3593,6 +3593,42 @@
   ],
   "shorts": [
     {
+      "id": "PHZlceJA9Kw",
+      "title": "😤 Noah Sadiki, çok sert vuruyor! #shorts",
+      "link": "https://www.youtube.com/shorts/PHZlceJA9Kw",
+      "pubDate": "2026-12-26T17:15:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PHZlceJA9Kw/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "82ym29YQiWc",
+      "title": "Acun Ilıcalı'dan Konstantinos Tzolakis Sözleri! \"Kadıköy'de üç penaltıyı kurtardı...\" #shorts",
+      "link": "https://www.youtube.com/shorts/82ym29YQiWc",
+      "pubDate": "2026-12-26T17:13:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/82ym29YQiWc/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "d0SuAP9JdoE",
+      "title": "BES’e Aynı Parayı Yatırdılar. 4.200 TL Fark Nereden Geldi?",
+      "link": "https://www.youtube.com/shorts/d0SuAP9JdoE",
+      "pubDate": "2026-12-26T17:08:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/d0SuAP9JdoE/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "LsAdzTe6ZQI",
       "title": "🏟️ Hull City x Liverpool mücadelesi öncesi MKM Stadyumu! #shorts #hullcity #liverpool",
       "link": "https://www.youtube.com/shorts/LsAdzTe6ZQI",
@@ -3701,18 +3737,6 @@
       "isShort": true
     },
     {
-      "id": "NxhIA_sGKD0",
-      "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
-      "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
-      "pubDate": "2026-12-26T14:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NxhIA_sGKD0/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "DbZUhDWU52g",
       "title": "Odaya kapatıp hepsini darbetmiş",
       "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
@@ -3725,26 +3749,14 @@
       "isShort": true
     },
     {
-      "id": "yXzWLNwuVQo",
-      "title": "✨ Sertan Vardar'ın enfes pasında Güray Vural, aşırtma vuruşla ağları havalandırıyor! #shorts",
-      "link": "https://www.youtube.com/shorts/yXzWLNwuVQo",
-      "pubDate": "2026-12-26T13:56:41+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/yXzWLNwuVQo/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "jgoI-0afCJg",
-      "title": "🎉 Çaykur Rizesporlu ve Aston Villalı minik taraftarlardan benzer sevinçler! #shorts",
-      "link": "https://www.youtube.com/shorts/jgoI-0afCJg",
-      "pubDate": "2026-12-26T13:51:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jgoI-0afCJg/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
+      "id": "NxhIA_sGKD0",
+      "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
+      "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
+      "pubDate": "2026-12-26T14:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NxhIA_sGKD0/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -4177,18 +4189,6 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "q9l-aLTOho8",
-      "title": "Yapay Zekâ İşinizi Yapabilir mi? 4 Soruda Test Edin",
-      "link": "https://www.youtube.com/shorts/q9l-aLTOho8",
-      "pubDate": "2026-12-24T18:45:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/q9l-aLTOho8/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
