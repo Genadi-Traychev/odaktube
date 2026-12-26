@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:17:17.386024+00:00",
+  "generatedAt": "2026-12-26T15:31:08.349801+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "ZQvalA27sKs",
+      "title": "Aston Villa - Leeds United | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "link": "https://www.youtube.com/watch?v=ZQvalA27sKs",
+      "pubDate": "2026-12-26T15:15:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZQvalA27sKs/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "_y21YavVx94",
       "title": "BES'ten Çıkmalı mı, Kalmalı mı? Devletin %20'si Kime Kalıyor? | 2027",
@@ -308,18 +320,6 @@
       "link": "https://www.youtube.com/watch?v=9ytpcnlDQpU",
       "pubDate": "2026-12-25T19:58:13+00:00",
       "thumbnail": "https://i.ytimg.com/vi/9ytpcnlDQpU/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "dzhUZrnIzgk",
-      "title": "Hull City'nin Golcü Futbolcusu Oli McBurnie Özel Röportajı",
-      "link": "https://www.youtube.com/watch?v=dzhUZrnIzgk",
-      "pubDate": "2026-12-25T19:04:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dzhUZrnIzgk/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -928,7 +928,7 @@
     },
     {
       "id": "Db5gNprtVAA",
-      "title": "Wacky Submission Wednesdays with Dan | Electronic Music Submissions | RetroSynth Radio 12/23/2026",
+      "title": "Synthwave Hangout with FUTURE PAST RADIO - YEAR END ROUND UP - Ep. 108 - 12/26/2026",
       "link": "https://www.youtube.com/watch?v=Db5gNprtVAA",
       "pubDate": "2026-12-23T21:57:16+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Db5gNprtVAA/mqdefault.jpg",
@@ -3641,18 +3641,6 @@
       "isShort": true
     },
     {
-      "id": "NxhIA_sGKD0",
-      "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
-      "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
-      "pubDate": "2026-12-26T14:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NxhIA_sGKD0/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "DbZUhDWU52g",
       "title": "Odaya kapatıp hepsini darbetmiş",
       "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
@@ -3661,6 +3649,18 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "NxhIA_sGKD0",
+      "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
+      "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
+      "pubDate": "2026-12-26T14:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NxhIA_sGKD0/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
