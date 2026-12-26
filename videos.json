@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T04:01:15.398771+00:00",
+  "generatedAt": "2026-12-26T04:30:55.302563+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -195,18 +195,6 @@
       "isShort": false
     },
     {
-      "id": "vINnuJavXFs",
-      "title": "Şaban Yargılanıyor - Hababam Sınıfı Tatilde",
-      "link": "https://www.youtube.com/watch?v=vINnuJavXFs",
-      "pubDate": "2026-12-25T17:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vINnuJavXFs/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "VFC1Yue_rlA",
       "title": "Selçuk Mızraklı’dan Demirtaş mesajı, Kılıçdaroğlu tepkilerine yanıt | Bi'de Buradan Bak",
       "link": "https://www.youtube.com/watch?v=VFC1Yue_rlA",
@@ -215,6 +203,18 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "vINnuJavXFs",
+      "title": "Şaban Yargılanıyor - Hababam Sınıfı Tatilde",
+      "link": "https://www.youtube.com/watch?v=vINnuJavXFs",
+      "pubDate": "2026-12-25T17:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vINnuJavXFs/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
