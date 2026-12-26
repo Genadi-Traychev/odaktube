@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:31:15.326926+00:00",
+  "generatedAt": "2026-12-26T12:01:05.643324+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "Dk2Zl0EKDB4",
+      "title": "\"Mutabakat içinde rekabet\" nedir, ne değidir? | Seren Selvin Korkmaz anlatıyor",
+      "link": "https://www.youtube.com/watch?v=Dk2Zl0EKDB4",
+      "pubDate": "2026-12-26T12:00:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Dk2Zl0EKDB4/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "UVwh0U7igH4",
+      "title": "Beşiktaş'ın Transfer Gündemi, İlk Yarı Değerlendirmesi | Sercan Dikme, Taylan Kılıç, Köksal Koçak",
+      "link": "https://www.youtube.com/watch?v=UVwh0U7igH4",
+      "pubDate": "2026-12-26T11:48:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UVwh0U7igH4/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "KJi7PIFT3UI",
       "title": "NBA'DE GEÇEN SENE NELER YAŞANDI? | Noel Gecesi, Bam Adebayo, Cooper Flagg, Yılın Sahtekarları, OKC",
@@ -347,18 +371,6 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "UVwh0U7igH4",
-      "title": "Beşiktaş'ın Transfer Gündemi, İlk Yarı Değerlendirmesi | Sercan Dikme, Taylan Kılıç, Köksal Koçak",
-      "link": "https://www.youtube.com/watch?v=UVwh0U7igH4",
-      "pubDate": "2026-12-25T14:49:44+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UVwh0U7igH4/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -946,18 +958,6 @@
       "thumbnail": "https://i.ytimg.com/vi/gef2aiUZOwk/mqdefault.jpg",
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "yVQFZMZXD4M",
-      "title": "Transatlantik: İsrail iç savaşa mı gidiyor? ABD Küba'ya saldıracak mı? Yaklaşan Fransa seçimleri",
-      "link": "https://www.youtube.com/watch?v=yVQFZMZXD4M",
-      "pubDate": "2026-12-23T16:41:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/yVQFZMZXD4M/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3617,6 +3617,18 @@
   ],
   "shorts": [
     {
+      "id": "c71CQel1aE0",
+      "title": "İzmir'de %68 hizmetlerin iyileşeceğini düşünüyor",
+      "link": "https://www.youtube.com/shorts/c71CQel1aE0",
+      "pubDate": "2026-12-26T11:31:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/c71CQel1aE0/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "5uBgeMUs-EE",
       "title": "Meclis'in SMS mesajlarında kullandığı JetSMS platformunun arkasından hangi şirket çıktı? #shorts",
       "link": "https://www.youtube.com/shorts/5uBgeMUs-EE",
@@ -5005,18 +5017,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "E6zeAHJIOzg",
-      "title": "Yapay zekanın fişini çeker misin?",
-      "link": "https://www.youtube.com/shorts/E6zeAHJIOzg",
-      "pubDate": "2026-12-18T19:44:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/E6zeAHJIOzg/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
