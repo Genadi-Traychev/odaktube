@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:01:07.270417+00:00",
+  "generatedAt": "2026-12-26T21:31:08.421169+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "9EhWkYw5d0Q",
+      "title": "Transfer Gündemi | Altın ve Gümüş 11’ler | Sinan Yılmaz, Merve Al, Ersin İleri",
+      "link": "https://www.youtube.com/watch?v=9EhWkYw5d0Q",
+      "pubDate": "2026-12-26T21:28:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9EhWkYw5d0Q/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "xjTy7jZbLxw",
       "title": "ÖZET | Glint Çayırova Belediyespor - Anadolu Efes | Türkiye Sigorta Basketbol Süper Ligi",
@@ -382,18 +394,6 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "9EhWkYw5d0Q",
-      "title": "Transfer Gündemi | Altın ve Gümüş 11’ler | Sinan Yılmaz, Merve Al, Ersin İleri",
-      "link": "https://www.youtube.com/watch?v=9EhWkYw5d0Q",
-      "pubDate": "2026-12-25T18:10:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9EhWkYw5d0Q/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3604,6 +3604,18 @@
   ],
   "shorts": [
     {
+      "id": "HA4kbrajcLg",
+      "title": "👀 Donnarumma Asistlerine Hız Kesmeden Devam Ediyor #shorts #manchestercity #donnaruma",
+      "link": "https://www.youtube.com/shorts/HA4kbrajcLg",
+      "pubDate": "2026-12-26T21:03:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HA4kbrajcLg/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "56QfUCLV3Ik",
       "title": "🗣️ Liverpool'un yıldızı Dominik Szoboszlai, maçın ardından Arda Vatansever'in sorularını yanıtladı",
       "link": "https://www.youtube.com/shorts/56QfUCLV3Ik",
@@ -3660,18 +3672,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "CB_WRBW8nLE",
-      "title": "👀 Konstantinos Tzolakis'ten muhteşem kurtarış! #shorts #hullcity",
-      "link": "https://www.youtube.com/shorts/CB_WRBW8nLE",
-      "pubDate": "2026-12-26T17:53:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CB_WRBW8nLE/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
