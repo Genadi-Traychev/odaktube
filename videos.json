@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T07:01:02.052438+00:00",
+  "generatedAt": "2026-12-26T08:01:05.555505+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "aR36MayQ7p4",
+      "title": "Sports Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=aR36MayQ7p4",
+      "pubDate": "2026-12-26T08:01:04.967385+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/aR36MayQ7p4/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "KJi7PIFT3UI",
       "title": "NBA Digitale - Canlı Yayın",
@@ -38,6 +50,66 @@
     }
   ],
   "videos": [
+    {
+      "id": "f-yRjEpVy6A",
+      "title": "En İyi Atasözleri | Eşleşmeye Bağlı #13",
+      "link": "https://www.youtube.com/watch?v=f-yRjEpVy6A",
+      "pubDate": "2026-12-26T08:00:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/f-yRjEpVy6A/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "bkT34-jjUfM",
+      "title": "Frikikçi Juninho, Llorente Gibi Yaşamak, Pandev'e Milli Görev, Martinez'in Sırrı | Socrates FC #18",
+      "link": "https://www.youtube.com/watch?v=bkT34-jjUfM",
+      "pubDate": "2026-12-26T07:59:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bkT34-jjUfM/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "E7NeGQt1ols",
+      "title": "İzmir'de Cemil Tugay'ın Şansı Kaldı mı? / Dr. Serkan Turgut / Her Şey #07",
+      "link": "https://www.youtube.com/watch?v=E7NeGQt1ols",
+      "pubDate": "2026-12-26T07:48:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/E7NeGQt1ols/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "a4jfJJqRhMU",
+      "title": "Dünyayı hareketlendiren İspanyol ateşi | Bilgece Sohbetler - Deniz Zeyrek & Bilge Yamen",
+      "link": "https://www.youtube.com/watch?v=a4jfJJqRhMU",
+      "pubDate": "2026-12-26T06:00:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/a4jfJJqRhMU/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "6cwr2EbS1uI",
+      "title": "Afşin Hatipoğlu: Seçime kadar her şey olur",
+      "link": "https://www.youtube.com/watch?v=6cwr2EbS1uI",
+      "pubDate": "2026-12-26T05:30:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6cwr2EbS1uI/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "I9SX3azxRQE",
       "title": "Ankara İmza Günü ve Küba ABD Savaşına Geri Sayım Başladı, Kiev, Belçika Suomi",
@@ -1191,18 +1263,6 @@
       "isShort": false
     },
     {
-      "id": "BdZoPr3yddc",
-      "title": "NBA’in Gary Trent Cezası, Cooper Flagg, Doncic’in Formu, Durant’in Kariyeri I Amerikan Mutfak #25",
-      "link": "https://www.youtube.com/watch?v=BdZoPr3yddc",
-      "pubDate": "2026-12-22T15:59:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BdZoPr3yddc/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "HtDe992sD78",
       "title": "We Need to Talk",
       "link": "https://www.youtube.com/watch?v=HtDe992sD78",
@@ -1235,18 +1295,6 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "hMpKC_F4t50",
-      "title": "İmamoğlu: 19 Gizli Tanık Yok Edilmiştir, Yaşadıkları Bile Şaibelidir | Asıl Mesele",
-      "link": "https://www.youtube.com/watch?v=hMpKC_F4t50",
-      "pubDate": "2026-12-22T14:54:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hMpKC_F4t50/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -4133,18 +4181,6 @@
       "isShort": true
     },
     {
-      "id": "I5Ez1lDAtxE",
-      "title": "Bülent Timurlenk: \"Herkes haddini bilecek!\"",
-      "link": "https://www.youtube.com/shorts/I5Ez1lDAtxE",
-      "pubDate": "2026-12-24T10:15:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/I5Ez1lDAtxE/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "aBu2YW1q8Ng",
       "title": "Haftalık limitler kontrol edildi mi?",
       "link": "https://www.youtube.com/shorts/aBu2YW1q8Ng",
@@ -4561,18 +4597,6 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "a4Zjg68o2xs",
-      "title": "Doğalgazda Tarife Oyunu | Deniz Zeyrek",
-      "link": "https://www.youtube.com/shorts/a4Zjg68o2xs",
-      "pubDate": "2026-12-22T12:40:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/a4Zjg68o2xs/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5045,18 +5069,6 @@
       "isShort": true
     },
     {
-      "id": "sJNsF6-VSLs",
-      "title": "Yapay zeka dinleri yükleniyor",
-      "link": "https://www.youtube.com/shorts/sJNsF6-VSLs",
-      "pubDate": "2026-12-18T06:11:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/sJNsF6-VSLs/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "XqPWwCyNVIw",
       "title": "Cost vs Price: MrBeast Chocolate 🤨",
       "link": "https://www.youtube.com/shorts/XqPWwCyNVIw",
@@ -5149,18 +5161,6 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "zYJxI6hLbzQ",
-      "title": "🤔 Güney Kore'deki \"rüya satın alma\" batıl inancını biliyor muydunuz?",
-      "link": "https://www.youtube.com/shorts/zYJxI6hLbzQ",
-      "pubDate": "2026-12-16T17:05:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/zYJxI6hLbzQ/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
