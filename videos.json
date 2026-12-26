@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:01:05.643324+00:00",
+  "generatedAt": "2026-12-26T12:31:14.392412+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,66 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-26T12:31:14.348399+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-26T12:31:13.237787+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-26T12:31:12.982315+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-26T12:31:12.612055+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "9EhWkYw5d0Q",
+      "title": "Maçtayız - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=9EhWkYw5d0Q",
+      "pubDate": "2026-12-26T12:31:12.337735+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9EhWkYw5d0Q/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "_Tho-PoBrMo",
       "title": "Socrates Dergi - Canlı Yayın",
@@ -51,8 +111,20 @@
       "isShort": false
     },
     {
+      "id": "UqKFtmLVPEQ",
+      "title": "\"Mutabakat içinde rekabet\" nedir, ne değildir? | Seren Selvin Korkmaz anlatıyor",
+      "link": "https://www.youtube.com/watch?v=UqKFtmLVPEQ",
+      "pubDate": "2026-12-26T12:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UqKFtmLVPEQ/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "UVwh0U7igH4",
-      "title": "Beşiktaş'ın Transfer Gündemi, İlk Yarı Değerlendirmesi | Sercan Dikme, Taylan Kılıç, Köksal Koçak",
+      "title": "Hadj Moussa İçin Kritik Tarih | Beşiktaş'ın Transfer Gündemi, İlk Yarı Değerlendirmesi | Akaretler",
       "link": "https://www.youtube.com/watch?v=UVwh0U7igH4",
       "pubDate": "2026-12-26T11:48:57+00:00",
       "thumbnail": "https://i.ytimg.com/vi/UVwh0U7igH4/mqdefault.jpg",
@@ -263,18 +335,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "YUQYA3hFvzo",
-      "title": "YENİ Parti ve DEM Parti ortak bir dil oluşturabilecek mi? | Murat Somer",
-      "link": "https://www.youtube.com/watch?v=YUQYA3hFvzo",
-      "pubDate": "2026-12-25T19:00:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/YUQYA3hFvzo/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1323,18 +1383,6 @@
       "isShort": false
     },
     {
-      "id": "o8HVhtTZvLI",
-      "title": "Trabzon'da Şok Son | Trabzonspor 0-1 Kocaelispor, Salah, Franculino, Nwaiwu, Richarlison Hamlesi",
-      "link": "https://www.youtube.com/watch?v=o8HVhtTZvLI",
-      "pubDate": "2026-12-21T20:20:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/o8HVhtTZvLI/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Bmu7iFXcXy8",
       "title": "Trabzonspor enerjisini kaybetmiş.",
       "link": "https://www.youtube.com/watch?v=Bmu7iFXcXy8",
@@ -1415,18 +1463,6 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "EjHNIYVNKAY",
-      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-21T13:07:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3617,6 +3653,30 @@
   ],
   "shorts": [
     {
+      "id": "hLefxSbJmiw",
+      "title": "Galatasaray'ın Devre Arası Transferleri Kör Sıralama",
+      "link": "https://www.youtube.com/shorts/hLefxSbJmiw",
+      "pubDate": "2026-12-26T12:19:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hLefxSbJmiw/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "TExCNm-tIYo",
+      "title": "Salako'ya Kız Mı Kaptırdınız? #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
+      "link": "https://www.youtube.com/shorts/TExCNm-tIYo",
+      "pubDate": "2026-12-26T12:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TExCNm-tIYo/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "c71CQel1aE0",
       "title": "İzmir'de %68 hizmetlerin iyileşeceğini düşünüyor",
       "link": "https://www.youtube.com/shorts/c71CQel1aE0",
@@ -4165,18 +4225,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "CR9tlAUc-Bw",
-      "title": "Sen Erkeğim Değil Misin? #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
-      "link": "https://www.youtube.com/shorts/CR9tlAUc-Bw",
-      "pubDate": "2026-12-24T12:00:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CR9tlAUc-Bw/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -4752,18 +4800,6 @@
       "thumbnail": "https://i.ytimg.com/vi/HNXG1Z7MnBw/mqdefault.jpg",
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "dTU_e2rbH18",
-      "title": "🎙️ “Eğer Beş Dakika Galatasaray’da Futbol Oynayamıyorsan…”",
-      "link": "https://www.youtube.com/shorts/dTU_e2rbH18",
-      "pubDate": "2026-12-21T11:36:40+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dTU_e2rbH18/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
       "category": "Spor",
       "isLive": false,
       "isShort": true
