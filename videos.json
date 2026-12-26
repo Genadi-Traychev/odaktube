@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:30:56.647795+00:00",
+  "generatedAt": "2026-12-26T10:01:12.045507+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -20,30 +20,6 @@
       "thumbnail": "https://i.ytimg.com/vi/aR36MayQ7p4/mqdefault.jpg",
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "KJi7PIFT3UI",
-      "title": "NBA Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=KJi7PIFT3UI",
-      "pubDate": "2026-12-25T20:31:16.275948+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KJi7PIFT3UI/mqdefault.jpg",
-      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
-      "channelName": "NBA Digitale",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "UVwh0U7igH4",
-      "title": "Maçtayız - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=UVwh0U7igH4",
-      "pubDate": "2026-12-25T15:01:01.818582+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UVwh0U7igH4/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
       "category": "Spor",
       "isLive": true,
       "isShort": false
@@ -363,6 +339,30 @@
       "isShort": false
     },
     {
+      "id": "UVwh0U7igH4",
+      "title": "Beşiktaş'ın Transfer Gündemi, İlk Yarı Değerlendirmesi | Sercan Dikme, Taylan Kılıç, Köksal Koçak",
+      "link": "https://www.youtube.com/watch?v=UVwh0U7igH4",
+      "pubDate": "2026-12-25T14:49:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UVwh0U7igH4/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "KJi7PIFT3UI",
+      "title": "NBA'DE GEÇEN SENE NELER YAŞANDI? | Cengiz Uygur, İlker Sırt, İlkan Gençgüven | Overtime CANLI",
+      "link": "https://www.youtube.com/watch?v=KJi7PIFT3UI",
+      "pubDate": "2026-12-25T14:36:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KJi7PIFT3UI/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "LznwNojVyZ0",
       "title": "Kredi ve Kart Borcu Olanlar: Başvurmadan Önce İzleyin",
       "link": "https://www.youtube.com/watch?v=LznwNojVyZ0",
@@ -575,18 +575,6 @@
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "balTQLlW7W0",
-      "title": "\"FENERBAHÇE KADROSUNDA OLMAMALI!\" | Ara Transfer Planı, Lukaku, Vedat, Kerem, Asensio, Ake",
-      "link": "https://www.youtube.com/watch?v=balTQLlW7W0",
-      "pubDate": "2026-12-24T20:41:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/balTQLlW7W0/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1678,18 +1666,6 @@
       "thumbnail": "https://i.ytimg.com/vi/wi8yFSSaibE/mqdefault.jpg",
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "W1BUr_ZaBG4",
-      "title": "En İyi Ev Aletleri | Eşleşmeye Bağlı #12",
-      "link": "https://www.youtube.com/watch?v=W1BUr_ZaBG4",
-      "pubDate": "2026-12-19T08:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/W1BUr_ZaBG4/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -3640,6 +3616,30 @@
     }
   ],
   "shorts": [
+    {
+      "id": "fBzcyGUHGBY",
+      "title": "Kaya Çilingiroğlu: \"Osimhen, Galatasaray'ın başına büyük ihtimalle sıkıntı oldu.\"",
+      "link": "https://www.youtube.com/shorts/fBzcyGUHGBY",
+      "pubDate": "2026-12-26T10:00:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fBzcyGUHGBY/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "esUvsGfgt70",
+      "title": "🤔 Artık geçerliliğini yitiren atasözlerimiz hangileri?",
+      "link": "https://www.youtube.com/shorts/esUvsGfgt70",
+      "pubDate": "2026-12-26T09:48:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/esUvsGfgt70/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "kHovr4xf9As",
       "title": "Diktatörler Neden En Yetenekli İnsanları Eler?",
