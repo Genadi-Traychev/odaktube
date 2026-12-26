@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:01:03.702279+00:00",
+  "generatedAt": "2026-12-26T09:30:56.647795+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "gWXBEIqS-7I",
+      "title": "Ekrem İmamoğlu soruyor: \"Çözüm süreci yürüyor mu?\"",
+      "link": "https://www.youtube.com/watch?v=gWXBEIqS-7I",
+      "pubDate": "2026-12-26T09:00:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gWXBEIqS-7I/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "oEE0JyoQZD4",
+      "title": "Ekrem İmamoğlu soruyor: \"Çözüm süreci yürüyor mu?\" | Ruşen Çakır yorumluyor",
+      "link": "https://www.youtube.com/watch?v=oEE0JyoQZD4",
+      "pubDate": "2026-12-26T09:00:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/oEE0JyoQZD4/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "f-yRjEpVy6A",
       "title": "En İyi Atasözleri | Eşleşmeye Bağlı #13",
@@ -284,18 +308,6 @@
       "link": "https://www.youtube.com/watch?v=2Sa7uF1qUIs",
       "pubDate": "2026-12-25T18:00:06+00:00",
       "thumbnail": "https://i.ytimg.com/vi/2Sa7uF1qUIs/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "VFC1Yue_rlA",
-      "title": "Selçuk Mızraklı’dan Demirtaş mesajı, Kılıçdaroğlu tepkilerine yanıt | Bi'de Buradan Bak",
-      "link": "https://www.youtube.com/watch?v=VFC1Yue_rlA",
-      "pubDate": "2026-12-25T17:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VFC1Yue_rlA/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -711,18 +723,6 @@
       "isShort": false
     },
     {
-      "id": "avZYab7bfl4",
-      "title": "Yapay Zekâ Önce Hangi Meslekleri Etkileyecek? İşinizi 4 Soruda Test Edin",
-      "link": "https://www.youtube.com/watch?v=avZYab7bfl4",
-      "pubDate": "2026-12-24T14:47:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/avZYab7bfl4/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "WqrHEtwSbcI",
       "title": "İLK YARIDAN ÇIKAN DERSLER | Gift Orban, Kerem & Lukaku, Yerli Transfer, Barış Göktürk, Oosterwolde",
       "link": "https://www.youtube.com/watch?v=WqrHEtwSbcI",
@@ -1115,18 +1115,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ek8dbiRvs7M",
-      "title": "Ve savcı mütalaasını da açıkladı: Tepeden tırnağa siyasi bir dava",
-      "link": "https://www.youtube.com/watch?v=ek8dbiRvs7M",
-      "pubDate": "2026-12-23T04:30:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ek8dbiRvs7M/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3653,6 +3641,18 @@
   ],
   "shorts": [
     {
+      "id": "kHovr4xf9As",
+      "title": "Diktatörler Neden En Yetenekli İnsanları Eler?",
+      "link": "https://www.youtube.com/shorts/kHovr4xf9As",
+      "pubDate": "2026-12-26T09:30:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kHovr4xf9As/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "gZCGNn01gFg",
       "title": "Afşin Hatipoğlu: Bu iktidarla mücadele için şart",
       "link": "https://www.youtube.com/shorts/gZCGNn01gFg",
@@ -3661,6 +3661,18 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "V7aZJpVHrp8",
+      "title": "ihr oder Ihr | Teil 16: Sagst du das richtig? | Häufige Fehler im Deutschen | Learn German",
+      "link": "https://www.youtube.com/shorts/V7aZJpVHrp8",
+      "pubDate": "2026-12-26T09:00:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/V7aZJpVHrp8/mqdefault.jpg",
+      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
+      "channelName": "Learn German",
+      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
@@ -5125,18 +5137,6 @@
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "l9Hy0gnVgNY",
-      "title": "Türchen 17: Heiligabend | Learn German",
-      "link": "https://www.youtube.com/shorts/l9Hy0gnVgNY",
-      "pubDate": "2026-12-17T09:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/l9Hy0gnVgNY/mqdefault.jpg",
-      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
-      "channelName": "Learn German",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
