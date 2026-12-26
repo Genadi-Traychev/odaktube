@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:01:05.555505+00:00",
+  "generatedAt": "2026-12-26T08:31:15.430416+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -59,6 +59,18 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "p__4G_corcE",
+      "title": "Batman sokak röportajı | Kayyımlar, çözüm süreci ve Kılıçdaroğlu tartışması | Gözde Şeker soruyor",
+      "link": "https://www.youtube.com/watch?v=p__4G_corcE",
+      "pubDate": "2026-12-26T08:00:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/p__4G_corcE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -323,18 +335,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "gdExoBMgAg8",
-      "title": "Cumhuriyet’in kurucu babaları: Atatürk, Karabekir, İnönü ve Bayar | Ümit Kurt | Toplum ve Siyaset",
-      "link": "https://www.youtube.com/watch?v=gdExoBMgAg8",
-      "pubDate": "2026-12-25T15:47:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gdExoBMgAg8/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1487,18 +1487,6 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "HS_pqHczLcU",
-      "title": "Beşiktaş Hata Yapmadı, Galatasaray ve Fenerbahçe'den 1 Puan, Trabzonspor - Kocaelispor | 10 Kahvesi",
-      "link": "https://www.youtube.com/watch?v=HS_pqHczLcU",
-      "pubDate": "2026-12-21T09:24:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HS_pqHczLcU/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3677,6 +3665,30 @@
   ],
   "shorts": [
     {
+      "id": "h5xVjhiY8Qo",
+      "title": "🧐 Manchester United Premier Lig’de Kalabilecek Mi?",
+      "link": "https://www.youtube.com/shorts/h5xVjhiY8Qo",
+      "pubDate": "2026-12-26T08:27:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/h5xVjhiY8Qo/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "7Gkro168uNY",
+      "title": "Selçuk Mızraklı, Kılıçdaroğlu ile neden görüştüğünü anlattı #shorts",
+      "link": "https://www.youtube.com/shorts/7Gkro168uNY",
+      "pubDate": "2026-12-26T08:15:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7Gkro168uNY/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "JrbB2C-4Yfs",
       "title": "Lucas Herrington'dan Zlatan Ibrahimovic Sözleri! \"Bana Ulaşıp Destek Olması Çok Anlamlıydı\"",
       "link": "https://www.youtube.com/shorts/JrbB2C-4Yfs",
@@ -3781,18 +3793,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "rD0kDjovuZE",
-      "title": "Mansur Yavaş'tan \"Belediye başkanlarının AKP’ye transferi\" sorusuna cevap #shorts",
-      "link": "https://www.youtube.com/shorts/rD0kDjovuZE",
-      "pubDate": "2026-12-25T14:07:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/rD0kDjovuZE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
