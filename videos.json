@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:01:11.873438+00:00",
+  "generatedAt": "2026-12-26T16:30:58.315278+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "uvBeIKAEMbE",
+      "title": "İrfan Aktan: \"Kılıçdaroğlu'nun Kürtlere ciddi bir özür borcu var\"",
+      "link": "https://www.youtube.com/watch?v=uvBeIKAEMbE",
+      "pubDate": "2026-12-26T16:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uvBeIKAEMbE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "82ky5AaZyHE",
+      "title": "ÖZET | Galatasaray MCT Technic - Türk Telekom | Türkiye Sigorta Basketbol Süper Ligi",
+      "link": "https://www.youtube.com/watch?v=82ky5AaZyHE",
+      "pubDate": "2026-12-26T15:55:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/82ky5AaZyHE/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "0KVlcbPd9fI",
       "title": "Yapay Zeka Sizin Yerinize Yatırım Yapacak! Ödeme ve Finansta Yeni Dönem | Mustafa Kemal Akıllıoğlu",
@@ -107,18 +131,6 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "dxOkNQWHjvs",
-      "title": "ÖZET | Yukatel Denizli Basket - Fenerbahçe Tarfin | Türkiye Sigorta Basketbol Süper Ligi",
-      "link": "https://www.youtube.com/watch?v=dxOkNQWHjvs",
-      "pubDate": "2026-12-26T13:46:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dxOkNQWHjvs/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -303,18 +315,6 @@
       "isShort": false
     },
     {
-      "id": "uqkyTTuUzGk",
-      "title": "\"Mutabakat içinde rekabet\"in anlamı | CHP ve YENİ Parti'nin Kürt sorunuyla sınavı #CANLI",
-      "link": "https://www.youtube.com/watch?v=uqkyTTuUzGk",
-      "pubDate": "2026-12-26T02:46:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uqkyTTuUzGk/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "IPfAluVN9TI",
       "title": "Haftaya Bakış (346): \"Mutabakat içinde rekabet\"in anlamı, CHP ve YENİ Parti'nin Kürt sorunu sınavı",
       "link": "https://www.youtube.com/watch?v=IPfAluVN9TI",
@@ -334,18 +334,6 @@
       "thumbnail": "https://i.ytimg.com/vi/SXrnP-KHqSk/mqdefault.jpg",
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "9ytpcnlDQpU",
-      "title": "Hull City'nin genç oyuncusu Lucas Herrington Özel Röportajı",
-      "link": "https://www.youtube.com/watch?v=9ytpcnlDQpU",
-      "pubDate": "2026-12-25T19:58:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9ytpcnlDQpU/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -3605,6 +3593,54 @@
   ],
   "shorts": [
     {
+      "id": "1lGXnf2qV7Y",
+      "title": "✨ Maxim De Cuyper topun üstünden atlıyor, Jack Hinshelwood golü buluyor! #shorts",
+      "link": "https://www.youtube.com/shorts/1lGXnf2qV7Y",
+      "pubDate": "2026-12-26T16:18:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1lGXnf2qV7Y/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "McBnkBSAxFM",
+      "title": "Which Country Gets the Most Snow? ❄️🤯 Snowier Than the North Pole 🥶",
+      "link": "https://www.youtube.com/shorts/McBnkBSAxFM",
+      "pubDate": "2026-12-26T16:08:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/McBnkBSAxFM/mqdefault.jpg",
+      "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
+      "channelName": "GeoGlobeTales",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "APKyrbnxwvs",
+      "title": "Yarına Kızı Haklıcam İnşallah #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
+      "link": "https://www.youtube.com/shorts/APKyrbnxwvs",
+      "pubDate": "2026-12-26T16:00:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/APKyrbnxwvs/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "ws4avZ6OBCc",
+      "title": "Acun Ilıcalı, Liverpool mücadelesi öncesinde Arda Vatansever'in sorularını yanıtladı #shorts",
+      "link": "https://www.youtube.com/shorts/ws4avZ6OBCc",
+      "pubDate": "2026-12-26T15:59:50+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ws4avZ6OBCc/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "XhRbErLRhTg",
       "title": "Tam işime yarayacakken biten o deneme süresi.",
       "link": "https://www.youtube.com/shorts/XhRbErLRhTg",
@@ -3853,18 +3889,6 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "JrbB2C-4Yfs",
-      "title": "Lucas Herrington'dan Zlatan Ibrahimovic Sözleri! \"Bana Ulaşıp Destek Olması Çok Anlamlıydı\"",
-      "link": "https://www.youtube.com/shorts/JrbB2C-4Yfs",
-      "pubDate": "2026-12-25T19:58:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/JrbB2C-4Yfs/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -4177,18 +4201,6 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "nrADI8pJEU0",
-      "title": "Dayanamıyorum Eminem #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
-      "link": "https://www.youtube.com/shorts/nrADI8pJEU0",
-      "pubDate": "2026-12-24T16:00:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nrADI8pJEU0/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -5590,18 +5602,6 @@
       "link": "https://www.youtube.com/shorts/v2SCcxmWckI",
       "pubDate": "2026-11-01T15:19:34+00:00",
       "thumbnail": "https://i.ytimg.com/vi/v2SCcxmWckI/mqdefault.jpg",
-      "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
-      "channelName": "GeoGlobeTales",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "fkAESEp1ZiA",
-      "title": "The Difference Between Asia’s Regions 🤯🌏 Middle East, South & Central Asia",
-      "link": "https://www.youtube.com/shorts/fkAESEp1ZiA",
-      "pubDate": "2026-10-28T21:02:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fkAESEp1ZiA/mqdefault.jpg",
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
       "category": "Akademik & Mühendislik",
