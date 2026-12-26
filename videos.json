@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:30:56.353121+00:00",
+  "generatedAt": "2026-12-26T14:01:04.827121+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "dxOkNQWHjvs",
+      "title": "ÖZET | Yukatel Denizli Basket - Fenerbahçe Tarfin | Türkiye Sigorta Basketbol Süper Ligi",
+      "link": "https://www.youtube.com/watch?v=dxOkNQWHjvs",
+      "pubDate": "2026-12-26T13:46:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dxOkNQWHjvs/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "Dk2Zl0EKDB4",
       "title": "\"Mutabakat içinde rekabet\" nedir, ne değidir? | Seren Selvin Korkmaz anlatıyor",
@@ -284,18 +296,6 @@
       "link": "https://www.youtube.com/watch?v=dzhUZrnIzgk",
       "pubDate": "2026-12-25T19:04:04+00:00",
       "thumbnail": "https://i.ytimg.com/vi/dzhUZrnIzgk/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "1ht3IO4Ji3E",
-      "title": "ÖZET | Bahçeşehir Koleji - Trabzonspor | Türkiye Sigorta Basketbol Süper Ligi",
-      "link": "https://www.youtube.com/watch?v=1ht3IO4Ji3E",
-      "pubDate": "2026-12-25T18:59:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1ht3IO4Ji3E/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -611,30 +611,6 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "TiHR0AnP-AQ",
-      "title": "Trabzonspor'un Yeni Transferi Richarlison'un Golleri! | İngiltere Premier League 2025/2026",
-      "link": "https://www.youtube.com/watch?v=TiHR0AnP-AQ",
-      "pubDate": "2026-12-24T18:22:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TiHR0AnP-AQ/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ZKtpf1azR14",
-      "title": "Mercedes C400 AMG İncelemesi | beIN GARAJ",
-      "link": "https://www.youtube.com/watch?v=ZKtpf1azR14",
-      "pubDate": "2026-12-24T18:21:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ZKtpf1azR14/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -994,18 +970,6 @@
       "thumbnail": "https://i.ytimg.com/vi/1mt4GpsOt6k/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "96GMy2TAhKI",
-      "title": "Trump Bombanın Pimini Çekti | Silivri'den Güzel Haber Bekliyoruz | Asıl Mesele-Canlı",
-      "link": "https://www.youtube.com/watch?v=96GMy2TAhKI",
-      "pubDate": "2026-12-23T15:06:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/96GMy2TAhKI/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3617,6 +3581,66 @@
   ],
   "shorts": [
     {
+      "id": "O6nVgd4asHw",
+      "title": "Şımarıklık Yapmayın! #shorts #kuklakabare #shorts",
+      "link": "https://www.youtube.com/shorts/O6nVgd4asHw",
+      "pubDate": "2026-12-26T14:00:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/O6nVgd4asHw/mqdefault.jpg",
+      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
+      "channelName": "Kukla Kabare",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "DbZUhDWU52g",
+      "title": "Odaya kapatıp hepsini darbetmiş",
+      "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
+      "pubDate": "2026-12-26T14:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DbZUhDWU52g/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "yXzWLNwuVQo",
+      "title": "✨ Sertan Vardar'ın enfes pasında Güray Vural, aşırtma vuruşla ağları havalandırıyor! #shorts",
+      "link": "https://www.youtube.com/shorts/yXzWLNwuVQo",
+      "pubDate": "2026-12-26T13:56:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/yXzWLNwuVQo/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "jgoI-0afCJg",
+      "title": "🎉 Çaykur Rizesporlu ve Aston Villalı minik taraftarlardan benzer sevinçler! #shorts",
+      "link": "https://www.youtube.com/shorts/jgoI-0afCJg",
+      "pubDate": "2026-12-26T13:51:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jgoI-0afCJg/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "t4fZ7X0p2mc",
+      "title": "🤯 Ilia Gruev'den inanılmaz bir hata geliyor! #shorts",
+      "link": "https://www.youtube.com/shorts/t4fZ7X0p2mc",
+      "pubDate": "2026-12-26T13:49:50+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/t4fZ7X0p2mc/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "hLefxSbJmiw",
       "title": "Galatasaray'ın Devre Arası Transferleri Kör Sıralama",
       "link": "https://www.youtube.com/shorts/hLefxSbJmiw",
@@ -3805,18 +3829,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "ltGIRU75EK0",
-      "title": "✨ Samuel Eto'o, gelişine vurarak fileleri havalandırıyor! #shorts #beinarşiv",
-      "link": "https://www.youtube.com/shorts/ltGIRU75EK0",
-      "pubDate": "2026-12-25T16:11:51+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ltGIRU75EK0/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -5040,18 +5052,6 @@
       "thumbnail": "https://i.ytimg.com/vi/sHUcafvGBj0/mqdefault.jpg",
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Y1TkF3prcNs",
-      "title": "Dayı'ya İstek Şarkı Geldi! #shorts #kuklakabare #dayı",
-      "link": "https://www.youtube.com/shorts/Y1TkF3prcNs",
-      "pubDate": "2026-12-18T14:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Y1TkF3prcNs/mqdefault.jpg",
-      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
-      "channelName": "Kukla Kabare",
       "category": "Müzik",
       "isLive": false,
       "isShort": true
