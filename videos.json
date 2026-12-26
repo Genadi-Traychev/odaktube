@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:42:52.761932+00:00",
+  "generatedAt": "2026-12-26T20:01:09.171280+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -274,18 +274,6 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "p__4G_corcE",
-      "title": "Batman sokak röportajı | Kayyımlar, çözüm süreci ve Kılıçdaroğlu tartışması | Gözde Şeker soruyor",
-      "link": "https://www.youtube.com/watch?v=p__4G_corcE",
-      "pubDate": "2026-12-26T08:00:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/p__4G_corcE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3624,6 +3612,18 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "hRByArdXAao",
+      "title": "Vahap Coşkun: \"DEM Parti’nin Türkiye partisi olma hedefi ile ideolojik söylemi örtüşmüyor\" #shorts",
+      "link": "https://www.youtube.com/shorts/hRByArdXAao",
+      "pubDate": "2026-12-26T19:30:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hRByArdXAao/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
