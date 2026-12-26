@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:31:01.429345+00:00",
+  "generatedAt": "2026-12-26T19:01:08.717455+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,33 +11,20 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
+  "live": [],
+  "videos": [
     {
-      "id": "qTafWpKwEwY",
-      "title": "Daktilo1984 - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qTafWpKwEwY",
-      "pubDate": "2026-12-26T14:31:14.388014+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qTafWpKwEwY/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
+      "id": "PBu1WQ-Qvh8",
+      "title": "Synthwave Hangout with FUTURE PAST RADIO - YEAR END ROUND UP - Ep. 108 - 12/26/2026",
+      "link": "https://www.youtube.com/watch?v=PBu1WQ-Qvh8",
+      "pubDate": "2026-12-26T18:45:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PBu1WQ-Qvh8/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
       "isShort": false
     },
-    {
-      "id": "9EhWkYw5d0Q",
-      "title": "Maçtayız - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=9EhWkYw5d0Q",
-      "pubDate": "2026-12-26T12:31:12.337735+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9EhWkYw5d0Q/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    }
-  ],
-  "videos": [
     {
       "id": "RSiROvzEP_Y",
       "title": "ÖZET | Beşiktaş Fuzul - Körfez Basket | Türkiye Sigorta Basketbol Süper Ligi",
@@ -155,6 +142,18 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "qTafWpKwEwY",
+      "title": "Tolstoy, Aşk, Anna Karenina ve Ötesi | Umut Dağıstan | Yerden Yüksek S3B04",
+      "link": "https://www.youtube.com/watch?v=qTafWpKwEwY",
+      "pubDate": "2026-12-26T14:26:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qTafWpKwEwY/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -383,6 +382,18 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "9EhWkYw5d0Q",
+      "title": "Transfer Gündemi | Altın ve Gümüş 11’ler | Sinan Yılmaz, Merve Al, Ersin İleri",
+      "link": "https://www.youtube.com/watch?v=9EhWkYw5d0Q",
+      "pubDate": "2026-12-25T18:10:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9EhWkYw5d0Q/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1739,18 +1750,6 @@
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "un0pRCbgkis",
-      "title": "Feedback Thursdays show with Alex Lightspeed & Deformaty - 12/17/26 - RetroSynth #feedback",
-      "link": "https://www.youtube.com/watch?v=un0pRCbgkis",
-      "pubDate": "2026-12-18T18:31:49+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/un0pRCbgkis/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3617,6 +3616,18 @@
   ],
   "shorts": [
     {
+      "id": "WSHBVcsSQKY",
+      "title": "BES’ten 4 Yıl Sonra Çıkınca 2.000 TL Katkının Ne Kadarı Sizin?",
+      "link": "https://www.youtube.com/shorts/WSHBVcsSQKY",
+      "pubDate": "2026-12-26T18:45:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WSHBVcsSQKY/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "CB_WRBW8nLE",
       "title": "👀 Konstantinos Tzolakis'ten muhteşem kurtarış! #shorts #hullcity",
       "link": "https://www.youtube.com/shorts/CB_WRBW8nLE",
@@ -3737,18 +3748,6 @@
       "isShort": true
     },
     {
-      "id": "DbZUhDWU52g",
-      "title": "Odaya kapatıp hepsini darbetmiş",
-      "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
-      "pubDate": "2026-12-26T14:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DbZUhDWU52g/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "NxhIA_sGKD0",
       "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
       "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
@@ -3757,6 +3756,18 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "DbZUhDWU52g",
+      "title": "Odaya kapatıp hepsini darbetmiş",
+      "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
+      "pubDate": "2026-12-26T14:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DbZUhDWU52g/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4141,18 +4152,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "I3K3OOB--0k",
-      "title": "“Oku, Masa Başı Bir İş Bul” Hâlâ İyi Bir Tavsiye mi?",
-      "link": "https://www.youtube.com/shorts/I3K3OOB--0k",
-      "pubDate": "2026-12-25T04:15:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/I3K3OOB--0k/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
