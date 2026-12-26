@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:01:04.827121+00:00",
+  "generatedAt": "2026-12-26T14:31:15.646727+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,66 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-26T14:31:15.645727+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-26T14:31:14.394053+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qTafWpKwEwY",
+      "title": "Daktilo1984 - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qTafWpKwEwY",
+      "pubDate": "2026-12-26T14:31:14.388014+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qTafWpKwEwY/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-26T14:31:14.187352+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-26T14:31:13.839300+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "9EhWkYw5d0Q",
       "title": "Maçtayız - Canlı Yayın",
@@ -50,6 +110,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "gdExoBMgAg8",
+      "title": "Cumhuriyet’in kurucu babaları: Ortak mücadeleden siyasi ayrışmaya | Ümit Kurt | Toplum ve Siyaset",
+      "link": "https://www.youtube.com/watch?v=gdExoBMgAg8",
+      "pubDate": "2026-12-26T14:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gdExoBMgAg8/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "dxOkNQWHjvs",
       "title": "ÖZET | Yukatel Denizli Basket - Fenerbahçe Tarfin | Türkiye Sigorta Basketbol Süper Ligi",
@@ -275,18 +347,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Nddx1blBGuc",
-      "title": "Mansur Yavaş'tan Özgür Özel'e ziyaret: YENİ Parti kararını açıkladı",
-      "link": "https://www.youtube.com/watch?v=Nddx1blBGuc",
-      "pubDate": "2026-12-25T19:30:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Nddx1blBGuc/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1383,18 +1443,6 @@
       "isShort": false
     },
     {
-      "id": "EjHNIYVNKAY",
-      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-21T13:07:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "yFTzJktjqbo",
       "title": "From Kreuzberg to Karaköy: Türkiye x Germany Conversations|65 Years after the Recruitment Agreement",
       "link": "https://www.youtube.com/watch?v=yFTzJktjqbo",
@@ -1823,18 +1871,6 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "pt-aWDknWuU",
-      "title": "Elektronik Oy Tartışmaları | Şule Özsoy Boyunsuz | Özel Yayın",
-      "link": "https://www.youtube.com/watch?v=pt-aWDknWuU",
-      "pubDate": "2026-12-17T07:19:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pt-aWDknWuU/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3593,6 +3629,18 @@
       "isShort": true
     },
     {
+      "id": "NxhIA_sGKD0",
+      "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
+      "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
+      "pubDate": "2026-12-26T14:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NxhIA_sGKD0/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "DbZUhDWU52g",
       "title": "Odaya kapatıp hepsini darbetmiş",
       "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
@@ -4177,18 +4225,6 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "q50S-lXOr0s",
-      "title": "Himmet'ten Kaçış 101 Dersi #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
-      "link": "https://www.youtube.com/shorts/q50S-lXOr0s",
-      "pubDate": "2026-12-24T14:00:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/q50S-lXOr0s/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
