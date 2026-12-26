@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:31:15.646727+00:00",
+  "generatedAt": "2026-12-26T15:01:12.921381+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -110,6 +110,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "_y21YavVx94",
+      "title": "BES'ten Çıkmalı mı, Kalmalı mı? Devletin %20'si Kime Kalıyor? | 2027",
+      "link": "https://www.youtube.com/watch?v=_y21YavVx94",
+      "pubDate": "2026-12-26T14:39:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_y21YavVx94/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "gdExoBMgAg8",
       "title": "Cumhuriyet’in kurucu babaları: Ortak mücadeleden siyasi ayrışmaya | Ümit Kurt | Toplum ve Siyaset",
@@ -3617,6 +3629,30 @@
   ],
   "shorts": [
     {
+      "id": "mm4Sdn-PpoE",
+      "title": "Artık, okurdan çok yazar var!",
+      "link": "https://www.youtube.com/shorts/mm4Sdn-PpoE",
+      "pubDate": "2026-12-26T14:31:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/mm4Sdn-PpoE/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "gjxELghEW_E",
+      "title": "Faşizm korkudan beslenir, korkuyla yayılır!",
+      "link": "https://www.youtube.com/shorts/gjxELghEW_E",
+      "pubDate": "2026-12-26T14:25:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gjxELghEW_E/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "O6nVgd4asHw",
       "title": "Şımarıklık Yapmayın! #shorts #kuklakabare #shorts",
       "link": "https://www.youtube.com/shorts/O6nVgd4asHw",
@@ -4157,18 +4193,6 @@
       "isShort": true
     },
     {
-      "id": "gvmasj2AWyk",
-      "title": "Yapay Zeka Gençlerin İş Bulmasını Nasıl Engelliyor?  #yapayzeka",
-      "link": "https://www.youtube.com/shorts/gvmasj2AWyk",
-      "pubDate": "2026-12-24T16:45:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gvmasj2AWyk/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "yhRqO1ScPLA",
       "title": "“Galatasaray’ın sol stoper alacağını düşünmüyorum.”",
       "link": "https://www.youtube.com/shorts/yhRqO1ScPLA",
@@ -4469,18 +4493,6 @@
       "isShort": true
     },
     {
-      "id": "gcDwsUgNsDI",
-      "title": "Adı Casusluk Davası ama kime, neye, neyle... belli değil!",
-      "link": "https://www.youtube.com/shorts/gcDwsUgNsDI",
-      "pubDate": "2026-12-23T13:14:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gcDwsUgNsDI/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "CBPSZ5srH60",
       "title": "Usta: “Yolsuzluğu çözelim derken de yolsuzluk yapılıyor”",
       "link": "https://www.youtube.com/shorts/CBPSZ5srH60",
@@ -4561,18 +4573,6 @@
       "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
       "channelName": "Learn German",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "y4ICRmzReJg",
-      "title": "Yaşadığımız her şeyin tek suçlusu var!",
-      "link": "https://www.youtube.com/shorts/y4ICRmzReJg",
-      "pubDate": "2026-12-23T08:48:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/y4ICRmzReJg/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
