@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:01:07.666550+00:00",
+  "generatedAt": "2026-12-27T12:30:55.934471+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "nukFANnj0I0",
+      "title": "DEM Parti Eş Genel Başkanı Tuncer Bakırhan Medyascope’ta soruları yanıtlıyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=nukFANnj0I0",
+      "pubDate": "2026-12-27T12:18:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nukFANnj0I0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "PctMOyGFLd8",
       "title": "Ode to the Ocean: Semba, Coladeira, Cumbia & Beyond with Janset",
@@ -130,18 +142,6 @@
       "thumbnail": "https://i.ytimg.com/vi/qTafWpKwEwY/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "nukFANnj0I0",
-      "title": "DEM Parti Eş Genel Başkanı Tuncer Bakırhan Medyascope’ta soruları yanıtlıyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=nukFANnj0I0",
-      "pubDate": "2026-12-27T08:31:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nukFANnj0I0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -335,18 +335,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "gdExoBMgAg8",
-      "title": "Cumhuriyet’in kurucu babaları: Ortak mücadeleden siyasi ayrışmaya | Ümit Kurt | Toplum ve Siyaset",
-      "link": "https://www.youtube.com/watch?v=gdExoBMgAg8",
-      "pubDate": "2026-12-26T14:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gdExoBMgAg8/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -647,18 +635,6 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "tkkKiY_L_P4",
-      "title": "''EKSİKLER VE GİDECEKLER BELLİ'' | Stoper ve Sağ Kanat Takviyesi, İlk Yarıdan Öne Çıkanlar, Foden",
-      "link": "https://www.youtube.com/watch?v=tkkKiY_L_P4",
-      "pubDate": "2026-12-25T12:18:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tkkKiY_L_P4/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3593,6 +3569,30 @@
   ],
   "shorts": [
     {
+      "id": "776QrGK_Gkc",
+      "title": "Fırat Fıstık: “Gazeteci arkadaşlarımız Silivri’ye dimdik girip dimdik çıktılar” #shorts",
+      "link": "https://www.youtube.com/shorts/776QrGK_Gkc",
+      "pubDate": "2026-12-27T12:15:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/776QrGK_Gkc/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "4OnqSTiQzmg",
+      "title": "Salako Bugün Yapmaz #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
+      "link": "https://www.youtube.com/shorts/4OnqSTiQzmg",
+      "pubDate": "2026-12-27T12:00:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4OnqSTiQzmg/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "m4T6IVXkvMw",
       "title": "Zengin Olmanın Sırrını Biliyorsa Neden Kurs Satıyor?",
       "link": "https://www.youtube.com/shorts/m4T6IVXkvMw",
@@ -3601,6 +3601,18 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "yHYPnpQNs8c",
+      "title": "Şansal Büyüka: ''Galatasaray kadrosu kazanmaya alışmış bir kadro.''",
+      "link": "https://www.youtube.com/shorts/yHYPnpQNs8c",
+      "pubDate": "2026-12-27T12:00:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/yHYPnpQNs8c/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -3881,18 +3893,6 @@
       "isShort": true
     },
     {
-      "id": "DbZUhDWU52g",
-      "title": "Odaya kapatıp hepsini darbetmiş",
-      "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
-      "pubDate": "2026-12-26T14:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DbZUhDWU52g/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "NxhIA_sGKD0",
       "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
       "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
@@ -3901,6 +3901,18 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "DbZUhDWU52g",
+      "title": "Odaya kapatıp hepsini darbetmiş",
+      "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
+      "pubDate": "2026-12-26T14:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DbZUhDWU52g/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4141,18 +4153,6 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "AZP0gCJW3jY",
-      "title": "O İş Olmadan Yakalanırsak #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
-      "link": "https://www.youtube.com/shorts/AZP0gCJW3jY",
-      "pubDate": "2026-12-25T12:00:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/AZP0gCJW3jY/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
