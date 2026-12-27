@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:01:01.848209+00:00",
+  "generatedAt": "2026-12-27T19:30:53.742976+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "IrtP3z7kB2U",
+      "title": "Atom Sunar: Londra Merkez’e Veda | S3B4",
+      "link": "https://www.youtube.com/watch?v=IrtP3z7kB2U",
+      "pubDate": "2026-12-27T19:13:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/IrtP3z7kB2U/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "WGWJkCJ6ONs",
+      "title": "Manchester United - Nottingham Forest | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "link": "https://www.youtube.com/watch?v=WGWJkCJ6ONs",
+      "pubDate": "2026-12-27T19:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WGWJkCJ6ONs/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "bLD0CGg75sc",
       "title": "ÖZET | Pizzabulls Bordo Bandırma - Esenler Erokspor | Türkiye Sigorta Basketbol Süper Ligi",
@@ -323,18 +347,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Mr4RnVpBJ_c",
-      "title": "Newcastle United - Manchester City | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=Mr4RnVpBJ_c",
-      "pubDate": "2026-12-26T22:48:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Mr4RnVpBJ_c/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -874,18 +886,6 @@
       "thumbnail": "https://i.ytimg.com/vi/4g4YCmvufRw/mqdefault.jpg",
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "WztDwtarb04",
-      "title": "Richarlison Trabzonspor'da, Klopp'un Soru İşareti, Chelsea Kayıp, Boxing Day | Atıf Bey Sokak #17",
-      "link": "https://www.youtube.com/watch?v=WztDwtarb04",
-      "pubDate": "2026-12-24T16:06:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WztDwtarb04/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -3581,6 +3581,30 @@
   ],
   "shorts": [
     {
+      "id": "GH_W2XJXrjk",
+      "title": "din iman ezan vatan deyip ülkeyi soyup soğana çevirmekten iyidir !",
+      "link": "https://www.youtube.com/shorts/GH_W2XJXrjk",
+      "pubDate": "2026-12-27T19:13:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GH_W2XJXrjk/mqdefault.jpg",
+      "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
+      "channelName": "Bilgin Gökberk",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "3iASGID1dn4",
+      "title": "Mansur Yavaş’ın Adaylığı",
+      "link": "https://www.youtube.com/shorts/3iASGID1dn4",
+      "pubDate": "2026-12-27T19:13:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3iASGID1dn4/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "1yC2EuRPM2Y",
       "title": "🤯 Chelsea'den nefis pas trafiği! Cole Palmer'dan harika asist, Joao Pedro'dan gol vuruşu... #shorts",
       "link": "https://www.youtube.com/shorts/1yC2EuRPM2Y",
@@ -4513,18 +4537,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "BxJKBu1SSP4",
-      "title": "‘Made in Europe’ Diplomatik Başarısızlık",
-      "link": "https://www.youtube.com/shorts/BxJKBu1SSP4",
-      "pubDate": "2026-12-23T16:35:48+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BxJKBu1SSP4/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5533,18 +5545,6 @@
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "TDBeIWGwsfE",
-      "title": "din iman bakara makara deyip, Allah’a yanaşıp ülkeyi soyup soğana çevirmekten milyon kere iyidir!",
-      "link": "https://www.youtube.com/shorts/TDBeIWGwsfE",
-      "pubDate": "2026-11-17T20:13:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TDBeIWGwsfE/mqdefault.jpg",
-      "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
-      "channelName": "Bilgin Gökberk",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
