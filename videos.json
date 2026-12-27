@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:01:03.253465+00:00",
+  "generatedAt": "2026-12-27T14:31:08.565765+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -335,18 +335,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "uvBeIKAEMbE",
-      "title": "İrfan Aktan: \"Kılıçdaroğlu'nun Kürtlere ciddi bir özür borcu var\"",
-      "link": "https://www.youtube.com/watch?v=uvBeIKAEMbE",
-      "pubDate": "2026-12-26T16:00:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uvBeIKAEMbE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3593,6 +3581,54 @@
   ],
   "shorts": [
     {
+      "id": "oZhppW6RCCs",
+      "title": "Furkan Karabay: “Devlet vatandaşına, yurttaşına kumpas kurar mı?\" #shorts",
+      "link": "https://www.youtube.com/shorts/oZhppW6RCCs",
+      "pubDate": "2026-12-27T14:15:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/oZhppW6RCCs/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Csrt0hoFIZQ",
+      "title": "En İyi 5 Top Cambazı | Ecem Dinçkal",
+      "link": "https://www.youtube.com/shorts/Csrt0hoFIZQ",
+      "pubDate": "2026-12-27T14:00:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Csrt0hoFIZQ/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Db6Zm7wzNKk",
+      "title": "Tuvalete de mi Böyle Gideceksiniz #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
+      "link": "https://www.youtube.com/shorts/Db6Zm7wzNKk",
+      "pubDate": "2026-12-27T14:00:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Db6Zm7wzNKk/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "rZTAQGhZVsA",
+      "title": "Aa Bu Kadarı Da Fazla! #shorts #kuklakabare #dayı",
+      "link": "https://www.youtube.com/shorts/rZTAQGhZVsA",
+      "pubDate": "2026-12-27T14:00:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/rZTAQGhZVsA/mqdefault.jpg",
+      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
+      "channelName": "Kukla Kabare",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "dmdKkkgENms",
       "title": "VİCDAN SIZLATAN TAHLİYELER | Deniz Zeyrek",
       "link": "https://www.youtube.com/shorts/dmdKkkgENms",
@@ -3929,18 +3965,6 @@
       "isShort": true
     },
     {
-      "id": "DbZUhDWU52g",
-      "title": "Odaya kapatıp hepsini darbetmiş",
-      "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
-      "pubDate": "2026-12-26T14:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DbZUhDWU52g/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "NxhIA_sGKD0",
       "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
       "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
@@ -3949,6 +3973,18 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "DbZUhDWU52g",
+      "title": "Odaya kapatıp hepsini darbetmiş",
+      "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
+      "pubDate": "2026-12-26T14:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DbZUhDWU52g/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4145,18 +4181,6 @@
       "isShort": true
     },
     {
-      "id": "jg1KDoBtUIU",
-      "title": "Dört Kişi Bir Yatağa Sıkışırız #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
-      "link": "https://www.youtube.com/shorts/jg1KDoBtUIU",
-      "pubDate": "2026-12-25T14:00:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jg1KDoBtUIU/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "tAkz5HHc_Lc",
       "title": "Kulise Bekleriz! #shorts #kuklakabare #dayı",
       "link": "https://www.youtube.com/shorts/tAkz5HHc_Lc",
@@ -4177,18 +4201,6 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "bkPfw5F_7I8",
-      "title": "Fırat Günayer: \"Beşiktaş şampiyonluk yarışına girerse diğer takımlara benzemez yalnız.\"",
-      "link": "https://www.youtube.com/shorts/bkPfw5F_7I8",
-      "pubDate": "2026-12-25T13:38:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bkPfw5F_7I8/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -4933,18 +4945,6 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Vs7Xe_l_eT0",
-      "title": "Yeni Gösterimiz Yayında! #shorts #kuklakabare #dayı",
-      "link": "https://www.youtube.com/shorts/Vs7Xe_l_eT0",
-      "pubDate": "2026-12-20T14:00:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Vs7Xe_l_eT0/mqdefault.jpg",
-      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
-      "channelName": "Kukla Kabare",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
