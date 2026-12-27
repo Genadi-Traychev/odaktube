@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:01:03.484069+00:00",
+  "generatedAt": "2026-12-27T18:31:11.912589+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,66 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-27T18:31:11.911897+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "Ji5zNI1L8SI",
+      "title": "Sports Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=Ji5zNI1L8SI",
+      "pubDate": "2026-12-27T18:31:11.363225+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ji5zNI1L8SI/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-27T18:31:10.458167+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-27T18:31:10.208565+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-27T18:31:09.900227+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "qytTEzByU9Y",
       "title": "Maçtayız - Canlı Yayın",
@@ -26,6 +86,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "bLD0CGg75sc",
+      "title": "ÖZET | Pizzabulls Bordo Bandırma - Esenler Erokspor | Türkiye Sigorta Basketbol Süper Ligi",
+      "link": "https://www.youtube.com/watch?v=bLD0CGg75sc",
+      "pubDate": "2026-12-27T18:12:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bLD0CGg75sc/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "aolFZNfRo9c",
+      "title": "Türkiye’de müzisyenlerin geçim sıkıntısı: Ödenmeyen kaşeler, iptal edilen konserler",
+      "link": "https://www.youtube.com/watch?v=aolFZNfRo9c",
+      "pubDate": "2026-12-27T18:00:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/aolFZNfRo9c/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ZZuXdSB6i_A",
+      "title": "Cihan Ülsen: \"Kürtler söylenenlere değil pratiğe baktığı için YENİ Parti'yi eleştiriyor\"",
+      "link": "https://www.youtube.com/watch?v=ZZuXdSB6i_A",
+      "pubDate": "2026-12-27T18:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZZuXdSB6i_A/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "MLnRUHeZu3o",
       "title": "Tematik ve Kaldıraçlı ETF'ler: Almadan Önce Bilmeniz Gerekenler",
@@ -143,18 +239,6 @@
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "nukFANnj0I0",
-      "title": "DEM Parti Eş Genel Başkanı Tuncer Bakırhan Medyascope’ta soruları yanıtlıyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=nukFANnj0I0",
-      "pubDate": "2026-12-27T12:18:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nukFANnj0I0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -327,18 +411,6 @@
       "isShort": false
     },
     {
-      "id": "xjTy7jZbLxw",
-      "title": "ÖZET | Glint Çayırova Belediyespor - Anadolu Efes | Türkiye Sigorta Basketbol Süper Ligi",
-      "link": "https://www.youtube.com/watch?v=xjTy7jZbLxw",
-      "pubDate": "2026-12-26T20:41:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xjTy7jZbLxw/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "aR36MayQ7p4",
       "title": "\"OSIMHEN VE LEAO'NUN DÖNÜŞ TARİHİ...\" | Galatasaray'da Transfer, Barış Alper, Batrakov, Okan Buruk",
       "link": "https://www.youtube.com/watch?v=aR36MayQ7p4",
@@ -407,18 +479,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Ji5zNI1L8SI",
-      "title": "SEZONUN İLK YARISINDA FENERBAHÇE! | Murat Aşık, Şansal Büyüka, Berkay Tokgöz",
-      "link": "https://www.youtube.com/watch?v=Ji5zNI1L8SI",
-      "pubDate": "2026-12-26T14:35:44+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ji5zNI1L8SI/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1499,18 +1559,6 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "EjHNIYVNKAY",
-      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-21T13:07:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3569,6 +3617,30 @@
   ],
   "shorts": [
     {
+      "id": "1yC2EuRPM2Y",
+      "title": "🤯 Chelsea'den nefis pas trafiği! Cole Palmer'dan harika asist, Joao Pedro'dan gol vuruşu... #shorts",
+      "link": "https://www.youtube.com/shorts/1yC2EuRPM2Y",
+      "pubDate": "2026-12-27T18:25:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1yC2EuRPM2Y/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "LK_rTaqCYCQ",
+      "title": "✨ Marcus Rashford'dan harika gol! #shorts #manchesterunited",
+      "link": "https://www.youtube.com/shorts/LK_rTaqCYCQ",
+      "pubDate": "2026-12-27T18:23:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/LK_rTaqCYCQ/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "HGcDM3z5JkI",
       "title": "Aynı Maaşı Alıyorlar. Hangisi İşini Değiştirebilir?",
       "link": "https://www.youtube.com/shorts/HGcDM3z5JkI",
@@ -3749,18 +3821,6 @@
       "isShort": true
     },
     {
-      "id": "776QrGK_Gkc",
-      "title": "Fırat Fıstık: “Gazeteci arkadaşlarımız Silivri’ye dimdik girip dimdik çıktılar” #shorts",
-      "link": "https://www.youtube.com/shorts/776QrGK_Gkc",
-      "pubDate": "2026-12-27T12:15:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/776QrGK_Gkc/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "4OnqSTiQzmg",
       "title": "Salako Bugün Yapmaz #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
       "link": "https://www.youtube.com/shorts/4OnqSTiQzmg",
@@ -3877,30 +3937,6 @@
       "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
       "channelName": "Bilgin Gökberk",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "0Gaqz1rA3zk",
-      "title": "👀 Nico O'Reilly muhteşem getirdi, Malick Thiaw gole izin vermedi! #shorts",
-      "link": "https://www.youtube.com/shorts/0Gaqz1rA3zk",
-      "pubDate": "2026-12-26T21:55:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0Gaqz1rA3zk/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "HA4kbrajcLg",
-      "title": "👀 Donnarumma Asistlerine Hız Kesmeden Devam Ediyor #shorts #manchestercity #donnaruma",
-      "link": "https://www.youtube.com/shorts/HA4kbrajcLg",
-      "pubDate": "2026-12-26T21:03:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HA4kbrajcLg/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
