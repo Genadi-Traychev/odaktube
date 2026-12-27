@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:30:53.307444+00:00",
+  "generatedAt": "2026-12-27T18:01:03.484069+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -23,21 +23,21 @@
       "category": "Spor",
       "isLive": true,
       "isShort": false
-    },
-    {
-      "id": "Ji5zNI1L8SI",
-      "title": "Sports Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=Ji5zNI1L8SI",
-      "pubDate": "2026-12-27T08:30:56.722292+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ji5zNI1L8SI/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "MLnRUHeZu3o",
+      "title": "Tematik ve Kaldıraçlı ETF'ler: Almadan Önce Bilmeniz Gerekenler",
+      "link": "https://www.youtube.com/watch?v=MLnRUHeZu3o",
+      "pubDate": "2026-12-27T17:49:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MLnRUHeZu3o/mqdefault.jpg",
+      "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
+      "channelName": "İYİ GELİR",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "GgNh21bPM2c",
       "title": "Fon tahliyelerinden mutabakat içinde rekabete: Rejimin yeni tasavvuru | Fethi Açıkel #CANLI",
@@ -407,6 +407,18 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Ji5zNI1L8SI",
+      "title": "SEZONUN İLK YARISINDA FENERBAHÇE! | Murat Aşık, Şansal Büyüka, Berkay Tokgöz",
+      "link": "https://www.youtube.com/watch?v=Ji5zNI1L8SI",
+      "pubDate": "2026-12-26T14:35:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ji5zNI1L8SI/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -2223,18 +2235,6 @@
       "isShort": false
     },
     {
-      "id": "3TKRXoYyS3Q",
-      "title": "Fon Yöneticisi Ne Yaptı? Fonunuzdaki Değişimleri Yapay Zekâyla İnceleyin",
-      "link": "https://www.youtube.com/watch?v=3TKRXoYyS3Q",
-      "pubDate": "2026-12-03T18:30:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3TKRXoYyS3Q/mqdefault.jpg",
-      "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
-      "channelName": "İYİ GELİR",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "6wvUETyUuPc",
       "title": "Ağırlık Merkezi | Geometrik Merkez | Konu Anlatım | Statik",
       "link": "https://www.youtube.com/watch?v=6wvUETyUuPc",
@@ -3569,6 +3569,18 @@
   ],
   "shorts": [
     {
+      "id": "HGcDM3z5JkI",
+      "title": "Aynı Maaşı Alıyorlar. Hangisi İşini Değiştirebilir?",
+      "link": "https://www.youtube.com/shorts/HGcDM3z5JkI",
+      "pubDate": "2026-12-27T17:45:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HGcDM3z5JkI/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "nSrXKZGfjkc",
       "title": "Siyasetçiler terapiye gider mi? #shorts",
       "link": "https://www.youtube.com/shorts/nSrXKZGfjkc",
@@ -4001,18 +4013,6 @@
       "isShort": true
     },
     {
-      "id": "DbZUhDWU52g",
-      "title": "Odaya kapatıp hepsini darbetmiş",
-      "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
-      "pubDate": "2026-12-26T14:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DbZUhDWU52g/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "NxhIA_sGKD0",
       "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
       "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
@@ -4021,6 +4021,18 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "DbZUhDWU52g",
+      "title": "Odaya kapatıp hepsini darbetmiş",
+      "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
+      "pubDate": "2026-12-26T14:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DbZUhDWU52g/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4153,18 +4165,6 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "x0SnuYCBFp0",
-      "title": "Dolar %19 Artarken Alım Gücü Nasıl %17 Düşer?  #dolarkacoldu",
-      "link": "https://www.youtube.com/shorts/x0SnuYCBFp0",
-      "pubDate": "2026-12-25T18:15:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/x0SnuYCBFp0/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
