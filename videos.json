@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:30:53.742976+00:00",
+  "generatedAt": "2026-12-27T20:01:07.628094+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "se0tV39MgY8",
+      "title": "Hilmi Hacaloğlu - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=se0tV39MgY8",
+      "pubDate": "2026-12-27T20:01:07.084006+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/se0tV39MgY8/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "qytTEzByU9Y",
       "title": "Maçtayız - Canlı Yayın",
@@ -26,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "Ji5zNI1L8SI",
+      "title": "SEZONUN İLK YARISINDA FENERBAHÇE! | Murat Aşık, Şansal Büyüka, Berkay Tokgöz",
+      "link": "https://www.youtube.com/watch?v=Ji5zNI1L8SI",
+      "pubDate": "2026-12-27T19:34:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ji5zNI1L8SI/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "IrtP3z7kB2U",
       "title": "Atom Sunar: Londra Merkez’e Veda | S3B4",
@@ -431,18 +455,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Ji5zNI1L8SI",
-      "title": "SEZONUN İLK YARISINDA FENERBAHÇE! | Murat Aşık, Şansal Büyüka, Berkay Tokgöz",
-      "link": "https://www.youtube.com/watch?v=Ji5zNI1L8SI",
-      "pubDate": "2026-12-26T14:35:44+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ji5zNI1L8SI/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1294,18 +1306,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Ar_KsICvcb4/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "JTJ2_fx0Jgw",
-      "title": "Asgari Ücret mi, Sefalet Ücreti mi? Bu Parayı Verenler Ay Sonunu Getirebilir mi? #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=JTJ2_fx0Jgw",
-      "pubDate": "2026-12-22T20:32:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/JTJ2_fx0Jgw/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3581,8 +3581,20 @@
   ],
   "shorts": [
     {
+      "id": "xPOkAV0ZTeE",
+      "title": "Muhammed Salah, Mesut Özil'in arişivini açtırdı",
+      "link": "https://www.youtube.com/shorts/xPOkAV0ZTeE",
+      "pubDate": "2026-12-27T20:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xPOkAV0ZTeE/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "GH_W2XJXrjk",
-      "title": "din iman ezan vatan deyip ülkeyi soyup soğana çevirmekten iyidir !",
+      "title": "Allah’a sığınıp ülkeyi soyup soğana çevirmekten iyidir !",
       "link": "https://www.youtube.com/shorts/GH_W2XJXrjk",
       "pubDate": "2026-12-27T19:13:32+00:00",
       "thumbnail": "https://i.ytimg.com/vi/GH_W2XJXrjk/mqdefault.jpg",
@@ -4037,18 +4049,6 @@
       "isShort": true
     },
     {
-      "id": "NxhIA_sGKD0",
-      "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
-      "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
-      "pubDate": "2026-12-26T14:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NxhIA_sGKD0/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "DbZUhDWU52g",
       "title": "Odaya kapatıp hepsini darbetmiş",
       "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
@@ -4057,6 +4057,18 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "NxhIA_sGKD0",
+      "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
+      "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
+      "pubDate": "2026-12-26T14:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NxhIA_sGKD0/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -4477,18 +4489,6 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "mC-JZlWj9o8",
-      "title": "Trump'ın Erdoğan övgüsüne sansür",
-      "link": "https://www.youtube.com/shorts/mC-JZlWj9o8",
-      "pubDate": "2026-12-24T05:45:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mC-JZlWj9o8/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
