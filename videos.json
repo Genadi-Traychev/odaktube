@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T20:01:07.628094+00:00",
+  "generatedAt": "2026-12-27T20:31:16.860136+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "se0tV39MgY8",
-      "title": "Hilmi Hacaloğlu - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=se0tV39MgY8",
-      "pubDate": "2026-12-27T20:01:07.084006+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/se0tV39MgY8/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "qytTEzByU9Y",
       "title": "Maçtayız - Canlı Yayın",
@@ -39,8 +27,20 @@
   ],
   "videos": [
     {
+      "id": "se0tV39MgY8",
+      "title": "Atatürk Ankara'ya Nasıl Geldi: 20 Yumurta, Bir Okka Peynir, 10 Ekmek, Üstü Açık Araba, Ödünç Lastik",
+      "link": "https://www.youtube.com/watch?v=se0tV39MgY8",
+      "pubDate": "2026-12-27T19:53:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/se0tV39MgY8/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "Ji5zNI1L8SI",
-      "title": "SEZONUN İLK YARISINDA FENERBAHÇE! | Murat Aşık, Şansal Büyüka, Berkay Tokgöz",
+      "title": "\"5 OCAK TRABZONSPOR MAÇINA BEKLİYORUM!\" | Fenerbahçe Transfer Gündemi, Guirassy, Endrick, Garnacho",
       "link": "https://www.youtube.com/watch?v=Ji5zNI1L8SI",
       "pubDate": "2026-12-27T19:34:33+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Ji5zNI1L8SI/mqdefault.jpg",
@@ -4049,18 +4049,6 @@
       "isShort": true
     },
     {
-      "id": "DbZUhDWU52g",
-      "title": "Odaya kapatıp hepsini darbetmiş",
-      "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
-      "pubDate": "2026-12-26T14:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DbZUhDWU52g/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "NxhIA_sGKD0",
       "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
       "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
@@ -4069,6 +4057,18 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "DbZUhDWU52g",
+      "title": "Odaya kapatıp hepsini darbetmiş",
+      "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
+      "pubDate": "2026-12-26T14:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DbZUhDWU52g/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
