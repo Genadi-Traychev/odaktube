@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T07:01:03.045124+00:00",
+  "generatedAt": "2026-12-27T08:01:05.104984+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "UlLwZ177540",
+      "title": "İLK YARININ ENLERİ! | Transfer Gündemi, Futbol, Oyunlar ve Yılın Olayları",
+      "link": "https://www.youtube.com/watch?v=UlLwZ177540",
+      "pubDate": "2026-12-27T08:00:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UlLwZ177540/mqdefault.jpg",
+      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
+      "channelName": "Saha İçi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Db5gNprtVAA",
+      "title": "Synthwave Hangout with FUTURE PAST RADIO - YEAR END ROUND UP - Ep. 108 - 12/26/2026",
+      "link": "https://www.youtube.com/watch?v=Db5gNprtVAA",
+      "pubDate": "2026-12-27T07:08:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Db5gNprtVAA/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "VCSo54E_Hb4",
+      "title": "Fon soruşturması: FBS Kaya’dan sonra AK Partili Ertan Aydın ve Mustafa Aksu da tahliye| Deniz Zeyrek",
+      "link": "https://www.youtube.com/watch?v=VCSo54E_Hb4",
+      "pubDate": "2026-12-27T06:00:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VCSo54E_Hb4/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "3-NFLR5zT3M",
       "title": "Dün bir Leşber, Dipçi Süngerci Olarak Ne yaptın ? Bugün ne yapacaksın ?",
@@ -627,18 +663,6 @@
       "isShort": false
     },
     {
-      "id": "jkDgt4yQLMo",
-      "title": "Dolar 61,67 TL’ye Çıkarsa 100 Bin Liranıza Ne Olur? | 2027",
-      "link": "https://www.youtube.com/watch?v=jkDgt4yQLMo",
-      "pubDate": "2026-12-25T07:02:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jkDgt4yQLMo/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "kFMTJ3azEAI",
       "title": "\"Yenikapı ruhu\" ve \"iç cepheyi tahkim\"den \"mutabakat içinde rekabet\"e",
       "link": "https://www.youtube.com/watch?v=kFMTJ3azEAI",
@@ -975,18 +999,6 @@
       "isShort": false
     },
     {
-      "id": "Db5gNprtVAA",
-      "title": "Synthwave Hangout with FUTURE PAST RADIO - YEAR END ROUND UP - Ep. 108 - 12/26/2026",
-      "link": "https://www.youtube.com/watch?v=Db5gNprtVAA",
-      "pubDate": "2026-12-23T21:57:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Db5gNprtVAA/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "PyW1rZVvhw0",
       "title": "İLK TRANSFER KİM OLUR, ENDRICK GELİR Mİ? | Galatasaray vs Muş Spor Maç Sonu | Eski Açık",
       "link": "https://www.youtube.com/watch?v=PyW1rZVvhw0",
@@ -1151,18 +1163,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "A0cYfOv44M8",
-      "title": "36 BİN 521: ASGARİ ÜCRET AZAMİ YOKSULLUK! ASGARİ ZAMMI DOĞALGAZ FATURASINA GİDECEK! - Deniz Zeyrek",
-      "link": "https://www.youtube.com/watch?v=A0cYfOv44M8",
-      "pubDate": "2026-12-23T04:00:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/A0cYfOv44M8/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3593,6 +3593,18 @@
   ],
   "shorts": [
     {
+      "id": "A8VlKmMy6VU",
+      "title": "BES mi, Mevduat mı? Aynı Getiriyle 13.268 TL Fark",
+      "link": "https://www.youtube.com/shorts/A8VlKmMy6VU",
+      "pubDate": "2026-12-27T06:00:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/A8VlKmMy6VU/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "7bgbblpItt4",
       "title": "o ülkeyi Orta Doğu’dan çıkarmış,sen ülkeye Orta Doğu’yu sokmuşsun!",
       "link": "https://www.youtube.com/shorts/7bgbblpItt4",
@@ -3773,18 +3785,6 @@
       "isShort": true
     },
     {
-      "id": "NxhIA_sGKD0",
-      "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
-      "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
-      "pubDate": "2026-12-26T14:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NxhIA_sGKD0/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "DbZUhDWU52g",
       "title": "Odaya kapatıp hepsini darbetmiş",
       "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
@@ -3793,6 +3793,18 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "NxhIA_sGKD0",
+      "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
+      "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
+      "pubDate": "2026-12-26T14:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NxhIA_sGKD0/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -4428,18 +4440,6 @@
       "thumbnail": "https://i.ytimg.com/vi/BxJKBu1SSP4/mqdefault.jpg",
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "B3Z9DB9AQ-I",
-      "title": "Merdan Yanardağ bunları size söyledi",
-      "link": "https://www.youtube.com/shorts/B3Z9DB9AQ-I",
-      "pubDate": "2026-12-23T15:54:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/B3Z9DB9AQ-I/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
@@ -5185,18 +5185,6 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "b23y7mL-u-E",
-      "title": "💰Galatasaray’ın transferde önceliği ne olmalı? #shorts",
-      "link": "https://www.youtube.com/shorts/b23y7mL-u-E",
-      "pubDate": "2026-12-16T16:05:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/b23y7mL-u-E/mqdefault.jpg",
-      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
-      "channelName": "Saha İçi",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
