@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:30:57.217494+00:00",
+  "generatedAt": "2026-12-27T07:01:03.045124+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,7 +11,20 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "bwtJ9xt_3Ao",
+      "title": "İnan Demirel - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=bwtJ9xt_3Ao",
+      "pubDate": "2026-12-27T07:01:01.959091+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bwtJ9xt_3Ao/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
     {
       "id": "3-NFLR5zT3M",
