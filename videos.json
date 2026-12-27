@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T10:31:01.436290+00:00",
+  "generatedAt": "2026-12-27T11:30:57.788144+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "GgNh21bPM2c",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GgNh21bPM2c",
+      "pubDate": "2026-12-27T11:30:56.361959+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GgNh21bPM2c/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "Ji5zNI1L8SI",
       "title": "Sports Digitale - Canlı Yayın",
@@ -26,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "PctMOyGFLd8",
+      "title": "Ode to the Ocean: Semba, Coladeira, Cumbia & Beyond with Janset",
+      "link": "https://www.youtube.com/watch?v=PctMOyGFLd8",
+      "pubDate": "2026-12-27T10:57:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PctMOyGFLd8/mqdefault.jpg",
+      "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
+      "channelName": "MAJ",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "0DNGo-Gkkfw",
       "title": "Bankacılıkta Alarm İşaretleri Başladı! & Özel Sektörün Vergi İsyanı | Erdal Sağlam",
@@ -106,18 +130,6 @@
       "thumbnail": "https://i.ytimg.com/vi/qTafWpKwEwY/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "GgNh21bPM2c",
-      "title": "Fon tahliyelerinden mutabakat içinde rekabete: Rejimin yeni tasavvuru | Fethi Açıkel #CANLI",
-      "link": "https://www.youtube.com/watch?v=GgNh21bPM2c",
-      "pubDate": "2026-12-27T08:40:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GgNh21bPM2c/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -2687,18 +2699,6 @@
       "channelId": "UCTk5CQ6u178dlZPZ4S18JqA",
       "channelName": "Malzeme Bilimi ve Mekanik Şeyler",
       "category": "Kaynak Teknolojileri",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "elgMMFVZVyk",
-      "title": "Sunday Brunch: Funk, Disco & Polyrhythms with Shaqdi",
-      "link": "https://www.youtube.com/watch?v=elgMMFVZVyk",
-      "pubDate": "2026-10-18T07:46:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/elgMMFVZVyk/mqdefault.jpg",
-      "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
-      "channelName": "MAJ",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
