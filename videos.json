@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:01:12.218647+00:00",
+  "generatedAt": "2026-12-27T17:30:53.307444+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "GgNh21bPM2c",
+      "title": "Fon tahliyelerinden mutabakat içinde rekabete: Rejimin yeni tasavvuru | Fethi Açıkel #CANLI",
+      "link": "https://www.youtube.com/watch?v=GgNh21bPM2c",
+      "pubDate": "2026-12-27T17:28:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GgNh21bPM2c/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "x6N5AzfYs0M",
+      "title": "En İyi Domates Güzeli Anları (Ayşen Gruda) | Gülmekten Kırıp Geçiren Ayşen Gruda Sahneleri 😂",
+      "link": "https://www.youtube.com/watch?v=x6N5AzfYs0M",
+      "pubDate": "2026-12-27T17:00:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/x6N5AzfYs0M/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "T0aiMPziPwM",
       "title": "Coventry City - Chelsea | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
@@ -214,18 +238,6 @@
       "thumbnail": "https://i.ytimg.com/vi/qTafWpKwEwY/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "GgNh21bPM2c",
-      "title": "Fon tahliyelerinden mutabakat içinde rekabete: Rejimin yeni tasavvuru | Fethi Açıkel #CANLI",
-      "link": "https://www.youtube.com/watch?v=GgNh21bPM2c",
-      "pubDate": "2026-12-27T08:40:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GgNh21bPM2c/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -563,18 +575,6 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "vINnuJavXFs",
-      "title": "Şaban Yargılanıyor - Hababam Sınıfı Tatilde",
-      "link": "https://www.youtube.com/watch?v=vINnuJavXFs",
-      "pubDate": "2026-12-25T17:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vINnuJavXFs/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -3569,6 +3569,18 @@
   ],
   "shorts": [
     {
+      "id": "nSrXKZGfjkc",
+      "title": "Siyasetçiler terapiye gider mi? #shorts",
+      "link": "https://www.youtube.com/shorts/nSrXKZGfjkc",
+      "pubDate": "2026-12-27T17:15:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nSrXKZGfjkc/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "NPYCNPwgiYU",
       "title": "Vahap Coşkun: “Türkiye’deki en Türkiyeli kimlik Kürt kimliği”",
       "link": "https://www.youtube.com/shorts/NPYCNPwgiYU",
@@ -3785,18 +3797,6 @@
       "isShort": true
     },
     {
-      "id": "3GNYnbtyHkY",
-      "title": "Zengin olmak burjuva olmak için yeterli mi? | Reha Tanör #shorts",
-      "link": "https://www.youtube.com/shorts/3GNYnbtyHkY",
-      "pubDate": "2026-12-27T10:15:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3GNYnbtyHkY/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "63avlGz55w8",
       "title": "Osimhen ve Rafael Leao'nun Dönüş Tarihleri | Bülent Timurlenk",
       "link": "https://www.youtube.com/shorts/63avlGz55w8",
@@ -4001,18 +4001,6 @@
       "isShort": true
     },
     {
-      "id": "NxhIA_sGKD0",
-      "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
-      "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
-      "pubDate": "2026-12-26T14:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NxhIA_sGKD0/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "DbZUhDWU52g",
       "title": "Odaya kapatıp hepsini darbetmiş",
       "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
@@ -4021,6 +4009,18 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "NxhIA_sGKD0",
+      "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
+      "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
+      "pubDate": "2026-12-26T14:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NxhIA_sGKD0/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
