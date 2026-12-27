@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:00:24.438217+00:00",
+  "generatedAt": "2026-12-27T22:01:01.468172+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "14iDydXzDwc",
+      "title": "Crystal Palace - Arsenal | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "link": "https://www.youtube.com/watch?v=14iDydXzDwc",
+      "pubDate": "2026-12-27T21:45:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/14iDydXzDwc/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "se0tV39MgY8",
       "title": "Atatürk Ankara'ya Nasıl Geldi: 20 Yumurta, Bir Okka Peynir, 10 Ekmek, Üstü Açık Araba, Ödünç Lastik",
@@ -3876,18 +3888,6 @@
       "thumbnail": "https://i.ytimg.com/vi/63avlGz55w8/mqdefault.jpg",
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "2yeEtN9vVMA",
-      "title": "Mithat Pala: \"Kulübümün çıkarları doğrultusunda, büyük takımlara gitme hedefim var\" #shorts",
-      "link": "https://www.youtube.com/shorts/2yeEtN9vVMA",
-      "pubDate": "2026-12-27T09:58:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2yeEtN9vVMA/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": true
