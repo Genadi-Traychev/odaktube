@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:30:59.444148+00:00",
+  "generatedAt": "2026-12-27T14:01:03.253465+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "jPTCmyMAreU",
+      "title": "Fon krizi: gitti yere kadar dediler, tek tek evlerine gönderiliyorlar",
+      "link": "https://www.youtube.com/watch?v=jPTCmyMAreU",
+      "pubDate": "2026-12-27T13:33:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jPTCmyMAreU/mqdefault.jpg",
+      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
+      "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "dau-pv4orzs",
       "title": "Electro Disco with Jonesy 12/27/26 / RetroSynth #synthwave #retrowave #retrosynth",
@@ -1619,18 +1631,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "2BOw1SnRIOM",
-      "title": "Fon krizi AK Parti seçmenini nasıl etkiliyor? Şaşırtıcı sonuçlar var? | Murat Yetkin",
-      "link": "https://www.youtube.com/watch?v=2BOw1SnRIOM",
-      "pubDate": "2026-12-20T13:30:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2BOw1SnRIOM/mqdefault.jpg",
-      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
-      "channelName": "Murat Yetkin",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
