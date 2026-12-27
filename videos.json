@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T08:30:57.210844+00:00",
+  "generatedAt": "2026-12-27T09:01:03.643441+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,30 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "QMqzthWGkHA",
+      "title": "Hilmi Hacaloğlu - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=QMqzthWGkHA",
+      "pubDate": "2026-12-27T09:01:03.348206+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QMqzthWGkHA/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "nukFANnj0I0",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=nukFANnj0I0",
+      "pubDate": "2026-12-27T09:01:01.982682+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nukFANnj0I0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "Ji5zNI1L8SI",
       "title": "Sports Digitale - Canlı Yayın",
@@ -26,6 +50,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "bbi5MkXz2Iw",
+      "title": "Hani bir fon vurgunu vardı, ne oldu ona?",
+      "link": "https://www.youtube.com/watch?v=bbi5MkXz2Iw",
+      "pubDate": "2026-12-27T09:00:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bbi5MkXz2Iw/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "bwtJ9xt_3Ao",
+      "title": "Fondaki Kritik İsimlerin Tahliyesi İçeridekilere \"Susun\" Mesajı mı? | Asıl Mesele | İnan Demirel",
+      "link": "https://www.youtube.com/watch?v=bwtJ9xt_3Ao",
+      "pubDate": "2026-12-27T08:49:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bwtJ9xt_3Ao/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "qTafWpKwEwY",
+      "title": "Tolstoy, Aşk, Anna Karenina ve Ötesi | Umut Dağıstan | Yerden Yüksek S3B04",
+      "link": "https://www.youtube.com/watch?v=qTafWpKwEwY",
+      "pubDate": "2026-12-27T08:45:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qTafWpKwEwY/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "zp0AKXri6-4",
       "title": "Tenisimizin 2026 Karnesi: Zeynep Sönmez, Üç Şampiyonluk ve Geleceğin Yıldızları | 0-40",
@@ -59,18 +119,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "bwtJ9xt_3Ao",
-      "title": "Fondaki Kritik İsimlerin Tahliyesi İçeridekilere \"Susun\" Mesajı mı? | Asıl Mesele | İnan Demirel",
-      "link": "https://www.youtube.com/watch?v=bwtJ9xt_3Ao",
-      "pubDate": "2026-12-27T06:52:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bwtJ9xt_3Ao/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -243,18 +291,6 @@
       "isShort": false
     },
     {
-      "id": "qTafWpKwEwY",
-      "title": "Tolstoy, Aşk, Anna Karenina ve Ötesi | Umut Dağıstan | Yerden Yüksek S3B04",
-      "link": "https://www.youtube.com/watch?v=qTafWpKwEwY",
-      "pubDate": "2026-12-26T14:26:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qTafWpKwEwY/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "gdExoBMgAg8",
       "title": "Cumhuriyet’in kurucu babaları: Ortak mücadeleden siyasi ayrışmaya | Ümit Kurt | Toplum ve Siyaset",
       "link": "https://www.youtube.com/watch?v=gdExoBMgAg8",
@@ -334,18 +370,6 @@
       "thumbnail": "https://i.ytimg.com/vi/gWXBEIqS-7I/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "oEE0JyoQZD4",
-      "title": "Ekrem İmamoğlu soruyor: \"Çözüm süreci yürüyor mu?\" | Ruşen Çakır yorumluyor",
-      "link": "https://www.youtube.com/watch?v=oEE0JyoQZD4",
-      "pubDate": "2026-12-26T09:00:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/oEE0JyoQZD4/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -963,18 +987,6 @@
       "isShort": false
     },
     {
-      "id": "_8lM8s3NO1k",
-      "title": "Hüseyin Gün: Yerli ve milli bir casus",
-      "link": "https://www.youtube.com/watch?v=_8lM8s3NO1k",
-      "pubDate": "2026-12-24T04:30:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_8lM8s3NO1k/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "kSQfG4KUKzs",
       "title": "Emeklinin enflasyon farkına ek refah payı netleşiyor: En az 2.326 TL, en çok 7.215 TL | Deniz Zeyrek",
       "link": "https://www.youtube.com/watch?v=kSQfG4KUKzs",
@@ -1379,18 +1391,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "KW32TqPVLW0",
-      "title": "İBB Davasında Mütalaa: İmamoğlu'na Kaç Yıl Hapis İsteniyor? Örgüt Şemasında Kim Eksik? #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=KW32TqPVLW0",
-      "pubDate": "2026-12-21T20:57:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KW32TqPVLW0/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
