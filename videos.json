@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T10:01:04.698758+00:00",
+  "generatedAt": "2026-12-27T10:31:01.436290+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "nukFANnj0I0",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=nukFANnj0I0",
-      "pubDate": "2026-12-27T09:01:01.982682+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nukFANnj0I0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "Ji5zNI1L8SI",
       "title": "Sports Digitale - Canlı Yayın",
@@ -38,6 +26,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "0DNGo-Gkkfw",
+      "title": "Bankacılıkta Alarm İşaretleri Başladı! & Özel Sektörün Vergi İsyanı | Erdal Sağlam",
+      "link": "https://www.youtube.com/watch?v=0DNGo-Gkkfw",
+      "pubDate": "2026-12-27T10:06:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0DNGo-Gkkfw/mqdefault.jpg",
+      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
+      "channelName": "Mesele Ekonomi",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "8WkBL-otzjo",
+      "title": "NBA’in Anayasası: Salary Cap Bölüm II I NBA Mitleri S2B10",
+      "link": "https://www.youtube.com/watch?v=8WkBL-otzjo",
+      "pubDate": "2026-12-27T10:00:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8WkBL-otzjo/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "QMqzthWGkHA",
       "title": "Fon Tahliyelerinin Şifreleri: Mansur Yavaş Yeniden Sahneye Dönecek mi? #VerManşeti",
@@ -104,6 +116,18 @@
       "link": "https://www.youtube.com/watch?v=GgNh21bPM2c",
       "pubDate": "2026-12-27T08:40:00+00:00",
       "thumbnail": "https://i.ytimg.com/vi/GgNh21bPM2c/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "nukFANnj0I0",
+      "title": "DEM Parti Eş Genel Başkanı Tuncer Bakırhan Medyascope’ta soruları yanıtlıyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=nukFANnj0I0",
+      "pubDate": "2026-12-27T08:31:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nukFANnj0I0/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -243,18 +267,6 @@
       "isShort": false
     },
     {
-      "id": "RSiROvzEP_Y",
-      "title": "ÖZET | Beşiktaş Fuzul - Körfez Basket | Türkiye Sigorta Basketbol Süper Ligi",
-      "link": "https://www.youtube.com/watch?v=RSiROvzEP_Y",
-      "pubDate": "2026-12-26T18:19:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/RSiROvzEP_Y/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "_Tho-PoBrMo",
       "title": "United, Balık Felsefesi, Grip Salgını, İngiltere'de Deniz Görmeyenler, Çoban Matı | Gol Yağmuru #15",
       "link": "https://www.youtube.com/watch?v=_Tho-PoBrMo",
@@ -334,18 +346,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Dk2Zl0EKDB4/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "UqKFtmLVPEQ",
-      "title": "\"Mutabakat içinde rekabet\" nedir, ne değildir? | Seren Selvin Korkmaz anlatıyor",
-      "link": "https://www.youtube.com/watch?v=UqKFtmLVPEQ",
-      "pubDate": "2026-12-26T12:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UqKFtmLVPEQ/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -874,18 +874,6 @@
       "thumbnail": "https://i.ytimg.com/vi/WqrHEtwSbcI/mqdefault.jpg",
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "4cN6oJ1Iti0",
-      "title": "Fenerbahçe Durdurulamıyor, Beşiktaş ve Efes Nasıl Toparlanır?, Sezon Ortası Ödülleri | EuroStep #14",
-      "link": "https://www.youtube.com/watch?v=4cN6oJ1Iti0",
-      "pubDate": "2026-12-24T14:00:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4cN6oJ1Iti0/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -1631,18 +1619,6 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "l4SUUKvUGq8",
-      "title": "2027'ye Bitkin Giriyoruz! Kabine Değişecek Mi? & Sorunlu Krediler | Erdal Sağlam",
-      "link": "https://www.youtube.com/watch?v=l4SUUKvUGq8",
-      "pubDate": "2026-12-20T13:08:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/l4SUUKvUGq8/mqdefault.jpg",
-      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
-      "channelName": "Mesele Ekonomi",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -3617,6 +3593,42 @@
   ],
   "shorts": [
     {
+      "id": "3GNYnbtyHkY",
+      "title": "Zengin olmak burjuva olmak için yeterli mi? | Reha Tanör #shorts",
+      "link": "https://www.youtube.com/shorts/3GNYnbtyHkY",
+      "pubDate": "2026-12-27T10:15:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3GNYnbtyHkY/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "63avlGz55w8",
+      "title": "Osimhen ve Rafael Leao'nun Dönüş Tarihleri | Bülent Timurlenk",
+      "link": "https://www.youtube.com/shorts/63avlGz55w8",
+      "pubDate": "2026-12-27T09:59:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/63avlGz55w8/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "2yeEtN9vVMA",
+      "title": "Mithat Pala: \"Kulübümün çıkarları doğrultusunda, büyük takımlara gitme hedefim var\" #shorts",
+      "link": "https://www.youtube.com/shorts/2yeEtN9vVMA",
+      "pubDate": "2026-12-27T09:58:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2yeEtN9vVMA/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "Z879J7ZYeVg",
       "title": "Güney Kore kalkınırken din değiştirdi",
       "link": "https://www.youtube.com/shorts/Z879J7ZYeVg",
@@ -3845,18 +3857,6 @@
       "isShort": true
     },
     {
-      "id": "DbZUhDWU52g",
-      "title": "Odaya kapatıp hepsini darbetmiş",
-      "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
-      "pubDate": "2026-12-26T14:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DbZUhDWU52g/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "NxhIA_sGKD0",
       "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
       "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
@@ -3865,6 +3865,18 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "DbZUhDWU52g",
+      "title": "Odaya kapatıp hepsini darbetmiş",
+      "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
+      "pubDate": "2026-12-26T14:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DbZUhDWU52g/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4129,18 +4141,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "KlE2I3mZN7Y",
-      "title": "İbrahim Yavuz: \"Fenerbahçe'nin ikinci yarı planları içinde Asensio'nun olduğunu düşünmüyorum.\"",
-      "link": "https://www.youtube.com/shorts/KlE2I3mZN7Y",
-      "pubDate": "2026-12-25T11:00:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KlE2I3mZN7Y/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
