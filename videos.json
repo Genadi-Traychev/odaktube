@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:01:06.370860+00:00",
+  "generatedAt": "2026-12-27T13:30:59.444148+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "GgNh21bPM2c",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GgNh21bPM2c",
-      "pubDate": "2026-12-27T11:30:56.361959+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GgNh21bPM2c/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "Ji5zNI1L8SI",
       "title": "Sports Digitale - Canlı Yayın",
@@ -166,6 +154,18 @@
       "thumbnail": "https://i.ytimg.com/vi/qTafWpKwEwY/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "GgNh21bPM2c",
+      "title": "Fon tahliyelerinden mutabakat içinde rekabete: Rejimin yeni tasavvuru | Fethi Açıkel #CANLI",
+      "link": "https://www.youtube.com/watch?v=GgNh21bPM2c",
+      "pubDate": "2026-12-27T08:40:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GgNh21bPM2c/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3593,6 +3593,18 @@
   ],
   "shorts": [
     {
+      "id": "dmdKkkgENms",
+      "title": "VİCDAN SIZLATAN TAHLİYELER | Deniz Zeyrek",
+      "link": "https://www.youtube.com/shorts/dmdKkkgENms",
+      "pubDate": "2026-12-27T13:12:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dmdKkkgENms/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "776QrGK_Gkc",
       "title": "Fırat Fıstık: “Gazeteci arkadaşlarımız Silivri’ye dimdik girip dimdik çıktılar” #shorts",
       "link": "https://www.youtube.com/shorts/776QrGK_Gkc",
@@ -3917,18 +3929,6 @@
       "isShort": true
     },
     {
-      "id": "NxhIA_sGKD0",
-      "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
-      "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
-      "pubDate": "2026-12-26T14:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NxhIA_sGKD0/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "DbZUhDWU52g",
       "title": "Odaya kapatıp hepsini darbetmiş",
       "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
@@ -3937,6 +3937,18 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "NxhIA_sGKD0",
+      "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
+      "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
+      "pubDate": "2026-12-26T14:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NxhIA_sGKD0/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -4585,18 +4597,6 @@
       "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
       "channelName": "Başka Sinema",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "6PUPE41rqZI",
-      "title": "Zenginler ve Yoksullar | Deniz Zeyrek",
-      "link": "https://www.youtube.com/shorts/6PUPE41rqZI",
-      "pubDate": "2026-12-23T09:09:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6PUPE41rqZI/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
