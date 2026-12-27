@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:01:04.563236+00:00",
+  "generatedAt": "2026-12-27T16:30:55.027932+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -47,6 +47,30 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "AdhMYixcG5Q",
+      "title": "COP31 neden başarısız oldu? Antalya İklim Zirvesi'nin bilançosu | Semra Cerit Mazlum | COP31 Yolu",
+      "link": "https://www.youtube.com/watch?v=AdhMYixcG5Q",
+      "pubDate": "2026-12-27T16:00:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/AdhMYixcG5Q/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "tzJMiwXTvzU",
+      "title": "ÖZET | Karşıyaka - TOFAŞ | Türkiye Sigorta Basketbol Süper Ligi",
+      "link": "https://www.youtube.com/watch?v=tzJMiwXTvzU",
+      "pubDate": "2026-12-27T15:52:54+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tzJMiwXTvzU/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -142,18 +166,6 @@
       "thumbnail": "https://i.ytimg.com/vi/QMqzthWGkHA/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "xiHEx_twc5I",
-      "title": "Hani bir fon vurgunu vardı, ne oldu ona? | Ruşen Çakır yorumluyor",
-      "link": "https://www.youtube.com/watch?v=xiHEx_twc5I",
-      "pubDate": "2026-12-27T09:00:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xiHEx_twc5I/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -296,18 +308,6 @@
       "link": "https://www.youtube.com/watch?v=xjTy7jZbLxw",
       "pubDate": "2026-12-26T20:41:11+00:00",
       "thumbnail": "https://i.ytimg.com/vi/xjTy7jZbLxw/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "wNY9zpM1nwA",
-      "title": "Hull City - Liverpool | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=wNY9zpM1nwA",
-      "pubDate": "2026-12-26T20:16:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wNY9zpM1nwA/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -515,18 +515,6 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "SXrnP-KHqSk",
-      "title": "\"ŞAMPİYONLUĞUN EN BÜYÜK ADAYLARINDAN BİRİ...\" Fenerbahçe, Galatasaray, Beşiktaş, Italiano, Osimhen",
-      "link": "https://www.youtube.com/watch?v=SXrnP-KHqSk",
-      "pubDate": "2026-12-25T20:24:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/SXrnP-KHqSk/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1823,18 +1811,6 @@
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "0YFWtHZYZjU",
-      "title": "DEVRE ARASINDAN ÖNCEKİ HAFTA! | GS - Alanya, Paşa - FB, BJK - Rize, TS - Kocaeli Maç Önü",
-      "link": "https://www.youtube.com/watch?v=0YFWtHZYZjU",
-      "pubDate": "2026-12-17T22:44:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0YFWtHZYZjU/mqdefault.jpg",
-      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
-      "channelName": "Saha İçi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3581,6 +3557,30 @@
   ],
   "shorts": [
     {
+      "id": "NPYCNPwgiYU",
+      "title": "Vahap Coşkun: “Türkiye’deki en Türkiyeli kimlik Kürt kimliği”",
+      "link": "https://www.youtube.com/shorts/NPYCNPwgiYU",
+      "pubDate": "2026-12-27T16:15:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NPYCNPwgiYU/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Z51rjw6xaPo",
+      "title": "🧩 Galatasaray'ın transfer stratejisi! #işbirliği",
+      "link": "https://www.youtube.com/shorts/Z51rjw6xaPo",
+      "pubDate": "2026-12-27T16:10:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Z51rjw6xaPo/mqdefault.jpg",
+      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
+      "channelName": "Saha İçi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "O6wrHJ2oWMc",
       "title": "Ben Senin Yavuklun Değilim #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
       "link": "https://www.youtube.com/shorts/O6wrHJ2oWMc",
@@ -3589,6 +3589,18 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "ZSMgNiarqik",
+      "title": "Ünlüler ile Aktiviteleri Birleştirme | Evrim Keklik | G.O.A.T",
+      "link": "https://www.youtube.com/shorts/ZSMgNiarqik",
+      "pubDate": "2026-12-27T16:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZSMgNiarqik/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -3817,18 +3829,6 @@
       "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
       "channelName": "Learn German",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "YRObfLEtyGY",
-      "title": "Selçuk Mızraklı anlattı: Kürtlerin çözüm sürecine güvenmesi için ne gerekiyor? #shorts",
-      "link": "https://www.youtube.com/shorts/YRObfLEtyGY",
-      "pubDate": "2026-12-27T08:00:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/YRObfLEtyGY/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
