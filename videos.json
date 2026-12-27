@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T08:01:05.104984+00:00",
+  "generatedAt": "2026-12-27T08:30:57.210844+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,19 +13,31 @@
   ],
   "live": [
     {
-      "id": "bwtJ9xt_3Ao",
-      "title": "İnan Demirel - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=bwtJ9xt_3Ao",
-      "pubDate": "2026-12-27T07:01:01.959091+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bwtJ9xt_3Ao/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
+      "id": "Ji5zNI1L8SI",
+      "title": "Sports Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=Ji5zNI1L8SI",
+      "pubDate": "2026-12-27T08:30:56.722292+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ji5zNI1L8SI/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
       "isLive": true,
       "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "zp0AKXri6-4",
+      "title": "Tenisimizin 2026 Karnesi: Zeynep Sönmez, Üç Şampiyonluk ve Geleceğin Yıldızları | 0-40",
+      "link": "https://www.youtube.com/watch?v=zp0AKXri6-4",
+      "pubDate": "2026-12-27T08:00:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/zp0AKXri6-4/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "UlLwZ177540",
       "title": "İLK YARININ ENLERİ! | Transfer Gündemi, Futbol, Oyunlar ve Yılın Olayları",
@@ -47,6 +59,18 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "bwtJ9xt_3Ao",
+      "title": "Fondaki Kritik İsimlerin Tahliyesi İçeridekilere \"Susun\" Mesajı mı? | Asıl Mesele | İnan Demirel",
+      "link": "https://www.youtube.com/watch?v=bwtJ9xt_3Ao",
+      "pubDate": "2026-12-27T06:52:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bwtJ9xt_3Ao/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3593,6 +3617,18 @@
   ],
   "shorts": [
     {
+      "id": "YRObfLEtyGY",
+      "title": "Selçuk Mızraklı anlattı: Kürtlerin çözüm sürecine güvenmesi için ne gerekiyor? #shorts",
+      "link": "https://www.youtube.com/shorts/YRObfLEtyGY",
+      "pubDate": "2026-12-27T08:00:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YRObfLEtyGY/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "A8VlKmMy6VU",
       "title": "BES mi, Mevduat mı? Aynı Getiriyle 13.268 TL Fark",
       "link": "https://www.youtube.com/shorts/A8VlKmMy6VU",
@@ -3785,18 +3821,6 @@
       "isShort": true
     },
     {
-      "id": "DbZUhDWU52g",
-      "title": "Odaya kapatıp hepsini darbetmiş",
-      "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
-      "pubDate": "2026-12-26T14:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DbZUhDWU52g/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "NxhIA_sGKD0",
       "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
       "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
@@ -3805,6 +3829,18 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "DbZUhDWU52g",
+      "title": "Odaya kapatıp hepsini darbetmiş",
+      "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
+      "pubDate": "2026-12-26T14:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DbZUhDWU52g/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -3937,18 +3973,6 @@
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "7Gkro168uNY",
-      "title": "Selçuk Mızraklı, Kılıçdaroğlu ile neden görüştüğünü anlattı #shorts",
-      "link": "https://www.youtube.com/shorts/7Gkro168uNY",
-      "pubDate": "2026-12-26T08:15:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/7Gkro168uNY/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4133,18 +4157,6 @@
       "isShort": true
     },
     {
-      "id": "5OepM_h4XGk",
-      "title": "İbrahim Yavuz: \"Lukaku mental olarak da çok geriye gitmiş.\"",
-      "link": "https://www.youtube.com/shorts/5OepM_h4XGk",
-      "pubDate": "2026-12-25T09:44:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5OepM_h4XGk/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "YLRHwNXMZd8",
       "title": "Las Vegas'ın yeni takımına isim önerileriniz neler?",
       "link": "https://www.youtube.com/shorts/YLRHwNXMZd8",
@@ -4285,18 +4297,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "FI7qugSPrQ4",
-      "title": "👏 Harden’dan ahde vefa… | #shorts",
-      "link": "https://www.youtube.com/shorts/FI7qugSPrQ4",
-      "pubDate": "2026-12-24T11:28:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/FI7qugSPrQ4/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
