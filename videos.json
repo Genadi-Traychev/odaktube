@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T09:01:03.643441+00:00",
+  "generatedAt": "2026-12-27T09:27:05.334375+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "QMqzthWGkHA",
-      "title": "Hilmi Hacaloğlu - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=QMqzthWGkHA",
-      "pubDate": "2026-12-27T09:01:03.348206+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QMqzthWGkHA/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "nukFANnj0I0",
       "title": "Medyascope TV - Canlı Yayın",
@@ -50,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "xiHEx_twc5I",
+      "title": "Hani bir fon vurgunu vardı, ne oldu ona? | Ruşen Çakır yorumluyor",
+      "link": "https://www.youtube.com/watch?v=xiHEx_twc5I",
+      "pubDate": "2026-12-27T09:00:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xiHEx_twc5I/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "bbi5MkXz2Iw",
       "title": "Hani bir fon vurgunu vardı, ne oldu ona?",
@@ -82,6 +82,30 @@
       "thumbnail": "https://i.ytimg.com/vi/qTafWpKwEwY/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "GgNh21bPM2c",
+      "title": "Fon tahliyelerinden mutabakat içinde rekabete: Rejimin yeni tasavvuru | Fethi Açıkel #CANLI",
+      "link": "https://www.youtube.com/watch?v=GgNh21bPM2c",
+      "pubDate": "2026-12-27T08:40:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GgNh21bPM2c/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "QMqzthWGkHA",
+      "title": "Fon Tahliyelerinin Şifreleri: Mansur Yavaş Yeniden Sahneye Dönecek mi? #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=QMqzthWGkHA",
+      "pubDate": "2026-12-27T08:34:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QMqzthWGkHA/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -347,18 +371,6 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "17UoySNONzw",
-      "title": "Niçin uyuruz? Uykunun beynimiz ve hayatımız üzerindeki etkileri | Matthew Walker | Eksik Olan",
-      "link": "https://www.youtube.com/watch?v=17UoySNONzw",
-      "pubDate": "2026-12-26T10:00:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/17UoySNONzw/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1715,18 +1727,6 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "H7j7o9VrX3Q",
-      "title": "Pişirmesi Kadar Yemesini de Bileceksin / AHMET GÜZELYAĞDÖKEN / Tolga Aybakan ile 10 Soru #09",
-      "link": "https://www.youtube.com/watch?v=H7j7o9VrX3Q",
-      "pubDate": "2026-12-19T06:00:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/H7j7o9VrX3Q/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3617,6 +3617,30 @@
   ],
   "shorts": [
     {
+      "id": "Z879J7ZYeVg",
+      "title": "Güney Kore kalkınırken din değiştirdi",
+      "link": "https://www.youtube.com/shorts/Z879J7ZYeVg",
+      "pubDate": "2026-12-27T09:19:40+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Z879J7ZYeVg/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "w7f1QG8ps8A",
+      "title": "„Ach Quatsch!\" – ein warmes Wort, das hart klingt I A1-A2 I Sonntags-Sprachtipp I Learn German",
+      "link": "https://www.youtube.com/shorts/w7f1QG8ps8A",
+      "pubDate": "2026-12-27T09:00:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/w7f1QG8ps8A/mqdefault.jpg",
+      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
+      "channelName": "Learn German",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "YRObfLEtyGY",
       "title": "Selçuk Mızraklı anlattı: Kürtlerin çözüm sürecine güvenmesi için ne gerekiyor? #shorts",
       "link": "https://www.youtube.com/shorts/YRObfLEtyGY",
@@ -3821,18 +3845,6 @@
       "isShort": true
     },
     {
-      "id": "NxhIA_sGKD0",
-      "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
-      "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
-      "pubDate": "2026-12-26T14:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NxhIA_sGKD0/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "DbZUhDWU52g",
       "title": "Odaya kapatıp hepsini darbetmiş",
       "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
@@ -3841,6 +3853,18 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "NxhIA_sGKD0",
+      "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
+      "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
+      "pubDate": "2026-12-26T14:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NxhIA_sGKD0/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -3876,18 +3900,6 @@
       "thumbnail": "https://i.ytimg.com/vi/c71CQel1aE0/mqdefault.jpg",
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "5uBgeMUs-EE",
-      "title": "Meclis'in SMS mesajlarında kullandığı JetSMS platformunun arkasından hangi şirket çıktı? #shorts",
-      "link": "https://www.youtube.com/shorts/5uBgeMUs-EE",
-      "pubDate": "2026-12-26T10:15:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5uBgeMUs-EE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
@@ -5089,18 +5101,6 @@
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "mdYPjpVDVQs",
-      "title": "Türchen 18: Das Weihnachtsessen | Learn German",
-      "link": "https://www.youtube.com/shorts/mdYPjpVDVQs",
-      "pubDate": "2026-12-18T09:00:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mdYPjpVDVQs/mqdefault.jpg",
-      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
-      "channelName": "Learn German",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
