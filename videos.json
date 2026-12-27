@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T04:30:57.615748+00:00",
+  "generatedAt": "2026-12-27T05:30:57.217494+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "3-NFLR5zT3M",
+      "title": "Dün bir Leşber, Dipçi Süngerci Olarak Ne yaptın ? Bugün ne yapacaksın ?",
+      "link": "https://www.youtube.com/watch?v=3-NFLR5zT3M",
+      "pubDate": "2026-12-27T05:07:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3-NFLR5zT3M/mqdefault.jpg",
+      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
+      "channelName": "Cihat E. Çiçek",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "Mr4RnVpBJ_c",
       "title": "Newcastle United - Manchester City | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
@@ -1678,18 +1690,6 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "yQnTVIi-P4M",
-      "title": "Faizler Artacaksa Noel Rallisi Normal mi? Altın Gümüşte 2027 Olasılıkları, Vegas Sıkıntılı,200 Gemi",
-      "link": "https://www.youtube.com/watch?v=yQnTVIi-P4M",
-      "pubDate": "2026-12-19T05:24:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/yQnTVIi-P4M/mqdefault.jpg",
-      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
-      "channelName": "Cihat E. Çiçek",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
