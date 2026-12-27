@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:31:08.565765+00:00",
+  "generatedAt": "2026-12-27T15:01:05.459357+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -3581,6 +3581,18 @@
   ],
   "shorts": [
     {
+      "id": "0vs36SyJ8_M",
+      "title": "Enflasyon Düştü, Market Fişi Neden Hâlâ Kabarıyor?",
+      "link": "https://www.youtube.com/shorts/0vs36SyJ8_M",
+      "pubDate": "2026-12-27T15:00:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0vs36SyJ8_M/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "oZhppW6RCCs",
       "title": "Furkan Karabay: “Devlet vatandaşına, yurttaşına kumpas kurar mı?\" #shorts",
       "link": "https://www.youtube.com/shorts/oZhppW6RCCs",
@@ -4153,18 +4165,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "vXH2QTba8W4",
-      "title": "Ev Alınca Kurtulduğunuz O Mesaj",
-      "link": "https://www.youtube.com/shorts/vXH2QTba8W4",
-      "pubDate": "2026-12-25T15:45:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vXH2QTba8W4/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
