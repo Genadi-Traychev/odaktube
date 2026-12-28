@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:31:05.659428+00:00",
+  "generatedAt": "2026-12-28T15:01:20.657676+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -39,11 +39,47 @@
   ],
   "videos": [
     {
+      "id": "wWHxKbTlCZs",
+      "title": "Yeni Parti Merakla Beklenen Raporunu Açıkladı | ABD Küba'yı vurdu | Asıl Mesele-Canlı",
+      "link": "https://www.youtube.com/watch?v=wWHxKbTlCZs",
+      "pubDate": "2026-12-28T14:59:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wWHxKbTlCZs/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ksIPwWSz2ag",
+      "title": "Fon soygununda siyasi ayak ortaya çıkacak mı? Vurgunun neresindeyiz? I Gökhan Günaydın  #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=ksIPwWSz2ag",
+      "pubDate": "2026-12-28T14:37:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ksIPwWSz2ag/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "QBT0fq4fHqs",
       "title": "Murat Gülsoy ve Feride Çiçekoğlu anlatıyor: Halit ile Halet ve Başka Şeyler | Zeytin Dalı",
       "link": "https://www.youtube.com/watch?v=QBT0fq4fHqs",
       "pubDate": "2026-12-28T14:00:08+00:00",
       "thumbnail": "https://i.ytimg.com/vi/QBT0fq4fHqs/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "HsiSqlrM8Tk",
+      "title": "Yargı kime hesap veriyor: Siyasetçi mi, halk mı? | Mehmet Gün | Refah İçin Hukuk",
+      "link": "https://www.youtube.com/watch?v=HsiSqlrM8Tk",
+      "pubDate": "2026-12-28T13:58:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HsiSqlrM8Tk/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -99,13 +135,13 @@
       "isShort": false
     },
     {
-      "id": "wWHxKbTlCZs",
-      "title": "Yeni Parti Merakla Beklenen Raporunu Açıkladı | ABD Küba'yı vurdu | Asıl Mesele-Canlı",
-      "link": "https://www.youtube.com/watch?v=wWHxKbTlCZs",
-      "pubDate": "2026-12-28T12:39:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wWHxKbTlCZs/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
+      "id": "kKvlayzRCKg",
+      "title": "Prof. Mehmet Özkan anlatıyor: Türkiye'nin Grand Stratejisi",
+      "link": "https://www.youtube.com/watch?v=kKvlayzRCKg",
+      "pubDate": "2026-12-28T12:56:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kKvlayzRCKg/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -255,18 +291,6 @@
       "isShort": false
     },
     {
-      "id": "-hBfJr4J_To",
-      "title": "Müslümanların Noel ve yılbaşıyla sınavı | Ruşen Çakır yorumluyor",
-      "link": "https://www.youtube.com/watch?v=-hBfJr4J_To",
-      "pubDate": "2026-12-28T04:30:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-hBfJr4J_To/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "MA3fzbsqBLs",
       "title": "Müslümanların Noel ve yılbaşıyla sınavı",
       "link": "https://www.youtube.com/watch?v=MA3fzbsqBLs",
@@ -359,18 +383,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "aolFZNfRo9c",
-      "title": "Türkiye’de müzisyenlerin geçim sıkıntısı: Ödenmeyen kaşeler, iptal edilen konserler",
-      "link": "https://www.youtube.com/watch?v=aolFZNfRo9c",
-      "pubDate": "2026-12-27T18:00:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/aolFZNfRo9c/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1247,18 +1259,6 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "1mt4GpsOt6k",
-      "title": "Casusluk Davasında İmamoğlu Ne Dedi? Silivri'den Son Gelişmeler #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=1mt4GpsOt6k",
-      "pubDate": "2026-12-23T16:22:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1mt4GpsOt6k/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
