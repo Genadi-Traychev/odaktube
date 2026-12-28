@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:58:34.647763+00:00",
+  "generatedAt": "2026-12-28T19:01:10.424586+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "g-IH03DBrJg",
+      "title": "2026'nın Bilançosu | 28 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=g-IH03DBrJg",
+      "pubDate": "2026-12-28T18:59:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/g-IH03DBrJg/mqdefault.jpg",
+      "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
+      "channelName": "Onur Alp Yılmaz",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "FAyf3sberH4",
       "title": "AMET - ХИТОВЕ / 25 ГОДИНИ ПЛАНЕТА ТВ",
@@ -370,18 +382,6 @@
       "thumbnail": "https://i.ytimg.com/vi/lApKnQqZXK0/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "g-IH03DBrJg",
-      "title": "2026'nın Bilançosu | 28 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=g-IH03DBrJg",
-      "pubDate": "2026-12-28T05:46:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/g-IH03DBrJg/mqdefault.jpg",
-      "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
-      "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
