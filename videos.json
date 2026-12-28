@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:30:58.432280+00:00",
+  "generatedAt": "2026-12-28T06:01:07.887680+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "lApKnQqZXK0",
+      "title": "Ünsal Ünlü - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=lApKnQqZXK0",
+      "pubDate": "2026-12-28T06:01:07.757001+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lApKnQqZXK0/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "An3CM8CHP5M",
       "title": "Kayıt Dışı İktisat - Canlı Yayın",
