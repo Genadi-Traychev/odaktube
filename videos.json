@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T12:01:07.676208+00:00",
+  "generatedAt": "2026-12-28T12:30:55.934628+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "3P6Djove3P4",
+      "title": "Sports Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=3P6Djove3P4",
+      "pubDate": "2026-12-28T12:30:55.504547+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3P6Djove3P4/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "GdbHzNEAYck",
       "title": "Eski Açık - Canlı Yayın",
@@ -958,18 +970,6 @@
       "thumbnail": "https://i.ytimg.com/vi/kFMTJ3azEAI/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "b1MFSbOGQSc",
-      "title": "Vatandaşların % 40’ı Ekonomide Yaşanan Sorunları Kimsenin Çözemeyeceğini Düşünüyor | Deniz Zeyrek",
-      "link": "https://www.youtube.com/watch?v=b1MFSbOGQSc",
-      "pubDate": "2026-12-25T04:00:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/b1MFSbOGQSc/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3557,6 +3557,30 @@
   ],
   "shorts": [
     {
+      "id": "kzdNZzq6J2Y",
+      "title": "Tahliyeler Arasında Büyük Fark | Deniz Zeyrek",
+      "link": "https://www.youtube.com/shorts/kzdNZzq6J2Y",
+      "pubDate": "2026-12-28T12:23:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kzdNZzq6J2Y/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "UJPxY-XSXTw",
+      "title": "Salo Adamı Hakladı #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
+      "link": "https://www.youtube.com/shorts/UJPxY-XSXTw",
+      "pubDate": "2026-12-28T12:00:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UJPxY-XSXTw/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "J1mh9Y2vFJ4",
       "title": "İmamoğlu duruşmaya gelen Meral Danış Beştaş'a sordu: \"Çözüm süreci yürüyor mu?\"#shorts",
       "link": "https://www.youtube.com/shorts/J1mh9Y2vFJ4",
@@ -4213,18 +4237,6 @@
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "TExCNm-tIYo",
-      "title": "Salako'ya Kız Mı Kaptırdınız? #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
-      "link": "https://www.youtube.com/shorts/TExCNm-tIYo",
-      "pubDate": "2026-12-26T12:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TExCNm-tIYo/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
