@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T17:31:06.825288+00:00",
+  "generatedAt": "2026-12-28T18:01:06.801694+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,20 +11,7 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
-    {
-      "id": "3P6Djove3P4",
-      "title": "Sports Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=3P6Djove3P4",
-      "pubDate": "2026-12-28T12:30:55.504547+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3P6Djove3P4/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    }
-  ],
+  "live": [],
   "videos": [
     {
       "id": "GdbHzNEAYck",
@@ -539,6 +526,18 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "3P6Djove3P4",
+      "title": "SEZONUN İLK YARISINDA BEŞİKTAŞ! | Fırat Günayer, Sercan Dikme, Bora Beyzade",
+      "link": "https://www.youtube.com/watch?v=3P6Djove3P4",
+      "pubDate": "2026-12-27T14:37:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3P6Djove3P4/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1067,18 +1066,6 @@
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "vKm8vYY1lDo",
-      "title": "Türkiye Kupası Maçları, Transfer Gündemi Hareketleniyor, Yılın Sonuna Doğru | 10 Kahvesi",
-      "link": "https://www.youtube.com/watch?v=vKm8vYY1lDo",
-      "pubDate": "2026-12-25T09:27:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vKm8vYY1lDo/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1799,18 +1786,6 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "lpqt968r_eE",
-      "title": "G20. F-35 ve Made in Europe: 2026 Biterken Türkiye Nereye?| Aydın Selcen | İkili Görüş #117",
-      "link": "https://www.youtube.com/watch?v=lpqt968r_eE",
-      "pubDate": "2026-12-19T04:10:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lpqt968r_eE/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3568,6 +3543,30 @@
     }
   ],
   "shorts": [
+    {
+      "id": "UuOsRJFnRds",
+      "title": "🎙️ “Beşiktaş’ın Camia Olarak Kendini Hatırlaması Lazım.”",
+      "link": "https://www.youtube.com/shorts/UuOsRJFnRds",
+      "pubDate": "2026-12-28T18:00:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UuOsRJFnRds/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Dy_ZcIbh2KI",
+      "title": "Kuyucaklı Yusuf'ta Eşraf, Güç ve Adalet",
+      "link": "https://www.youtube.com/shorts/Dy_ZcIbh2KI",
+      "pubDate": "2026-12-28T17:36:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Dy_ZcIbh2KI/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "i9CEbmG0B7I",
       "title": "Üç dakikada ben daha anahtarımı bulamam.",
