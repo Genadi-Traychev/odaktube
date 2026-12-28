@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T13:01:12.621058+00:00",
+  "generatedAt": "2026-12-28T13:31:04.363909+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "BezZ2_q2n98",
+      "title": "Piyasaların Çöküş Senesi! 2027'de İşler Düzelir Mi? | Ali Ağaoğlu, Ömer Gencal, Okan Alpay",
+      "link": "https://www.youtube.com/watch?v=BezZ2_q2n98",
+      "pubDate": "2026-12-28T13:20:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/BezZ2_q2n98/mqdefault.jpg",
+      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
+      "channelName": "Mesele Ekonomi",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "SN8cE5Jl2-k",
+      "title": "Prof. Mehmet Özkan ile söyleşi: Türkiye'nin Grand Stratejisi",
+      "link": "https://www.youtube.com/watch?v=SN8cE5Jl2-k",
+      "pubDate": "2026-12-28T12:58:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SN8cE5Jl2-k/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "FMCRWCWfgEo",
       "title": "Hafta Başı (112): ABD Küba'ya saldırdı | 2026'da iz bırakan olaylar",
@@ -963,18 +987,6 @@
       "isShort": false
     },
     {
-      "id": "kFMTJ3azEAI",
-      "title": "\"Yenikapı ruhu\" ve \"iç cepheyi tahkim\"den \"mutabakat içinde rekabet\"e",
-      "link": "https://www.youtube.com/watch?v=kFMTJ3azEAI",
-      "pubDate": "2026-12-25T04:30:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/kFMTJ3azEAI/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "bR1udPzgqSc",
       "title": "Noel Tatili Gram Altın 6100 TL, Limit Tehir, Kas Yok Meme Verelim, Şşştt Endonezya, Siber Sessuzluk",
       "link": "https://www.youtube.com/watch?v=bR1udPzgqSc",
@@ -1535,18 +1547,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "cCdoRmGdZRI",
-      "title": "Bu Devir Kapandı, Geri Dönüş Yok! Şirket Kapanmaları, Fon Krizi & Pahalılık | Atilla Yeşilada",
-      "link": "https://www.youtube.com/watch?v=cCdoRmGdZRI",
-      "pubDate": "2026-12-21T16:05:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/cCdoRmGdZRI/mqdefault.jpg",
-      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
-      "channelName": "Mesele Ekonomi",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
