@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T04:31:02.174568+00:00",
+  "generatedAt": "2026-12-28T05:30:58.432280+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "An3CM8CHP5M",
+      "title": "Kayıt Dışı İktisat - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=An3CM8CHP5M",
+      "pubDate": "2026-12-28T05:30:56.389527+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/An3CM8CHP5M/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "qytTEzByU9Y",
       "title": "Maçtayız - Canlı Yayın",
