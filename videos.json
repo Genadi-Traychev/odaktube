@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T10:01:07.350730+00:00",
+  "generatedAt": "2026-12-28T10:31:08.130359+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -27,22 +27,10 @@
   ],
   "videos": [
     {
-      "id": "qytTEzByU9Y",
-      "title": "Can Uzun Gündemi | Devre Arası Transfer, Kislyak, Hadj Moussa & Rrahmani, Biri Bizi Gözetliyor",
-      "link": "https://www.youtube.com/watch?v=qytTEzByU9Y",
-      "pubDate": "2026-12-28T09:24:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qytTEzByU9Y/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "NGGPV2aqK8g",
       "title": "YENİ Parti'den fon vurgunu açıklaması: Murat Bakan, Serkan Özcan, İlhan Cihaner, Ümit Özlale #CANLI",
       "link": "https://www.youtube.com/watch?v=NGGPV2aqK8g",
-      "pubDate": "2026-12-28T08:54:47+00:00",
+      "pubDate": "2026-12-28T10:28:01+00:00",
       "thumbnail": "https://i.ytimg.com/vi/NGGPV2aqK8g/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
@@ -54,11 +42,23 @@
       "id": "vYiyQoukVyg",
       "title": "ABD, Küba'yı Vurdu: Hava harekatı mı kara harekatı mı  caydırıcı saldırı mı? Kemal Okuyan #VerManşet",
       "link": "https://www.youtube.com/watch?v=vYiyQoukVyg",
-      "pubDate": "2026-12-28T08:36:30+00:00",
+      "pubDate": "2026-12-28T10:07:30+00:00",
       "thumbnail": "https://i.ytimg.com/vi/vYiyQoukVyg/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "qytTEzByU9Y",
+      "title": "Can Uzun Gündemi | Devre Arası Transfer, Kislyak, Hadj Moussa & Rrahmani, Biri Bizi Gözetliyor",
+      "link": "https://www.youtube.com/watch?v=qytTEzByU9Y",
+      "pubDate": "2026-12-28T09:24:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qytTEzByU9Y/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3557,6 +3557,30 @@
   ],
   "shorts": [
     {
+      "id": "K54q4RvYCME",
+      "title": "İmamoğlu’nun casusluk davasında bilirkişi raporunu Furkan Karabay anlattı #shorts",
+      "link": "https://www.youtube.com/shorts/K54q4RvYCME",
+      "pubDate": "2026-12-28T10:15:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/K54q4RvYCME/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "24e4wuItIRg",
+      "title": "Şansal Büyüka: \"Hepsi sınıfta kaldı!\"",
+      "link": "https://www.youtube.com/shorts/24e4wuItIRg",
+      "pubDate": "2026-12-28T10:00:40+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/24e4wuItIRg/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "Z4FsQwKtKlo",
       "title": "ANKARADAKİ BÜTÜN HOCALAR BİR BEN ETMİYOR",
       "link": "https://www.youtube.com/shorts/Z4FsQwKtKlo",
@@ -3790,18 +3814,6 @@
       "link": "https://www.youtube.com/shorts/nSrXKZGfjkc",
       "pubDate": "2026-12-27T17:15:18+00:00",
       "thumbnail": "https://i.ytimg.com/vi/nSrXKZGfjkc/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "NPYCNPwgiYU",
-      "title": "Vahap Coşkun: “Türkiye’deki en Türkiyeli kimlik Kürt kimliği”",
-      "link": "https://www.youtube.com/shorts/NPYCNPwgiYU",
-      "pubDate": "2026-12-27T16:15:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NPYCNPwgiYU/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -4157,18 +4169,6 @@
       "isShort": true
     },
     {
-      "id": "DbZUhDWU52g",
-      "title": "Odaya kapatıp hepsini darbetmiş",
-      "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
-      "pubDate": "2026-12-26T14:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DbZUhDWU52g/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "NxhIA_sGKD0",
       "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
       "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
@@ -4177,6 +4177,18 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "DbZUhDWU52g",
+      "title": "Odaya kapatıp hepsini darbetmiş",
+      "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
+      "pubDate": "2026-12-26T14:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DbZUhDWU52g/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4213,18 +4225,6 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "fBzcyGUHGBY",
-      "title": "Kaya Çilingiroğlu: \"Osimhen, Galatasaray'ın başına büyük ihtimalle sıkıntı oldu.\"",
-      "link": "https://www.youtube.com/shorts/fBzcyGUHGBY",
-      "pubDate": "2026-12-26T10:00:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fBzcyGUHGBY/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
