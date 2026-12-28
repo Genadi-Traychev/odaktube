@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T10:31:08.130359+00:00",
+  "generatedAt": "2026-12-28T11:01:10.369309+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,30 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "FMCRWCWfgEo",
+      "title": "Rusen Cakir medyascope - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=FMCRWCWfgEo",
+      "pubDate": "2026-12-28T11:01:09.869820+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/FMCRWCWfgEo/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "brPJIzrMfz0",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=brPJIzrMfz0",
+      "pubDate": "2026-12-28T11:01:08.857704+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/brPJIzrMfz0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "GdbHzNEAYck",
       "title": "Eski Açık - Canlı Yayın",
@@ -26,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "Tj1e8rp5S2A",
+      "title": "Growing Hope | Uplifting Chill House for Clear Focus & Easy Coding",
+      "link": "https://www.youtube.com/watch?v=Tj1e8rp5S2A",
+      "pubDate": "2026-12-28T11:00:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Tj1e8rp5S2A/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "NGGPV2aqK8g",
       "title": "YENİ Parti'den fon vurgunu açıklaması: Murat Bakan, Serkan Özcan, İlhan Cihaner, Ümit Özlale #CANLI",
@@ -999,18 +1035,6 @@
       "isShort": false
     },
     {
-      "id": "xyMsNKb4gRI",
-      "title": "Burak Bilgehan Özpek ile söyleşi: CHP, YENİ Parti, DEM Partı: Kim, ne ölçüde muhalif?",
-      "link": "https://www.youtube.com/watch?v=xyMsNKb4gRI",
-      "pubDate": "2026-12-24T18:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xyMsNKb4gRI/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "4g4YCmvufRw",
       "title": "HOŞ GELDİN LAS VEGAS! | Alperen Şengün, 76ers, Phoenix Suns, Booker, Durant, Noel Maçları, Ömer Aşık",
       "link": "https://www.youtube.com/watch?v=4g4YCmvufRw",
@@ -1930,18 +1954,6 @@
       "thumbnail": "https://i.ytimg.com/vi/1Kl0kO13cY0/mqdefault.jpg",
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "e83oRKwEapM",
-      "title": "Velvet Noel | Deep Chill House Grooves for Mindful Focus & Coding",
-      "link": "https://www.youtube.com/watch?v=e83oRKwEapM",
-      "pubDate": "2026-12-16T11:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/e83oRKwEapM/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
       "category": "Müzik",
       "isLive": false,
       "isShort": false
@@ -3557,6 +3569,18 @@
   ],
   "shorts": [
     {
+      "id": "gwW4XIECvOc",
+      "title": "Eşit, adil ve hızlı yargı dışında gündemimiz yok!",
+      "link": "https://www.youtube.com/shorts/gwW4XIECvOc",
+      "pubDate": "2026-12-28T10:50:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gwW4XIECvOc/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "K54q4RvYCME",
       "title": "İmamoğlu’nun casusluk davasında bilirkişi raporunu Furkan Karabay anlattı #shorts",
       "link": "https://www.youtube.com/shorts/K54q4RvYCME",
@@ -3805,18 +3829,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "nSrXKZGfjkc",
-      "title": "Siyasetçiler terapiye gider mi? #shorts",
-      "link": "https://www.youtube.com/shorts/nSrXKZGfjkc",
-      "pubDate": "2026-12-27T17:15:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nSrXKZGfjkc/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4489,18 +4501,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "ev-NUJ4RwF0",
-      "title": "İsrail demedi, İsmail dedi Trump!",
-      "link": "https://www.youtube.com/shorts/ev-NUJ4RwF0",
-      "pubDate": "2026-12-24T11:20:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ev-NUJ4RwF0/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
