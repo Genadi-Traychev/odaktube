@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:31:06.129404+00:00",
+  "generatedAt": "2026-12-28T16:01:12.823621+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [
     {
+      "id": "-UOOIXb52UA",
+      "title": "Peki - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=-UOOIXb52UA",
+      "pubDate": "2026-12-28T16:01:11.838912+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-UOOIXb52UA/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
       "id": "3P6Djove3P4",
       "title": "Sports Digitale - Canlı Yayın",
       "link": "https://www.youtube.com/watch?v=3P6Djove3P4",
@@ -23,21 +35,21 @@
       "category": "Spor",
       "isLive": true,
       "isShort": false
-    },
-    {
-      "id": "GdbHzNEAYck",
-      "title": "Eski Açık - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GdbHzNEAYck",
-      "pubDate": "2026-12-28T08:31:03.550342+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GdbHzNEAYck/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "ksIPwWSz2ag",
+      "title": "Fon soygununda siyasi ayak ortaya çıkacak mı? Vurgunun neresindeyiz? I Gökhan Günaydın  #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=ksIPwWSz2ag",
+      "pubDate": "2026-12-28T15:57:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ksIPwWSz2ag/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "NQugjFUkKxg",
       "title": "Hastaneye Yatanın Borcu Siliniyor mu? 7 İddia Testi - Bize Yalan Söylediler | Mirgün Cabas",
@@ -58,18 +70,6 @@
       "thumbnail": "https://i.ytimg.com/vi/wWHxKbTlCZs/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ksIPwWSz2ag",
-      "title": "Fon soygununda siyasi ayak ortaya çıkacak mı? Vurgunun neresindeyiz? I Gökhan Günaydın  #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=ksIPwWSz2ag",
-      "pubDate": "2026-12-28T14:37:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ksIPwWSz2ag/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -238,6 +238,18 @@
       "thumbnail": "https://i.ytimg.com/vi/qytTEzByU9Y/mqdefault.jpg",
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "GdbHzNEAYck",
+      "title": "TRANSFER GÜNDEMİ | KAÇ TRANSFER YAPILACAK? KISLYAK, ABRAHAM, ENDRICK | Pires'in Uçağı",
+      "link": "https://www.youtube.com/watch?v=GdbHzNEAYck",
+      "pubDate": "2026-12-28T08:28:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GdbHzNEAYck/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -1379,18 +1391,6 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "qC4ZojCpcuc",
-      "title": "Avrupa Bizim Neyimiz Olur? / Prof. Dr. Sinan Alper & İlkan Dalkuç / Biz Ne Yaşıyoruz? #38",
-      "link": "https://www.youtube.com/watch?v=qC4ZojCpcuc",
-      "pubDate": "2026-12-22T21:04:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qC4ZojCpcuc/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3545,6 +3545,42 @@
   ],
   "shorts": [
     {
+      "id": "mVw5nSXdaVo",
+      "title": "Bu Hangi Hayvanın Ürünü #shorts #arzufilm #hababamsınıfıuyanıyor #kemalsunal",
+      "link": "https://www.youtube.com/shorts/mVw5nSXdaVo",
+      "pubDate": "2026-12-28T16:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/mVw5nSXdaVo/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "EtiEvmxSkI0",
+      "title": "Tuncer Bakırhan'dan Veysi Aktaş yanıtı: \"Demirtaş'la hesaplaşma yok\" #shorts",
+      "link": "https://www.youtube.com/shorts/EtiEvmxSkI0",
+      "pubDate": "2026-12-28T15:47:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EtiEvmxSkI0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "LdjEnl4vN1I",
+      "title": "Savaş Çıktı, Altın Neden Düştü?",
+      "link": "https://www.youtube.com/shorts/LdjEnl4vN1I",
+      "pubDate": "2026-12-28T15:45:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/LdjEnl4vN1I/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "7n4uTbwqUUw",
       "title": "Market poşeti bile bize yükseliyor!",
       "link": "https://www.youtube.com/shorts/7n4uTbwqUUw",
@@ -3648,18 +3684,6 @@
       "thumbnail": "https://i.ytimg.com/vi/gwW4XIECvOc/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "K54q4RvYCME",
-      "title": "İmamoğlu’nun casusluk davasında bilirkişi raporunu Furkan Karabay anlattı #shorts",
-      "link": "https://www.youtube.com/shorts/K54q4RvYCME",
-      "pubDate": "2026-12-28T10:15:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/K54q4RvYCME/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
@@ -4157,18 +4181,6 @@
       "isShort": true
     },
     {
-      "id": "d0SuAP9JdoE",
-      "title": "BES’e Aynı Parayı Yatırdılar. 4.200 TL Fark Nereden Geldi?",
-      "link": "https://www.youtube.com/shorts/d0SuAP9JdoE",
-      "pubDate": "2026-12-26T17:08:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/d0SuAP9JdoE/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "McBnkBSAxFM",
       "title": "Which Country Gets the Most Snow? ❄️🤯 Snowier Than the North Pole 🥶",
       "link": "https://www.youtube.com/shorts/McBnkBSAxFM",
@@ -4176,18 +4188,6 @@
       "thumbnail": "https://i.ytimg.com/vi/McBnkBSAxFM/mqdefault.jpg",
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "APKyrbnxwvs",
-      "title": "Yarına Kızı Haklıcam İnşallah #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
-      "link": "https://www.youtube.com/shorts/APKyrbnxwvs",
-      "pubDate": "2026-12-26T16:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/APKyrbnxwvs/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
