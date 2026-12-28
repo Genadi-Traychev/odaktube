@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T08:31:05.148933+00:00",
+  "generatedAt": "2026-12-28T09:01:27.575969+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,30 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "vYiyQoukVyg",
+      "title": "Hilmi Hacaloğlu - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=vYiyQoukVyg",
+      "pubDate": "2026-12-28T09:01:27.444933+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vYiyQoukVyg/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "NGGPV2aqK8g",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=NGGPV2aqK8g",
+      "pubDate": "2026-12-28T09:01:25.826007+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NGGPV2aqK8g/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "GdbHzNEAYck",
       "title": "Eski Açık - Canlı Yayın",
@@ -291,18 +315,6 @@
       "isShort": false
     },
     {
-      "id": "AdhMYixcG5Q",
-      "title": "COP31 neden başarısız oldu? Antalya İklim Zirvesi'nin bilançosu | Semra Cerit Mazlum | COP31 Yolu",
-      "link": "https://www.youtube.com/watch?v=AdhMYixcG5Q",
-      "pubDate": "2026-12-27T16:00:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/AdhMYixcG5Q/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "tzJMiwXTvzU",
       "title": "ÖZET | Karşıyaka - TOFAŞ | Türkiye Sigorta Basketbol Süper Ligi",
       "link": "https://www.youtube.com/watch?v=tzJMiwXTvzU",
@@ -311,18 +323,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "-JWPbzwNLt0",
-      "title": "Asgari ücret, Tayfun Kahraman’ın tutukluluğu, Merdan Yanardağ’ın tahliyesi | Gözde Şeker",
-      "link": "https://www.youtube.com/watch?v=-JWPbzwNLt0",
-      "pubDate": "2026-12-27T15:00:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-JWPbzwNLt0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1311,18 +1311,6 @@
       "isShort": false
     },
     {
-      "id": "H4Lzo8K5feY",
-      "title": "Silivri Casusluk Davasından Son Gelişmeler: İmamoğlu ne dedi  Yanardağ tahliye olur mu? #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=H4Lzo8K5feY",
-      "pubDate": "2026-12-23T09:54:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/H4Lzo8K5feY/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "qx2De7IyK9c",
       "title": "Saat 16.30 Verisi,Pirinç Yatırımı Yılın En Çok Kazandıranı Oldu,Asgeri Ücretlinin Ederi 1.22 Milyon",
       "link": "https://www.youtube.com/watch?v=qx2De7IyK9c",
@@ -1630,18 +1618,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Ct17PG4m2UA/mqdefault.jpg",
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "GPbb-C_4M88",
-      "title": "FJORD | 15 OCAK'TA SİNEMALARDA!",
-      "link": "https://www.youtube.com/watch?v=GPbb-C_4M88",
-      "pubDate": "2026-12-21T07:43:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GPbb-C_4M88/mqdefault.jpg",
-      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
-      "channelName": "Başka Sinema",
       "category": "Müzik",
       "isLive": false,
       "isShort": false
@@ -1983,18 +1959,6 @@
       "isShort": false
     },
     {
-      "id": "529N7ABPjFs",
-      "title": "SLAYGROUND | 29 OCAK'TA SİNEMALARDA!",
-      "link": "https://www.youtube.com/watch?v=529N7ABPjFs",
-      "pubDate": "2026-12-16T09:00:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/529N7ABPjFs/mqdefault.jpg",
-      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
-      "channelName": "Başka Sinema",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "ohp2jqxePtw",
       "title": "Ekonomi Ne Durumda? 2027 Nasıl Olacak? | Şunu Bana Bir Anlat: Uğur Gürses",
       "link": "https://www.youtube.com/watch?v=ohp2jqxePtw",
@@ -2139,30 +2103,6 @@
       "isShort": false
     },
     {
-      "id": "Xlz5PK_6a7I",
-      "title": "BİRDENBİRE / ALL OF A SUDDEN | 12 ŞUBAT'TA SİNEMALARDA!",
-      "link": "https://www.youtube.com/watch?v=Xlz5PK_6a7I",
-      "pubDate": "2026-12-11T12:56:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Xlz5PK_6a7I/mqdefault.jpg",
-      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
-      "channelName": "Başka Sinema",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "U1kJGgzxejQ",
-      "title": "VAHŞİ ORMAN / WILDWOOD | 8 OCAK'TA SİNEMALARDA!",
-      "link": "https://www.youtube.com/watch?v=U1kJGgzxejQ",
-      "pubDate": "2026-12-11T11:20:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/U1kJGgzxejQ/mqdefault.jpg",
-      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
-      "channelName": "Başka Sinema",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "W4Xc6YEVWZs",
       "title": "Yapay Zeka ve Toplum - Yönetişim ve Toplumsal Güven",
       "link": "https://www.youtube.com/watch?v=W4Xc6YEVWZs",
@@ -2231,18 +2171,6 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "iTcdAGw6eu0",
-      "title": "NAZİK CANAVAR / GENTLE MONSTER | 1 OCAK'TA SİNEMALARDA!",
-      "link": "https://www.youtube.com/watch?v=iTcdAGw6eu0",
-      "pubDate": "2026-12-07T14:16:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/iTcdAGw6eu0/mqdefault.jpg",
-      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
-      "channelName": "Başka Sinema",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3641,6 +3569,114 @@
   ],
   "shorts": [
     {
+      "id": "1sMY1UIvMPQ",
+      "title": "den, dann oder denn | Teil 17: Kennst du diese deutschen Grammatikfehler? | Learn German",
+      "link": "https://www.youtube.com/shorts/1sMY1UIvMPQ",
+      "pubDate": "2026-12-28T09:00:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1sMY1UIvMPQ/mqdefault.jpg",
+      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
+      "channelName": "Learn German",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "gIaj0uTML7M",
+      "title": "VAHŞİ ORMAN / WILDWOOD | 8 OCAK'TA SİNEMALARDA!",
+      "link": "https://www.youtube.com/shorts/gIaj0uTML7M",
+      "pubDate": "2026-12-28T08:43:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gIaj0uTML7M/mqdefault.jpg",
+      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
+      "channelName": "Başka Sinema",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Rl68pQTdVUc",
+      "title": "VAHŞİ ORMAN / WILDWOOD | 8 OCAK'TA SİNEMALARDA!",
+      "link": "https://www.youtube.com/shorts/Rl68pQTdVUc",
+      "pubDate": "2026-12-28T08:42:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Rl68pQTdVUc/mqdefault.jpg",
+      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
+      "channelName": "Başka Sinema",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "GOBWfvncPEk",
+      "title": "Fon soygununu kim yaptı o zaman?",
+      "link": "https://www.youtube.com/shorts/GOBWfvncPEk",
+      "pubDate": "2026-12-28T08:42:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GOBWfvncPEk/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "8jRNzHqgYws",
+      "title": "Murat Aşık: \"Kalp ile mantık çatışacak burada.\"",
+      "link": "https://www.youtube.com/shorts/8jRNzHqgYws",
+      "pubDate": "2026-12-28T08:41:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8jRNzHqgYws/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "oVD3OHychxE",
+      "title": "VAHŞİ ORMAN / WILDWOOD | 8 OCAK'TA SİNEMALARDA!",
+      "link": "https://www.youtube.com/shorts/oVD3OHychxE",
+      "pubDate": "2026-12-28T08:41:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/oVD3OHychxE/mqdefault.jpg",
+      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
+      "channelName": "Başka Sinema",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "l5hgmeA0aaA",
+      "title": "VAHŞİ ORMAN / WILDWOOD | 8 OCAK'TA SİNEMALARDA!",
+      "link": "https://www.youtube.com/shorts/l5hgmeA0aaA",
+      "pubDate": "2026-12-28T08:40:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/l5hgmeA0aaA/mqdefault.jpg",
+      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
+      "channelName": "Başka Sinema",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "ATEN_HwU1nE",
+      "title": "VAHŞİ ORMAN / WILDWOOD | 8 OCAK'TA SİNEMALARDA!",
+      "link": "https://www.youtube.com/shorts/ATEN_HwU1nE",
+      "pubDate": "2026-12-28T08:39:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ATEN_HwU1nE/mqdefault.jpg",
+      "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
+      "channelName": "Başka Sinema",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "2zE6gK4ZHOk",
+      "title": "Özgür Özel ve Kılıçdaroğlu’nun bölge ziyaretleri: İlke mi, pragmatizm mi? | Kemal Can #shorts",
+      "link": "https://www.youtube.com/shorts/2zE6gK4ZHOk",
+      "pubDate": "2026-12-28T08:31:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2zE6gK4ZHOk/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "UyaUbn44gWY",
       "title": "Türk mutfağı dünyada neden yok?",
       "link": "https://www.youtube.com/shorts/UyaUbn44gWY",
@@ -4205,18 +4241,6 @@
       "isShort": true
     },
     {
-      "id": "ta13S2RNI80",
-      "title": "Kaya Çilingiroğlu: \"Şampiyonluğun en büyük adaylarından biri.\"",
-      "link": "https://www.youtube.com/shorts/ta13S2RNI80",
-      "pubDate": "2026-12-26T08:40:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ta13S2RNI80/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "h5xVjhiY8Qo",
       "title": "🧐 Manchester United Premier Lig’de Kalabilecek Mi?",
       "link": "https://www.youtube.com/shorts/h5xVjhiY8Qo",
@@ -4474,18 +4498,6 @@
       "link": "https://www.youtube.com/shorts/JYed_hVLOIs",
       "pubDate": "2026-12-24T10:49:57+00:00",
       "thumbnail": "https://i.ytimg.com/vi/JYed_hVLOIs/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "qqyLOaeGHrE",
-      "title": "Daha organik bir muhalefet istiyorsan pamuk lazım!",
-      "link": "https://www.youtube.com/shorts/qqyLOaeGHrE",
-      "pubDate": "2026-12-24T10:47:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qqyLOaeGHrE/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
@@ -4949,18 +4961,6 @@
       "isShort": true
     },
     {
-      "id": "eQCAmHswdp0",
-      "title": "“Galatasaray’ın şalter indirme problemi Alanya maçında iyice ayyuka çıktı!”",
-      "link": "https://www.youtube.com/shorts/eQCAmHswdp0",
-      "pubDate": "2026-12-20T18:00:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/eQCAmHswdp0/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "a9xMxXHQ0NQ",
       "title": "\"BU MAÇ EREN ÜZERİNDEN OKUNUR MU? AYIP ETMİŞ OLURUZ YANİ\"",
       "link": "https://www.youtube.com/shorts/a9xMxXHQ0NQ",
@@ -5041,18 +5041,6 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "6p6AIcupzPo",
-      "title": "Türchen 19: Die Krippe | Learn German",
-      "link": "https://www.youtube.com/shorts/6p6AIcupzPo",
-      "pubDate": "2026-12-19T09:00:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6p6AIcupzPo/mqdefault.jpg",
-      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
-      "channelName": "Learn German",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
