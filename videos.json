@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:01:11.908585+00:00",
+  "generatedAt": "2026-12-28T14:31:05.659428+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "wWHxKbTlCZs",
-      "title": "İnan Demirel - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=wWHxKbTlCZs",
-      "pubDate": "2026-12-28T13:01:11.410264+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wWHxKbTlCZs/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "3P6Djove3P4",
       "title": "Sports Digitale - Canlı Yayın",
@@ -51,6 +39,18 @@
   ],
   "videos": [
     {
+      "id": "QBT0fq4fHqs",
+      "title": "Murat Gülsoy ve Feride Çiçekoğlu anlatıyor: Halit ile Halet ve Başka Şeyler | Zeytin Dalı",
+      "link": "https://www.youtube.com/watch?v=QBT0fq4fHqs",
+      "pubDate": "2026-12-28T14:00:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QBT0fq4fHqs/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "d3t_sV1pQ60",
       "title": "ABD Küba’yı da vurdu. Çin rahatsız. Tayvan yanıtı çip krizi başlatabilir. | Murat Yetkin",
       "link": "https://www.youtube.com/watch?v=d3t_sV1pQ60",
@@ -64,7 +64,7 @@
     },
     {
       "id": "BezZ2_q2n98",
-      "title": "Piyasaların Çöküş Senesi! 2027'de İşler Düzelir Mi? | Ali Ağaoğlu, Ömer Gencal, Okan Alpay",
+      "title": "Fon Vurgunu: 40 Yıllık Yapı Çöktü! Piyasalar Nasıl Toparlanır?| Ali Ağaoğlu, Ömer Gencal, Okan Alpay",
       "link": "https://www.youtube.com/watch?v=BezZ2_q2n98",
       "pubDate": "2026-12-28T13:20:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/BezZ2_q2n98/mqdefault.jpg",
@@ -99,6 +99,18 @@
       "isShort": false
     },
     {
+      "id": "wWHxKbTlCZs",
+      "title": "Yeni Parti Merakla Beklenen Raporunu Açıkladı | ABD Küba'yı vurdu | Asıl Mesele-Canlı",
+      "link": "https://www.youtube.com/watch?v=wWHxKbTlCZs",
+      "pubDate": "2026-12-28T12:39:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wWHxKbTlCZs/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "FMCRWCWfgEo",
       "title": "Hafta Başı (112): ABD Küba'ya saldırdı | 2026'da iz bırakan olaylar",
       "link": "https://www.youtube.com/watch?v=FMCRWCWfgEo",
@@ -106,18 +118,6 @@
       "thumbnail": "https://i.ytimg.com/vi/FMCRWCWfgEo/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "QBT0fq4fHqs",
-      "title": "Murat Gülsoy ve Feride Çiçekoğlu anlatıyor: Halit ile Halet ve Başka Şeyler | Zeytin Dalı",
-      "link": "https://www.youtube.com/watch?v=QBT0fq4fHqs",
-      "pubDate": "2026-12-28T11:09:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QBT0fq4fHqs/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3557,6 +3557,18 @@
       "isShort": true
     },
     {
+      "id": "D038iN_4ZKM",
+      "title": "O kadar şüphenin üstüne pamuk gibi oldum.",
+      "link": "https://www.youtube.com/shorts/D038iN_4ZKM",
+      "pubDate": "2026-12-28T14:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/D038iN_4ZKM/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "xAHwNEQJEMo",
       "title": "💊 Deniz Gül'e Zaman Tanımak! #işbirliği",
       "link": "https://www.youtube.com/shorts/xAHwNEQJEMo",
@@ -4477,18 +4489,6 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "DHRmOKNsM-k",
-      "title": "Gözyaşım pıt.",
-      "link": "https://www.youtube.com/shorts/DHRmOKNsM-k",
-      "pubDate": "2026-12-24T15:00:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DHRmOKNsM-k/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
