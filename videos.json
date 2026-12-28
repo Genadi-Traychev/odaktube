@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T07:30:57.455829+00:00",
+  "generatedAt": "2026-12-28T08:01:10.809516+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,90 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "b8efJPLyItg",
+      "title": "Usta | Tarih Duyurusu | Netflix",
+      "link": "https://www.youtube.com/watch?v=b8efJPLyItg",
+      "pubDate": "2026-12-28T08:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/b8efJPLyItg/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "qkHt6xpzaFg",
+      "title": "28 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
+      "link": "https://www.youtube.com/watch?v=qkHt6xpzaFg",
+      "pubDate": "2026-12-28T07:45:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qkHt6xpzaFg/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "An3CM8CHP5M",
+      "title": "Dolar 70 TL Olursa Gram Altın 10 Bin TL’yi Geçer mi? | 2027",
+      "link": "https://www.youtube.com/watch?v=An3CM8CHP5M",
+      "pubDate": "2026-12-28T06:59:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/An3CM8CHP5M/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "lApKnQqZXK0",
+      "title": "Bence yol yakınken fona para kaptıranlar özür dilesin, kapatalım konuyu!",
+      "link": "https://www.youtube.com/watch?v=lApKnQqZXK0",
+      "pubDate": "2026-12-28T06:33:58+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lApKnQqZXK0/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "g-IH03DBrJg",
+      "title": "2026'nın Bilançosu | 28 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=g-IH03DBrJg",
+      "pubDate": "2026-12-28T05:46:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/g-IH03DBrJg/mqdefault.jpg",
+      "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
+      "channelName": "Onur Alp Yılmaz",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "XHfowrVqh6k",
+      "title": "Altın 3620 Dolares Ons, 2026 mı 2027 mi Daha Kötü Geceçek Yarışı, Finansal Belgeler Buhar Olacak mı?",
+      "link": "https://www.youtube.com/watch?v=XHfowrVqh6k",
+      "pubDate": "2026-12-28T05:44:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XHfowrVqh6k/mqdefault.jpg",
+      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
+      "channelName": "Cihat E. Çiçek",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "-hBfJr4J_To",
+      "title": "Müslümanların Noel ve yılbaşıyla sınavı | Ruşen Çakır yorumluyor",
+      "link": "https://www.youtube.com/watch?v=-hBfJr4J_To",
+      "pubDate": "2026-12-28T04:30:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-hBfJr4J_To/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "MA3fzbsqBLs",
       "title": "Müslümanların Noel ve yılbaşıyla sınavı",
@@ -238,6 +322,18 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "qytTEzByU9Y",
+      "title": "Devre Arası Transfer Reçeteleri l 10 Kahvesi l Ersin İleri, Merve Al, Hüseyin Kıyıcı",
+      "link": "https://www.youtube.com/watch?v=qytTEzByU9Y",
+      "pubDate": "2026-12-27T13:02:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qytTEzByU9Y/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -998,18 +1094,6 @@
       "isShort": false
     },
     {
-      "id": "EH98r72mDyA",
-      "title": "24 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
-      "link": "https://www.youtube.com/watch?v=EH98r72mDyA",
-      "pubDate": "2026-12-24T07:45:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EH98r72mDyA/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Rg1cJFsGj3M",
       "title": "Ne kadar mutabakat o kadar rekabet: Bu paradigmamız ne yana demokrasi ne yana düşer usta #VerManşeti",
       "link": "https://www.youtube.com/watch?v=Rg1cJFsGj3M",
@@ -1029,18 +1113,6 @@
       "thumbnail": "https://i.ytimg.com/vi/62qBWe_8PG0/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ztXAw3shBwo",
-      "title": "Organik muhalefetli yeni yazılımı kim yazacak?",
-      "link": "https://www.youtube.com/watch?v=ztXAw3shBwo",
-      "pubDate": "2026-12-24T06:32:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ztXAw3shBwo/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1347,7 +1419,7 @@
     },
     {
       "id": "HtDe992sD78",
-      "title": "We Need to Talk",
+      "title": "This is the most out of touch I've ever felt.",
       "link": "https://www.youtube.com/watch?v=HtDe992sD78",
       "pubDate": "2026-12-22T15:42:48+00:00",
       "thumbnail": "https://i.ytimg.com/vi/HtDe992sD78/mqdefault.jpg",
@@ -1666,18 +1738,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "uqo5k_OlGMw",
-      "title": "Yapay Zeka İle Sağlıkta Önemli Gelişmeler, Depremler ,Sİber Saldıırlar Avustralya",
-      "link": "https://www.youtube.com/watch?v=uqo5k_OlGMw",
-      "pubDate": "2026-12-20T05:56:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uqo5k_OlGMw/mqdefault.jpg",
-      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
-      "channelName": "Cihat E. Çiçek",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -2131,18 +2191,6 @@
       "link": "https://www.youtube.com/watch?v=Fyj477srO60",
       "pubDate": "2026-12-09T18:25:44+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Fyj477srO60/mqdefault.jpg",
-      "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
-      "channelName": "Onur Alp Yılmaz",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "4szvZK3aWCI",
-      "title": "Özel, Dervişoğlu, Bakırhan, Hatimoğulları... Öne çıkan mesajlar | 8 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=4szvZK3aWCI",
-      "pubDate": "2026-12-08T18:37:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4szvZK3aWCI/mqdefault.jpg",
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset/Gündem",
@@ -3580,11 +3628,23 @@
   ],
   "shorts": [
     {
-      "id": "xPOkAV0ZTeE",
-      "title": "Muhammed Salah, Mesut Özil'in arişivini açtırdı",
-      "link": "https://www.youtube.com/shorts/xPOkAV0ZTeE",
-      "pubDate": "2026-12-27T20:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xPOkAV0ZTeE/mqdefault.jpg",
+      "id": "UyaUbn44gWY",
+      "title": "Türk mutfağı dünyada neden yok?",
+      "link": "https://www.youtube.com/shorts/UyaUbn44gWY",
+      "pubDate": "2026-12-28T06:48:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UyaUbn44gWY/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "A1vQNV3BXJk",
+      "title": "Karadeniz balıkçılarının ağından fok çıktı",
+      "link": "https://www.youtube.com/shorts/A1vQNV3BXJk",
+      "pubDate": "2026-12-28T04:32:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/A1vQNV3BXJk/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
@@ -3756,18 +3816,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "oZhppW6RCCs",
-      "title": "Furkan Karabay: “Devlet vatandaşına, yurttaşına kumpas kurar mı?\" #shorts",
-      "link": "https://www.youtube.com/shorts/oZhppW6RCCs",
-      "pubDate": "2026-12-27T14:15:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/oZhppW6RCCs/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4120,18 +4168,6 @@
       "isShort": true
     },
     {
-      "id": "kHovr4xf9As",
-      "title": "Diktatörler Neden En Yetenekli İnsanları Eler?",
-      "link": "https://www.youtube.com/shorts/kHovr4xf9As",
-      "pubDate": "2026-12-26T09:30:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/kHovr4xf9As/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "gZCGNn01gFg",
       "title": "Afşin Hatipoğlu: Bu iktidarla mücadele için şart",
       "link": "https://www.youtube.com/shorts/gZCGNn01gFg",
@@ -4440,18 +4476,6 @@
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "aBu2YW1q8Ng",
-      "title": "Haftalık limitler kontrol edildi mi?",
-      "link": "https://www.youtube.com/shorts/aBu2YW1q8Ng",
-      "pubDate": "2026-12-24T10:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/aBu2YW1q8Ng/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
@@ -4884,18 +4908,6 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "SdanEXYh8aU",
-      "title": "Yumuşak et nasıl pişirilir?",
-      "link": "https://www.youtube.com/shorts/SdanEXYh8aU",
-      "pubDate": "2026-12-21T05:43:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/SdanEXYh8aU/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
