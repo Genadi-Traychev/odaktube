@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T06:31:18.331363+00:00",
+  "generatedAt": "2026-12-28T07:30:57.455829+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,20 +11,7 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
-    {
-      "id": "qytTEzByU9Y",
-      "title": "Maçtayız - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qytTEzByU9Y",
-      "pubDate": "2026-12-27T16:01:02.909326+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qytTEzByU9Y/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    }
-  ],
+  "live": [],
   "videos": [
     {
       "id": "MA3fzbsqBLs",
