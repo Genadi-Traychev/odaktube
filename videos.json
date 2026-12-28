@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T17:01:16.476791+00:00",
+  "generatedAt": "2026-12-28T17:31:06.825288+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "-UOOIXb52UA",
-      "title": "Peki - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=-UOOIXb52UA",
-      "pubDate": "2026-12-28T16:01:11.838912+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-UOOIXb52UA/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "3P6Djove3P4",
       "title": "Sports Digitale - Canlı Yayın",
@@ -38,6 +26,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "GdbHzNEAYck",
+      "title": "TRANSFER GÜNDEMİ | KAÇ TRANSFER YAPILACAK? KISLYAK, ABRAHAM, ENDRICK | Pires'in Uçağı",
+      "link": "https://www.youtube.com/watch?v=GdbHzNEAYck",
+      "pubDate": "2026-12-28T17:12:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GdbHzNEAYck/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "KvkRIEjBFvU",
+      "title": "Güzeller Güzeli Nişanlım Burada - Yalancı Yarim",
+      "link": "https://www.youtube.com/watch?v=KvkRIEjBFvU",
+      "pubDate": "2026-12-28T17:00:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KvkRIEjBFvU/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "kKvlayzRCKg",
       "title": "Prof. Mehmet Özkan anlatıyor: Türkiye'nin Grand Stratejisi",
@@ -155,6 +167,18 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "-UOOIXb52UA",
+      "title": "Best of 2026 / Duyduk mu? Bülten / Duygu Mühürdar / #19",
+      "link": "https://www.youtube.com/watch?v=-UOOIXb52UA",
+      "pubDate": "2026-12-28T15:31:40+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-UOOIXb52UA/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -298,18 +322,6 @@
       "thumbnail": "https://i.ytimg.com/vi/qytTEzByU9Y/mqdefault.jpg",
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "GdbHzNEAYck",
-      "title": "TRANSFER GÜNDEMİ | KAÇ TRANSFER YAPILACAK? KISLYAK, ABRAHAM, ENDRICK | Pires'in Uçağı",
-      "link": "https://www.youtube.com/watch?v=GdbHzNEAYck",
-      "pubDate": "2026-12-28T08:28:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GdbHzNEAYck/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -731,18 +743,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "tETAkslW7UI",
-      "title": "Bizim Kim Olduğumuzu Biliyor Musunuz? - Yalancı Yarim",
-      "link": "https://www.youtube.com/watch?v=tETAkslW7UI",
-      "pubDate": "2026-12-26T17:00:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tETAkslW7UI/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -3569,6 +3569,18 @@
   ],
   "shorts": [
     {
+      "id": "i9CEbmG0B7I",
+      "title": "Üç dakikada ben daha anahtarımı bulamam.",
+      "link": "https://www.youtube.com/shorts/i9CEbmG0B7I",
+      "pubDate": "2026-12-28T17:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i9CEbmG0B7I/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "C_RY95g1-40",
       "title": "The BEST CO2 Laser of 2026? Here's My Pick!",
       "link": "https://www.youtube.com/shorts/C_RY95g1-40",
@@ -4429,18 +4441,6 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "vg3R8I0psTk",
-      "title": "Şimdi bu kader değil de ne?",
-      "link": "https://www.youtube.com/shorts/vg3R8I0psTk",
-      "pubDate": "2026-12-25T11:00:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vg3R8I0psTk/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
