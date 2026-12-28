@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:30:57.667229+00:00",
+  "generatedAt": "2026-12-28T18:58:34.647763+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,8 +11,33 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "n1_JR_0dTBA",
+      "title": "Peki - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=n1_JR_0dTBA",
+      "pubDate": "2026-12-28T18:58:34.109871+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/n1_JR_0dTBA/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
+    {
+      "id": "FAyf3sberH4",
+      "title": "AMET - ХИТОВЕ / 25 ГОДИНИ ПЛАНЕТА ТВ",
+      "link": "https://www.youtube.com/watch?v=FAyf3sberH4",
+      "pubDate": "2026-12-28T18:30:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/FAyf3sberH4/mqdefault.jpg",
+      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
+      "channelName": "PlanetaOfficial",
+      "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "feqh03zy3go",
       "title": "Roboski Katliamı’nın 15. yılı: Tuncer Bakırhan’dan iktidara yüzleşme çağrısı",
@@ -94,18 +119,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "n1_JR_0dTBA",
-      "title": "Siyaset Oscarları 2026 / Prof. Dr. Sinan Alper & İlkan Dalkuç / Biz Ne Yaşıyoruz? #39",
-      "link": "https://www.youtube.com/watch?v=n1_JR_0dTBA",
-      "pubDate": "2026-12-28T16:16:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/n1_JR_0dTBA/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -223,18 +236,6 @@
       "link": "https://www.youtube.com/watch?v=QBT0fq4fHqs",
       "pubDate": "2026-12-28T14:00:08+00:00",
       "thumbnail": "https://i.ytimg.com/vi/QBT0fq4fHqs/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "HsiSqlrM8Tk",
-      "title": "Yargı kime hesap veriyor: Siyasetçi mi, halk mı? | Mehmet Gün | Refah İçin Hukuk",
-      "link": "https://www.youtube.com/watch?v=HsiSqlrM8Tk",
-      "pubDate": "2026-12-28T13:58:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HsiSqlrM8Tk/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -2450,18 +2451,6 @@
       "isShort": false
     },
     {
-      "id": "bLIEcTyjIjE",
-      "title": "Yanitsa & Leo - Minutite broya * Яница и Лео - Минутите броя | Official video 2026",
-      "link": "https://www.youtube.com/watch?v=bLIEcTyjIjE",
-      "pubDate": "2026-11-18T14:00:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bLIEcTyjIjE/mqdefault.jpg",
-      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
-      "channelName": "PlanetaOfficial",
-      "category": "Diğer",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "3zXIWK8c57E",
       "title": "Stop Connecting Power Query to OneDrive Files Like This",
       "link": "https://www.youtube.com/watch?v=3zXIWK8c57E",
@@ -3543,6 +3532,30 @@
     }
   ],
   "shorts": [
+    {
+      "id": "B9Dt5Nfxp1w",
+      "title": "👀 Keşke Mastantuono Olsa! #işbirliği",
+      "link": "https://www.youtube.com/shorts/B9Dt5Nfxp1w",
+      "pubDate": "2026-12-28T18:35:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/B9Dt5Nfxp1w/mqdefault.jpg",
+      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
+      "channelName": "Saha İçi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "cJLcBVCbx7A",
+      "title": "Ruşen Çakır: \"Muhammed Salah'ın Noel paylaşımı alkışlanacak bir örnek\" #shorts",
+      "link": "https://www.youtube.com/shorts/cJLcBVCbx7A",
+      "pubDate": "2026-12-28T18:30:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/cJLcBVCbx7A/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "jrOjQDRgwG0",
       "title": "Fonunuz Neden 10 Puan Fazla Kazandırdı?",
@@ -5052,18 +5065,6 @@
       "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
       "channelName": "Arthur tussik",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "pw4Ow8Ag6tM",
-      "title": "Laubali Hücum Denge Bozan Değişiklikler! | Galatasaray - Alanyaspor Maç Sonu!",
-      "link": "https://www.youtube.com/shorts/pw4Ow8Ag6tM",
-      "pubDate": "2026-12-19T18:40:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pw4Ow8Ag6tM/mqdefault.jpg",
-      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
-      "channelName": "Saha İçi",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
