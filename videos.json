@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T03:31:03.333463+00:00",
+  "generatedAt": "2026-12-28T04:01:22.567849+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,54 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-28T04:01:22.567205+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-28T04:01:21.029782+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-28T04:01:20.893114+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-28T04:01:20.385768+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "qytTEzByU9Y",
       "title": "Maçtayız - Canlı Yayın",
