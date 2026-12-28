@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:01:20.657676+00:00",
+  "generatedAt": "2026-12-28T15:31:06.129404+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "NQugjFUkKxg",
+      "title": "Hastaneye Yatanın Borcu Siliniyor mu? 7 İddia Testi - Bize Yalan Söylediler | Mirgün Cabas",
+      "link": "https://www.youtube.com/watch?v=NQugjFUkKxg",
+      "pubDate": "2026-12-28T15:00:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NQugjFUkKxg/mqdefault.jpg",
+      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
+      "channelName": "Mirgün Cabas",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "wWHxKbTlCZs",
       "title": "Yeni Parti Merakla Beklenen Raporunu Açıkladı | ABD Küba'yı vurdu | Asıl Mesele-Canlı",
@@ -154,6 +166,18 @@
       "thumbnail": "https://i.ytimg.com/vi/FMCRWCWfgEo/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ncq253Gd6ZE",
+      "title": "ABD Küba'ya saldırdı: Donald Trump açıklama yapıyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=ncq253Gd6ZE",
+      "pubDate": "2026-12-28T11:21:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ncq253Gd6ZE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1007,18 +1031,6 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Dy7m07CXyus",
-      "title": "Aralık 2026, serbest uçuş/ dertleşme",
-      "link": "https://www.youtube.com/watch?v=Dy7m07CXyus",
-      "pubDate": "2026-12-25T07:31:51+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Dy7m07CXyus/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3533,6 +3545,18 @@
   ],
   "shorts": [
     {
+      "id": "7n4uTbwqUUw",
+      "title": "Market poşeti bile bize yükseliyor!",
+      "link": "https://www.youtube.com/shorts/7n4uTbwqUUw",
+      "pubDate": "2026-12-28T15:12:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7n4uTbwqUUw/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "apMfxz3Pozg",
       "title": "Sen Hiç Eşşoğuleşek Görmedin Mi #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
       "link": "https://www.youtube.com/shorts/apMfxz3Pozg",
@@ -3781,18 +3805,6 @@
       "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
       "channelName": "Başka Sinema",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "2zE6gK4ZHOk",
-      "title": "Özgür Özel ve Kılıçdaroğlu’nun bölge ziyaretleri: İlke mi, pragmatizm mi? | Kemal Can #shorts",
-      "link": "https://www.youtube.com/shorts/2zE6gK4ZHOk",
-      "pubDate": "2026-12-28T08:31:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2zE6gK4ZHOk/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5269,18 +5281,6 @@
       "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
       "channelName": "RIKODISCO",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "6wibQledz58",
-      "title": "Kötülük Öğrenilmiş Bir Şey - REDD #REDD #MirgünCabas #Shorts",
-      "link": "https://www.youtube.com/shorts/6wibQledz58",
-      "pubDate": "2026-12-13T09:00:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6wibQledz58/mqdefault.jpg",
-      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
-      "channelName": "Mirgün Cabas",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
