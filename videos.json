@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T12:30:55.934628+00:00",
+  "generatedAt": "2026-12-28T13:01:12.621058+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "wWHxKbTlCZs",
+      "title": "İnan Demirel - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=wWHxKbTlCZs",
+      "pubDate": "2026-12-28T13:01:11.410264+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wWHxKbTlCZs/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "3P6Djove3P4",
       "title": "Sports Digitale - Canlı Yayın",
@@ -555,18 +567,6 @@
       "isShort": false
     },
     {
-      "id": "aR36MayQ7p4",
-      "title": "\"OSIMHEN VE LEAO'NUN DÖNÜŞ TARİHİ...\" | Galatasaray'da Transfer, Barış Alper, Batrakov, Okan Buruk",
-      "link": "https://www.youtube.com/watch?v=aR36MayQ7p4",
-      "pubDate": "2026-12-26T19:32:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/aR36MayQ7p4/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "PBu1WQ-Qvh8",
       "title": "Synthwave Hangout with FUTURE PAST RADIO - YEAR END ROUND UP - Ep. 108 - 12/26/2026",
       "link": "https://www.youtube.com/watch?v=PBu1WQ-Qvh8",
@@ -1042,18 +1042,6 @@
       "thumbnail": "https://i.ytimg.com/vi/eOZnNIbn1Zg/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "t44q01hn1hY",
-      "title": "Mahkemelere Kim Karışabiliyor, Kim Karışamıyor? | Asıl Mesele",
-      "link": "https://www.youtube.com/watch?v=t44q01hn1hY",
-      "pubDate": "2026-12-24T15:09:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/t44q01hn1hY/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3557,6 +3545,18 @@
   ],
   "shorts": [
     {
+      "id": "xAHwNEQJEMo",
+      "title": "💊 Deniz Gül'e Zaman Tanımak! #işbirliği",
+      "link": "https://www.youtube.com/shorts/xAHwNEQJEMo",
+      "pubDate": "2026-12-28T12:45:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xAHwNEQJEMo/mqdefault.jpg",
+      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
+      "channelName": "Saha İçi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "kzdNZzq6J2Y",
       "title": "Tahliyeler Arasında Büyük Fark | Deniz Zeyrek",
       "link": "https://www.youtube.com/shorts/kzdNZzq6J2Y",
@@ -5113,18 +5113,6 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "OZsbP0nZRLA",
-      "title": "💎 Galatasaray'ın İki Özel Oyuncusu! #shorts",
-      "link": "https://www.youtube.com/shorts/OZsbP0nZRLA",
-      "pubDate": "2026-12-18T14:00:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OZsbP0nZRLA/mqdefault.jpg",
-      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
-      "channelName": "Saha İçi",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
