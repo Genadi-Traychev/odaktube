@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:01:10.369309+00:00",
+  "generatedAt": "2026-12-28T11:31:00.733617+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,30 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "FMCRWCWfgEo",
-      "title": "Rusen Cakir medyascope - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=FMCRWCWfgEo",
-      "pubDate": "2026-12-28T11:01:09.869820+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/FMCRWCWfgEo/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "brPJIzrMfz0",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=brPJIzrMfz0",
-      "pubDate": "2026-12-28T11:01:08.857704+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/brPJIzrMfz0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "GdbHzNEAYck",
       "title": "Eski Açık - Canlı Yayın",
@@ -63,11 +39,35 @@
       "isShort": false
     },
     {
+      "id": "FMCRWCWfgEo",
+      "title": "Hafta Başı (112): ABD Küba'ya saldırdı | 2026'da iz bırakan olaylar",
+      "link": "https://www.youtube.com/watch?v=FMCRWCWfgEo",
+      "pubDate": "2026-12-28T10:35:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/FMCRWCWfgEo/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "NGGPV2aqK8g",
       "title": "YENİ Parti'den fon vurgunu açıklaması: Murat Bakan, Serkan Özcan, İlhan Cihaner, Ümit Özlale #CANLI",
       "link": "https://www.youtube.com/watch?v=NGGPV2aqK8g",
       "pubDate": "2026-12-28T10:28:01+00:00",
       "thumbnail": "https://i.ytimg.com/vi/NGGPV2aqK8g/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "brPJIzrMfz0",
+      "title": "ABD Küba'ya saldırdı | 2026'da iz bırakan olaylar | Hafta Başı #CANLI",
+      "link": "https://www.youtube.com/watch?v=brPJIzrMfz0",
+      "pubDate": "2026-12-28T10:20:58+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/brPJIzrMfz0/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -4181,18 +4181,6 @@
       "isShort": true
     },
     {
-      "id": "NxhIA_sGKD0",
-      "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
-      "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
-      "pubDate": "2026-12-26T14:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NxhIA_sGKD0/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "DbZUhDWU52g",
       "title": "Odaya kapatıp hepsini darbetmiş",
       "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
@@ -4201,6 +4189,18 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "NxhIA_sGKD0",
+      "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
+      "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
+      "pubDate": "2026-12-26T14:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NxhIA_sGKD0/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
