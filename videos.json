@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T09:31:24.413079+00:00",
+  "generatedAt": "2026-12-28T10:01:07.350730+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,78 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "EjHNIYVNKAY",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-28T09:31:24.411977+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "GQ6t0cq2n2c",
-      "title": "ARZU FİLM - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
-      "pubDate": "2026-12-28T09:31:23.181769+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "i7UpPgxfZZ8",
-      "title": "beIN SPORTS Türkiye - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
-      "pubDate": "2026-12-28T09:31:22.914879+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "qlxf_LuCQxU",
-      "title": "NOTE. - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
-      "pubDate": "2026-12-28T09:31:22.629541+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "vYiyQoukVyg",
-      "title": "Hilmi Hacaloğlu - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=vYiyQoukVyg",
-      "pubDate": "2026-12-28T09:01:27.444933+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vYiyQoukVyg/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "NGGPV2aqK8g",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=NGGPV2aqK8g",
-      "pubDate": "2026-12-28T09:01:25.826007+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NGGPV2aqK8g/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "GdbHzNEAYck",
       "title": "Eski Açık - Canlı Yayın",
@@ -100,13 +28,37 @@
   "videos": [
     {
       "id": "qytTEzByU9Y",
-      "title": "Devre Arası Transfer Reçeteleri l 10 Kahvesi l Ersin İleri, Merve Al, Hüseyin Kıyıcı",
+      "title": "Can Uzun Gündemi | Devre Arası Transfer, Kislyak, Hadj Moussa & Rrahmani, Biri Bizi Gözetliyor",
       "link": "https://www.youtube.com/watch?v=qytTEzByU9Y",
       "pubDate": "2026-12-28T09:24:06+00:00",
       "thumbnail": "https://i.ytimg.com/vi/qytTEzByU9Y/mqdefault.jpg",
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "NGGPV2aqK8g",
+      "title": "YENİ Parti'den fon vurgunu açıklaması: Murat Bakan, Serkan Özcan, İlhan Cihaner, Ümit Özlale #CANLI",
+      "link": "https://www.youtube.com/watch?v=NGGPV2aqK8g",
+      "pubDate": "2026-12-28T08:54:47+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NGGPV2aqK8g/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "vYiyQoukVyg",
+      "title": "ABD, Küba'yı Vurdu: Hava harekatı mı kara harekatı mı  caydırıcı saldırı mı? Kemal Okuyan #VerManşet",
+      "link": "https://www.youtube.com/watch?v=vYiyQoukVyg",
+      "pubDate": "2026-12-28T08:36:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vYiyQoukVyg/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1619,6 +1571,18 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-21T13:07:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3593,6 +3557,30 @@
   ],
   "shorts": [
     {
+      "id": "Z4FsQwKtKlo",
+      "title": "ANKARADAKİ BÜTÜN HOCALAR BİR BEN ETMİYOR",
+      "link": "https://www.youtube.com/shorts/Z4FsQwKtKlo",
+      "pubDate": "2026-12-28T09:57:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Z4FsQwKtKlo/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "y5k_Bs3lOm0",
+      "title": "Fona para kaptıranlar ne yapmalı?",
+      "link": "https://www.youtube.com/shorts/y5k_Bs3lOm0",
+      "pubDate": "2026-12-28T09:33:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/y5k_Bs3lOm0/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "uawgLFdGXQU",
       "title": "10 Gram Altın Maaşınızdaki Kaybı Karşılar mı?",
       "link": "https://www.youtube.com/shorts/uawgLFdGXQU",
@@ -4169,18 +4157,6 @@
       "isShort": true
     },
     {
-      "id": "NxhIA_sGKD0",
-      "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
-      "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
-      "pubDate": "2026-12-26T14:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NxhIA_sGKD0/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "DbZUhDWU52g",
       "title": "Odaya kapatıp hepsini darbetmiş",
       "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
@@ -4189,6 +4165,18 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "NxhIA_sGKD0",
+      "title": "Oturduğun Yere Bakacan #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
+      "link": "https://www.youtube.com/shorts/NxhIA_sGKD0",
+      "pubDate": "2026-12-26T14:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NxhIA_sGKD0/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -4469,18 +4457,6 @@
       "isShort": true
     },
     {
-      "id": "pZkx1KMbLYo",
-      "title": "Emekliye Refah Payı Belli Oldu",
-      "link": "https://www.youtube.com/shorts/pZkx1KMbLYo",
-      "pubDate": "2026-12-24T15:49:48+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pZkx1KMbLYo/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "DHRmOKNsM-k",
       "title": "Gözyaşım pıt.",
       "link": "https://www.youtube.com/shorts/DHRmOKNsM-k",
@@ -4522,18 +4498,6 @@
       "link": "https://www.youtube.com/shorts/ev-NUJ4RwF0",
       "pubDate": "2026-12-24T11:20:43+00:00",
       "thumbnail": "https://i.ytimg.com/vi/ev-NUJ4RwF0/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "JYed_hVLOIs",
-      "title": "Erdoğan'a göre en iyi muhalefet, olmayan muhalefet!",
-      "link": "https://www.youtube.com/shorts/JYed_hVLOIs",
-      "pubDate": "2026-12-24T10:49:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/JYed_hVLOIs/mqdefault.jpg",
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
