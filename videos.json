@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:01:10.424586+00:00",
+  "generatedAt": "2026-12-28T19:31:01.776058+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,54 @@
     }
   ],
   "videos": [
+    {
+      "id": "3P6Djove3P4",
+      "title": "\"KULÜBÜ İLE GÖRÜŞMELER BAŞLADI AMA...\" | Hadj Moussa, Thauvin, Politano, Rrahmani, Lobotka",
+      "link": "https://www.youtube.com/watch?v=3P6Djove3P4",
+      "pubDate": "2026-12-28T19:28:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3P6Djove3P4/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "D2ssdz10K4k",
+      "title": "Almanya’da Facia! Ölü Sayısı Artıyor... I 28 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=D2ssdz10K4k",
+      "pubDate": "2026-12-28T19:19:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/D2ssdz10K4k/mqdefault.jpg",
+      "channelId": "UCMPlontdgRVRzTp47rOef2g",
+      "channelName": "Oktan Erdikmen",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Xp4vJEM57l0",
+      "title": "ÖZET | Bursaspor - Aliağa Petkimspor | Türkiye Sigorta Basketbol Süper Ligi",
+      "link": "https://www.youtube.com/watch?v=Xp4vJEM57l0",
+      "pubDate": "2026-12-28T19:12:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Xp4vJEM57l0/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "HsiSqlrM8Tk",
+      "title": "Yargı kime hesap veriyor: Siyasetçi mi, halk mı? | Mehmet Gün | Refah İçin Hukuk",
+      "link": "https://www.youtube.com/watch?v=HsiSqlrM8Tk",
+      "pubDate": "2026-12-28T19:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HsiSqlrM8Tk/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "g-IH03DBrJg",
       "title": "2026'nın Bilançosu | 28 Aralık 2026",
@@ -238,18 +286,6 @@
       "thumbnail": "https://i.ytimg.com/vi/wWHxKbTlCZs/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "QBT0fq4fHqs",
-      "title": "Murat Gülsoy ve Feride Çiçekoğlu anlatıyor: Halit ile Halet ve Başka Şeyler | Zeytin Dalı",
-      "link": "https://www.youtube.com/watch?v=QBT0fq4fHqs",
-      "pubDate": "2026-12-28T14:00:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QBT0fq4fHqs/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -483,18 +519,6 @@
       "isShort": false
     },
     {
-      "id": "bLD0CGg75sc",
-      "title": "ÖZET | Pizzabulls Bordo Bandırma - Esenler Erokspor | Türkiye Sigorta Basketbol Süper Ligi",
-      "link": "https://www.youtube.com/watch?v=bLD0CGg75sc",
-      "pubDate": "2026-12-27T18:12:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bLD0CGg75sc/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "MLnRUHeZu3o",
       "title": "Tematik ve Kaldıraçlı ETF'ler: Almadan Önce Bilmeniz Gerekenler",
       "link": "https://www.youtube.com/watch?v=MLnRUHeZu3o",
@@ -527,18 +551,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "3P6Djove3P4",
-      "title": "SEZONUN İLK YARISINDA BEŞİKTAŞ! | Fırat Günayer, Sercan Dikme, Bora Beyzade",
-      "link": "https://www.youtube.com/watch?v=3P6Djove3P4",
-      "pubDate": "2026-12-27T14:37:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3P6Djove3P4/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -935,30 +947,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "QymzXuFmTsk",
-      "title": "🎅 Noel Maçları: NYK-SAS, BOS-MIA, LAL-PHI, MIN-OKC, GSW-DEN I Amerikan Mutfak #26",
-      "link": "https://www.youtube.com/watch?v=QymzXuFmTsk",
-      "pubDate": "2026-12-25T15:59:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QymzXuFmTsk/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "iRi58Tqk3f4",
-      "title": "Fatma Betül'ün Bilinmeyen 3. Vurgunu Çıktı , Bilal Erdoğan Kremlin'de | İnan Demirel | Asıl Mesele",
-      "link": "https://www.youtube.com/watch?v=iRi58Tqk3f4",
-      "pubDate": "2026-12-25T14:49:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/iRi58Tqk3f4/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1815,18 +1803,6 @@
       "isShort": false
     },
     {
-      "id": "WpUgt2R0ev4",
-      "title": "Almanya'da Sosyal Yardım Operasyonu! Lüks Otomobillere El Konuldu... I 18 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=WpUgt2R0ev4",
-      "pubDate": "2026-12-18T16:34:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WpUgt2R0ev4/mqdefault.jpg",
-      "channelId": "UCMPlontdgRVRzTp47rOef2g",
-      "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "s5Qz9guwD0k",
       "title": "coding music that makes hours feel like minutes | synthwave music",
       "link": "https://www.youtube.com/watch?v=s5Qz9guwD0k",
@@ -2362,18 +2338,6 @@
       "thumbnail": "https://i.ytimg.com/vi/WXNYD5hSi0k/mqdefault.jpg",
       "channelId": "UCDXjfL7ABWPaF9PHlOnbZxQ",
       "channelName": "Finansal Özgürlük Yolcusu",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "uy2JLqwiZpU",
-      "title": "7 Passive Income Ideas for 2027 (Up to $1,000/Day)",
-      "link": "https://www.youtube.com/watch?v=uy2JLqwiZpU",
-      "pubDate": "2026-11-21T14:01:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uy2JLqwiZpU/mqdefault.jpg",
-      "channelId": "UCxgAuX3XZROujMmGphN_scA",
-      "channelName": "Mark Tilbury",
       "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
@@ -3532,6 +3496,42 @@
     }
   ],
   "shorts": [
+    {
+      "id": "Qj34k2iR1a0",
+      "title": "Ülker Basketbol Gençler Ligi'nde Aralık penceresi tamamlandı! 🏀 | #shorts",
+      "link": "https://www.youtube.com/shorts/Qj34k2iR1a0",
+      "pubDate": "2026-12-28T19:00:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Qj34k2iR1a0/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "klNBcM62398",
+      "title": "Fon vurgununun iktidarı götürmesi muhalefete bağlı",
+      "link": "https://www.youtube.com/shorts/klNBcM62398",
+      "pubDate": "2026-12-28T19:00:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/klNBcM62398/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "nVBgD2Vhcok",
+      "title": "Does $5 food still exist?",
+      "link": "https://www.youtube.com/shorts/nVBgD2Vhcok",
+      "pubDate": "2026-12-28T18:54:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nVBgD2Vhcok/mqdefault.jpg",
+      "channelId": "UCxgAuX3XZROujMmGphN_scA",
+      "channelName": "Mark Tilbury",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "B9Dt5Nfxp1w",
       "title": "👀 Keşke Mastantuono Olsa! #işbirliği",
