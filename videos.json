@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:01:12.823621+00:00",
+  "generatedAt": "2026-12-28T16:31:02.570652+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -39,6 +39,66 @@
   ],
   "videos": [
     {
+      "id": "n1_JR_0dTBA",
+      "title": "Siyaset Oscarları 2026 / Prof. Dr. Sinan Alper & İlkan Dalkuç / Biz Ne Yaşıyoruz? #39",
+      "link": "https://www.youtube.com/watch?v=n1_JR_0dTBA",
+      "pubDate": "2026-12-28T16:16:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/n1_JR_0dTBA/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "uVwm8BaUJWc",
+      "title": "LİGİN EN İYİ 25 YAŞ ALTI OYUNCUSU KİM? | Alperen, Wemby, Flagg, Sürpriz Seçimler, OKC, James Harden",
+      "link": "https://www.youtube.com/watch?v=uVwm8BaUJWc",
+      "pubDate": "2026-12-28T16:14:54+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uVwm8BaUJWc/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ncq253Gd6ZE",
+      "title": "ABD Küba'ya saldırdı: Donald Trump açıklama yapıyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=ncq253Gd6ZE",
+      "pubDate": "2026-12-28T16:12:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ncq253Gd6ZE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "-cGUOF3A9XE",
+      "title": "Yenilmez Hull City, Arsenal Kayıp, ManU Kıpırdandı, Haaland'ın Hangi Stili? | Tardini Büfe S8B17",
+      "link": "https://www.youtube.com/watch?v=-cGUOF3A9XE",
+      "pubDate": "2026-12-28T16:00:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-cGUOF3A9XE/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "_gYubloaCq8",
+      "title": "Fon krizinde peş peşe tahliye: 2026'nın en büyük skandalında neler oluyor? | Konuşmazsak Olmaz",
+      "link": "https://www.youtube.com/watch?v=_gYubloaCq8",
+      "pubDate": "2026-12-28T16:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_gYubloaCq8/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "ksIPwWSz2ag",
       "title": "Fon soygununda siyasi ayak ortaya çıkacak mı? Vurgunun neresindeyiz? I Gökhan Günaydın  #VerManşeti",
       "link": "https://www.youtube.com/watch?v=ksIPwWSz2ag",
@@ -47,6 +107,18 @@
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "8CrJ-e2wdnk",
+      "title": "İngiltere Premier League'de 17. Haftanın Bütün Golleri | 2026/27",
+      "link": "https://www.youtube.com/watch?v=8CrJ-e2wdnk",
+      "pubDate": "2026-12-28T15:48:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8CrJ-e2wdnk/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -171,18 +243,6 @@
       "isShort": false
     },
     {
-      "id": "ncq253Gd6ZE",
-      "title": "ABD Küba'ya saldırdı: Donald Trump açıklama yapıyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=ncq253Gd6ZE",
-      "pubDate": "2026-12-28T11:21:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ncq253Gd6ZE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Tj1e8rp5S2A",
       "title": "Growing Hope | Uplifting Chill House for Clear Focus & Easy Coding",
       "link": "https://www.youtube.com/watch?v=Tj1e8rp5S2A",
@@ -191,18 +251,6 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "NGGPV2aqK8g",
-      "title": "YENİ Parti'den fon vurgunu açıklaması: Murat Bakan, Serkan Özcan, İlhan Cihaner, Ümit Özlale #CANLI",
-      "link": "https://www.youtube.com/watch?v=NGGPV2aqK8g",
-      "pubDate": "2026-12-28T10:28:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NGGPV2aqK8g/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1203,18 +1251,6 @@
       "isShort": false
     },
     {
-      "id": "lovhLTYhfGs",
-      "title": "Cem Onat Kat & Nurullah Aydın & Mr. Can / Tattoo Studio Live #14",
-      "link": "https://www.youtube.com/watch?v=lovhLTYhfGs",
-      "pubDate": "2026-12-24T01:07:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lovhLTYhfGs/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "hTD-wEtMZXg",
       "title": "GALATASARAY - MUŞSPOR MAÇ SONU! | Oyuncuların Performansları Nasıldı?",
       "link": "https://www.youtube.com/watch?v=hTD-wEtMZXg",
@@ -1762,18 +1798,6 @@
       "thumbnail": "https://i.ytimg.com/vi/6p_yf-o-C_I/mqdefault.jpg",
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "wi8yFSSaibE",
-      "title": "KİMLER HAK ETMİYOR? | OKC'nin Geleceği, Joel Embiid, Trae Young, Sabonis, Zion Williamson, Ingram",
-      "link": "https://www.youtube.com/watch?v=wi8yFSSaibE",
-      "pubDate": "2026-12-19T08:40:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wi8yFSSaibE/mqdefault.jpg",
-      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
-      "channelName": "NBA Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -3545,6 +3569,18 @@
   ],
   "shorts": [
     {
+      "id": "C_RY95g1-40",
+      "title": "The BEST CO2 Laser of 2026? Here's My Pick!",
+      "link": "https://www.youtube.com/shorts/C_RY95g1-40",
+      "pubDate": "2026-12-28T16:07:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/C_RY95g1-40/mqdefault.jpg",
+      "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
+      "channelName": "Laser Engraving 911",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "mVw5nSXdaVo",
       "title": "Bu Hangi Hayvanın Ürünü #shorts #arzufilm #hababamsınıfıuyanıyor #kemalsunal",
       "link": "https://www.youtube.com/shorts/mVw5nSXdaVo",
@@ -3553,6 +3589,18 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "WhNaNVxBjjA",
+      "title": "A soundtrack for the endlessly curious",
+      "link": "https://www.youtube.com/shorts/WhNaNVxBjjA",
+      "pubDate": "2026-12-28T16:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WhNaNVxBjjA/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
@@ -3961,18 +4009,6 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "aEy9eXhaTpk",
-      "title": "🤝 Fenerbahçe, Mert Hakan Yandaş ile karşılıklı anlaşılarak yolların ayrıldığını açıkladı",
-      "link": "https://www.youtube.com/shorts/aEy9eXhaTpk",
-      "pubDate": "2026-12-27T15:01:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/aEy9eXhaTpk/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -4441,18 +4477,6 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "P4ZfTM7bjKM",
-      "title": "🦅 Salih Özcan | #shorts",
-      "link": "https://www.youtube.com/shorts/P4ZfTM7bjKM",
-      "pubDate": "2026-12-25T06:30:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/P4ZfTM7bjKM/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -5153,18 +5177,6 @@
       "isShort": true
     },
     {
-      "id": "uSbihDCCI5U",
-      "title": "A soundtrack for your small wins",
-      "link": "https://www.youtube.com/shorts/uSbihDCCI5U",
-      "pubDate": "2026-12-17T14:00:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uSbihDCCI5U/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "I-MWvhO_li0",
       "title": "Ekrem İmamoğlu’nun diploma mücadelesi seçmende karşılık buluyor mu?",
       "link": "https://www.youtube.com/shorts/I-MWvhO_li0",
@@ -5566,18 +5578,6 @@
       "link": "https://www.youtube.com/shorts/NuuEI7khAMQ",
       "pubDate": "2026-11-07T16:22:05+00:00",
       "thumbnail": "https://i.ytimg.com/vi/NuuEI7khAMQ/mqdefault.jpg",
-      "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
-      "channelName": "Laser Engraving 911",
-      "category": "Kaynak Teknolojileri",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Cli9iDaVxu8",
-      "title": "Our Biggest Mobile Engraving Session - How We Did It",
-      "link": "https://www.youtube.com/shorts/Cli9iDaVxu8",
-      "pubDate": "2026-11-05T14:23:48+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Cli9iDaVxu8/mqdefault.jpg",
       "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
       "channelName": "Laser Engraving 911",
       "category": "Kaynak Teknolojileri",
