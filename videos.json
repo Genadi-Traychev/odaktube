@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:31:02.570652+00:00",
+  "generatedAt": "2026-12-28T17:01:16.476791+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "kKvlayzRCKg",
+      "title": "Prof. Mehmet Özkan anlatıyor: Türkiye'nin Grand Stratejisi",
+      "link": "https://www.youtube.com/watch?v=kKvlayzRCKg",
+      "pubDate": "2026-12-28T17:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kKvlayzRCKg/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "SN8cE5Jl2-k",
+      "title": "Prof. Mehmet Özkan ile söyleşi: Türkiye'nin Grand Stratejisi",
+      "link": "https://www.youtube.com/watch?v=SN8cE5Jl2-k",
+      "pubDate": "2026-12-28T17:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SN8cE5Jl2-k/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "fmRonnyHXvI",
+      "title": "Teniste Yılın \"En\"leri ve Hayal Kırıklıkları: Zverev, Andreeva, Sabalenka, Djokovic, Zeynep Sönmez",
+      "link": "https://www.youtube.com/watch?v=fmRonnyHXvI",
+      "pubDate": "2026-12-28T16:35:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fmRonnyHXvI/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "n1_JR_0dTBA",
       "title": "Siyaset Oscarları 2026 / Prof. Dr. Sinan Alper & İlkan Dalkuç / Biz Ne Yaşıyoruz? #39",
@@ -203,30 +239,6 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "SN8cE5Jl2-k",
-      "title": "Prof. Mehmet Özkan ile söyleşi: Türkiye'nin Grand Stratejisi",
-      "link": "https://www.youtube.com/watch?v=SN8cE5Jl2-k",
-      "pubDate": "2026-12-28T12:58:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/SN8cE5Jl2-k/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "kKvlayzRCKg",
-      "title": "Prof. Mehmet Özkan anlatıyor: Türkiye'nin Grand Stratejisi",
-      "link": "https://www.youtube.com/watch?v=kKvlayzRCKg",
-      "pubDate": "2026-12-28T12:56:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/kKvlayzRCKg/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -515,18 +527,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "tzJMiwXTvzU",
-      "title": "ÖZET | Karşıyaka - TOFAŞ | Türkiye Sigorta Basketbol Süper Ligi",
-      "link": "https://www.youtube.com/watch?v=tzJMiwXTvzU",
-      "pubDate": "2026-12-27T15:52:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tzJMiwXTvzU/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
