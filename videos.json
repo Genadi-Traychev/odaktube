@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:01:06.801694+00:00",
+  "generatedAt": "2026-12-28T18:30:57.667229+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,30 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "feqh03zy3go",
+      "title": "Roboski Katliamı’nın 15. yılı: Tuncer Bakırhan’dan iktidara yüzleşme çağrısı",
+      "link": "https://www.youtube.com/watch?v=feqh03zy3go",
+      "pubDate": "2026-12-28T18:14:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/feqh03zy3go/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "f4IM7_fSOcw",
+      "title": "2027'de Türkiye'yi ne bekliyor? Ekonomi, erken seçim ve çözüm süreci | 8. Gün",
+      "link": "https://www.youtube.com/watch?v=f4IM7_fSOcw",
+      "pubDate": "2026-12-28T18:00:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/f4IM7_fSOcw/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "GdbHzNEAYck",
       "title": "TRANSFER GÜNDEMİ | KAÇ TRANSFER YAPILACAK? KISLYAK, ABRAHAM, ENDRICK | Pires'in Uçağı",
@@ -278,18 +302,6 @@
       "isShort": false
     },
     {
-      "id": "brPJIzrMfz0",
-      "title": "ABD Küba'ya saldırdı | 2026'da iz bırakan olaylar | Hafta Başı #CANLI",
-      "link": "https://www.youtube.com/watch?v=brPJIzrMfz0",
-      "pubDate": "2026-12-28T10:20:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/brPJIzrMfz0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "vYiyQoukVyg",
       "title": "ABD, Küba'yı Vurdu: Hava harekatı mı kara harekatı mı  caydırıcı saldırı mı? Kemal Okuyan #VerManşet",
       "link": "https://www.youtube.com/watch?v=vYiyQoukVyg",
@@ -502,18 +514,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "T0aiMPziPwM",
-      "title": "Coventry City - Chelsea | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=T0aiMPziPwM",
-      "pubDate": "2026-12-27T16:45:47+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/T0aiMPziPwM/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3544,6 +3544,30 @@
   ],
   "shorts": [
     {
+      "id": "jrOjQDRgwG0",
+      "title": "Fonunuz Neden 10 Puan Fazla Kazandırdı?",
+      "link": "https://www.youtube.com/shorts/jrOjQDRgwG0",
+      "pubDate": "2026-12-28T18:30:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jrOjQDRgwG0/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Y37xCGnUEHM",
+      "title": "✨ Bursaspor'a tribünden manevi destek... #shorts",
+      "link": "https://www.youtube.com/shorts/Y37xCGnUEHM",
+      "pubDate": "2026-12-28T18:07:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Y37xCGnUEHM/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "UuOsRJFnRds",
       "title": "🎙️ “Beşiktaş’ın Camia Olarak Kendini Hatırlaması Lazım.”",
       "link": "https://www.youtube.com/shorts/UuOsRJFnRds",
@@ -3720,18 +3744,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "J1mh9Y2vFJ4",
-      "title": "İmamoğlu duruşmaya gelen Meral Danış Beştaş'a sordu: \"Çözüm süreci yürüyor mu?\"#shorts",
-      "link": "https://www.youtube.com/shorts/J1mh9Y2vFJ4",
-      "pubDate": "2026-12-28T11:54:41+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/J1mh9Y2vFJ4/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4212,18 +4224,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "WSHBVcsSQKY",
-      "title": "BES’ten 4 Yıl Sonra Çıkınca 2.000 TL Katkının Ne Kadarı Sizin?",
-      "link": "https://www.youtube.com/shorts/WSHBVcsSQKY",
-      "pubDate": "2026-12-26T18:45:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WSHBVcsSQKY/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
