@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:01:05.348880+00:00",
+  "generatedAt": "2026-12-29T14:31:20.065956+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "PJywrP2TUGM",
-      "title": "İnan Demirel - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=PJywrP2TUGM",
-      "pubDate": "2026-12-29T13:01:22.123834+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PJywrP2TUGM/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "_3t64MEQl1I",
       "title": "Saha İçi - Canlı Yayın",
@@ -63,6 +51,18 @@
   ],
   "videos": [
     {
+      "id": "uCKCOh9ycko",
+      "title": "KRİTİK ASENSIO KARARI | Oosterwolde, Lukaku & Kerem, Santrfor Arayışı, Mert Müldür, Süper Kupa",
+      "link": "https://www.youtube.com/watch?v=uCKCOh9ycko",
+      "pubDate": "2026-12-29T14:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uCKCOh9ycko/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "8zO0W5ypuvU",
       "title": "Fon krizi: Kavcıoğlu’nun soruşturmaya itirazı reddedildi. “Etkin suskunluk” bitecek mi?",
       "link": "https://www.youtube.com/watch?v=8zO0W5ypuvU",
@@ -70,6 +70,18 @@
       "thumbnail": "https://i.ytimg.com/vi/8zO0W5ypuvU/mqdefault.jpg",
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "PJywrP2TUGM",
+      "title": "Danıştay Şahap Kavcıoğılu'nun Soruşturma İzni İtirazını Reddetti | Asıl Mesele",
+      "link": "https://www.youtube.com/watch?v=PJywrP2TUGM",
+      "pubDate": "2026-12-29T12:49:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PJywrP2TUGM/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3509,6 +3521,54 @@
   ],
   "shorts": [
     {
+      "id": "f-OnwgpnlWE",
+      "title": "Toplum hastalanır mı? Beril Esra Atahan anlatıyor #shorts",
+      "link": "https://www.youtube.com/shorts/f-OnwgpnlWE",
+      "pubDate": "2026-12-29T14:30:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/f-OnwgpnlWE/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "bWzcZriKwh0",
+      "title": "💊 Yılın En’leri",
+      "link": "https://www.youtube.com/shorts/bWzcZriKwh0",
+      "pubDate": "2026-12-29T14:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bWzcZriKwh0/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "NjCYsR9-dq4",
+      "title": "Kendinizi Yönettirmeyin! #shorts #kuklakabare #dayı",
+      "link": "https://www.youtube.com/shorts/NjCYsR9-dq4",
+      "pubDate": "2026-12-29T14:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NjCYsR9-dq4/mqdefault.jpg",
+      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
+      "channelName": "Kukla Kabare",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "1-UbLBWNnNg",
+      "title": "Un Çıktı #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
+      "link": "https://www.youtube.com/shorts/1-UbLBWNnNg",
+      "pubDate": "2026-12-29T14:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1-UbLBWNnNg/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "ITuHDsRHehw",
       "title": "“Galatasaray’ın şu anda herhangi bir futbolcuya 30-40 milyon euro verecek bir bütçesi yok!”",
       "link": "https://www.youtube.com/shorts/ITuHDsRHehw",
@@ -3733,18 +3793,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Tfiqgu1hfkI",
-      "title": "Roboski katliamının 15. yılında Tuncer Bakırhan’dan iktidara çağrı: “Bu katliamla yüzleşin” #shorts",
-      "link": "https://www.youtube.com/shorts/Tfiqgu1hfkI",
-      "pubDate": "2026-12-28T19:30:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Tfiqgu1hfkI/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4265,18 +4313,6 @@
       "isShort": true
     },
     {
-      "id": "Db6Zm7wzNKk",
-      "title": "Tuvalete de mi Böyle Gideceksiniz #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
-      "link": "https://www.youtube.com/shorts/Db6Zm7wzNKk",
-      "pubDate": "2026-12-27T14:00:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Db6Zm7wzNKk/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "rZTAQGhZVsA",
       "title": "Aa Bu Kadarı Da Fazla! #shorts #kuklakabare #dayı",
       "link": "https://www.youtube.com/shorts/rZTAQGhZVsA",
@@ -4469,18 +4505,6 @@
       "isShort": true
     },
     {
-      "id": "h5xVjhiY8Qo",
-      "title": "🧐 Manchester United Premier Lig’de Kalabilecek Mi?",
-      "link": "https://www.youtube.com/shorts/h5xVjhiY8Qo",
-      "pubDate": "2026-12-26T08:27:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/h5xVjhiY8Qo/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "o3E4CwRpdHo",
       "title": "Which Countries Celebrate Christmas? 🎄🤯 World’s Christmas Map 🗺️",
       "link": "https://www.youtube.com/shorts/o3E4CwRpdHo",
@@ -4572,18 +4596,6 @@
       "thumbnail": "https://i.ytimg.com/vi/7IZTXvuvCe0/mqdefault.jpg",
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "MdFL2-XGCd8",
-      "title": "\"Hepimiz çıkalım diyelim ki tamam sensin.\"",
-      "link": "https://www.youtube.com/shorts/MdFL2-XGCd8",
-      "pubDate": "2026-12-24T19:00:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MdFL2-XGCd8/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
       "category": "Spor",
       "isLive": false,
       "isShort": true
@@ -4957,18 +4969,6 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "4H42EVWpcaY",
-      "title": "Evliysen Yaşamın Boşandığında Başlar! #shorts #kuklakabare #dayı",
-      "link": "https://www.youtube.com/shorts/4H42EVWpcaY",
-      "pubDate": "2026-12-21T13:49:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4H42EVWpcaY/mqdefault.jpg",
-      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
-      "channelName": "Kukla Kabare",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
