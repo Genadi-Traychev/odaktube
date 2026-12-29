@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:01:14.775836+00:00",
+  "generatedAt": "2026-12-29T15:31:04.098336+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -51,6 +51,30 @@
   ],
   "videos": [
     {
+      "id": "7GaIbW5yCDQ",
+      "title": "Galena - Panika * Галена - Паника I live 2026",
+      "link": "https://www.youtube.com/watch?v=7GaIbW5yCDQ",
+      "pubDate": "2026-12-29T15:06:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7GaIbW5yCDQ/mqdefault.jpg",
+      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
+      "channelName": "PlanetaOfficial",
+      "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "WpCRk0kOlBg",
+      "title": "Galin - Parata ako hvana * Галин - Парата ако хвана I live 2026",
+      "link": "https://www.youtube.com/watch?v=WpCRk0kOlBg",
+      "pubDate": "2026-12-29T15:05:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WpCRk0kOlBg/mqdefault.jpg",
+      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
+      "channelName": "PlanetaOfficial",
+      "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "PJywrP2TUGM",
       "title": "Danıştay Şahap Kavcıoğılu'nun Soruşturma İzni İtirazını Reddetti | Asıl Mesele",
       "link": "https://www.youtube.com/watch?v=PJywrP2TUGM",
@@ -88,7 +112,7 @@
     },
     {
       "id": "RNW53HFbepM",
-      "title": "2027'de dolar, faiz & enflasyon hesapları | Haluk Bürümcekçi, Selva Demiralp, Özlem Derici Şengül",
+      "title": "Zor Ve Puslu Bir Sene Olacak! Dolar, Faiz & Rezerv | Haluk Bürümcekçi, Selva Demiralp, Özlem Şengül",
       "link": "https://www.youtube.com/watch?v=RNW53HFbepM",
       "pubDate": "2026-12-29T12:40:09+00:00",
       "thumbnail": "https://i.ytimg.com/vi/RNW53HFbepM/mqdefault.jpg",
@@ -2175,18 +2199,6 @@
       "isShort": false
     },
     {
-      "id": "6qP8MHl6-74",
-      "title": "Malina - Dve ochi * Малина - Две очи I Official video 2003",
-      "link": "https://www.youtube.com/watch?v=6qP8MHl6-74",
-      "pubDate": "2026-12-06T10:00:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6qP8MHl6-74/mqdefault.jpg",
-      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
-      "channelName": "PlanetaOfficial",
-      "category": "Diğer",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "a7u6Qrs1NEM",
       "title": "Budget Balearic: Leftfield Slow Jams with Christian d'Or",
       "link": "https://www.youtube.com/watch?v=a7u6Qrs1NEM",
@@ -2291,18 +2303,6 @@
       "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
       "channelName": "Kendine Milyoner",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Qi7uMMNOpxU",
-      "title": "Milko Kalaydzhiev - Kade si ti * Милко Калайджиев - Къде си ти I Official video 2026",
-      "link": "https://www.youtube.com/watch?v=Qi7uMMNOpxU",
-      "pubDate": "2026-11-27T14:00:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Qi7uMMNOpxU/mqdefault.jpg",
-      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
-      "channelName": "PlanetaOfficial",
-      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
