@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T11:01:11.248001+00:00",
+  "generatedAt": "2026-12-29T11:31:02.913233+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "_3t64MEQl1I",
+      "title": "Saha İçi - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=_3t64MEQl1I",
+      "pubDate": "2026-12-29T11:31:02.154242+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_3t64MEQl1I/mqdefault.jpg",
+      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
+      "channelName": "Saha İçi",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "sr9tVazUORg",
       "title": "Medyascope TV - Canlı Yayın",
@@ -75,6 +87,18 @@
       "isShort": false
     },
     {
+      "id": "1iQd-ENTuBI",
+      "title": "Boxing Day, Devrenin Altın&Bakır 11'leri, 🎄Kulüplere Yeni Yıl Dilekleri, Maresca Stili | Box2Box #16",
+      "link": "https://www.youtube.com/watch?v=1iQd-ENTuBI",
+      "pubDate": "2026-12-29T10:59:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1iQd-ENTuBI/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "L0sPnn_XsD4",
       "title": "25 years Planeta TV * 25 години Планета ТВ I spot za programata 2026",
       "link": "https://www.youtube.com/watch?v=L0sPnn_XsD4",
@@ -88,7 +112,7 @@
     },
     {
       "id": "QPbPCmbwcTA",
-      "title": "Fon Soygunu Unutturulabilir mi? Gazeteci Erdem Atay neden gözaltında? #VerManşeti",
+      "title": "Fon Soygunu Unutturulabilir mi? Siyasi ayak var mı yok mu? #VerManşeti",
       "link": "https://www.youtube.com/watch?v=QPbPCmbwcTA",
       "pubDate": "2026-12-29T10:13:03+00:00",
       "thumbnail": "https://i.ytimg.com/vi/QPbPCmbwcTA/mqdefault.jpg",
@@ -675,18 +699,6 @@
       "isShort": false
     },
     {
-      "id": "Ji5zNI1L8SI",
-      "title": "\"5 OCAK TRABZONSPOR MAÇINA BEKLİYORUM!\" | Fenerbahçe Transfer Gündemi, Guirassy, Endrick, Garnacho",
-      "link": "https://www.youtube.com/watch?v=Ji5zNI1L8SI",
-      "pubDate": "2026-12-27T19:34:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ji5zNI1L8SI/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "IrtP3z7kB2U",
       "title": "Atom Sunar: Londra Merkez’e Veda | S3B4",
       "link": "https://www.youtube.com/watch?v=IrtP3z7kB2U",
@@ -1006,18 +1018,6 @@
       "thumbnail": "https://i.ytimg.com/vi/E7NeGQt1ols/mqdefault.jpg",
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "a4jfJJqRhMU",
-      "title": "Dünyayı hareketlendiren İspanyol ateşi | Bilgece Sohbetler - Deniz Zeyrek & Bilge Yamen",
-      "link": "https://www.youtube.com/watch?v=a4jfJJqRhMU",
-      "pubDate": "2026-12-26T06:00:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/a4jfJJqRhMU/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1751,18 +1751,6 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "_aFQ5gq-lKY",
-      "title": "Mekteb-i Kadim | YOL KAZASI! | Galatasaray - Alanyaspor Maç Sonu, Nereye Transfer Gelebilir?",
-      "link": "https://www.youtube.com/watch?v=_aFQ5gq-lKY",
-      "pubDate": "2026-12-20T20:00:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_aFQ5gq-lKY/mqdefault.jpg",
-      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
-      "channelName": "Saha İçi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3557,6 +3545,54 @@
   ],
   "shorts": [
     {
+      "id": "LJSKr8hyrHQ",
+      "title": "Fırat Günayer: ''Tarihi bir transfer dönemi.''",
+      "link": "https://www.youtube.com/shorts/LJSKr8hyrHQ",
+      "pubDate": "2026-12-29T11:00:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/LJSKr8hyrHQ/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "nG9vSiz7if4",
+      "title": "Trump’a Tepki Gösterin | Deniz Zeyrek",
+      "link": "https://www.youtube.com/shorts/nG9vSiz7if4",
+      "pubDate": "2026-12-29T11:00:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nG9vSiz7if4/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "O5HHp946yOs",
+      "title": "“Galatasaray’ın almaya en yakın olduğu oyuncu Tammy Abraham!”",
+      "link": "https://www.youtube.com/shorts/O5HHp946yOs",
+      "pubDate": "2026-12-29T11:00:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/O5HHp946yOs/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "5Rslo9dEHi4",
+      "title": "Bu ikiliyi bekliyordunuz, buyurun.",
+      "link": "https://www.youtube.com/shorts/5Rslo9dEHi4",
+      "pubDate": "2026-12-29T11:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5Rslo9dEHi4/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "MGQ3TBquchc",
       "title": "Fon soruşturmasında Takasbank detayı | Nazır Kapusuz anlatıyor #shorts",
       "link": "https://www.youtube.com/shorts/MGQ3TBquchc",
@@ -4301,18 +4337,6 @@
       "isShort": true
     },
     {
-      "id": "6_lIdCvvBKg",
-      "title": "🧠 Futbol neye evrildi? | Erman Yaşar & Emre Özcan | Atıf Bey Sokak",
-      "link": "https://www.youtube.com/shorts/6_lIdCvvBKg",
-      "pubDate": "2026-12-26T19:38:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6_lIdCvvBKg/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "McBnkBSAxFM",
       "title": "Which Country Gets the Most Snow? ❄️🤯 Snowier Than the North Pole 🥶",
       "link": "https://www.youtube.com/shorts/McBnkBSAxFM",
@@ -4441,18 +4465,6 @@
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "jRlpZJp6XG8",
-      "title": "From kasabasında hayatta kalma rehberi.",
-      "link": "https://www.youtube.com/shorts/jRlpZJp6XG8",
-      "pubDate": "2026-12-25T14:30:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jRlpZJp6XG8/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
@@ -4957,18 +4969,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "-9KDNB1NDa8",
-      "title": "“Okan Buruk, her şeyi düşünemez!”",
-      "link": "https://www.youtube.com/shorts/-9KDNB1NDa8",
-      "pubDate": "2026-12-21T13:06:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-9KDNB1NDa8/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
