@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:30:59.107289+00:00",
+  "generatedAt": "2026-12-29T08:01:06.275081+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -14,10 +14,70 @@
   "live": [],
   "videos": [
     {
+      "id": "qiu_4fcu5G8",
+      "title": "Buyurun Türk futbolunun cenaze namazına!",
+      "link": "https://www.youtube.com/watch?v=qiu_4fcu5G8",
+      "pubDate": "2026-12-29T08:00:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qiu_4fcu5G8/mqdefault.jpg",
+      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
+      "channelName": "Mert Aydın Spor TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "2bwhHRY6PUY",
+      "title": "29 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
+      "link": "https://www.youtube.com/watch?v=2bwhHRY6PUY",
+      "pubDate": "2026-12-29T07:39:54+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2bwhHRY6PUY/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "-UOOIXb52UA",
+      "title": "Best of 2026 / Duyduk mu? Bülten / Duygu Mühürdar / #19",
+      "link": "https://www.youtube.com/watch?v=-UOOIXb52UA",
+      "pubDate": "2026-12-29T07:02:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-UOOIXb52UA/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "yuIOePcjfDc",
+      "title": "Ahmet Türk Medyascope'a anlattı: Kemal Kılıçdaroğlu ile neden görüştüm?",
+      "link": "https://www.youtube.com/watch?v=yuIOePcjfDc",
+      "pubDate": "2026-12-29T07:00:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/yuIOePcjfDc/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "KaXX3tleWqY",
+      "title": "Vi vil de nevır stop inşallah...",
+      "link": "https://www.youtube.com/watch?v=KaXX3tleWqY",
+      "pubDate": "2026-12-29T06:37:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KaXX3tleWqY/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "lJor4_t8WP8",
       "title": "Altın  6066 TL Gram, 3606 Dolares Ons,  Trump'ın Görevden Alınmadan Son Ayları mı? ABD  Faizi Fırsat",
       "link": "https://www.youtube.com/watch?v=lJor4_t8WP8",
-      "pubDate": "2026-12-29T05:08:26+00:00",
+      "pubDate": "2026-12-29T05:39:47+00:00",
       "thumbnail": "https://i.ytimg.com/vi/lJor4_t8WP8/mqdefault.jpg",
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
@@ -38,6 +98,18 @@
       "isShort": false
     },
     {
+      "id": "G-ZbCzyi56k",
+      "title": "Veysi Aktaş'ın Demirtaş eleştirilerinin açığa çıkardığı Kürt hareketinde temsil sorunu",
+      "link": "https://www.youtube.com/watch?v=G-ZbCzyi56k",
+      "pubDate": "2026-12-29T04:30:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/G-ZbCzyi56k/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "P437T1jNc70",
       "title": "Bahadır Özgür: Kimse yeni Fatma Betül Sayan beklemesin",
       "link": "https://www.youtube.com/watch?v=P437T1jNc70",
@@ -45,6 +117,18 @@
       "thumbnail": "https://i.ytimg.com/vi/P437T1jNc70/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "aolukgdY6QA",
+      "title": "Kongre desteğini kaybeden Trump, şimdi de Küba’ya saldırdı. | Deniz Zeyrek",
+      "link": "https://www.youtube.com/watch?v=aolukgdY6QA",
+      "pubDate": "2026-12-29T04:00:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/aolukgdY6QA/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -182,18 +266,6 @@
       "isShort": false
     },
     {
-      "id": "kKvlayzRCKg",
-      "title": "Prof. Mehmet Özkan anlatıyor: Türkiye'nin Grand Stratejisi",
-      "link": "https://www.youtube.com/watch?v=kKvlayzRCKg",
-      "pubDate": "2026-12-28T17:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/kKvlayzRCKg/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "SN8cE5Jl2-k",
       "title": "Prof. Mehmet Özkan ile söyleşi: Türkiye'nin Grand Stratejisi",
       "link": "https://www.youtube.com/watch?v=SN8cE5Jl2-k",
@@ -214,6 +286,18 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "n1_JR_0dTBA",
+      "title": "Siyaset Oscarları 2026 / Prof. Dr. Sinan Alper & İlkan Dalkuç / Biz Ne Yaşıyoruz? #39",
+      "link": "https://www.youtube.com/watch?v=n1_JR_0dTBA",
+      "pubDate": "2026-12-28T16:16:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/n1_JR_0dTBA/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -262,18 +346,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "-UOOIXb52UA",
-      "title": "Best of 2026 / Duyduk mu? Bülten / Duygu Mühürdar / #19",
-      "link": "https://www.youtube.com/watch?v=-UOOIXb52UA",
-      "pubDate": "2026-12-28T15:31:40+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-UOOIXb52UA/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -842,18 +914,6 @@
       "isShort": false
     },
     {
-      "id": "bkT34-jjUfM",
-      "title": "Frikikçi Juninho, Llorente Gibi Yaşamak, Pandev'e Milli Görev, Martinez'in Sırrı | Socrates FC #18",
-      "link": "https://www.youtube.com/watch?v=bkT34-jjUfM",
-      "pubDate": "2026-12-26T07:59:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bkT34-jjUfM/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "E7NeGQt1ols",
       "title": "İzmir'de Cemil Tugay'ın Şansı Kaldı mı? / Dr. Serkan Turgut / Her Şey #07",
       "link": "https://www.youtube.com/watch?v=E7NeGQt1ols",
@@ -933,18 +993,6 @@
       "thumbnail": "https://i.ytimg.com/vi/VE9ju2-dzas/mqdefault.jpg",
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "s00QXkMxvbY",
-      "title": "İdris Baluken ile söyleşi: Kürt siyasi hareketi YENİ Parti ve CHP'ye nasıl bakıyor?",
-      "link": "https://www.youtube.com/watch?v=s00QXkMxvbY",
-      "pubDate": "2026-12-25T18:00:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/s00QXkMxvbY/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1678,18 +1726,6 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "DExjg6r5Lns",
-      "title": "Italiano son 4 yıldır uyuyan devi uyandırdı. #besiktas",
-      "link": "https://www.youtube.com/watch?v=DExjg6r5Lns",
-      "pubDate": "2026-12-20T18:55:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DExjg6r5Lns/mqdefault.jpg",
-      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
-      "channelName": "Mert Aydın Spor TV",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3496,6 +3532,30 @@
   ],
   "shorts": [
     {
+      "id": "sewlU_FUWNQ",
+      "title": "Arda Güler ödül töreninde takım arkadaşı Kylian Mbappe'ye takıldı...😍😅",
+      "link": "https://www.youtube.com/shorts/sewlU_FUWNQ",
+      "pubDate": "2026-12-29T07:21:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sewlU_FUWNQ/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "WYqU5Y-MuWI",
+      "title": "Ülker Basketbol Gençler Ligi’nde genç oyunculara sorduk! 🏀 | #shorts",
+      "link": "https://www.youtube.com/shorts/WYqU5Y-MuWI",
+      "pubDate": "2026-12-29T07:07:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WYqU5Y-MuWI/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "Tfiqgu1hfkI",
       "title": "Roboski katliamının 15. yılında Tuncer Bakırhan’dan iktidara çağrı: “Bu katliamla yüzleşin” #shorts",
       "link": "https://www.youtube.com/shorts/Tfiqgu1hfkI",
@@ -4168,18 +4228,6 @@
       "isShort": true
     },
     {
-      "id": "63avlGz55w8",
-      "title": "Osimhen ve Rafael Leao'nun Dönüş Tarihleri | Bülent Timurlenk",
-      "link": "https://www.youtube.com/shorts/63avlGz55w8",
-      "pubDate": "2026-12-27T09:59:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/63avlGz55w8/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "Z879J7ZYeVg",
       "title": "Güney Kore kalkınırken din değiştirdi",
       "link": "https://www.youtube.com/shorts/Z879J7ZYeVg",
@@ -4260,30 +4308,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "mm4Sdn-PpoE",
-      "title": "Artık, okurdan çok yazar var!",
-      "link": "https://www.youtube.com/shorts/mm4Sdn-PpoE",
-      "pubDate": "2026-12-26T14:31:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mm4Sdn-PpoE/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "gjxELghEW_E",
-      "title": "Faşizm korkudan beslenir, korkuyla yayılır!",
-      "link": "https://www.youtube.com/shorts/gjxELghEW_E",
-      "pubDate": "2026-12-26T14:25:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gjxELghEW_E/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4416,18 +4440,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "jSW_k8pn-JY",
-      "title": "Fon Krizinin Reel Sektöre Etkisi | Deniz Zeyrek",
-      "link": "https://www.youtube.com/shorts/jSW_k8pn-JY",
-      "pubDate": "2026-12-25T13:51:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jSW_k8pn-JY/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
