@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:30:58.004582+00:00",
+  "generatedAt": "2026-12-29T20:01:08.824968+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -23,18 +23,6 @@
       "category": "Spor",
       "isLive": true,
       "isShort": false
-    },
-    {
-      "id": "apspJKVVALs",
-      "title": "Sports Digitale - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=apspJKVVALs",
-      "pubDate": "2026-12-29T09:30:57.844289+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/apspJKVVALs/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
     }
   ],
   "videos": [
@@ -51,18 +39,6 @@
       "isShort": false
     },
     {
-      "id": "j9PLV2j7X-s",
-      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
-      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Wq469ZCEZdY",
       "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
       "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
@@ -71,6 +47,18 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "j9PLV2j7X-s",
+      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
+      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -375,14 +363,14 @@
       "isShort": false
     },
     {
-      "id": "sr9tVazUORg",
-      "title": "2026'dan kalanlar: Fon vurgunu, süreç, butlan | Ruşen Çakır izleyicilerle yorumluyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=sr9tVazUORg",
-      "pubDate": "2026-12-29T09:12:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/sr9tVazUORg/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
+      "id": "apspJKVVALs",
+      "title": "FENERBAHÇE TARFİN - PANATHINAIKOS MAÇ SONU CANLI | Mete Aktaş, Cenk Duruk, Mert Balkan",
+      "link": "https://www.youtube.com/watch?v=apspJKVVALs",
+      "pubDate": "2026-12-29T09:03:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/apspJKVVALs/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3545,6 +3533,30 @@
   ],
   "shorts": [
     {
+      "id": "1NGu9gF9yNo",
+      "title": "Herkes Türkiye’ye mi Dönüyor? 92 Bin Geldi, 155 Bin Gitti",
+      "link": "https://www.youtube.com/shorts/1NGu9gF9yNo",
+      "pubDate": "2026-12-29T19:45:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1NGu9gF9yNo/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "8zfRxKzekSI",
+      "title": "Ruşen Çakır: \"Hani bir fon vurgunu vardı, ne oldu ona?\" #shorts",
+      "link": "https://www.youtube.com/shorts/8zfRxKzekSI",
+      "pubDate": "2026-12-29T19:15:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8zfRxKzekSI/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "rPP_fXlnqnA",
       "title": "Selahattin Demirtaş cumhurbaşkanı adayı olur mu? Tuncer Bakırhan Medyascope'a anlattı #shorts",
       "link": "https://www.youtube.com/shorts/rPP_fXlnqnA",
@@ -4357,18 +4369,6 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "HGcDM3z5JkI",
-      "title": "Aynı Maaşı Alıyorlar. Hangisi İşini Değiştirebilir?",
-      "link": "https://www.youtube.com/shorts/HGcDM3z5JkI",
-      "pubDate": "2026-12-27T17:45:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HGcDM3z5JkI/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
