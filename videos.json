@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T09:01:24.704951+00:00",
+  "generatedAt": "2026-12-29T09:30:58.335621+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,42 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "QPbPCmbwcTA",
+      "title": "Hilmi Hacaloğlu - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=QPbPCmbwcTA",
+      "pubDate": "2026-12-29T09:30:58.037457+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QPbPCmbwcTA/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "apspJKVVALs",
+      "title": "Sports Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=apspJKVVALs",
+      "pubDate": "2026-12-29T09:30:57.844289+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/apspJKVVALs/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "ofzvQx5c9Po",
+      "title": "Rusen Cakir medyascope - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=ofzvQx5c9Po",
+      "pubDate": "2026-12-29T09:30:57.493227+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ofzvQx5c9Po/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "Vdo0QKbQ4fE",
       "title": "Eski Açık - Canlı Yayın",
@@ -27,6 +63,30 @@
   ],
   "videos": [
     {
+      "id": "v1N1tnBcmY4",
+      "title": "Maritimo - Braga | 16. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
+      "link": "https://www.youtube.com/watch?v=v1N1tnBcmY4",
+      "pubDate": "2026-12-29T09:24:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/v1N1tnBcmY4/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "atvFJW1VmzY",
+      "title": "Porto - Nacional | 16. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
+      "link": "https://www.youtube.com/watch?v=atvFJW1VmzY",
+      "pubDate": "2026-12-29T09:24:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/atvFJW1VmzY/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "rFW2zVC4dKo",
       "title": "ORTA SAHA KİM OLACAK? Trabzonspor Transfer Gündemi, Van Dijk Gündemi, Ayari, Kovacic | Fırtına",
       "link": "https://www.youtube.com/watch?v=rFW2zVC4dKo",
@@ -34,6 +94,18 @@
       "thumbnail": "https://i.ytimg.com/vi/rFW2zVC4dKo/mqdefault.jpg",
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "gOz3FDp98Y8",
+      "title": "Eczacıbaşı 3-2 Türk Hava Yolları, Arina Çıkmazı, Lige Ara, Zirvede İki Türk 🇹🇷 | Voleybol Nesli #12",
+      "link": "https://www.youtube.com/watch?v=gOz3FDp98Y8",
+      "pubDate": "2026-12-29T08:59:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gOz3FDp98Y8/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -555,18 +627,6 @@
       "isShort": false
     },
     {
-      "id": "14iDydXzDwc",
-      "title": "Crystal Palace - Arsenal | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=14iDydXzDwc",
-      "pubDate": "2026-12-27T21:45:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/14iDydXzDwc/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "se0tV39MgY8",
       "title": "Atatürk Ankara'ya Nasıl Geldi: 20 Yumurta, Bir Okka Peynir, 10 Ekmek, Üstü Açık Araba, Ödünç Lastik",
       "link": "https://www.youtube.com/watch?v=se0tV39MgY8",
@@ -598,18 +658,6 @@
       "thumbnail": "https://i.ytimg.com/vi/IrtP3z7kB2U/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "WGWJkCJ6ONs",
-      "title": "Manchester United - Nottingham Forest | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=WGWJkCJ6ONs",
-      "pubDate": "2026-12-27T19:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WGWJkCJ6ONs/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -843,18 +891,6 @@
       "isShort": false
     },
     {
-      "id": "_Tho-PoBrMo",
-      "title": "United, Balık Felsefesi, Grip Salgını, İngiltere'de Deniz Görmeyenler, Çoban Matı | Gol Yağmuru #15",
-      "link": "https://www.youtube.com/watch?v=_Tho-PoBrMo",
-      "pubDate": "2026-12-26T17:20:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_Tho-PoBrMo/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "0KVlcbPd9fI",
       "title": "Paranın Kuralları Değişiyor! Yapay Zeka Sizin Yerinize Yatırım Yapacak | Mustafa Kemal Akıllıoğlu",
       "link": "https://www.youtube.com/watch?v=0KVlcbPd9fI",
@@ -971,18 +1007,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "IPfAluVN9TI",
-      "title": "Haftaya Bakış (346): \"Mutabakat içinde rekabet\"in anlamı, CHP ve YENİ Parti'nin Kürt sorunu sınavı",
-      "link": "https://www.youtube.com/watch?v=IPfAluVN9TI",
-      "pubDate": "2026-12-26T02:37:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/IPfAluVN9TI/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1247,18 +1271,6 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Rg1cJFsGj3M",
-      "title": "Ne kadar mutabakat o kadar rekabet: Bu paradigmamız ne yana demokrasi ne yana düşer usta #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=Rg1cJFsGj3M",
-      "pubDate": "2026-12-24T07:40:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Rg1cJFsGj3M/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3533,6 +3545,30 @@
   ],
   "shorts": [
     {
+      "id": "RIIhjvv10cU",
+      "title": "Milli futbolcumuz Arda Güler, bir gecede 2 ödülün sahibi oldu #shorts #ardagüler",
+      "link": "https://www.youtube.com/shorts/RIIhjvv10cU",
+      "pubDate": "2026-12-29T09:11:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/RIIhjvv10cU/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "_dKu9LP803o",
+      "title": "🎯 Kaue da Silva, uzak mesafeden harika bir gole imza atıyor! #shorts #beinarşiv",
+      "link": "https://www.youtube.com/shorts/_dKu9LP803o",
+      "pubDate": "2026-12-29T09:10:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_dKu9LP803o/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "2BqQaiCliIY",
       "title": "du oder Sie | Teil 18: Deutsch richtig sprechen | Häufige Fehler vermeiden | Learn German",
       "link": "https://www.youtube.com/shorts/2BqQaiCliIY",
@@ -4061,30 +4097,6 @@
       "isShort": true
     },
     {
-      "id": "1yC2EuRPM2Y",
-      "title": "🤯 Chelsea'den nefis pas trafiği! Cole Palmer'dan harika asist, Joao Pedro'dan gol vuruşu... #shorts",
-      "link": "https://www.youtube.com/shorts/1yC2EuRPM2Y",
-      "pubDate": "2026-12-27T18:25:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1yC2EuRPM2Y/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "LK_rTaqCYCQ",
-      "title": "✨ Marcus Rashford'dan harika gol! #shorts #manchesterunited",
-      "link": "https://www.youtube.com/shorts/LK_rTaqCYCQ",
-      "pubDate": "2026-12-27T18:23:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/LK_rTaqCYCQ/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "HGcDM3z5JkI",
       "title": "Aynı Maaşı Alıyorlar. Hangisi İşini Değiştirebilir?",
       "link": "https://www.youtube.com/shorts/HGcDM3z5JkI",
@@ -4165,18 +4177,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Csrt0hoFIZQ",
-      "title": "En İyi 5 Top Cambazı | Ecem Dinçkal",
-      "link": "https://www.youtube.com/shorts/Csrt0hoFIZQ",
-      "pubDate": "2026-12-27T14:00:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Csrt0hoFIZQ/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
