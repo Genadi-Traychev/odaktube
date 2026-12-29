@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:00:30.891922+00:00",
+  "generatedAt": "2026-12-29T10:31:12.382825+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "sr9tVazUORg",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=sr9tVazUORg",
+      "pubDate": "2026-12-29T10:31:10.808780+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sr9tVazUORg/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "apspJKVVALs",
       "title": "Sports Digitale - Canlı Yayın",
@@ -51,6 +63,18 @@
   ],
   "videos": [
     {
+      "id": "QPbPCmbwcTA",
+      "title": "Fon Soygunu Unutturulabilir mi? Gazeteci Erdem Atay neden gözaltında? #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=QPbPCmbwcTA",
+      "pubDate": "2026-12-29T10:13:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QPbPCmbwcTA/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "v1N1tnBcmY4",
       "title": "Maritimo - Braga | 16. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
       "link": "https://www.youtube.com/watch?v=v1N1tnBcmY4",
@@ -71,18 +95,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "QPbPCmbwcTA",
-      "title": "Fon Soygunu Unutturulabilir mi? Gazeteci Erdem Atay neden gözaltında? #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=QPbPCmbwcTA",
-      "pubDate": "2026-12-29T09:21:41+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QPbPCmbwcTA/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -323,18 +335,6 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "feqh03zy3go",
-      "title": "Roboski Katliamı’nın 15. yılı: Tuncer Bakırhan’dan iktidara yüzleşme çağrısı",
-      "link": "https://www.youtube.com/watch?v=feqh03zy3go",
-      "pubDate": "2026-12-28T18:14:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/feqh03zy3go/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
