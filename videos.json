@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:31:20.065956+00:00",
+  "generatedAt": "2026-12-29T15:01:14.775836+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -51,6 +51,18 @@
   ],
   "videos": [
     {
+      "id": "PJywrP2TUGM",
+      "title": "Danıştay Şahap Kavcıoğılu'nun Soruşturma İzni İtirazını Reddetti | Asıl Mesele",
+      "link": "https://www.youtube.com/watch?v=PJywrP2TUGM",
+      "pubDate": "2026-12-29T14:50:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PJywrP2TUGM/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "uCKCOh9ycko",
       "title": "KRİTİK ASENSIO KARARI | Oosterwolde, Lukaku & Kerem, Santrfor Arayışı, Mert Müldür, Süper Kupa",
       "link": "https://www.youtube.com/watch?v=uCKCOh9ycko",
@@ -70,18 +82,6 @@
       "thumbnail": "https://i.ytimg.com/vi/8zO0W5ypuvU/mqdefault.jpg",
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "PJywrP2TUGM",
-      "title": "Danıştay Şahap Kavcıoğılu'nun Soruşturma İzni İtirazını Reddetti | Asıl Mesele",
-      "link": "https://www.youtube.com/watch?v=PJywrP2TUGM",
-      "pubDate": "2026-12-29T12:49:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PJywrP2TUGM/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -2511,18 +2511,6 @@
       "isShort": false
     },
     {
-      "id": "s5BUbXFAcNA",
-      "title": "Finansman Şirketleri mi Banka Kredisi mi Kazançlı? İşte Güncel Oranlar",
-      "link": "https://www.youtube.com/watch?v=s5BUbXFAcNA",
-      "pubDate": "2026-11-06T14:30:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/s5BUbXFAcNA/mqdefault.jpg",
-      "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
-      "channelName": "Kendine Milyoner",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "kPWx_eqk4iE",
       "title": "Serbest Enerji Denklemleri | Termodinamiğin 3. Kanunu ve 4 Temel Denklemi | Metalurji Termodinamiği",
       "link": "https://www.youtube.com/watch?v=kPWx_eqk4iE",
@@ -3520,6 +3508,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "ohrVoNRas7o",
+      "title": "Kredi kartı asgari oranları değişti!",
+      "link": "https://www.youtube.com/shorts/ohrVoNRas7o",
+      "pubDate": "2026-12-29T14:45:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ohrVoNRas7o/mqdefault.jpg",
+      "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
+      "channelName": "Kendine Milyoner",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "f-OnwgpnlWE",
       "title": "Toplum hastalanır mı? Beril Esra Atahan anlatıyor #shorts",
