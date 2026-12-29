@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:01:06.275081+00:00",
+  "generatedAt": "2026-12-29T08:31:02.301682+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,7 +11,20 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "Vdo0QKbQ4fE",
+      "title": "Eski Açık - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=Vdo0QKbQ4fE",
+      "pubDate": "2026-12-29T08:31:00.832784+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Vdo0QKbQ4fE/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
     {
       "id": "qiu_4fcu5G8",
@@ -22,6 +35,18 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Ft_ke4ROJ8E",
+      "title": "Organik bitki çayında inovasyon: Doğadan fincana uzanan yolculuk | Aslan Bayram | Netizen",
+      "link": "https://www.youtube.com/watch?v=Ft_ke4ROJ8E",
+      "pubDate": "2026-12-29T07:50:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ft_ke4ROJ8E/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -223,18 +248,6 @@
       "link": "https://www.youtube.com/watch?v=feqh03zy3go",
       "pubDate": "2026-12-28T18:14:22+00:00",
       "thumbnail": "https://i.ytimg.com/vi/feqh03zy3go/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "f4IM7_fSOcw",
-      "title": "2027'de Türkiye'yi ne bekliyor? Ekonomi, erken seçim ve çözüm süreci | 8. Gün",
-      "link": "https://www.youtube.com/watch?v=f4IM7_fSOcw",
-      "pubDate": "2026-12-28T18:00:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/f4IM7_fSOcw/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -3532,6 +3545,18 @@
   ],
   "shorts": [
     {
+      "id": "L0feVtYB8P4",
+      "title": "🤩Cristiano Ronaldo'dan Arda Güler'e Övgüler",
+      "link": "https://www.youtube.com/shorts/L0feVtYB8P4",
+      "pubDate": "2026-12-29T08:22:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/L0feVtYB8P4/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "sewlU_FUWNQ",
       "title": "Arda Güler ödül töreninde takım arkadaşı Kylian Mbappe'ye takıldı...😍😅",
       "link": "https://www.youtube.com/shorts/sewlU_FUWNQ",
@@ -4200,18 +4225,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "yHYPnpQNs8c",
-      "title": "Şansal Büyüka: ''Galatasaray kadrosu kazanmaya alışmış bir kadro.''",
-      "link": "https://www.youtube.com/shorts/yHYPnpQNs8c",
-      "pubDate": "2026-12-27T12:00:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/yHYPnpQNs8c/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -5004,18 +5017,6 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "J_yfEVx7Sls",
-      "title": "“Galatasaray’ın 60-75 dakikaları arasında sürekli yaşadığı bir kriz var!”",
-      "link": "https://www.youtube.com/shorts/J_yfEVx7Sls",
-      "pubDate": "2026-12-20T19:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/J_yfEVx7Sls/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
