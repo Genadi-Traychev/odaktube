@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:01:06.916231+00:00",
+  "generatedAt": "2026-12-29T22:30:59.410998+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -550,18 +550,6 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Xp4vJEM57l0",
-      "title": "ÖZET | Bursaspor - Aliağa Petkimspor | Türkiye Sigorta Basketbol Süper Ligi",
-      "link": "https://www.youtube.com/watch?v=Xp4vJEM57l0",
-      "pubDate": "2026-12-28T19:12:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Xp4vJEM57l0/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3532,6 +3520,42 @@
   ],
   "shorts": [
     {
+      "id": "bVF0WkzI_Gc",
+      "title": "😅 Erling Haaland’ın forması kullanılamayacak halde! #shorts #manchestercity #haaland",
+      "link": "https://www.youtube.com/shorts/bVF0WkzI_Gc",
+      "pubDate": "2026-12-29T22:15:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bVF0WkzI_Gc/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "hM_DiyDqZi4",
+      "title": "Anton Stach'tan Harika Gol #shorts #leedsunited",
+      "link": "https://www.youtube.com/shorts/hM_DiyDqZi4",
+      "pubDate": "2026-12-29T22:04:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hM_DiyDqZi4/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "wC9WIWl8zEo",
+      "title": "2026, you were lovely. Here’s to 2027!",
+      "link": "https://www.youtube.com/shorts/wC9WIWl8zEo",
+      "pubDate": "2026-12-29T21:49:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wC9WIWl8zEo/mqdefault.jpg",
+      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
+      "channelName": "Sofar Sounds",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "AMSLQatpnXw",
       "title": "Bülent Timurlenk: ''Barış Alper satılırsa, Galatasaray olağanüstü seçime gider.''",
       "link": "https://www.youtube.com/shorts/AMSLQatpnXw",
@@ -4008,18 +4032,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Y37xCGnUEHM",
-      "title": "✨ Bursaspor'a tribünden manevi destek... #shorts",
-      "link": "https://www.youtube.com/shorts/Y37xCGnUEHM",
-      "pubDate": "2026-12-28T18:07:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Y37xCGnUEHM/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -5208,18 +5220,6 @@
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "d5230gn78JY",
-      "title": "Some advice from one of our own ❤️",
-      "link": "https://www.youtube.com/shorts/d5230gn78JY",
-      "pubDate": "2026-12-16T20:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/d5230gn78JY/mqdefault.jpg",
-      "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
-      "channelName": "Sofar Sounds",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
