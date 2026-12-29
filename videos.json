@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:01:13.918090+00:00",
+  "generatedAt": "2026-12-29T16:31:17.928782+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -47,21 +47,21 @@
       "category": "Spor",
       "isLive": true,
       "isShort": false
-    },
-    {
-      "id": "Vdo0QKbQ4fE",
-      "title": "Eski Açık - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=Vdo0QKbQ4fE",
-      "pubDate": "2026-12-29T08:31:00.832784+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Vdo0QKbQ4fE/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "pUDvW8v7hxc",
+      "title": "ABD'nin bitmeyen Küba hesabı: Ambargo yetmedi, sıra saldırıya geldi | Hasan Servet Öktem",
+      "link": "https://www.youtube.com/watch?v=pUDvW8v7hxc",
+      "pubDate": "2026-12-29T16:00:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pUDvW8v7hxc/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "7GaIbW5yCDQ",
       "title": "Galena - Panika * Галена - Паника I live 2026",
@@ -82,6 +82,18 @@
       "thumbnail": "https://i.ytimg.com/vi/1FvRwCkSGLA/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "OmPkFYJYAZg",
+      "title": "TRANSFERİ KİLİTLEYEN İSİMLER | Kislyak, Endrick, Orban, Osimhen, Sane, Dursun Özbek, Kemerburgaz",
+      "link": "https://www.youtube.com/watch?v=OmPkFYJYAZg",
+      "pubDate": "2026-12-29T15:55:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/OmPkFYJYAZg/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": false
@@ -291,6 +303,18 @@
       "isShort": false
     },
     {
+      "id": "Vdo0QKbQ4fE",
+      "title": "2026'DA NELER YAŞADIK, TRANSFER ÖNCELİK KİM OLMALI? | Konsey",
+      "link": "https://www.youtube.com/watch?v=Vdo0QKbQ4fE",
+      "pubDate": "2026-12-29T08:10:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Vdo0QKbQ4fE/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "qiu_4fcu5G8",
       "title": "Buyurun Türk futbolunun cenaze namazına!",
       "link": "https://www.youtube.com/watch?v=qiu_4fcu5G8",
@@ -375,18 +399,6 @@
       "isShort": false
     },
     {
-      "id": "CDjU2b3KjI0",
-      "title": "Veysi Aktaş'ın Demirtaş eleştirilerinin açığa çıkardığı Kürt hareketinde temsil sorunu",
-      "link": "https://www.youtube.com/watch?v=CDjU2b3KjI0",
-      "pubDate": "2026-12-29T04:30:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CDjU2b3KjI0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "G-ZbCzyi56k",
       "title": "Veysi Aktaş'ın Demirtaş eleştirilerinin açığa çıkardığı Kürt hareketinde temsil sorunu",
       "link": "https://www.youtube.com/watch?v=G-ZbCzyi56k",
@@ -418,18 +430,6 @@
       "thumbnail": "https://i.ytimg.com/vi/aolukgdY6QA/mqdefault.jpg",
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "brPJIzrMfz0",
-      "title": "ABD Küba'ya saldırdı | 2026'da iz bırakan olaylar | Hafta Başı #CANLI",
-      "link": "https://www.youtube.com/watch?v=brPJIzrMfz0",
-      "pubDate": "2026-12-29T00:12:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/brPJIzrMfz0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1055,18 +1055,6 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "UVwh0U7igH4",
-      "title": "Hadj Moussa Geliyor Mu? Beşiktaş'ın Transfer Gündemi, İlk Yarı Değerlendirmesi | Akaretler",
-      "link": "https://www.youtube.com/watch?v=UVwh0U7igH4",
-      "pubDate": "2026-12-26T11:48:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UVwh0U7igH4/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -2195,18 +2183,6 @@
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "dSlBA64Y9LY",
-      "title": "Aynı Hafta İki Faiz Kararı: Fed Artırıyor, TCMB Bekliyor. Paranın Yönü Ne Olacak?",
-      "link": "https://www.youtube.com/watch?v=dSlBA64Y9LY",
-      "pubDate": "2026-12-08T18:28:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dSlBA64Y9LY/mqdefault.jpg",
-      "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
-      "channelName": "İYİ GELİR",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -3545,6 +3521,66 @@
   ],
   "shorts": [
     {
+      "id": "LpOmEWQMA2Q",
+      "title": "Küba, ABD için gerçekten bir tehdit mi? | Hasan Servet Öktem yanıtlıyor #shorts",
+      "link": "https://www.youtube.com/shorts/LpOmEWQMA2Q",
+      "pubDate": "2026-12-29T16:30:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/LpOmEWQMA2Q/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "hMLuGw-B1mY",
+      "title": "👀 Trabzonspor’un Devre Arasında Yaptığı Transferler Kör Sıralama.",
+      "link": "https://www.youtube.com/shorts/hMLuGw-B1mY",
+      "pubDate": "2026-12-29T16:16:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hMLuGw-B1mY/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "mO_Y04UEYF8",
+      "title": "Şahap Kavcıoğlu'nun ifadesinden bir şey çıkmaz",
+      "link": "https://www.youtube.com/shorts/mO_Y04UEYF8",
+      "pubDate": "2026-12-29T16:16:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/mO_Y04UEYF8/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "0uNL2_iIBnw",
+      "title": "6 Ay Sonra Lazım Olacak, Para Nerede Durmalı?",
+      "link": "https://www.youtube.com/shorts/0uNL2_iIBnw",
+      "pubDate": "2026-12-29T16:01:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0uNL2_iIBnw/mqdefault.jpg",
+      "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
+      "channelName": "İYİ GELİR",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "qp2Vpgu9BNk",
+      "title": "Güdük Bugün Ölecek #shorts #arzufilm #hababamsınıfıuyanıyor #kemalsunal",
+      "link": "https://www.youtube.com/shorts/qp2Vpgu9BNk",
+      "pubDate": "2026-12-29T16:00:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qp2Vpgu9BNk/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "ZNvZX5OPsw8",
       "title": "Cozy winter music for work and focus",
       "link": "https://www.youtube.com/shorts/ZNvZX5OPsw8",
@@ -4193,18 +4229,6 @@
       "isShort": true
     },
     {
-      "id": "8jRNzHqgYws",
-      "title": "Murat Aşık: \"Kalp ile mantık çatışacak burada.\"",
-      "link": "https://www.youtube.com/shorts/8jRNzHqgYws",
-      "pubDate": "2026-12-28T08:41:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8jRNzHqgYws/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "oVD3OHychxE",
       "title": "VAHŞİ ORMAN / WILDWOOD | 8 OCAK'TA SİNEMALARDA!",
       "link": "https://www.youtube.com/shorts/oVD3OHychxE",
@@ -4309,18 +4333,6 @@
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "O6wrHJ2oWMc",
-      "title": "Ben Senin Yavuklun Değilim #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
-      "link": "https://www.youtube.com/shorts/O6wrHJ2oWMc",
-      "pubDate": "2026-12-27T16:00:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/O6wrHJ2oWMc/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -4513,18 +4525,6 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "gZCGNn01gFg",
-      "title": "Afşin Hatipoğlu: Bu iktidarla mücadele için şart",
-      "link": "https://www.youtube.com/shorts/gZCGNn01gFg",
-      "pubDate": "2026-12-26T09:00:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gZCGNn01gFg/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
