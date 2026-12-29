@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:31:17.928782+00:00",
+  "generatedAt": "2026-12-29T17:01:13.393559+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "Ft_ke4ROJ8E",
+      "title": "Organik bitki çayında inovasyon: Doğadan fincana uzanan yolculuk | Aslan Bayram | Netizen",
+      "link": "https://www.youtube.com/watch?v=Ft_ke4ROJ8E",
+      "pubDate": "2026-12-29T17:00:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ft_ke4ROJ8E/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "pUDvW8v7hxc",
       "title": "ABD'nin bitmeyen Küba hesabı: Ambargo yetmedi, sıra saldırıya geldi | Hasan Servet Öktem",
@@ -323,18 +335,6 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Ft_ke4ROJ8E",
-      "title": "Organik bitki çayında inovasyon: Doğadan fincana uzanan yolculuk | Aslan Bayram | Netizen",
-      "link": "https://www.youtube.com/watch?v=Ft_ke4ROJ8E",
-      "pubDate": "2026-12-29T07:50:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ft_ke4ROJ8E/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
