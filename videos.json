@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:01:08.329730+00:00",
+  "generatedAt": "2026-12-29T00:30:59.121583+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "brPJIzrMfz0",
+      "title": "ABD Küba'ya saldırdı | 2026'da iz bırakan olaylar | Hafta Başı #CANLI",
+      "link": "https://www.youtube.com/watch?v=brPJIzrMfz0",
+      "pubDate": "2026-12-29T00:12:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/brPJIzrMfz0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "3P6Djove3P4",
       "title": "\"KULÜBÜ İLE GÖRÜŞMELER BAŞLADI AMA...\" | Hadj Moussa, Thauvin, Politano, Rrahmani, Lobotka",
@@ -215,18 +227,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "_gYubloaCq8",
-      "title": "Fon krizinde peş peşe tahliye: 2026'nın en büyük skandalında neler oluyor? | Konuşmazsak Olmaz",
-      "link": "https://www.youtube.com/watch?v=_gYubloaCq8",
-      "pubDate": "2026-12-28T16:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_gYubloaCq8/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
