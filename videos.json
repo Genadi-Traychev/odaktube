@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:56:53.848674+00:00",
+  "generatedAt": "2026-12-29T18:01:11.263949+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "Wq469ZCEZdY",
+      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
+      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "Vdo0QKbQ4fE",
       "title": "2026'DA NELER YAŞADIK, TRANSFER ÖNCELİK KİM OLMALI? | Konsey",
@@ -5113,18 +5125,6 @@
       "channelId": "UCxgAuX3XZROujMmGphN_scA",
       "channelName": "Mark Tilbury",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "D-2kDSH3q0o",
-      "title": "Tost makinesi, ocakla yarışabilir mi?",
-      "link": "https://www.youtube.com/shorts/D-2kDSH3q0o",
-      "pubDate": "2026-12-19T08:10:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/D-2kDSH3q0o/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
