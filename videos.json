@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:31:04.098336+00:00",
+  "generatedAt": "2026-12-29T16:01:13.918090+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "o0x47BWx7p4",
+      "title": "Daktilo1984 - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=o0x47BWx7p4",
+      "pubDate": "2026-12-29T16:01:12.018277+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/o0x47BWx7p4/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "_3t64MEQl1I",
       "title": "Saha İçi - Canlı Yayın",
@@ -54,11 +66,47 @@
       "id": "7GaIbW5yCDQ",
       "title": "Galena - Panika * Галена - Паника I live 2026",
       "link": "https://www.youtube.com/watch?v=7GaIbW5yCDQ",
-      "pubDate": "2026-12-29T15:06:09+00:00",
+      "pubDate": "2026-12-29T16:00:07+00:00",
       "thumbnail": "https://i.ytimg.com/vi/7GaIbW5yCDQ/mqdefault.jpg",
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "1FvRwCkSGLA",
+      "title": "Denver, Boston, Oklahoma City, Philadelphia, New York, Wemby & Cooper I Amerikan Mutfak #27",
+      "link": "https://www.youtube.com/watch?v=1FvRwCkSGLA",
+      "pubDate": "2026-12-29T16:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1FvRwCkSGLA/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "o7ZsLI8WMWU",
+      "title": "KAT GÖZÜNÜ REKORA DİKTİ! | Alperen Bu Kez Yeterli Olmadı | Lebron & Bronny, Austin Reaves, Celtics",
+      "link": "https://www.youtube.com/watch?v=o7ZsLI8WMWU",
+      "pubDate": "2026-12-29T15:49:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/o7ZsLI8WMWU/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "D-2Fq98mJxg",
+      "title": "Gurbetçiler Akın Akın Türkiye'ye mi Dönüyor?",
+      "link": "https://www.youtube.com/watch?v=D-2Fq98mJxg",
+      "pubDate": "2026-12-29T15:38:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/D-2Fq98mJxg/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -911,18 +959,6 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "zp0AKXri6-4",
-      "title": "Tenisimizin 2026 Karnesi: Zeynep Sönmez, Üç Şampiyonluk ve Geleceğin Yıldızları | 0-40",
-      "link": "https://www.youtube.com/watch?v=zp0AKXri6-4",
-      "pubDate": "2026-12-27T08:00:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/zp0AKXri6-4/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3509,6 +3545,18 @@
   ],
   "shorts": [
     {
+      "id": "ZNvZX5OPsw8",
+      "title": "Cozy winter music for work and focus",
+      "link": "https://www.youtube.com/shorts/ZNvZX5OPsw8",
+      "pubDate": "2026-12-29T16:00:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZNvZX5OPsw8/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "ohrVoNRas7o",
       "title": "Kredi kartı asgari oranları değişti!",
       "link": "https://www.youtube.com/shorts/ohrVoNRas7o",
@@ -4337,18 +4385,6 @@
       "isShort": true
     },
     {
-      "id": "m4T6IVXkvMw",
-      "title": "Zengin Olmanın Sırrını Biliyorsa Neden Kurs Satıyor?",
-      "link": "https://www.youtube.com/shorts/m4T6IVXkvMw",
-      "pubDate": "2026-12-27T12:00:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/m4T6IVXkvMw/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "pLh2G5BtVWo",
       "title": "İlk izlenim için ikinci bir şans alabilir miyim?",
       "link": "https://www.youtube.com/shorts/pLh2G5BtVWo",
@@ -4901,18 +4937,6 @@
       "isShort": true
     },
     {
-      "id": "oViYP_OYcxg",
-      "title": "İlkan Gençgüven: \"Knicks'e artık takas yazmaya başlıyorum.\"",
-      "link": "https://www.youtube.com/shorts/oViYP_OYcxg",
-      "pubDate": "2026-12-22T10:27:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/oViYP_OYcxg/mqdefault.jpg",
-      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
-      "channelName": "NBA Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "RBiNft84X4I",
       "title": "Türchen 22: Die Raunächte | Learn German",
       "link": "https://www.youtube.com/shorts/RBiNft84X4I",
@@ -5081,18 +5105,6 @@
       "isShort": true
     },
     {
-      "id": "pqUHP4fCOOs",
-      "title": "Türkiye'nin Değeri Erdoğan'dan da Muhalefetten de Bağımsız.",
-      "link": "https://www.youtube.com/shorts/pqUHP4fCOOs",
-      "pubDate": "2026-12-19T14:40:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pqUHP4fCOOs/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "e39UTKMlC9Q",
       "title": "Sol parti, Almanya cumhurbaşkanlığı için, Avukat Seda Başay Yıldız'ı aday gösterdi",
       "link": "https://www.youtube.com/shorts/e39UTKMlC9Q",
@@ -5137,18 +5149,6 @@
       "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
       "channelName": "Stüdyo Recap",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "sHUcafvGBj0",
-      "title": "Make progress at your own pace",
-      "link": "https://www.youtube.com/shorts/sHUcafvGBj0",
-      "pubDate": "2026-12-18T14:00:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/sHUcafvGBj0/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
