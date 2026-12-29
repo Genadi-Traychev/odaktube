@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:30:59.121583+00:00",
+  "generatedAt": "2026-12-29T05:01:06.641585+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "CDjU2b3KjI0",
+      "title": "Veysi Aktaş'ın Demirtaş eleştirilerinin açığa çıkardığı Kürt hareketinde temsil sorunu",
+      "link": "https://www.youtube.com/watch?v=CDjU2b3KjI0",
+      "pubDate": "2026-12-29T04:30:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/CDjU2b3KjI0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "P437T1jNc70",
+      "title": "Bahadır Özgür: Kimse yeni Fatma Betül Sayan beklemesin",
+      "link": "https://www.youtube.com/watch?v=P437T1jNc70",
+      "pubDate": "2026-12-29T04:27:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/P437T1jNc70/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "brPJIzrMfz0",
       "title": "ABD Küba'ya saldırdı | 2026'da iz bırakan olaylar | Hafta Başı #CANLI",
@@ -203,18 +227,6 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ncq253Gd6ZE",
-      "title": "ABD Küba'ya saldırdı: Donald Trump açıklama yapıyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=ncq253Gd6ZE",
-      "pubDate": "2026-12-28T16:12:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ncq253Gd6ZE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -4381,18 +4393,6 @@
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "05Lh48Ca3lM",
-      "title": "Fon mağdurlarına kötü haber",
-      "link": "https://www.youtube.com/shorts/05Lh48Ca3lM",
-      "pubDate": "2026-12-25T18:16:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/05Lh48Ca3lM/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
