@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:01:11.263949+00:00",
+  "generatedAt": "2026-12-29T18:31:06.444228+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "MPr_a3Z6scI",
+      "title": "Birinci çözüm süreci neden bitti? Selahattin Demirtaş’ın rolü | Roj Girasun",
+      "link": "https://www.youtube.com/watch?v=MPr_a3Z6scI",
+      "pubDate": "2026-12-29T18:00:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MPr_a3Z6scI/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "j9PLV2j7X-s",
+      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
+      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "Wq469ZCEZdY",
       "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
@@ -418,18 +442,6 @@
       "thumbnail": "https://i.ytimg.com/vi/-UOOIXb52UA/mqdefault.jpg",
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "yuIOePcjfDc",
-      "title": "Ahmet Türk Medyascope'a anlattı: Kemal Kılıçdaroğlu ile neden görüştüm?",
-      "link": "https://www.youtube.com/watch?v=yuIOePcjfDc",
-      "pubDate": "2026-12-29T07:00:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/yuIOePcjfDc/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1103,18 +1115,6 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "gWXBEIqS-7I",
-      "title": "Ekrem İmamoğlu soruyor: \"Çözüm süreci yürüyor mu?\"",
-      "link": "https://www.youtube.com/watch?v=gWXBEIqS-7I",
-      "pubDate": "2026-12-26T09:00:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gWXBEIqS-7I/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3545,6 +3545,30 @@
   ],
   "shorts": [
     {
+      "id": "t7rnL1TYeoQ",
+      "title": "Berlin’de 3.800 Euro mu, İstanbul’da 165 Bin TL mi?",
+      "link": "https://www.youtube.com/shorts/t7rnL1TYeoQ",
+      "pubDate": "2026-12-29T18:15:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/t7rnL1TYeoQ/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "ITsan58qJHA",
+      "title": "Yapısal Çöküş Tahminlerimin Çok Ötesinde! Umudum Azaldı | Atilla Yeşilada",
+      "link": "https://www.youtube.com/shorts/ITsan58qJHA",
+      "pubDate": "2026-12-29T18:05:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ITsan58qJHA/mqdefault.jpg",
+      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
+      "channelName": "Mesele Ekonomi",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "LpOmEWQMA2Q",
       "title": "Küba, ABD için gerçekten bir tehdit mi? | Hasan Servet Öktem yanıtlıyor #shorts",
       "link": "https://www.youtube.com/shorts/LpOmEWQMA2Q",
@@ -4373,18 +4397,6 @@
       "isShort": true
     },
     {
-      "id": "0vs36SyJ8_M",
-      "title": "Enflasyon Düştü, Market Fişi Neden Hâlâ Kabarıyor?",
-      "link": "https://www.youtube.com/shorts/0vs36SyJ8_M",
-      "pubDate": "2026-12-27T15:00:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0vs36SyJ8_M/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "kG3DXn3E3XE",
       "title": "Bazı yaralar ancak tatlı bir şeyle sarılır.",
       "link": "https://www.youtube.com/shorts/kG3DXn3E3XE",
@@ -4753,18 +4765,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "CCC-GM9t5fY",
-      "title": "Fon Vurgununu Unutturmak İçin Emekliye Ek Zam Gelecek Mi? | Erdal Sağlam",
-      "link": "https://www.youtube.com/shorts/CCC-GM9t5fY",
-      "pubDate": "2026-12-23T15:50:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CCC-GM9t5fY/mqdefault.jpg",
-      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
-      "channelName": "Mesele Ekonomi",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
