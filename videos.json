@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:31:06.444228+00:00",
+  "generatedAt": "2026-12-29T19:01:09.484889+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -3545,6 +3545,18 @@
   ],
   "shorts": [
     {
+      "id": "rPP_fXlnqnA",
+      "title": "Selahattin Demirtaş cumhurbaşkanı adayı olur mu? Tuncer Bakırhan Medyascope'a anlattı #shorts",
+      "link": "https://www.youtube.com/shorts/rPP_fXlnqnA",
+      "pubDate": "2026-12-29T18:30:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/rPP_fXlnqnA/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "t7rnL1TYeoQ",
       "title": "Berlin’de 3.800 Euro mu, İstanbul’da 165 Bin TL mi?",
       "link": "https://www.youtube.com/shorts/t7rnL1TYeoQ",
@@ -3829,18 +3841,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "MGQ3TBquchc",
-      "title": "Fon soruşturmasında Takasbank detayı | Nazır Kapusuz anlatıyor #shorts",
-      "link": "https://www.youtube.com/shorts/MGQ3TBquchc",
-      "pubDate": "2026-12-29T10:23:44+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MGQ3TBquchc/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
