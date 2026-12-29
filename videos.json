@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:01:21.064516+00:00",
+  "generatedAt": "2026-12-29T21:31:07.472961+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,30 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "n1_JR_0dTBA",
+      "title": "Siyaset Oscarları 2026 / Prof. Dr. Sinan Alper & İlkan Dalkuç / Biz Ne Yaşıyoruz? #39",
+      "link": "https://www.youtube.com/watch?v=n1_JR_0dTBA",
+      "pubDate": "2026-12-29T21:21:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/n1_JR_0dTBA/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "o0x47BWx7p4",
+      "title": "2026'dan 2027'ye | Çavuşesku'nun Termometresi #336",
+      "link": "https://www.youtube.com/watch?v=o0x47BWx7p4",
+      "pubDate": "2026-12-29T21:03:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/o0x47BWx7p4/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "apspJKVVALs",
       "title": "“FENERBAHÇE REKORU KIRABİLİR” | Fenerbahçe Tarfin 76-72 Panathinaikos, Onuralp, Obradovic, Saras",
@@ -190,18 +214,6 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "o0x47BWx7p4",
-      "title": "2026'dan 2027'ye | Çavuşesku'nun Termometresi #336",
-      "link": "https://www.youtube.com/watch?v=o0x47BWx7p4",
-      "pubDate": "2026-12-29T15:41:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/o0x47BWx7p4/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -598,18 +610,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "n1_JR_0dTBA",
-      "title": "Siyaset Oscarları 2026 / Prof. Dr. Sinan Alper & İlkan Dalkuç / Biz Ne Yaşıyoruz? #39",
-      "link": "https://www.youtube.com/watch?v=n1_JR_0dTBA",
-      "pubDate": "2026-12-28T16:16:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/n1_JR_0dTBA/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
