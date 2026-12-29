@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:01:09.484889+00:00",
+  "generatedAt": "2026-12-29T19:30:58.004582+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "o0x47BWx7p4",
-      "title": "Daktilo1984 - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=o0x47BWx7p4",
-      "pubDate": "2026-12-29T16:01:12.018277+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/o0x47BWx7p4/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "_3t64MEQl1I",
       "title": "Saha İçi - Canlı Yayın",
@@ -88,7 +76,7 @@
     },
     {
       "id": "Vdo0QKbQ4fE",
-      "title": "2026'DA NELER YAŞADIK, TRANSFER ÖNCELİK KİM OLMALI? | Konsey",
+      "title": "KISLYAK DOĞRU PROFİL Mİ, TRANSFERDE ÖNCELİK KİM OLMALI? | Konsey",
       "link": "https://www.youtube.com/watch?v=Vdo0QKbQ4fE",
       "pubDate": "2026-12-29T17:53:38+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Vdo0QKbQ4fE/mqdefault.jpg",
@@ -219,6 +207,18 @@
       "isShort": false
     },
     {
+      "id": "o0x47BWx7p4",
+      "title": "2026'dan 2027'ye | Çavuşesku'nun Termometresi #336",
+      "link": "https://www.youtube.com/watch?v=o0x47BWx7p4",
+      "pubDate": "2026-12-29T15:41:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/o0x47BWx7p4/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "D-2Fq98mJxg",
       "title": "Gurbetçiler Akın Akın Türkiye'ye mi Dönüyor?",
       "link": "https://www.youtube.com/watch?v=D-2Fq98mJxg",
@@ -244,7 +244,7 @@
     },
     {
       "id": "PJywrP2TUGM",
-      "title": "Danıştay Şahap Kavcıoğılu'nun Soruşturma İzni İtirazını Reddetti | Asıl Mesele",
+      "title": "Danıştay Şahap Kavcıoğlu'nun Soruşturma İzni İtirazını Reddetti | Asıl Mesele",
       "link": "https://www.youtube.com/watch?v=PJywrP2TUGM",
       "pubDate": "2026-12-29T14:50:30+00:00",
       "thumbnail": "https://i.ytimg.com/vi/PJywrP2TUGM/mqdefault.jpg",
