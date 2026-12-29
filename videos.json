@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:31:12.382825+00:00",
+  "generatedAt": "2026-12-29T11:01:11.248001+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -62,6 +62,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "RrbzmqpyQlk",
+      "title": "Rising Energy | Bright Chill House Grooves for Morning Focus & Creative Work",
+      "link": "https://www.youtube.com/watch?v=RrbzmqpyQlk",
+      "pubDate": "2026-12-29T11:00:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/RrbzmqpyQlk/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "L0sPnn_XsD4",
+      "title": "25 years Planeta TV * 25 години Планета ТВ I spot za programata 2026",
+      "link": "https://www.youtube.com/watch?v=L0sPnn_XsD4",
+      "pubDate": "2026-12-29T10:36:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/L0sPnn_XsD4/mqdefault.jpg",
+      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
+      "channelName": "PlanetaOfficial",
+      "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "QPbPCmbwcTA",
       "title": "Fon Soygunu Unutturulabilir mi? Gazeteci Erdem Atay neden gözaltında? #VerManşeti",
@@ -1947,18 +1971,6 @@
       "isShort": false
     },
     {
-      "id": "Y1O0pQdaw-4",
-      "title": "Soft Snowfall | Refined Chill House for Deep Work & Coding",
-      "link": "https://www.youtube.com/watch?v=Y1O0pQdaw-4",
-      "pubDate": "2026-12-17T11:00:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Y1O0pQdaw-4/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "HyhPgXHZ9L4",
       "title": "Özel'in Mardin Ziyareti, İmamoğlu'nun Röportajı | 16 Aralık 2026",
       "link": "https://www.youtube.com/watch?v=HyhPgXHZ9L4",
@@ -2423,18 +2435,6 @@
       "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
       "channelName": "Kendine Milyoner",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "lyULAEU3IHY",
-      "title": "Jasmin - Nastapi gazta * Жасмин - Настъпи газта | Official video 2026",
-      "link": "https://www.youtube.com/watch?v=lyULAEU3IHY",
-      "pubDate": "2026-11-20T14:00:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lyULAEU3IHY/mqdefault.jpg",
-      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
-      "channelName": "PlanetaOfficial",
-      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -3557,6 +3557,18 @@
   ],
   "shorts": [
     {
+      "id": "MGQ3TBquchc",
+      "title": "Fon soruşturmasında Takasbank detayı | Nazır Kapusuz anlatıyor #shorts",
+      "link": "https://www.youtube.com/shorts/MGQ3TBquchc",
+      "pubDate": "2026-12-29T10:23:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MGQ3TBquchc/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "E8bof17U-Cw",
       "title": "Sercan Dikme: ''Hadj Moussa Beşiktaş'a gelmeyi kabul etti.''",
       "link": "https://www.youtube.com/shorts/E8bof17U-Cw",
@@ -3697,18 +3709,6 @@
       "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
       "channelName": "Saha İçi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "cJLcBVCbx7A",
-      "title": "Ruşen Çakır: \"Muhammed Salah'ın Noel paylaşımı alkışlanacak bir örnek\" #shorts",
-      "link": "https://www.youtube.com/shorts/cJLcBVCbx7A",
-      "pubDate": "2026-12-28T18:30:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/cJLcBVCbx7A/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
