@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:31:02.301682+00:00",
+  "generatedAt": "2026-12-29T09:01:24.704951+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "rFW2zVC4dKo",
+      "title": "ORTA SAHA KİM OLACAK? Trabzonspor Transfer Gündemi, Van Dijk Gündemi, Ayari, Kovacic | Fırtına",
+      "link": "https://www.youtube.com/watch?v=rFW2zVC4dKo",
+      "pubDate": "2026-12-29T09:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/rFW2zVC4dKo/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "qiu_4fcu5G8",
       "title": "Buyurun Türk futbolunun cenaze namazına!",
@@ -503,18 +515,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "lApKnQqZXK0",
-      "title": "Bence yol yakınken fona para kaptıranlar özür dilesin, kapatalım konuyu!",
-      "link": "https://www.youtube.com/watch?v=lApKnQqZXK0",
-      "pubDate": "2026-12-28T06:33:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lApKnQqZXK0/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1047,18 +1047,6 @@
       "isShort": false
     },
     {
-      "id": "r0-AMI_zhho",
-      "title": "KESİN AYRILIYORLAR! Endrick mi Abraham mı? Galatasaray Transfer Gündemi | Parçalı",
-      "link": "https://www.youtube.com/watch?v=r0-AMI_zhho",
-      "pubDate": "2026-12-25T13:51:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/r0-AMI_zhho/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "ZOQ-LImuUWo",
       "title": "Cold Outside, Calm Inside | Deep Chill Music for Work",
       "link": "https://www.youtube.com/watch?v=ZOQ-LImuUWo",
@@ -1540,7 +1528,7 @@
     },
     {
       "id": "HtDe992sD78",
-      "title": "This is the most out of touch I've ever felt.",
+      "title": "We Need to Talk",
       "link": "https://www.youtube.com/watch?v=HtDe992sD78",
       "pubDate": "2026-12-22T15:42:48+00:00",
       "thumbnail": "https://i.ytimg.com/vi/HtDe992sD78/mqdefault.jpg",
@@ -3545,6 +3533,30 @@
   ],
   "shorts": [
     {
+      "id": "2BqQaiCliIY",
+      "title": "du oder Sie | Teil 18: Deutsch richtig sprechen | Häufige Fehler vermeiden | Learn German",
+      "link": "https://www.youtube.com/shorts/2BqQaiCliIY",
+      "pubDate": "2026-12-29T09:00:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2BqQaiCliIY/mqdefault.jpg",
+      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
+      "channelName": "Learn German",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "lv6uvz7stJE",
+      "title": "Tır dışında başka bir birimle açıklayalım mı fon soygununu?",
+      "link": "https://www.youtube.com/shorts/lv6uvz7stJE",
+      "pubDate": "2026-12-29T08:50:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lv6uvz7stJE/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "L0feVtYB8P4",
       "title": "🤩Cristiano Ronaldo'dan Arda Güler'e Övgüler",
       "link": "https://www.youtube.com/shorts/L0feVtYB8P4",
@@ -5041,18 +5053,6 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "e_EfX6lviM8",
-      "title": "Türchen 20: Die Christmette | Learn German",
-      "link": "https://www.youtube.com/shorts/e_EfX6lviM8",
-      "pubDate": "2026-12-20T09:00:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/e_EfX6lviM8/mqdefault.jpg",
-      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
-      "channelName": "Learn German",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
