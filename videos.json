@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:01:13.393559+00:00",
+  "generatedAt": "2026-12-29T17:31:00.534842+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -51,6 +51,54 @@
   ],
   "videos": [
     {
+      "id": "8v_9FgOWrJg",
+      "title": "MAGAPASA - ХИТОВЕ / 25 ГОДИНИ ПЛАНЕТА ТВ",
+      "link": "https://www.youtube.com/watch?v=8v_9FgOWrJg",
+      "pubDate": "2026-12-29T17:30:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8v_9FgOWrJg/mqdefault.jpg",
+      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
+      "channelName": "PlanetaOfficial",
+      "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "U6PNQ_4OnBw",
+      "title": "Bu Sene Avrupa'da Neler Yaşandı? Yılın Son Yayını... I 29 Aralık 2026",
+      "link": "https://www.youtube.com/watch?v=U6PNQ_4OnBw",
+      "pubDate": "2026-12-29T17:11:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/U6PNQ_4OnBw/mqdefault.jpg",
+      "channelId": "UCMPlontdgRVRzTp47rOef2g",
+      "channelName": "Oktan Erdikmen",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Ig-rYwaqEdE",
+      "title": "Senin İçin Babamı Bile Satarım - Hababam Sınıfı Tatilde",
+      "link": "https://www.youtube.com/watch?v=Ig-rYwaqEdE",
+      "pubDate": "2026-12-29T17:00:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ig-rYwaqEdE/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "lqeGhBuDWyg",
+      "title": "BSL’de Beşiktaş Fuzul’dan 6’da 6! Fenerbahçe Tarfin’den Farklı Galibiyet | Taktik Tahtası #13",
+      "link": "https://www.youtube.com/watch?v=lqeGhBuDWyg",
+      "pubDate": "2026-12-29T17:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lqeGhBuDWyg/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "Ft_ke4ROJ8E",
       "title": "Organik bitki çayında inovasyon: Doğadan fincana uzanan yolculuk | Aslan Bayram | Netizen",
       "link": "https://www.youtube.com/watch?v=Ft_ke4ROJ8E",
@@ -76,7 +124,7 @@
     },
     {
       "id": "7GaIbW5yCDQ",
-      "title": "Galena - Panika * Галена - Паника I live 2026",
+      "title": "Galena - Panika * Галена - Паника I LIVE 2026",
       "link": "https://www.youtube.com/watch?v=7GaIbW5yCDQ",
       "pubDate": "2026-12-29T16:00:07+00:00",
       "thumbnail": "https://i.ytimg.com/vi/7GaIbW5yCDQ/mqdefault.jpg",
@@ -136,7 +184,7 @@
     },
     {
       "id": "WpCRk0kOlBg",
-      "title": "Galin - Parata ako hvana * Галин - Парата ако хвана I live 2026",
+      "title": "Galin - Parata ako hvana * Галин - Парата ако хвана I LIVE 2026",
       "link": "https://www.youtube.com/watch?v=WpCRk0kOlBg",
       "pubDate": "2026-12-29T15:05:20+00:00",
       "thumbnail": "https://i.ytimg.com/vi/WpCRk0kOlBg/mqdefault.jpg",
@@ -783,18 +831,6 @@
       "isShort": false
     },
     {
-      "id": "14iDydXzDwc",
-      "title": "Crystal Palace - Arsenal | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=14iDydXzDwc",
-      "pubDate": "2026-12-27T21:45:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/14iDydXzDwc/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "se0tV39MgY8",
       "title": "Atatürk Ankara'ya Nasıl Geldi: 20 Yumurta, Bir Okka Peynir, 10 Ekmek, Üstü Açık Araba, Ödünç Lastik",
       "link": "https://www.youtube.com/watch?v=se0tV39MgY8",
@@ -827,18 +863,6 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "x6N5AzfYs0M",
-      "title": "En İyi Domates Güzeli Anları (Ayşen Gruda) | Gülmekten Kırıp Geçiren Ayşen Gruda Sahneleri 😂",
-      "link": "https://www.youtube.com/watch?v=x6N5AzfYs0M",
-      "pubDate": "2026-12-27T17:00:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/x6N5AzfYs0M/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -2192,18 +2216,6 @@
       "link": "https://www.youtube.com/watch?v=xA4NtGBYlN8",
       "pubDate": "2026-12-08T14:00:02+00:00",
       "thumbnail": "https://i.ytimg.com/vi/xA4NtGBYlN8/mqdefault.jpg",
-      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
-      "channelName": "PlanetaOfficial",
-      "category": "Diğer",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "RbivpP2gIy8",
-      "title": "Maria & Magdalena - 100 prichini * Мария и Магдалена - 100 причини I Official video 2026",
-      "link": "https://www.youtube.com/watch?v=RbivpP2gIy8",
-      "pubDate": "2026-12-07T14:00:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/RbivpP2gIy8/mqdefault.jpg",
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
@@ -5101,18 +5113,6 @@
       "channelId": "UCxgAuX3XZROujMmGphN_scA",
       "channelName": "Mark Tilbury",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "e39UTKMlC9Q",
-      "title": "Sol parti, Almanya cumhurbaşkanlığı için, Avukat Seda Başay Yıldız'ı aday gösterdi",
-      "link": "https://www.youtube.com/shorts/e39UTKMlC9Q",
-      "pubDate": "2026-12-19T09:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/e39UTKMlC9Q/mqdefault.jpg",
-      "channelId": "UCMPlontdgRVRzTp47rOef2g",
-      "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
