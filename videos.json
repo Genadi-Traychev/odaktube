@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T06:31:22.788061+00:00",
+  "generatedAt": "2026-12-29T07:30:59.107289+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,20 +11,7 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
-    {
-      "id": "n1_JR_0dTBA",
-      "title": "Peki - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=n1_JR_0dTBA",
-      "pubDate": "2026-12-28T18:58:34.109871+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/n1_JR_0dTBA/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    }
-  ],
+  "live": [],
   "videos": [
     {
       "id": "lJor4_t8WP8",
