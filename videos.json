@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T18:31:04.278679+00:00",
+  "generatedAt": "2026-12-30T19:01:09.290533+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "1-znaYWdI5I",
+      "title": "Makasından Sohbetine, Her Yerde Sarı Kırmızı | Taraftar Almanya'da #22",
+      "link": "https://www.youtube.com/watch?v=1-znaYWdI5I",
+      "pubDate": "2026-12-30T18:37:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1-znaYWdI5I/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "H2zqCClMYBU",
       "title": "2027’de dünyayı ne bekliyor? Türkiye küresel güç mücadelesinin neresinde? | Ahu Özyurt anlattı",
@@ -491,18 +503,6 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "apspJKVVALs",
-      "title": "“FENERBAHÇE REKORU KIRABİLİR” | Fenerbahçe Tarfin 76-72 Panathinaikos, Onuralp, Obradovic, Saras",
-      "link": "https://www.youtube.com/watch?v=apspJKVVALs",
-      "pubDate": "2026-12-29T20:56:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/apspJKVVALs/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3473,6 +3473,18 @@
   ],
   "shorts": [
     {
+      "id": "cG8V1mIV70A",
+      "title": "Oğulcan Akçe: ''Boşa atacak mermisi yok.''",
+      "link": "https://www.youtube.com/shorts/cG8V1mIV70A",
+      "pubDate": "2026-12-30T18:44:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/cG8V1mIV70A/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "OTIhtGxTvaU",
       "title": "Yapay Zekâ Gideri %3 Kıstı, Kâr Nasıl %57 Arttı?",
       "link": "https://www.youtube.com/shorts/OTIhtGxTvaU",
@@ -4018,18 +4030,6 @@
       "link": "https://www.youtube.com/shorts/bVF0WkzI_Gc",
       "pubDate": "2026-12-29T22:15:21+00:00",
       "thumbnail": "https://i.ytimg.com/vi/bVF0WkzI_Gc/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "hM_DiyDqZi4",
-      "title": "Anton Stach'tan Harika Gol #shorts #leedsunited",
-      "link": "https://www.youtube.com/shorts/hM_DiyDqZi4",
-      "pubDate": "2026-12-29T22:04:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hM_DiyDqZi4/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
