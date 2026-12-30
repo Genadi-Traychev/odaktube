@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:30:59.962251+00:00",
+  "generatedAt": "2026-12-30T14:01:21.496233+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -47,6 +47,18 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "raxdpF7IHFk",
+      "title": "Galena & Boris Dali - Namerih te * Галена и Борис Дали - Намерих те I Live 2026",
+      "link": "https://www.youtube.com/watch?v=raxdpF7IHFk",
+      "pubDate": "2026-12-30T12:38:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/raxdpF7IHFk/mqdefault.jpg",
+      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
+      "channelName": "PlanetaOfficial",
+      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -483,18 +495,6 @@
       "isShort": false
     },
     {
-      "id": "OmPkFYJYAZg",
-      "title": "TRANSFERİ KİLİTLEYEN İSİMLER | Kislyak, Endrick, Orban, Osimhen, Sane, Dursun Özbek, Kemerburgaz",
-      "link": "https://www.youtube.com/watch?v=OmPkFYJYAZg",
-      "pubDate": "2026-12-29T15:55:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OmPkFYJYAZg/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "o7ZsLI8WMWU",
       "title": "KAT GÖZÜNÜ REKORA DİKTİ! | Alperen Bu Kez Yeterli Olmadı | Lebron & Bronny, Austin Reaves, Celtics",
       "link": "https://www.youtube.com/watch?v=o7ZsLI8WMWU",
@@ -599,18 +599,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "L0sPnn_XsD4",
-      "title": "25 years Planeta TV * 25 години Планета ТВ I spot za programata 2026",
-      "link": "https://www.youtube.com/watch?v=L0sPnn_XsD4",
-      "pubDate": "2026-12-29T10:36:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/L0sPnn_XsD4/mqdefault.jpg",
-      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
-      "channelName": "PlanetaOfficial",
-      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -779,18 +767,6 @@
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "GdbHzNEAYck",
-      "title": "TRANSFER GÜNDEMİ | KAÇ TRANSFER YAPILACAK? KISLYAK, ABRAHAM, ENDRICK | Pires'in Uçağı",
-      "link": "https://www.youtube.com/watch?v=GdbHzNEAYck",
-      "pubDate": "2026-12-28T17:12:41+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GdbHzNEAYck/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3521,6 +3497,42 @@
   ],
   "shorts": [
     {
+      "id": "sytRmccPuzc",
+      "title": "“Bu sezonki psikolojik tarafımız geçen sezondan daha kuvvetli!”",
+      "link": "https://www.youtube.com/shorts/sytRmccPuzc",
+      "pubDate": "2026-12-30T14:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sytRmccPuzc/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "PKmcIC3EIjo",
+      "title": "60'lı Yaşlarda Hayatı Yeniden Yaşıyorsun! #shorts #kuklakabare #dayı",
+      "link": "https://www.youtube.com/shorts/PKmcIC3EIjo",
+      "pubDate": "2026-12-30T14:00:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PKmcIC3EIjo/mqdefault.jpg",
+      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
+      "channelName": "Kukla Kabare",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Jk3gohjrmWA",
+      "title": "Kemerburgaz'da Yaşananlar, Disiplin Sorunu ve Futbolcuların Rahatsızlığı | Bülent Timurlenk",
+      "link": "https://www.youtube.com/shorts/Jk3gohjrmWA",
+      "pubDate": "2026-12-30T13:30:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Jk3gohjrmWA/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "GGeGiU5ZWn0",
       "title": "Veysi Aktaş’ın Demirtaş açıklaması yeni bir gerilim mi yarattı? | Onur Alp Yılmaz yorumluyor #shorts",
       "link": "https://www.youtube.com/shorts/GGeGiU5ZWn0",
@@ -4981,18 +4993,6 @@
       "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
       "channelName": "Laser Engraving 911",
       "category": "Kaynak Teknolojileri",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "egNYF31VmxQ",
-      "title": "Düşmana Bile Verilmez! #shorts #kuklakabare #dayı",
-      "link": "https://www.youtube.com/shorts/egNYF31VmxQ",
-      "pubDate": "2026-12-22T14:00:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/egNYF31VmxQ/mqdefault.jpg",
-      "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
-      "channelName": "Kukla Kabare",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
