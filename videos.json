@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T09:01:08.702150+00:00",
+  "generatedAt": "2026-12-30T09:31:00.799109+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,8 +11,33 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "eCqkIgdd0J0",
+      "title": "Hilmi Hacaloğlu - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=eCqkIgdd0J0",
+      "pubDate": "2026-12-30T09:31:00.640250+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/eCqkIgdd0J0/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
+    {
+      "id": "80GBZbjTrDY",
+      "title": "Benfica - Sporting | 16. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
+      "link": "https://www.youtube.com/watch?v=80GBZbjTrDY",
+      "pubDate": "2026-12-30T09:23:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/80GBZbjTrDY/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "y9UfSMqiqzY",
       "title": "\"ŞAMPİYONLUK HAMLESİ\" | Beşiktaş'nın Transfer Gündemi, Rrahmani Mi? Milenkovic Mi? | Akaretler",
@@ -523,18 +548,6 @@
       "link": "https://www.youtube.com/watch?v=v1N1tnBcmY4",
       "pubDate": "2026-12-29T09:24:52+00:00",
       "thumbnail": "https://i.ytimg.com/vi/v1N1tnBcmY4/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "atvFJW1VmzY",
-      "title": "Porto - Nacional | 16. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
-      "link": "https://www.youtube.com/watch?v=atvFJW1VmzY",
-      "pubDate": "2026-12-29T09:24:49+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/atvFJW1VmzY/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -1342,18 +1355,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "rNCeDP93fQs",
-      "title": "Fon Vurgununun Yüz Kara Günü: Soruşturmada Hangi Ayak Eksik #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=rNCeDP93fQs",
-      "pubDate": "2026-12-24T20:57:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/rNCeDP93fQs/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3556,6 +3557,42 @@
   ],
   "shorts": [
     {
+      "id": "SnP_odSoez0",
+      "title": "Kılıçdaroğlu'nun ilk zaferi",
+      "link": "https://www.youtube.com/shorts/SnP_odSoez0",
+      "pubDate": "2026-12-30T09:12:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SnP_odSoez0/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "_BXMKRVgI34",
+      "title": "Karpuzu dilimle almak mı?",
+      "link": "https://www.youtube.com/shorts/_BXMKRVgI34",
+      "pubDate": "2026-12-30T09:10:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_BXMKRVgI34/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "ci0nvC6nkpo",
+      "title": "Murat Ağırel neden 75 gündür cezaevinde?",
+      "link": "https://www.youtube.com/shorts/ci0nvC6nkpo",
+      "pubDate": "2026-12-30T09:04:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ci0nvC6nkpo/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "V6k867KNLUE",
       "title": "Demirtaş'ın Kılıçdaroğlu Mektubu Gerçek mi? #MirgünCabas #Teyit #Shorts",
       "link": "https://www.youtube.com/shorts/V6k867KNLUE",
@@ -4264,18 +4301,6 @@
       "isShort": true
     },
     {
-      "id": "gwW4XIECvOc",
-      "title": "Eşit, adil ve hızlı yargı dışında gündemimiz yok!",
-      "link": "https://www.youtube.com/shorts/gwW4XIECvOc",
-      "pubDate": "2026-12-28T10:50:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gwW4XIECvOc/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "Z4FsQwKtKlo",
       "title": "ANKARADAKİ BÜTÜN HOCALAR BİR BEN ETMİYOR",
       "link": "https://www.youtube.com/shorts/Z4FsQwKtKlo",
@@ -4283,18 +4308,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Z4FsQwKtKlo/mqdefault.jpg",
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "y5k_Bs3lOm0",
-      "title": "Fona para kaptıranlar ne yapmalı?",
-      "link": "https://www.youtube.com/shorts/y5k_Bs3lOm0",
-      "pubDate": "2026-12-28T09:33:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/y5k_Bs3lOm0/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
@@ -4656,18 +4669,6 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "nh0IThyffK0",
-      "title": "Almanya bizim gibisini bulamaz",
-      "link": "https://www.youtube.com/shorts/nh0IThyffK0",
-      "pubDate": "2026-12-25T06:52:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nh0IThyffK0/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
