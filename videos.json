@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:01:05.659753+00:00",
+  "generatedAt": "2026-12-30T20:31:14.514728+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,66 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-30T20:31:14.513928+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-30T20:31:13.039803+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-30T20:31:12.999663+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-30T20:31:12.396178+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "PBu1WQ-Qvh8",
+      "title": "RetroSynth - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=PBu1WQ-Qvh8",
+      "pubDate": "2026-12-30T20:31:12.247492+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PBu1WQ-Qvh8/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "MJumjKLRrv8",
       "title": "Maçtayız - Canlı Yayın",
@@ -26,6 +86,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "Oe4DT9vxD2M",
+      "title": "Anelia - Hitove * Анелия - Хитове | Live 2026",
+      "link": "https://www.youtube.com/watch?v=Oe4DT9vxD2M",
+      "pubDate": "2026-12-30T20:30:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Oe4DT9vxD2M/mqdefault.jpg",
+      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
+      "channelName": "PlanetaOfficial",
+      "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "C-U0Nnx5DSc",
       "title": "Desi Slava - Hitove * Деси Слава - Хитове | Live 2026",
@@ -327,18 +399,6 @@
       "isShort": false
     },
     {
-      "id": "80GBZbjTrDY",
-      "title": "Benfica - Sporting | 16. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
-      "link": "https://www.youtube.com/watch?v=80GBZbjTrDY",
-      "pubDate": "2026-12-30T09:23:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/80GBZbjTrDY/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "y9UfSMqiqzY",
       "title": "\"ŞAMPİYONLUK HAMLESİ\" | Beşiktaş'nın Transfer Gündemi, Rrahmani Mi? Milenkovic Mi? | Akaretler",
       "link": "https://www.youtube.com/watch?v=y9UfSMqiqzY",
@@ -483,18 +543,6 @@
       "isShort": false
     },
     {
-      "id": "KaKO68Cimrc",
-      "title": "Everton - Manchester City | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=KaKO68Cimrc",
-      "pubDate": "2026-12-29T22:31:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KaKO68Cimrc/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "n1_JR_0dTBA",
       "title": "Siyaset Oscarları 2026 / Prof. Dr. Sinan Alper & İlkan Dalkuç / Biz Ne Yaşıyoruz? #39",
       "link": "https://www.youtube.com/watch?v=n1_JR_0dTBA",
@@ -587,18 +635,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "7GaIbW5yCDQ",
-      "title": "Galena - Panika * Галена - Паника I Live 2026",
-      "link": "https://www.youtube.com/watch?v=7GaIbW5yCDQ",
-      "pubDate": "2026-12-29T16:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/7GaIbW5yCDQ/mqdefault.jpg",
-      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
-      "channelName": "PlanetaOfficial",
-      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -1203,18 +1239,6 @@
       "isShort": false
     },
     {
-      "id": "PBu1WQ-Qvh8",
-      "title": "Synthwave Hangout with FUTURE PAST RADIO - YEAR END ROUND UP - Ep. 108 - 12/26/2026",
-      "link": "https://www.youtube.com/watch?v=PBu1WQ-Qvh8",
-      "pubDate": "2026-12-26T18:45:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PBu1WQ-Qvh8/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "0KVlcbPd9fI",
       "title": "Paranın Kuralları Değişiyor! Yapay Zeka Sizin Yerinize Yatırım Yapacak | Mustafa Kemal Akıllıoğlu",
       "link": "https://www.youtube.com/watch?v=0KVlcbPd9fI",
@@ -1774,18 +1798,6 @@
       "thumbnail": "https://i.ytimg.com/vi/jtf5DWEPobE/mqdefault.jpg",
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "EjHNIYVNKAY",
-      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-21T13:07:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
       "category": "Müzik",
       "isLive": false,
       "isShort": false
@@ -3472,6 +3484,30 @@
     }
   ],
   "shorts": [
+    {
+      "id": "vGvsaHIOhEQ",
+      "title": "👀 Bruno Fernandes, penaltı vuruşundan yararlanamadı #shorts #manchesterunited",
+      "link": "https://www.youtube.com/shorts/vGvsaHIOhEQ",
+      "pubDate": "2026-12-30T20:18:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vGvsaHIOhEQ/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "QX-M5PqchW0",
+      "title": "✨ Bryan Mbeumo, nefis getirdi; Marcus Rashford, sol ayağıyla şık bitirdi #shorts #rashford",
+      "link": "https://www.youtube.com/shorts/QX-M5PqchW0",
+      "pubDate": "2026-12-30T19:46:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QX-M5PqchW0/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "BEK7GTr3gak",
       "title": "Ecem Dinçkal'ın 2027 Kehanetleri | 🥲 Bakalım kaçı tutacak?",
