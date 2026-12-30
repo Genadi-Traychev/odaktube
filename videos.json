@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:01:11.658998+00:00",
+  "generatedAt": "2026-12-30T21:31:03.367258+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "tlG6wqi0_VU",
+      "title": "Emilia - Legenda za lyubovta / Емилия - Легенда за любовта I Live 2026",
+      "link": "https://www.youtube.com/watch?v=tlG6wqi0_VU",
+      "pubDate": "2026-12-30T21:20:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tlG6wqi0_VU/mqdefault.jpg",
+      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
+      "channelName": "PlanetaOfficial",
+      "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "Oe4DT9vxD2M",
       "title": "Anelia - Hitove * Анелия - Хитове | Live 2026",
@@ -375,18 +387,6 @@
       "isShort": false
     },
     {
-      "id": "WfynEywkvvg",
-      "title": "BÜYÜK HAMLE YAPMALI MI? | Fenerbahçe Kadro Mühendisliği, Santrfor Sorunu, Mert Müldür, Asensio",
-      "link": "https://www.youtube.com/watch?v=WfynEywkvvg",
-      "pubDate": "2026-12-30T07:00:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WfynEywkvvg/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "094ERLyK47E",
       "title": "Serra Bucak Medyascope'a anlattı: Diyarbakır çözüm sürecinden ne bekliyor?",
       "link": "https://www.youtube.com/watch?v=094ERLyK47E",
@@ -539,18 +539,6 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "8v_9FgOWrJg",
-      "title": "Magapasa - Hitove * Магапаса - Хитове I Live 2026",
-      "link": "https://www.youtube.com/watch?v=8v_9FgOWrJg",
-      "pubDate": "2026-12-29T17:30:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8v_9FgOWrJg/mqdefault.jpg",
-      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
-      "channelName": "PlanetaOfficial",
-      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -3448,6 +3436,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "D8BpBvFAzhY",
+      "title": "Kimseye acımıyor... 😅 | Arda Güler 😍 Duru Nayman",
+      "link": "https://www.youtube.com/shorts/D8BpBvFAzhY",
+      "pubDate": "2026-12-30T20:54:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/D8BpBvFAzhY/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "Mbm6bKioMzk",
       "title": "😅 David Raya, topu mancınıkla fırlattı #shorts",
