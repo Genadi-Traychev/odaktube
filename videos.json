@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:30:59.256808+00:00",
+  "generatedAt": "2026-12-30T01:01:08.959756+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,30 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "sr9tVazUORg",
+      "title": "2026'dan kalanlar: Fon vurgunu, süreç, butlan | Ruşen Çakır izleyicilerle yorumluyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=sr9tVazUORg",
+      "pubDate": "2026-12-30T00:40:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sr9tVazUORg/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ofzvQx5c9Po",
+      "title": "2026'dan kalanlar: Fon vurgunu, süreç, butlan | İzleyicilerle ortak yayın",
+      "link": "https://www.youtube.com/watch?v=ofzvQx5c9Po",
+      "pubDate": "2026-12-30T00:35:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ofzvQx5c9Po/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "_3t64MEQl1I",
       "title": "KISLYAK GELİYOR MU? Hadji Moussa, Rrahmani, Sörlöth | Galatasaray Transfer Gündemi",
@@ -406,18 +430,6 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ofzvQx5c9Po",
-      "title": "2026'dan kalanlar: Fon vurgunu, süreç, butlan | İzleyicilerle ortak yayın",
-      "link": "https://www.youtube.com/watch?v=ofzvQx5c9Po",
-      "pubDate": "2026-12-29T09:17:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ofzvQx5c9Po/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3792,18 +3804,6 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "peDXhCmVkmQ",
-      "title": "Ruşen Çakır: Demirtaş’a yönelik eleştirilerin Aktaş’ın kişisel görüşü olduğunu düşünmüyorum #shorts",
-      "link": "https://www.youtube.com/shorts/peDXhCmVkmQ",
-      "pubDate": "2026-12-29T12:40:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/peDXhCmVkmQ/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
