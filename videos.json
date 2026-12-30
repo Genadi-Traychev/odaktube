@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T09:31:00.799109+00:00",
+  "generatedAt": "2026-12-30T10:01:13.540740+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,20 +11,7 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
-    {
-      "id": "eCqkIgdd0J0",
-      "title": "Hilmi Hacaloğlu - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=eCqkIgdd0J0",
-      "pubDate": "2026-12-30T09:31:00.640250+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/eCqkIgdd0J0/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    }
-  ],
+  "live": [],
   "videos": [
     {
       "id": "80GBZbjTrDY",
@@ -35,6 +22,18 @@
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "eCqkIgdd0J0",
+      "title": "Şahap Kavcıoğlu için geri sayım: Fon Vurgununda Neredeyiz? S-400 Türkiye'den ayrıldı #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=eCqkIgdd0J0",
+      "pubDate": "2026-12-30T09:16:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/eCqkIgdd0J0/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2235,18 +2234,6 @@
       "isShort": false
     },
     {
-      "id": "xA4NtGBYlN8",
-      "title": "Enna - Dobratа nyama ya * Енна - Добрата няма я | Official video 2026",
-      "link": "https://www.youtube.com/watch?v=xA4NtGBYlN8",
-      "pubDate": "2026-12-08T14:00:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xA4NtGBYlN8/mqdefault.jpg",
-      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
-      "channelName": "PlanetaOfficial",
-      "category": "Diğer",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "a7u6Qrs1NEM",
       "title": "Budget Balearic: Leftfield Slow Jams with Christian d'Or",
       "link": "https://www.youtube.com/watch?v=a7u6Qrs1NEM",
@@ -3557,6 +3544,78 @@
   ],
   "shorts": [
     {
+      "id": "DaHcJM3E4mo",
+      "title": "Mete Aktaş: \"Bir oyuncunun kendini mental olarak hazır tutabilmesi fizikselden daha zor.\"",
+      "link": "https://www.youtube.com/shorts/DaHcJM3E4mo",
+      "pubDate": "2026-12-30T09:51:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DaHcJM3E4mo/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "2WBsYSiPWSc",
+      "title": "Galena - Panika * Галена - Паника I LIVE 2026",
+      "link": "https://www.youtube.com/shorts/2WBsYSiPWSc",
+      "pubDate": "2026-12-30T09:45:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2WBsYSiPWSc/mqdefault.jpg",
+      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
+      "channelName": "PlanetaOfficial",
+      "category": "Diğer",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "XLexi_zT6rQ",
+      "title": "En çok para gönderilen ülke: Türkiye 🇹🇷",
+      "link": "https://www.youtube.com/shorts/XLexi_zT6rQ",
+      "pubDate": "2026-12-30T09:39:54+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XLexi_zT6rQ/mqdefault.jpg",
+      "channelId": "UCMPlontdgRVRzTp47rOef2g",
+      "channelName": "Oktan Erdikmen",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "IGIf5cWjBvo",
+      "title": "Gram Altında %25 Kâr Edip Nasıl Zarar Edersiniz?",
+      "link": "https://www.youtube.com/shorts/IGIf5cWjBvo",
+      "pubDate": "2026-12-30T09:30:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/IGIf5cWjBvo/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "4t15ykY5L4A",
+      "title": "HAKKIMDA TCK 125'ten HAPİS İSTEMİ | DENİZ ZEYREK",
+      "link": "https://www.youtube.com/shorts/4t15ykY5L4A",
+      "pubDate": "2026-12-30T09:27:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4t15ykY5L4A/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "52zQDZXFuRc",
+      "title": "Ekonomik sistemi sorgulamadan suçlu aramak!",
+      "link": "https://www.youtube.com/shorts/52zQDZXFuRc",
+      "pubDate": "2026-12-30T09:25:40+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/52zQDZXFuRc/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "SnP_odSoez0",
       "title": "Kılıçdaroğlu'nun ilk zaferi",
       "link": "https://www.youtube.com/shorts/SnP_odSoez0",
@@ -4049,18 +4108,6 @@
       "isShort": true
     },
     {
-      "id": "sewlU_FUWNQ",
-      "title": "Arda Güler ödül töreninde takım arkadaşı Kylian Mbappe'ye takıldı...😍😅",
-      "link": "https://www.youtube.com/shorts/sewlU_FUWNQ",
-      "pubDate": "2026-12-29T07:21:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/sewlU_FUWNQ/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "WYqU5Y-MuWI",
       "title": "Ülker Basketbol Gençler Ligi’nde genç oyunculara sorduk! 🏀 | #shorts",
       "link": "https://www.youtube.com/shorts/WYqU5Y-MuWI",
@@ -4201,30 +4248,6 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "LdjEnl4vN1I",
-      "title": "Savaş Çıktı, Altın Neden Düştü?",
-      "link": "https://www.youtube.com/shorts/LdjEnl4vN1I",
-      "pubDate": "2026-12-28T15:45:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/LdjEnl4vN1I/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "7n4uTbwqUUw",
-      "title": "Market poşeti bile bize yükseliyor!",
-      "link": "https://www.youtube.com/shorts/7n4uTbwqUUw",
-      "pubDate": "2026-12-28T15:12:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/7n4uTbwqUUw/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4477,18 +4500,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "dmdKkkgENms",
-      "title": "VİCDAN SIZLATAN TAHLİYELER | Deniz Zeyrek",
-      "link": "https://www.youtube.com/shorts/dmdKkkgENms",
-      "pubDate": "2026-12-27T13:12:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dmdKkkgENms/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5113,18 +5124,6 @@
       "channelId": "UC-1rYQKswP8j0KemPv2xWsw",
       "channelName": "BORGES TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "d2JmbA9Z42U",
-      "title": "Yılbaşında 100 gram altın 15.000 €, bugün 11.000 € civarında",
-      "link": "https://www.youtube.com/shorts/d2JmbA9Z42U",
-      "pubDate": "2026-12-20T16:21:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/d2JmbA9Z42U/mqdefault.jpg",
-      "channelId": "UCMPlontdgRVRzTp47rOef2g",
-      "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
