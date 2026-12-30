@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:31:02.249953+00:00",
+  "generatedAt": "2026-12-30T17:01:10.233964+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "YGFkNXip0uQ",
+      "title": "Laser Engraving 911 - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=YGFkNXip0uQ",
+      "pubDate": "2026-12-30T17:01:07.224052+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YGFkNXip0uQ/mqdefault.jpg",
+      "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
+      "channelName": "Laser Engraving 911",
+      "category": "Kaynak Teknolojileri",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "MJumjKLRrv8",
       "title": "Maçtayız - Canlı Yayın",
@@ -51,6 +63,30 @@
   ],
   "videos": [
     {
+      "id": "5r_0ZnMnIdY",
+      "title": "Seni Ağa Kaynanası Yapacağım - Erkek Güzeli Sefil Bilo",
+      "link": "https://www.youtube.com/watch?v=5r_0ZnMnIdY",
+      "pubDate": "2026-12-30T17:00:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5r_0ZnMnIdY/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "2vBzWDX4k7M",
+      "title": "Venezuela’dan sonra Küba: Trump’ın sıradaki hedefi kim? | Dünya Alem",
+      "link": "https://www.youtube.com/watch?v=2vBzWDX4k7M",
+      "pubDate": "2026-12-30T17:00:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2vBzWDX4k7M/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "UHwZK3cQIXM",
       "title": "Ekonomide Büyük Tiyatro! İşin Sonu Nasıl Olacak? | Fon Vurgunu & Kur | Bilge Yılmaz",
       "link": "https://www.youtube.com/watch?v=UHwZK3cQIXM",
@@ -64,7 +100,7 @@
     },
     {
       "id": "otZ9mJFFJ2c",
-      "title": "ANIS HADJ MOUSSA VE AMIR RRAHMANI BEŞİKTAŞ'A NE KATAR? Artıları ve Eksileri | Transfer",
+      "title": "ANIS HADJ MOUSSA VE RRAHMANI BEŞİKTAŞ'A NE KATAR? Artıları ve Eksileri | Transfer",
       "link": "https://www.youtube.com/watch?v=otZ9mJFFJ2c",
       "pubDate": "2026-12-30T16:07:27+00:00",
       "thumbnail": "https://i.ytimg.com/vi/otZ9mJFFJ2c/mqdefault.jpg",
@@ -83,6 +119,18 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "gRpbmCQ-OOM",
+      "title": "NEW RELEASE RADAR #47 | Best Of 2026 - Synthwave, Synthpop, Electronic Music, Indie",
+      "link": "https://www.youtube.com/watch?v=gRpbmCQ-OOM",
+      "pubDate": "2026-12-30T15:49:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gRpbmCQ-OOM/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -190,18 +238,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Cl-lQqzvk8E/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "2vBzWDX4k7M",
-      "title": "Venezuela’dan sonra Küba: Trump’ın sıradaki hedefi kim? | Dünya Alem",
-      "link": "https://www.youtube.com/watch?v=2vBzWDX4k7M",
-      "pubDate": "2026-12-30T11:40:47+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2vBzWDX4k7M/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -440,18 +476,6 @@
       "link": "https://www.youtube.com/watch?v=qNVrnxzLZuI",
       "pubDate": "2026-12-29T21:54:20+00:00",
       "thumbnail": "https://i.ytimg.com/vi/qNVrnxzLZuI/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Ws4uYdDMM3c",
-      "title": "Tottenham - Brighton | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=Ws4uYdDMM3c",
-      "pubDate": "2026-12-29T21:52:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ws4uYdDMM3c/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -851,18 +875,6 @@
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "KvkRIEjBFvU",
-      "title": "Güzeller Güzeli Nişanlım Burada - Yalancı Yarim",
-      "link": "https://www.youtube.com/watch?v=KvkRIEjBFvU",
-      "pubDate": "2026-12-28T17:00:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KvkRIEjBFvU/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
@@ -1859,18 +1871,6 @@
       "channelId": "UC8TZwtZ17WKFJSmwTZQpBTA",
       "channelName": "MAJ",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "NpCRb5BpPwg",
-      "title": "Synthwave Hangout with VHS DREAMS - Ep. 107 - 12/19/2026 - Memory Design and Woren",
-      "link": "https://www.youtube.com/watch?v=NpCRb5BpPwg",
-      "pubDate": "2026-12-20T06:26:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NpCRb5BpPwg/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3485,6 +3485,42 @@
   ],
   "shorts": [
     {
+      "id": "sKb-JAij2FQ",
+      "title": "🤯 İngilizlerin Davinson Şaşkınlığı! #işbirliği",
+      "link": "https://www.youtube.com/shorts/sKb-JAij2FQ",
+      "pubDate": "2026-12-30T17:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sKb-JAij2FQ/mqdefault.jpg",
+      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
+      "channelName": "Saha İçi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "8xHZV2eFdHk",
+      "title": "🫡 Tugay Kerimoğlu’nun Vedası.",
+      "link": "https://www.youtube.com/shorts/8xHZV2eFdHk",
+      "pubDate": "2026-12-30T16:52:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8xHZV2eFdHk/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Smn6cR7sikw",
+      "title": "Matteo Guendouzi: \"Sezonun geri kalanına kupayla başlayacak olmak faydalı olacaktır\" #shorts",
+      "link": "https://www.youtube.com/shorts/Smn6cR7sikw",
+      "pubDate": "2026-12-30T16:45:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Smn6cR7sikw/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "0JPKjNEc8o8",
       "title": "ŞAHAĞ KAVCIOĞLU’NA NE OLUR? | Deniz Zeyrek",
       "link": "https://www.youtube.com/shorts/0JPKjNEc8o8",
@@ -4349,18 +4385,6 @@
       "isShort": true
     },
     {
-      "id": "UuOsRJFnRds",
-      "title": "🎙️ “Beşiktaş’ın Camia Olarak Kendini Hatırlaması Lazım.”",
-      "link": "https://www.youtube.com/shorts/UuOsRJFnRds",
-      "pubDate": "2026-12-28T18:00:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UuOsRJFnRds/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "Dy_ZcIbh2KI",
       "title": "Kuyucaklı Yusuf'ta Eşraf, Güç ve Adalet",
       "link": "https://www.youtube.com/shorts/Dy_ZcIbh2KI",
@@ -4765,18 +4789,6 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "7IZTXvuvCe0",
-      "title": "🧠 Galatasaray’ın Kullanamadığı Değer! #işbirliği",
-      "link": "https://www.youtube.com/shorts/7IZTXvuvCe0",
-      "pubDate": "2026-12-24T19:00:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/7IZTXvuvCe0/mqdefault.jpg",
-      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
-      "channelName": "Saha İçi",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -5569,18 +5581,6 @@
       "channelId": "UCPKVNqfbunZCkbvjBgf6CdA",
       "channelName": "GeoGlobeTales",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "NuuEI7khAMQ",
-      "title": "Is the xTool X1 the ULTIMATE engraving laser!?",
-      "link": "https://www.youtube.com/shorts/NuuEI7khAMQ",
-      "pubDate": "2026-11-07T16:22:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NuuEI7khAMQ/mqdefault.jpg",
-      "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
-      "channelName": "Laser Engraving 911",
-      "category": "Kaynak Teknolojileri",
       "isLive": false,
       "isShort": true
     },
