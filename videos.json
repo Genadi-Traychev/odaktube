@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T10:30:57.921196+00:00",
+  "generatedAt": "2026-12-30T11:01:14.645065+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "LX89d8pOdrY",
+      "title": "Peaceful Hours | Gentle Chill House Grooves for Unhurried Focus & Coding",
+      "link": "https://www.youtube.com/watch?v=LX89d8pOdrY",
+      "pubDate": "2026-12-30T11:00:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/LX89d8pOdrY/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "eCqkIgdd0J0",
       "title": "Şahap Kavcıoğlu için geri sayım: Fon Vurgununda Neredeyiz? S-400 Türkiye'den ayrıldı #VerManşeti",
@@ -278,18 +290,6 @@
       "isShort": false
     },
     {
-      "id": "Wq469ZCEZdY",
-      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
-      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "j9PLV2j7X-s",
       "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
       "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
@@ -298,6 +298,18 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Wq469ZCEZdY",
+      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
+      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1982,18 +1994,6 @@
       "isShort": false
     },
     {
-      "id": "b5zsW7ikvtQ",
-      "title": "Slow Morning | Refined Chill House Grooves for Focus, Coding & Flow",
-      "link": "https://www.youtube.com/watch?v=b5zsW7ikvtQ",
-      "pubDate": "2026-12-18T11:00:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/b5zsW7ikvtQ/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "8LgJb3YOlfM",
       "title": "Türkiye resmen Avrupa şemsiyesi dışına mı itiliyor?",
       "link": "https://www.youtube.com/watch?v=8LgJb3YOlfM",
@@ -3544,6 +3544,18 @@
   ],
   "shorts": [
     {
+      "id": "R-_UJTl2KQE",
+      "title": "Mert Balkan: \"Çok rayında gidiyor her şey.\"",
+      "link": "https://www.youtube.com/shorts/R-_UJTl2KQE",
+      "pubDate": "2026-12-30T10:45:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/R-_UJTl2KQE/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "n1NudRn8oRg",
       "title": "Hasan Servet Öktem: \"Küba için Meksika ve Brezilya devreye girmeli\" #shorts",
       "link": "https://www.youtube.com/shorts/n1NudRn8oRg",
@@ -4092,18 +4104,6 @@
       "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
       "channelName": "Ünsal Ünlü",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "L0feVtYB8P4",
-      "title": "🤩Cristiano Ronaldo'dan Arda Güler'e Övgüler",
-      "link": "https://www.youtube.com/shorts/L0feVtYB8P4",
-      "pubDate": "2026-12-29T08:22:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/L0feVtYB8P4/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
