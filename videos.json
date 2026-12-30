@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T07:30:59.928589+00:00",
+  "generatedAt": "2026-12-30T08:01:27.492715+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,8 +11,153 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-30T08:01:27.488702+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-30T08:01:26.217957+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-30T08:01:25.887782+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-30T08:01:25.606938+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
+    {
+      "id": "qKm8MLh9UWs",
+      "title": "30 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
+      "link": "https://www.youtube.com/watch?v=qKm8MLh9UWs",
+      "pubDate": "2026-12-30T07:35:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qKm8MLh9UWs/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "dHvGCnAl0mU",
+      "title": "Gram Altını 8.000 TL’den Alan 2027’de Zararını Çıkarır mı?",
+      "link": "https://www.youtube.com/watch?v=dHvGCnAl0mU",
+      "pubDate": "2026-12-30T07:07:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dHvGCnAl0mU/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "WfynEywkvvg",
+      "title": "BÜYÜK HAMLE YAPMALI MI ? | Fenerbahçe Kadro Mühendisliği, Santrfor Sorunu, Mert Müldür, Asensio",
+      "link": "https://www.youtube.com/watch?v=WfynEywkvvg",
+      "pubDate": "2026-12-30T07:00:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WfynEywkvvg/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "094ERLyK47E",
+      "title": "Serra Bucak Medyascope'a anlattı: Diyarbakır çözüm sürecinden ne bekliyor?",
+      "link": "https://www.youtube.com/watch?v=094ERLyK47E",
+      "pubDate": "2026-12-30T07:00:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/094ERLyK47E/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "YMagjwoStAU",
+      "title": "2026'yı bitirsek mi bitirmesek mi?",
+      "link": "https://www.youtube.com/watch?v=YMagjwoStAU",
+      "pubDate": "2026-12-30T06:35:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YMagjwoStAU/mqdefault.jpg",
+      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
+      "channelName": "Ünsal Ünlü",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "18XjNPsWU9E",
+      "title": "Gümüş 40 Doların Altına Doğru 46 Yılın Fırsatı, ABD  Ölüm Haçını Kırdı, Dünya Faizi Verimsize Akar",
+      "link": "https://www.youtube.com/watch?v=18XjNPsWU9E",
+      "pubDate": "2026-12-30T05:59:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/18XjNPsWU9E/mqdefault.jpg",
+      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
+      "channelName": "Cihat E. Çiçek",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "FcYoU6t3548",
+      "title": "Ve nihayet Öcalan'ın statüsü sorunu aşılmışa benziyor | Ruşen Çakır yorumluyor",
+      "link": "https://www.youtube.com/watch?v=FcYoU6t3548",
+      "pubDate": "2026-12-30T04:30:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/FcYoU6t3548/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "pIrHgldY_8w",
+      "title": "Ve nihayet Öcalan'ın statüsü sorunu aşılmışa benziyor",
+      "link": "https://www.youtube.com/watch?v=pIrHgldY_8w",
+      "pubDate": "2026-12-30T04:30:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pIrHgldY_8w/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "fcZPsSx-oCM",
       "title": "Danıştay Kavcıoğlu için soruşturma vizesi verdi. Soruşturmada 9 kurumla ilgili 7 iddia| Deniz Zeyrek",
@@ -146,18 +291,6 @@
       "isShort": false
     },
     {
-      "id": "Wq469ZCEZdY",
-      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
-      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "j9PLV2j7X-s",
       "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
       "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
@@ -166,6 +299,18 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Wq469ZCEZdY",
+      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
+      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -235,18 +380,6 @@
       "link": "https://www.youtube.com/watch?v=Ft_ke4ROJ8E",
       "pubDate": "2026-12-29T17:00:09+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Ft_ke4ROJ8E/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "pUDvW8v7hxc",
-      "title": "ABD'nin bitmeyen Küba hesabı: Ambargo yetmedi, sıra saldırıya geldi | Hasan Servet Öktem",
-      "link": "https://www.youtube.com/watch?v=pUDvW8v7hxc",
-      "pubDate": "2026-12-29T16:00:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pUDvW8v7hxc/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -566,18 +699,6 @@
       "isShort": false
     },
     {
-      "id": "3P6Djove3P4",
-      "title": "\"KULÜBÜ İLE GÖRÜŞMELER BAŞLADI AMA...\" | Hadj Moussa, Thauvin, Politano, Rrahmani, Lobotka",
-      "link": "https://www.youtube.com/watch?v=3P6Djove3P4",
-      "pubDate": "2026-12-28T19:28:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3P6Djove3P4/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "D2ssdz10K4k",
       "title": "Almanya’da Facia! Ölü Sayısı Artıyor... I 28 Aralık 2026",
       "link": "https://www.youtube.com/watch?v=D2ssdz10K4k",
@@ -802,30 +923,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "qkHt6xpzaFg",
-      "title": "28 Aralık 2026, gazetelerin yazdıkları- yazAmadıkları...",
-      "link": "https://www.youtube.com/watch?v=qkHt6xpzaFg",
-      "pubDate": "2026-12-28T07:45:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qkHt6xpzaFg/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "An3CM8CHP5M",
-      "title": "Dolar 70 TL Olursa Gram Altın 10 Bin TL’yi Geçer mi? | 2027",
-      "link": "https://www.youtube.com/watch?v=An3CM8CHP5M",
-      "pubDate": "2026-12-28T06:59:44+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/An3CM8CHP5M/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -1090,18 +1187,6 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Dk2Zl0EKDB4",
-      "title": "\"Mutabakat içinde rekabet\" nedir, ne değidir? | Seren Selvin Korkmaz anlatıyor",
-      "link": "https://www.youtube.com/watch?v=Dk2Zl0EKDB4",
-      "pubDate": "2026-12-26T12:00:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Dk2Zl0EKDB4/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1718,30 +1803,6 @@
       "isShort": false
     },
     {
-      "id": "AY1xaYdGo-Y",
-      "title": "Ons Altının En Büyük Rakibi Amerikan Dolarıdır, Siber Kriz Yaılıyor Noel Tatilleri İptal Oldu",
-      "link": "https://www.youtube.com/watch?v=AY1xaYdGo-Y",
-      "pubDate": "2026-12-22T05:18:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/AY1xaYdGo-Y/mqdefault.jpg",
-      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
-      "channelName": "Cihat E. Çiçek",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Bmu7iFXcXy8",
-      "title": "Trabzonspor enerjisini kaybetmiş.",
-      "link": "https://www.youtube.com/watch?v=Bmu7iFXcXy8",
-      "pubDate": "2026-12-21T20:06:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Bmu7iFXcXy8/mqdefault.jpg",
-      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
-      "channelName": "Mert Aydın Spor TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "ZcP2o0VQURY",
       "title": "Almanya'da Bıçaklı Saldırı! İki Öğrenci ve Bir Veli Bıçakla Yaralandı... I 21 Aralık 2026",
       "link": "https://www.youtube.com/watch?v=ZcP2o0VQURY",
@@ -1773,18 +1834,6 @@
       "thumbnail": "https://i.ytimg.com/vi/jtf5DWEPobE/mqdefault.jpg",
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "EjHNIYVNKAY",
-      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-21T13:07:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
       "category": "Müzik",
       "isLive": false,
       "isShort": false
@@ -3544,6 +3593,42 @@
   ],
   "shorts": [
     {
+      "id": "KPjwHi6gFhg",
+      "title": "Futbolumuzda her şey çok normal! #shorts",
+      "link": "https://www.youtube.com/shorts/KPjwHi6gFhg",
+      "pubDate": "2026-12-30T08:00:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KPjwHi6gFhg/mqdefault.jpg",
+      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
+      "channelName": "Mert Aydın Spor TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "5-vMGPH_uDs",
+      "title": "Doktorlar Gitmekten Vaz mı Geçti?",
+      "link": "https://www.youtube.com/shorts/5-vMGPH_uDs",
+      "pubDate": "2026-12-30T04:30:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5-vMGPH_uDs/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "MXbbxoqTmj0",
+      "title": "Muhammed Yarız, Hulusi Akar'ın çantacısı mı?",
+      "link": "https://www.youtube.com/shorts/MXbbxoqTmj0",
+      "pubDate": "2026-12-30T03:22:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MXbbxoqTmj0/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "Ggwz5rr84IQ",
       "title": "What songs are you bringing into the New Year?!?",
       "link": "https://www.youtube.com/shorts/Ggwz5rr84IQ",
@@ -3744,18 +3829,6 @@
       "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
       "channelName": "Kendine Milyoner",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "f-OnwgpnlWE",
-      "title": "Toplum hastalanır mı? Beril Esra Atahan anlatıyor #shorts",
-      "link": "https://www.youtube.com/shorts/f-OnwgpnlWE",
-      "pubDate": "2026-12-29T14:30:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/f-OnwgpnlWE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4252,18 +4325,6 @@
       "isShort": true
     },
     {
-      "id": "uawgLFdGXQU",
-      "title": "10 Gram Altın Maaşınızdaki Kaybı Karşılar mı?",
-      "link": "https://www.youtube.com/shorts/uawgLFdGXQU",
-      "pubDate": "2026-12-28T09:15:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uawgLFdGXQU/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "1sMY1UIvMPQ",
       "title": "den, dann oder denn | Teil 17: Kennst du diese deutschen Grammatikfehler? | Learn German",
       "link": "https://www.youtube.com/shorts/1sMY1UIvMPQ",
@@ -4296,18 +4357,6 @@
       "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
       "channelName": "Başka Sinema",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "GOBWfvncPEk",
-      "title": "Fon soygununu kim yaptı o zaman?",
-      "link": "https://www.youtube.com/shorts/GOBWfvncPEk",
-      "pubDate": "2026-12-28T08:42:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GOBWfvncPEk/mqdefault.jpg",
-      "channelId": "UCzJMy0X4vYivbZHkNccpPhQ",
-      "channelName": "Ünsal Ünlü",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4536,18 +4585,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "DbZUhDWU52g",
-      "title": "Odaya kapatıp hepsini darbetmiş",
-      "link": "https://www.youtube.com/shorts/DbZUhDWU52g",
-      "pubDate": "2026-12-26T14:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DbZUhDWU52g/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
