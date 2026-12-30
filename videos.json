@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:31:07.828021+00:00",
+  "generatedAt": "2026-12-30T16:01:08.222928+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "_q0Q8m6WGPw",
+      "title": "Daktilo1984 - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=_q0Q8m6WGPw",
+      "pubDate": "2026-12-30T16:01:06.808910+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_q0Q8m6WGPw/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "BdqfKBvfFZI",
       "title": "Stüdyo Recap - Canlı Yayın",
@@ -26,6 +38,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "QDzG5TTYnP8",
+      "title": "Süper Lig Raporu, PPDA Verileri, Ronaldo'nun Arda Övgüsü, Kenan & PSG, Ediz Gürel | Oyna Devam #18",
+      "link": "https://www.youtube.com/watch?v=QDzG5TTYnP8",
+      "pubDate": "2026-12-30T15:59:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QDzG5TTYnP8/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "wgZrSfQXv_4",
+      "title": "Bursaspor Teknik Direktörü Mustafa Er Özel Röportajı",
+      "link": "https://www.youtube.com/watch?v=wgZrSfQXv_4",
+      "pubDate": "2026-12-30T15:41:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wgZrSfQXv_4/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "jpOPNpOWzN8",
       "title": "2027 Beklentilerimiz | Mınçıka Yılbaşı Özel | Konuk: Erman Yaşar",
@@ -423,18 +459,6 @@
       "isShort": false
     },
     {
-      "id": "j9PLV2j7X-s",
-      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
-      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Wq469ZCEZdY",
       "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
       "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
@@ -443,6 +467,18 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "j9PLV2j7X-s",
+      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
+      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -491,18 +527,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "lqeGhBuDWyg",
-      "title": "BSL’de Beşiktaş Fuzul’dan 6’da 6! Fenerbahçe Tarfin’den Farklı Galibiyet | Taktik Tahtası #13",
-      "link": "https://www.youtube.com/watch?v=lqeGhBuDWyg",
-      "pubDate": "2026-12-29T17:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lqeGhBuDWyg/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1019,18 +1043,6 @@
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "IrtP3z7kB2U",
-      "title": "Atom Sunar: Londra Merkez’e Veda | S3B4",
-      "link": "https://www.youtube.com/watch?v=IrtP3z7kB2U",
-      "pubDate": "2026-12-27T19:13:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/IrtP3z7kB2U/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1635,18 +1647,6 @@
       "isShort": false
     },
     {
-      "id": "nhml2xKmbvs",
-      "title": "Maltepe için Fenerbahçe’ye Eflak ve Boğdan da verilsin!",
-      "link": "https://www.youtube.com/watch?v=nhml2xKmbvs",
-      "pubDate": "2026-12-22T21:08:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nhml2xKmbvs/mqdefault.jpg",
-      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
-      "channelName": "Mert Aydın Spor TV",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "S4VGZTXSUKs",
       "title": "MİT Raporu Casusluk Davasını Nasıl Etkileyecek? | Şunu Bana Bir Anlat: Selin Nakıpoğlu",
       "link": "https://www.youtube.com/watch?v=S4VGZTXSUKs",
@@ -2110,18 +2110,6 @@
       "thumbnail": "https://i.ytimg.com/vi/8XAN_LmliG0/mqdefault.jpg",
       "channelId": "UCxgAuX3XZROujMmGphN_scA",
       "channelName": "Mark Tilbury",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "afqtIt0vsKA",
-      "title": "Tematik Fonlar:Yapay Zekâ ve Robotik Fonlarına Nasıl Bakmalı?",
-      "link": "https://www.youtube.com/watch?v=afqtIt0vsKA",
-      "pubDate": "2026-12-11T16:02:40+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/afqtIt0vsKA/mqdefault.jpg",
-      "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
-      "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
@@ -3509,6 +3497,54 @@
   ],
   "shorts": [
     {
+      "id": "XaKKecm3sJA",
+      "title": "3 Yıl Hiç Dokunmadı, Portföyünün %42'si Altın Oldu",
+      "link": "https://www.youtube.com/shorts/XaKKecm3sJA",
+      "pubDate": "2026-12-30T16:00:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XaKKecm3sJA/mqdefault.jpg",
+      "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
+      "channelName": "İYİ GELİR",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "XsJjiwBnCcg",
+      "title": "2 Ölü Olur #shorts #arzufilm #hababamsınıfıuyanıyor #kemalsunal",
+      "link": "https://www.youtube.com/shorts/XsJjiwBnCcg",
+      "pubDate": "2026-12-30T16:00:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XsJjiwBnCcg/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Ygr5ilgEkTA",
+      "title": "Kart Borcu Varken Altın Tutulur mu?",
+      "link": "https://www.youtube.com/shorts/Ygr5ilgEkTA",
+      "pubDate": "2026-12-30T16:00:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ygr5ilgEkTA/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "ljlmUYqQE-0",
+      "title": "Bizde her şey Allah’a emanet! #shorts",
+      "link": "https://www.youtube.com/shorts/ljlmUYqQE-0",
+      "pubDate": "2026-12-30T16:00:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ljlmUYqQE-0/mqdefault.jpg",
+      "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
+      "channelName": "Mert Aydın Spor TV",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "tt-2PnnSwVY",
       "title": "Nazır Kapusuz: \"Türkiye'deki gibi yasal bir soygun hiç yaşanmadı\" #shorts",
       "link": "https://www.youtube.com/shorts/tt-2PnnSwVY",
@@ -4313,18 +4349,6 @@
       "isShort": true
     },
     {
-      "id": "jrOjQDRgwG0",
-      "title": "Fonunuz Neden 10 Puan Fazla Kazandırdı?",
-      "link": "https://www.youtube.com/shorts/jrOjQDRgwG0",
-      "pubDate": "2026-12-28T18:30:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jrOjQDRgwG0/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "UuOsRJFnRds",
       "title": "🎙️ “Beşiktaş’ın Camia Olarak Kendini Hatırlaması Lazım.”",
       "link": "https://www.youtube.com/shorts/UuOsRJFnRds",
@@ -4369,18 +4393,6 @@
       "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
       "channelName": "Laser Engraving 911",
       "category": "Kaynak Teknolojileri",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "mVw5nSXdaVo",
-      "title": "Bu Hangi Hayvanın Ürünü #shorts #arzufilm #hababamsınıfıuyanıyor #kemalsunal",
-      "link": "https://www.youtube.com/shorts/mVw5nSXdaVo",
-      "pubDate": "2026-12-28T16:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mVw5nSXdaVo/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
