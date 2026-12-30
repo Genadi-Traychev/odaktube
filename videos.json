@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:01:08.222928+00:00",
+  "generatedAt": "2026-12-30T16:31:02.249953+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "MJumjKLRrv8",
+      "title": "Maçtayız - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=MJumjKLRrv8",
+      "pubDate": "2026-12-30T16:30:59.985519+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MJumjKLRrv8/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "_q0Q8m6WGPw",
       "title": "Daktilo1984 - Canlı Yayın",
@@ -38,6 +50,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "UHwZK3cQIXM",
+      "title": "Ekonomide Büyük Tiyatro! İşin Sonu Nasıl Olacak? | Fon Vurgunu & Kur | Bilge Yılmaz",
+      "link": "https://www.youtube.com/watch?v=UHwZK3cQIXM",
+      "pubDate": "2026-12-30T16:09:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UHwZK3cQIXM/mqdefault.jpg",
+      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
+      "channelName": "Mesele Ekonomi",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "otZ9mJFFJ2c",
+      "title": "ANIS HADJ MOUSSA VE AMIR RRAHMANI BEŞİKTAŞ'A NE KATAR? Artıları ve Eksileri | Transfer",
+      "link": "https://www.youtube.com/watch?v=otZ9mJFFJ2c",
+      "pubDate": "2026-12-30T16:07:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/otZ9mJFFJ2c/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "QDzG5TTYnP8",
       "title": "Süper Lig Raporu, PPDA Verileri, Ronaldo'nun Arda Övgüsü, Kenan & PSG, Ediz Gürel | Oyna Devam #18",
@@ -76,7 +112,7 @@
     },
     {
       "id": "uWExwGhUz9g",
-      "title": "Kılıçdaroğlu Erdoğan'ın Adaylığını Desteklemeye mi Hazırlanıyor? | Asıl Mesele | nan Demirel",
+      "title": "Kılıçdaroğlu Erdoğan'ın Adaylığını Desteklemeye mi Hazırlanıyor? | Asıl Mesele | İnan Demirel",
       "link": "https://www.youtube.com/watch?v=uWExwGhUz9g",
       "pubDate": "2026-12-30T14:56:47+00:00",
       "thumbnail": "https://i.ytimg.com/vi/uWExwGhUz9g/mqdefault.jpg",
@@ -975,18 +1011,6 @@
       "isShort": false
     },
     {
-      "id": "qytTEzByU9Y",
-      "title": "Can Uzun Gündemi | Devre Arası Transfer, Kislyak, Hadj Moussa & Rrahmani, Biri Bizi Gözetliyor",
-      "link": "https://www.youtube.com/watch?v=qytTEzByU9Y",
-      "pubDate": "2026-12-28T09:24:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qytTEzByU9Y/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "b8efJPLyItg",
       "title": "Usta | Tarih Duyurusu | Netflix",
       "link": "https://www.youtube.com/watch?v=b8efJPLyItg",
@@ -1079,18 +1103,6 @@
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "qIaivwAPRA4",
-      "title": "İLK YARININ MVP’Sİ KİM? | İlk 11'ler, En İyi Teknik Direktör? Kocaelispor, Orban, Passaparola",
-      "link": "https://www.youtube.com/watch?v=qIaivwAPRA4",
-      "pubDate": "2026-12-27T12:32:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qIaivwAPRA4/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1467,18 +1479,6 @@
       "isShort": false
     },
     {
-      "id": "4rEtm99BOus",
-      "title": "Türkiye İçin Karar Ve Seferberlik Zamanı! & Tedrici Aşınma: Kriz Yok, Peki Ne Var? | Evren Balta",
-      "link": "https://www.youtube.com/watch?v=4rEtm99BOus",
-      "pubDate": "2026-12-24T12:23:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4rEtm99BOus/mqdefault.jpg",
-      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
-      "channelName": "Mesele Ekonomi",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "4uBItVs7AGs",
       "title": "Wacky Submission Wednesdays with Dan | Electronic Music Submissions | RetroSynth Radio 12/23/2026",
       "link": "https://www.youtube.com/watch?v=4uBItVs7AGs",
@@ -1499,18 +1499,6 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "62qBWe_8PG0",
-      "title": "Made in Europe ve Türk Sanayisi | Çiğdem Nas, Can Selçuki | Özel Yayın",
-      "link": "https://www.youtube.com/watch?v=62qBWe_8PG0",
-      "pubDate": "2026-12-24T07:07:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/62qBWe_8PG0/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3497,6 +3485,18 @@
   ],
   "shorts": [
     {
+      "id": "0JPKjNEc8o8",
+      "title": "ŞAHAĞ KAVCIOĞLU’NA NE OLUR? | Deniz Zeyrek",
+      "link": "https://www.youtube.com/shorts/0JPKjNEc8o8",
+      "pubDate": "2026-12-30T16:20:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0JPKjNEc8o8/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "XaKKecm3sJA",
       "title": "3 Yıl Hiç Dokunmadı, Portföyünün %42'si Altın Oldu",
       "link": "https://www.youtube.com/shorts/XaKKecm3sJA",
@@ -4572,18 +4572,6 @@
       "thumbnail": "https://i.ytimg.com/vi/GH_W2XJXrjk/mqdefault.jpg",
       "channelId": "UCtPrl_I-5bdWfXQDqsU9N9Q",
       "channelName": "Bilgin Gökberk",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "3iASGID1dn4",
-      "title": "Mansur Yavaş’ın Adaylığı",
-      "link": "https://www.youtube.com/shorts/3iASGID1dn4",
-      "pubDate": "2026-12-27T19:13:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3iASGID1dn4/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
