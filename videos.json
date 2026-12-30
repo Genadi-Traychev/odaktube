@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:01:08.758347+00:00",
+  "generatedAt": "2026-12-30T22:30:57.709478+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "uM3S2gZis80",
+      "title": "Coventry City - Brentford | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "link": "https://www.youtube.com/watch?v=uM3S2gZis80",
+      "pubDate": "2026-12-30T22:23:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uM3S2gZis80/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "NLwxnHCaTDI",
+      "title": "Newcastle - Nottingham Forest | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "link": "https://www.youtube.com/watch?v=NLwxnHCaTDI",
+      "pubDate": "2026-12-30T22:09:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NLwxnHCaTDI/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "DQim14fPyKQ",
+      "title": "Fulham - Arsenal | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "link": "https://www.youtube.com/watch?v=DQim14fPyKQ",
+      "pubDate": "2026-12-30T22:06:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DQim14fPyKQ/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "ooBMXqNYmR4",
       "title": "Crystal Palace - Bournemouth | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
@@ -95,18 +131,6 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "1-znaYWdI5I",
-      "title": "Makasından Sohbetine, Her Yerde Sarı Kırmızı | Taraftar Almanya'da #22",
-      "link": "https://www.youtube.com/watch?v=1-znaYWdI5I",
-      "pubDate": "2026-12-30T18:37:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1-znaYWdI5I/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -531,18 +555,6 @@
       "isShort": false
     },
     {
-      "id": "j9PLV2j7X-s",
-      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
-      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Wq469ZCEZdY",
       "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
       "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
@@ -551,6 +563,18 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "j9PLV2j7X-s",
+      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
+      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3521,18 +3545,6 @@
       "isShort": true
     },
     {
-      "id": "lYFXl_7YxFA",
-      "title": "Ediz Gürel: \"Türkiye'den bir dünya şampiyonu çıkacak\" #shorts #satranç",
-      "link": "https://www.youtube.com/shorts/lYFXl_7YxFA",
-      "pubDate": "2026-12-30T19:17:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lYFXl_7YxFA/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "5o75q3qlRAM",
       "title": "Dünyayı sarsan yapay zeka uyarıları",
       "link": "https://www.youtube.com/shorts/5o75q3qlRAM",
@@ -3565,18 +3577,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "BzkWaepRKhU",
-      "title": "🧤 Geronimo Rulli'nin nefis refleksi👏 Yedek kulübesindeki Donnarumma'nın takım arkadaşını tebriği",
-      "link": "https://www.youtube.com/shorts/BzkWaepRKhU",
-      "pubDate": "2026-12-30T17:50:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BzkWaepRKhU/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
