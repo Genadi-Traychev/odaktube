@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T14:01:21.496233+00:00",
+  "generatedAt": "2026-12-30T14:31:02.693967+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,19 +13,31 @@
   ],
   "live": [
     {
-      "id": "uWExwGhUz9g",
-      "title": "İnan Demirel - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=uWExwGhUz9g",
-      "pubDate": "2026-12-30T13:01:05.171659+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uWExwGhUz9g/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
+      "id": "BdqfKBvfFZI",
+      "title": "Stüdyo Recap - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=BdqfKBvfFZI",
+      "pubDate": "2026-12-30T14:31:01.735453+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/BdqfKBvfFZI/mqdefault.jpg",
+      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
+      "channelName": "Stüdyo Recap",
       "category": "Siyaset/Gündem",
       "isLive": true,
       "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "raxdpF7IHFk",
+      "title": "Galena & Boris Dali - Namerih te * Галена и Борис Дали - Намерих те I Live 2026",
+      "link": "https://www.youtube.com/watch?v=raxdpF7IHFk",
+      "pubDate": "2026-12-30T14:30:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/raxdpF7IHFk/mqdefault.jpg",
+      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
+      "channelName": "PlanetaOfficial",
+      "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "MsHJc53P4cE",
       "title": "Galin - Momche bez sartse * Галин - Момче без сърце I Live 2026",
@@ -51,14 +63,14 @@
       "isShort": false
     },
     {
-      "id": "raxdpF7IHFk",
-      "title": "Galena & Boris Dali - Namerih te * Галена и Борис Дали - Намерих те I Live 2026",
-      "link": "https://www.youtube.com/watch?v=raxdpF7IHFk",
-      "pubDate": "2026-12-30T12:38:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/raxdpF7IHFk/mqdefault.jpg",
-      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
-      "channelName": "PlanetaOfficial",
-      "category": "Diğer",
+      "id": "uWExwGhUz9g",
+      "title": "Kılıçdaroğlu Erdoğan'ın Adaylığını Desteklemeye mi Hazırlanıyor? | Asıl Mesele | nan Demirel",
+      "link": "https://www.youtube.com/watch?v=uWExwGhUz9g",
+      "pubDate": "2026-12-30T12:43:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uWExwGhUz9g/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -94,6 +106,18 @@
       "thumbnail": "https://i.ytimg.com/vi/Cl-lQqzvk8E/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "2vBzWDX4k7M",
+      "title": "Venezuela’dan sonra Küba: Trump’ın sıradaki hedefi kim? | Dünya Alem",
+      "link": "https://www.youtube.com/watch?v=2vBzWDX4k7M",
+      "pubDate": "2026-12-30T11:40:47+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2vBzWDX4k7M/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1151,18 +1175,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "9EhWkYw5d0Q",
-      "title": "Kaç Transfer Lazım? Balon 11, En İyi Devre Arası Transferleri | Sinan Yılmaz, Merve Al, Ersin İleri",
-      "link": "https://www.youtube.com/watch?v=9EhWkYw5d0Q",
-      "pubDate": "2026-12-26T21:28:41+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9EhWkYw5d0Q/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3497,6 +3509,18 @@
   ],
   "shorts": [
     {
+      "id": "64eMBTWDvXA",
+      "title": "📈 En Yakın Cevabı Veren Kazanır.",
+      "link": "https://www.youtube.com/shorts/64eMBTWDvXA",
+      "pubDate": "2026-12-30T14:11:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/64eMBTWDvXA/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "sytRmccPuzc",
       "title": "“Bu sezonki psikolojik tarafımız geçen sezondan daha kuvvetli!”",
       "link": "https://www.youtube.com/shorts/sytRmccPuzc",
@@ -3505,6 +3529,18 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "u5DEQFJ6ApQ",
+      "title": "Buraya Gelecek Çuvallara Ne Olur #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
+      "link": "https://www.youtube.com/shorts/u5DEQFJ6ApQ",
+      "pubDate": "2026-12-30T14:00:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/u5DEQFJ6ApQ/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -3929,18 +3965,6 @@
       "isShort": true
     },
     {
-      "id": "rPP_fXlnqnA",
-      "title": "Selahattin Demirtaş cumhurbaşkanı adayı olur mu? Tuncer Bakırhan Medyascope'a anlattı #shorts",
-      "link": "https://www.youtube.com/shorts/rPP_fXlnqnA",
-      "pubDate": "2026-12-29T18:30:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/rPP_fXlnqnA/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "t7rnL1TYeoQ",
       "title": "Berlin’de 3.800 Euro mu, İstanbul’da 165 Bin TL mi?",
       "link": "https://www.youtube.com/shorts/t7rnL1TYeoQ",
@@ -4345,18 +4369,6 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "apMfxz3Pozg",
-      "title": "Sen Hiç Eşşoğuleşek Görmedin Mi #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
-      "link": "https://www.youtube.com/shorts/apMfxz3Pozg",
-      "pubDate": "2026-12-28T14:00:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/apMfxz3Pozg/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -5256,18 +5268,6 @@
       "thumbnail": "https://i.ytimg.com/vi/0VaHSCSKL5Q/mqdefault.jpg",
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "RBxW7ma0Zt0",
-      "title": "Kararsız seçmen kitlesi neden artıyor, Türkiye siyaseti nereye koşuyor?",
-      "link": "https://www.youtube.com/shorts/RBxW7ma0Zt0",
-      "pubDate": "2026-12-14T11:00:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/RBxW7ma0Zt0/mqdefault.jpg",
-      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
-      "channelName": "Stüdyo Recap",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
