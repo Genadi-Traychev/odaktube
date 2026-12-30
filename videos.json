@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:01:13.999894+00:00",
+  "generatedAt": "2026-12-30T15:31:07.828021+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -423,18 +423,6 @@
       "isShort": false
     },
     {
-      "id": "Wq469ZCEZdY",
-      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
-      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "j9PLV2j7X-s",
       "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
       "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
@@ -443,6 +431,18 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Wq469ZCEZdY",
+      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
+      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3509,6 +3509,30 @@
   ],
   "shorts": [
     {
+      "id": "tt-2PnnSwVY",
+      "title": "Nazır Kapusuz: \"Türkiye'deki gibi yasal bir soygun hiç yaşanmadı\" #shorts",
+      "link": "https://www.youtube.com/shorts/tt-2PnnSwVY",
+      "pubDate": "2026-12-30T15:15:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tt-2PnnSwVY/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "5iGdJqNhRfQ",
+      "title": "Herkesin yükü de sırrı da kendine.",
+      "link": "https://www.youtube.com/shorts/5iGdJqNhRfQ",
+      "pubDate": "2026-12-30T15:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5iGdJqNhRfQ/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "hHXK5mMXxyU",
       "title": "Mustafa Er: \"Kerem Matışlı, kulübümüz için çok önemli\" #shorts #bursaspor",
       "link": "https://www.youtube.com/shorts/hHXK5mMXxyU",
@@ -3961,18 +3985,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "8zfRxKzekSI",
-      "title": "Ruşen Çakır: \"Hani bir fon vurgunu vardı, ne oldu ona?\" #shorts",
-      "link": "https://www.youtube.com/shorts/8zfRxKzekSI",
-      "pubDate": "2026-12-29T19:15:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8zfRxKzekSI/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4608,18 +4620,6 @@
       "thumbnail": "https://i.ytimg.com/vi/rZTAQGhZVsA/mqdefault.jpg",
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "pLh2G5BtVWo",
-      "title": "İlk izlenim için ikinci bir şans alabilir miyim?",
-      "link": "https://www.youtube.com/shorts/pLh2G5BtVWo",
-      "pubDate": "2026-12-27T12:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pLh2G5BtVWo/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
       "category": "Müzik",
       "isLive": false,
       "isShort": true
