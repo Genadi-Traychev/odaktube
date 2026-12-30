@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:01:06.260365+00:00",
+  "generatedAt": "2026-12-30T13:30:59.962251+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -27,11 +27,11 @@
   ],
   "videos": [
     {
-      "id": "anzIRyd-1OA",
-      "title": "MILKO KALAYDZHIEV - ХИТОВЕ * Милко Калайджиев - Хитовете на Милко Калайджиев I live 2026",
-      "link": "https://www.youtube.com/watch?v=anzIRyd-1OA",
-      "pubDate": "2026-12-30T12:30:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/anzIRyd-1OA/mqdefault.jpg",
+      "id": "MsHJc53P4cE",
+      "title": "Galin - Momche bez sartse * Галин - Момче без сърце I Live 2026",
+      "link": "https://www.youtube.com/watch?v=MsHJc53P4cE",
+      "pubDate": "2026-12-30T13:30:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MsHJc53P4cE/mqdefault.jpg",
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
@@ -39,11 +39,23 @@
       "isShort": false
     },
     {
-      "id": "MsHJc53P4cE",
-      "title": "Galin - Momche Bez Sartse * Галин - Момче без сърце I LIVE 2026",
-      "link": "https://www.youtube.com/watch?v=MsHJc53P4cE",
-      "pubDate": "2026-12-30T11:56:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MsHJc53P4cE/mqdefault.jpg",
+      "id": "5nFQ7hHPy5M",
+      "title": "Bisikletsiz Yıl Bitmez: Wout'un Roubaix'si, Mathieu'nün Paris'i, Seixas'ın Geleceği | Kaçış Grubu",
+      "link": "https://www.youtube.com/watch?v=5nFQ7hHPy5M",
+      "pubDate": "2026-12-30T13:00:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5nFQ7hHPy5M/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "anzIRyd-1OA",
+      "title": "Milko Kalaydzhiev - Hitove * Милко Калайджиев - Хитове I Live 2026",
+      "link": "https://www.youtube.com/watch?v=anzIRyd-1OA",
+      "pubDate": "2026-12-30T12:30:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/anzIRyd-1OA/mqdefault.jpg",
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
@@ -363,18 +375,6 @@
       "isShort": false
     },
     {
-      "id": "MPr_a3Z6scI",
-      "title": "Birinci çözüm süreci neden bitti? Selahattin Demirtaş’ın rolü | Roj Girasun",
-      "link": "https://www.youtube.com/watch?v=MPr_a3Z6scI",
-      "pubDate": "2026-12-29T18:00:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MPr_a3Z6scI/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "j9PLV2j7X-s",
       "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
       "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
@@ -412,7 +412,7 @@
     },
     {
       "id": "8v_9FgOWrJg",
-      "title": "MAGAPASA - ХИТОВЕ * Магапаса - Хитовете на Магапаса I live 2026",
+      "title": "Magapasa - Hitove * Магапаса - Хитове I Live 2026",
       "link": "https://www.youtube.com/watch?v=8v_9FgOWrJg",
       "pubDate": "2026-12-29T17:30:19+00:00",
       "thumbnail": "https://i.ytimg.com/vi/8v_9FgOWrJg/mqdefault.jpg",
@@ -460,7 +460,7 @@
     },
     {
       "id": "7GaIbW5yCDQ",
-      "title": "Galena - Panika * Галена - Паника I LIVE 2026",
+      "title": "Galena - Panika * Галена - Паника I Live 2026",
       "link": "https://www.youtube.com/watch?v=7GaIbW5yCDQ",
       "pubDate": "2026-12-29T16:00:07+00:00",
       "thumbnail": "https://i.ytimg.com/vi/7GaIbW5yCDQ/mqdefault.jpg",
@@ -1103,18 +1103,6 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "8WkBL-otzjo",
-      "title": "NBA’in Anayasası: Salary Cap Bölüm II I NBA Mitleri S2B10",
-      "link": "https://www.youtube.com/watch?v=8WkBL-otzjo",
-      "pubDate": "2026-12-27T10:00:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8WkBL-otzjo/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3533,6 +3521,30 @@
   ],
   "shorts": [
     {
+      "id": "GGeGiU5ZWn0",
+      "title": "Veysi Aktaş’ın Demirtaş açıklaması yeni bir gerilim mi yarattı? | Onur Alp Yılmaz yorumluyor #shorts",
+      "link": "https://www.youtube.com/shorts/GGeGiU5ZWn0",
+      "pubDate": "2026-12-30T13:15:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GGeGiU5ZWn0/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "uRofyyT5G0U",
+      "title": "“Kislyak, sert maçlarda Galatasaray’ın savunma zaaflarına çözüm olabilecek bir oyuncu değil!”",
+      "link": "https://www.youtube.com/shorts/uRofyyT5G0U",
+      "pubDate": "2026-12-30T13:00:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uRofyyT5G0U/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "TuDHt_guVK0",
       "title": "Galin - Parata ako hvana * Галин - Парата ако хвана I LIVE 2026",
       "link": "https://www.youtube.com/shorts/TuDHt_guVK0",
@@ -4693,18 +4705,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "zyLltgTUXKE",
-      "title": "“Deniz Gül hoşumuza gidecek her şeyi yapıyor ama ihtiyaç olan hiçbir şeyi yapamıyor!”",
-      "link": "https://www.youtube.com/shorts/zyLltgTUXKE",
-      "pubDate": "2026-12-25T11:00:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/zyLltgTUXKE/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
