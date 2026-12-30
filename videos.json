@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:31:05.240104+00:00",
+  "generatedAt": "2026-12-30T13:01:06.260365+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,7 +11,20 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "uWExwGhUz9g",
+      "title": "İnan Demirel - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=uWExwGhUz9g",
+      "pubDate": "2026-12-30T13:01:05.171659+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uWExwGhUz9g/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
     {
       "id": "anzIRyd-1OA",
@@ -19,6 +32,18 @@
       "link": "https://www.youtube.com/watch?v=anzIRyd-1OA",
       "pubDate": "2026-12-30T12:30:24+00:00",
       "thumbnail": "https://i.ytimg.com/vi/anzIRyd-1OA/mqdefault.jpg",
+      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
+      "channelName": "PlanetaOfficial",
+      "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "MsHJc53P4cE",
+      "title": "Galin - Momche Bez Sartse * Галин - Момче без сърце I LIVE 2026",
+      "link": "https://www.youtube.com/watch?v=MsHJc53P4cE",
+      "pubDate": "2026-12-30T11:56:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MsHJc53P4cE/mqdefault.jpg",
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
@@ -758,18 +783,6 @@
       "isShort": false
     },
     {
-      "id": "FAyf3sberH4",
-      "title": "AMET - ХИТОВЕ * Амет - Хитовете на Амет I live 2026",
-      "link": "https://www.youtube.com/watch?v=FAyf3sberH4",
-      "pubDate": "2026-12-28T18:30:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/FAyf3sberH4/mqdefault.jpg",
-      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
-      "channelName": "PlanetaOfficial",
-      "category": "Diğer",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "GdbHzNEAYck",
       "title": "TRANSFER GÜNDEMİ | KAÇ TRANSFER YAPILACAK? KISLYAK, ABRAHAM, ENDRICK | Pires'in Uçağı",
       "link": "https://www.youtube.com/watch?v=GdbHzNEAYck",
@@ -1125,18 +1138,6 @@
       "thumbnail": "https://i.ytimg.com/vi/bbi5MkXz2Iw/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "bwtJ9xt_3Ao",
-      "title": "Fondaki Kritik İsimlerin Tahliyesi İçeridekilere \"Susun\" Mesajı mı? | Asıl Mesele | İnan Demirel",
-      "link": "https://www.youtube.com/watch?v=bwtJ9xt_3Ao",
-      "pubDate": "2026-12-27T08:49:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bwtJ9xt_3Ao/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1630,18 +1631,6 @@
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "kKn2OpItBh4",
-      "title": "25 YEARS PLANETA TV * 25 години ПЛАНЕТА ТВ I spot 2026",
-      "link": "https://www.youtube.com/watch?v=kKn2OpItBh4",
-      "pubDate": "2026-12-23T11:24:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/kKn2OpItBh4/mqdefault.jpg",
-      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
-      "channelName": "PlanetaOfficial",
-      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -3544,6 +3533,30 @@
   ],
   "shorts": [
     {
+      "id": "TuDHt_guVK0",
+      "title": "Galin - Parata ako hvana * Галин - Парата ако хвана I LIVE 2026",
+      "link": "https://www.youtube.com/shorts/TuDHt_guVK0",
+      "pubDate": "2026-12-30T13:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TuDHt_guVK0/mqdefault.jpg",
+      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
+      "channelName": "PlanetaOfficial",
+      "category": "Diğer",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "mfgCWxwg0Uc",
+      "title": "Distopya sevenlere bol koyalım bundan.",
+      "link": "https://www.youtube.com/shorts/mfgCWxwg0Uc",
+      "pubDate": "2026-12-30T13:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/mfgCWxwg0Uc/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "mOWbExF9i0Y",
       "title": "Bülent Timurlenk: ''Galatasaray'ın santrfor transferi üç isme kilitlenmiş durumda''",
       "link": "https://www.youtube.com/shorts/mOWbExF9i0Y",
@@ -3552,6 +3565,18 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "QHl8qbs8wEM",
+      "title": "das oder dass | Teil 19: Typische Fehler beim Deutschlernen | Learn German",
+      "link": "https://www.youtube.com/shorts/QHl8qbs8wEM",
+      "pubDate": "2026-12-30T12:23:54+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QHl8qbs8wEM/mqdefault.jpg",
+      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
+      "channelName": "Learn German",
+      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
@@ -4600,18 +4625,6 @@
       "isShort": true
     },
     {
-      "id": "XhRbErLRhTg",
-      "title": "Tam işime yarayacakken biten o deneme süresi.",
-      "link": "https://www.youtube.com/shorts/XhRbErLRhTg",
-      "pubDate": "2026-12-26T15:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XhRbErLRhTg/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "O6nVgd4asHw",
       "title": "Şımarıklık Yapmayın! #shorts #kuklakabare #shorts",
       "link": "https://www.youtube.com/shorts/O6nVgd4asHw",
@@ -5076,18 +5089,6 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "1fo-SK3zgQI",
-      "title": "Türchen 21: Zwei Weihnachtsfeiertage | Learn German",
-      "link": "https://www.youtube.com/shorts/1fo-SK3zgQI",
-      "pubDate": "2026-12-21T09:00:40+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1fo-SK3zgQI/mqdefault.jpg",
-      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
-      "channelName": "Learn German",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
