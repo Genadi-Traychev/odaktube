@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:01:09.290533+00:00",
+  "generatedAt": "2026-12-30T19:28:21.119793+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -21,18 +21,6 @@
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "_q0Q8m6WGPw",
-      "title": "Daktilo1984 - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=_q0Q8m6WGPw",
-      "pubDate": "2026-12-30T16:01:06.808910+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_q0Q8m6WGPw/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
       "isLive": true,
       "isShort": false
     }
@@ -131,6 +119,18 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "_q0Q8m6WGPw",
+      "title": "2026'DA NE OKUDUK? | Korgün Koral & Burak Bilgehan Özpek | İki Savaş Bir Yazar Yıl Sonu Özel",
+      "link": "https://www.youtube.com/watch?v=_q0Q8m6WGPw",
+      "pubDate": "2026-12-30T15:52:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_q0Q8m6WGPw/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -364,7 +364,7 @@
     },
     {
       "id": "WfynEywkvvg",
-      "title": "BÜYÜK HAMLE YAPMALI MI ? | Fenerbahçe Kadro Mühendisliği, Santrfor Sorunu, Mert Müldür, Asensio",
+      "title": "BÜYÜK HAMLE YAPMALI MI? | Fenerbahçe Kadro Mühendisliği, Santrfor Sorunu, Mert Müldür, Asensio",
       "link": "https://www.youtube.com/watch?v=WfynEywkvvg",
       "pubDate": "2026-12-30T07:00:34+00:00",
       "thumbnail": "https://i.ytimg.com/vi/WfynEywkvvg/mqdefault.jpg",
@@ -3473,6 +3473,18 @@
   ],
   "shorts": [
     {
+      "id": "5o75q3qlRAM",
+      "title": "Dünyayı sarsan yapay zeka uyarıları",
+      "link": "https://www.youtube.com/shorts/5o75q3qlRAM",
+      "pubDate": "2026-12-30T19:03:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5o75q3qlRAM/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "cG8V1mIV70A",
       "title": "Oğulcan Akçe: ''Boşa atacak mermisi yok.''",
       "link": "https://www.youtube.com/shorts/cG8V1mIV70A",
@@ -4572,18 +4584,6 @@
       "thumbnail": "https://i.ytimg.com/vi/UyaUbn44gWY/mqdefault.jpg",
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "A1vQNV3BXJk",
-      "title": "Karadeniz balıkçılarının ağından fok çıktı",
-      "link": "https://www.youtube.com/shorts/A1vQNV3BXJk",
-      "pubDate": "2026-12-28T04:32:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/A1vQNV3BXJk/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
