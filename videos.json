@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:31:06.971149+00:00",
+  "generatedAt": "2026-12-30T11:50:23.694518+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,7 +11,20 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "Cl-lQqzvk8E",
+      "title": "Daktilo1984 - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=Cl-lQqzvk8E",
+      "pubDate": "2026-12-30T11:50:22.532478+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Cl-lQqzvk8E/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
     {
       "id": "by_eNYkRFGA",
@@ -314,18 +327,6 @@
       "isShort": false
     },
     {
-      "id": "Wq469ZCEZdY",
-      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
-      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "j9PLV2j7X-s",
       "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
       "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
@@ -334,6 +335,18 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Wq469ZCEZdY",
+      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
+      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -855,7 +868,7 @@
     },
     {
       "id": "Km3mveRu_m4",
-      "title": "Music for Work — Deep Focus Mix for Programming, Coding",
+      "title": "a playlist to walk into 2027 like you own it",
       "link": "https://www.youtube.com/watch?v=Km3mveRu_m4",
       "pubDate": "2026-12-28T13:10:25+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Km3mveRu_m4/mqdefault.jpg",
@@ -1665,18 +1678,6 @@
       "thumbnail": "https://i.ytimg.com/vi/S4VGZTXSUKs/mqdefault.jpg",
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Ar_KsICvcb4",
-      "title": "Butlan, Kayyum ve Süreç | Çavuşesku'nun Termometresi #335",
-      "link": "https://www.youtube.com/watch?v=Ar_KsICvcb4",
-      "pubDate": "2026-12-22T20:37:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ar_KsICvcb4/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
