@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:28:21.119793+00:00",
+  "generatedAt": "2026-12-30T20:01:05.659753+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "C-U0Nnx5DSc",
+      "title": "Desi Slava - Hitove * Деси Слава - Хитове | Live 2026",
+      "link": "https://www.youtube.com/watch?v=C-U0Nnx5DSc",
+      "pubDate": "2026-12-30T19:35:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/C-U0Nnx5DSc/mqdefault.jpg",
+      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
+      "channelName": "PlanetaOfficial",
+      "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "1-znaYWdI5I",
       "title": "Makasından Sohbetine, Her Yerde Sarı Kırmızı | Taraftar Almanya'da #22",
@@ -623,18 +635,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "WpCRk0kOlBg",
-      "title": "Galin - Parata ako hvana * Галин - Парата ако хвана I Live 2026",
-      "link": "https://www.youtube.com/watch?v=WpCRk0kOlBg",
-      "pubDate": "2026-12-29T15:05:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WpCRk0kOlBg/mqdefault.jpg",
-      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
-      "channelName": "PlanetaOfficial",
-      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -3473,6 +3473,30 @@
   ],
   "shorts": [
     {
+      "id": "BEK7GTr3gak",
+      "title": "Ecem Dinçkal'ın 2027 Kehanetleri | 🥲 Bakalım kaçı tutacak?",
+      "link": "https://www.youtube.com/shorts/BEK7GTr3gak",
+      "pubDate": "2026-12-30T19:30:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/BEK7GTr3gak/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "lYFXl_7YxFA",
+      "title": "Ediz Gürel: \"Türkiye'den bir dünya şampiyonu çıkacak\" #shorts #satranç",
+      "link": "https://www.youtube.com/shorts/lYFXl_7YxFA",
+      "pubDate": "2026-12-30T19:17:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lYFXl_7YxFA/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "5o75q3qlRAM",
       "title": "Dünyayı sarsan yapay zeka uyarıları",
       "link": "https://www.youtube.com/shorts/5o75q3qlRAM",
@@ -4037,18 +4061,6 @@
       "isShort": true
     },
     {
-      "id": "bVF0WkzI_Gc",
-      "title": "😅 Erling Haaland’ın forması kullanılamayacak halde! #shorts #manchestercity #haaland",
-      "link": "https://www.youtube.com/shorts/bVF0WkzI_Gc",
-      "pubDate": "2026-12-29T22:15:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bVF0WkzI_Gc/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "wC9WIWl8zEo",
       "title": "2026, you were lovely. Here’s to 2027!",
       "link": "https://www.youtube.com/shorts/wC9WIWl8zEo",
@@ -4057,18 +4069,6 @@
       "channelId": "UCRLZb8PpI9N7COmYqHiDH7A",
       "channelName": "Sofar Sounds",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "AMSLQatpnXw",
-      "title": "Bülent Timurlenk: ''Barış Alper satılırsa, Galatasaray olağanüstü seçime gider.''",
-      "link": "https://www.youtube.com/shorts/AMSLQatpnXw",
-      "pubDate": "2026-12-29T21:45:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/AMSLQatpnXw/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
