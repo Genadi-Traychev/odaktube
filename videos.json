@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:50:23.694518+00:00",
+  "generatedAt": "2026-12-30T12:31:05.240104+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,21 +11,44 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
+  "live": [],
+  "videos": [
+    {
+      "id": "anzIRyd-1OA",
+      "title": "MILKO KALAYDZHIEV - ХИТОВЕ * Милко Калайджиев - Хитовете на Милко Калайджиев I live 2026",
+      "link": "https://www.youtube.com/watch?v=anzIRyd-1OA",
+      "pubDate": "2026-12-30T12:30:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/anzIRyd-1OA/mqdefault.jpg",
+      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
+      "channelName": "PlanetaOfficial",
+      "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "n4k-U9_EDtk",
+      "title": "S400’ler gönderildi ama nereye? Nasıl? Kaça? Hala söylenmedi.",
+      "link": "https://www.youtube.com/watch?v=n4k-U9_EDtk",
+      "pubDate": "2026-12-30T11:51:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/n4k-U9_EDtk/mqdefault.jpg",
+      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
+      "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "Cl-lQqzvk8E",
-      "title": "Daktilo1984 - Canlı Yayın",
+      "title": "Dış Politikada 2026'nın Sonunda Tehditler | Aydın Selcen | İkili Görüş #119",
       "link": "https://www.youtube.com/watch?v=Cl-lQqzvk8E",
-      "pubDate": "2026-12-30T11:50:22.532478+00:00",
+      "pubDate": "2026-12-30T11:46:58+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Cl-lQqzvk8E/mqdefault.jpg",
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
-      "isLive": true,
+      "isLive": false,
       "isShort": false
-    }
-  ],
-  "videos": [
+    },
     {
       "id": "by_eNYkRFGA",
       "title": "5 Bin Dolarınız Olsa Ne Yaparsınız? Tatil Mi, Yatırım Mı? | Murat Serim & Murat Sağman",
@@ -364,7 +387,7 @@
     },
     {
       "id": "8v_9FgOWrJg",
-      "title": "MAGAPASA - ХИТОВЕ / 25 ГОДИНИ ПЛАНЕТА ТВ",
+      "title": "MAGAPASA - ХИТОВЕ * Магапаса - Хитовете на Магапаса I live 2026",
       "link": "https://www.youtube.com/watch?v=8v_9FgOWrJg",
       "pubDate": "2026-12-29T17:30:19+00:00",
       "thumbnail": "https://i.ytimg.com/vi/8v_9FgOWrJg/mqdefault.jpg",
@@ -736,7 +759,7 @@
     },
     {
       "id": "FAyf3sberH4",
-      "title": "AMET - ХИТОВЕ / 25 ГОДИНИ ПЛАНЕТА ТВ",
+      "title": "AMET - ХИТОВЕ * Амет - Хитовете на Амет I live 2026",
       "link": "https://www.youtube.com/watch?v=FAyf3sberH4",
       "pubDate": "2026-12-28T18:30:27+00:00",
       "thumbnail": "https://i.ytimg.com/vi/FAyf3sberH4/mqdefault.jpg",
@@ -1515,18 +1538,6 @@
       "isShort": false
     },
     {
-      "id": "hTD-wEtMZXg",
-      "title": "GALATASARAY - MUŞSPOR MAÇ SONU! | Oyuncuların Performansları Nasıldı?",
-      "link": "https://www.youtube.com/watch?v=hTD-wEtMZXg",
-      "pubDate": "2026-12-23T22:40:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hTD-wEtMZXg/mqdefault.jpg",
-      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
-      "channelName": "Saha İçi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "-wmn0drxGgs",
       "title": "NEW RELEASE RADAR #46 | Best New Synthwave, Synth-Pop & Electronic Music",
       "link": "https://www.youtube.com/watch?v=-wmn0drxGgs",
@@ -2075,18 +2086,6 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "JlxHoRd33fY",
-      "title": "Jasmin - Avtogol * Жасмин - Автогол | Official video 2026",
-      "link": "https://www.youtube.com/watch?v=JlxHoRd33fY",
-      "pubDate": "2026-12-15T14:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/JlxHoRd33fY/mqdefault.jpg",
-      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
-      "channelName": "PlanetaOfficial",
-      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -3545,6 +3544,66 @@
   ],
   "shorts": [
     {
+      "id": "mOWbExF9i0Y",
+      "title": "Bülent Timurlenk: ''Galatasaray'ın santrfor transferi üç isme kilitlenmiş durumda''",
+      "link": "https://www.youtube.com/shorts/mOWbExF9i0Y",
+      "pubDate": "2026-12-30T12:30:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/mOWbExF9i0Y/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "2FgP0VAj7XQ",
+      "title": "🧤 Uğurcan'ın Tartışmasız En İyi Özelliği! #işbirliği",
+      "link": "https://www.youtube.com/shorts/2FgP0VAj7XQ",
+      "pubDate": "2026-12-30T12:00:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2FgP0VAj7XQ/mqdefault.jpg",
+      "channelId": "UCjQvcUBaLgccBFPhARlpyEg",
+      "channelName": "Saha İçi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "6dRsPXVoXGY",
+      "title": "Şaban Ben Neredeyim? #shorts #arzufilm #hababamsınıfıuyanıyor #kemalsunal",
+      "link": "https://www.youtube.com/shorts/6dRsPXVoXGY",
+      "pubDate": "2026-12-30T12:00:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6dRsPXVoXGY/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "G9DgaQIxJY8",
+      "title": "“Tuncay Maldan’ın Galatasaray’a yine şantaj yaptığını düşünüyorum!”",
+      "link": "https://www.youtube.com/shorts/G9DgaQIxJY8",
+      "pubDate": "2026-12-30T12:00:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/G9DgaQIxJY8/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "ZluBsN8cr4s",
+      "title": "Oğulcan Akçe: \"Fenerbahçe'nin iyi performansı haber değeri taşıyacak kıvama geldi.''",
+      "link": "https://www.youtube.com/shorts/ZluBsN8cr4s",
+      "pubDate": "2026-12-30T11:45:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZluBsN8cr4s/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "07YCeeUrFGI",
       "title": "Ruşen Çakır: \"Ve nihayet Öcalan'ın statüsü sorunu aşılmışa benziyor\" #shorts",
       "link": "https://www.youtube.com/shorts/07YCeeUrFGI",
@@ -4037,18 +4096,6 @@
       "isShort": true
     },
     {
-      "id": "LJSKr8hyrHQ",
-      "title": "Fırat Günayer: ''Tarihi bir transfer dönemi.''",
-      "link": "https://www.youtube.com/shorts/LJSKr8hyrHQ",
-      "pubDate": "2026-12-29T11:00:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/LJSKr8hyrHQ/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "nG9vSiz7if4",
       "title": "Trump’a Tepki Gösterin | Deniz Zeyrek",
       "link": "https://www.youtube.com/shorts/nG9vSiz7if4",
@@ -4081,18 +4128,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "E8bof17U-Cw",
-      "title": "Sercan Dikme: ''Hadj Moussa Beşiktaş'a gelmeyi kabul etti.''",
-      "link": "https://www.youtube.com/shorts/E8bof17U-Cw",
-      "pubDate": "2026-12-29T09:45:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/E8bof17U-Cw/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -4321,18 +4356,6 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "UJPxY-XSXTw",
-      "title": "Salo Adamı Hakladı #ArzuFilm #Salako #KemalSunal #MeralZeren #YerliFilm",
-      "link": "https://www.youtube.com/shorts/UJPxY-XSXTw",
-      "pubDate": "2026-12-28T12:00:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UJPxY-XSXTw/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -4685,18 +4708,6 @@
       "isShort": true
     },
     {
-      "id": "8wAzPja9f2c",
-      "title": "\"Galatasaray’ın kadrodaki yedekleri toparlaması lazım.\"",
-      "link": "https://www.youtube.com/shorts/8wAzPja9f2c",
-      "pubDate": "2026-12-25T08:20:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8wAzPja9f2c/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "Nj39R3xC0Is",
       "title": "Cumhuriyet'in Edebiyatı, Sabahattin Ali Bölümüyle ŞİMDİ YAYINDA!",
       "link": "https://www.youtube.com/shorts/Nj39R3xC0Is",
@@ -4981,18 +4992,6 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "DOwg7Lscc5k",
-      "title": "Terörsüz Türkiye’de suni tartışmalara çekildik, bakmamız gereken yere bakmıyoruz",
-      "link": "https://www.youtube.com/shorts/DOwg7Lscc5k",
-      "pubDate": "2026-12-22T11:00:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DOwg7Lscc5k/mqdefault.jpg",
-      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
-      "channelName": "Murat Yetkin",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
