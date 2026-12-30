@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:31:14.514728+00:00",
+  "generatedAt": "2026-12-30T21:01:11.658998+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,66 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "EjHNIYVNKAY",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-30T20:31:14.513928+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "GQ6t0cq2n2c",
-      "title": "ARZU FİLM - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
-      "pubDate": "2026-12-30T20:31:13.039803+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "i7UpPgxfZZ8",
-      "title": "beIN SPORTS Türkiye - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
-      "pubDate": "2026-12-30T20:31:12.999663+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "qlxf_LuCQxU",
-      "title": "NOTE. - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
-      "pubDate": "2026-12-30T20:31:12.396178+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "PBu1WQ-Qvh8",
-      "title": "RetroSynth - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=PBu1WQ-Qvh8",
-      "pubDate": "2026-12-30T20:31:12.247492+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PBu1WQ-Qvh8/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "MJumjKLRrv8",
       "title": "Maçtayız - Canlı Yayın",
@@ -1239,6 +1179,18 @@
       "isShort": false
     },
     {
+      "id": "PBu1WQ-Qvh8",
+      "title": "Wacky Submission Wednesday's with Dan | Electronic Music | RetroSynth Radio - END OF 2026",
+      "link": "https://www.youtube.com/watch?v=PBu1WQ-Qvh8",
+      "pubDate": "2026-12-26T18:45:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PBu1WQ-Qvh8/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "0KVlcbPd9fI",
       "title": "Paranın Kuralları Değişiyor! Yapay Zeka Sizin Yerinize Yatırım Yapacak | Mustafa Kemal Akıllıoğlu",
       "link": "https://www.youtube.com/watch?v=0KVlcbPd9fI",
@@ -1798,6 +1750,18 @@
       "thumbnail": "https://i.ytimg.com/vi/jtf5DWEPobE/mqdefault.jpg",
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-21T13:07:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
       "category": "Müzik",
       "isLive": false,
       "isShort": false
@@ -3485,6 +3449,18 @@
   ],
   "shorts": [
     {
+      "id": "Mbm6bKioMzk",
+      "title": "😅 David Raya, topu mancınıkla fırlattı #shorts",
+      "link": "https://www.youtube.com/shorts/Mbm6bKioMzk",
+      "pubDate": "2026-12-30T20:41:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Mbm6bKioMzk/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "vGvsaHIOhEQ",
       "title": "👀 Bruno Fernandes, penaltı vuruşundan yararlanamadı #shorts #manchesterunited",
       "link": "https://www.youtube.com/shorts/vGvsaHIOhEQ",
@@ -3697,18 +3673,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "hHXK5mMXxyU",
-      "title": "Mustafa Er: \"Kerem Matışlı, kulübümüz için çok önemli\" #shorts #bursaspor",
-      "link": "https://www.youtube.com/shorts/hHXK5mMXxyU",
-      "pubDate": "2026-12-30T14:29:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hHXK5mMXxyU/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
