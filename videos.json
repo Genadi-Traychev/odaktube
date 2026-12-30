@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T18:01:13.923196+00:00",
+  "generatedAt": "2026-12-30T18:31:04.278679+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,66 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "EjHNIYVNKAY",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-30T18:01:13.679067+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "GQ6t0cq2n2c",
-      "title": "ARZU FİLM - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
-      "pubDate": "2026-12-30T18:01:11.923114+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "i7UpPgxfZZ8",
-      "title": "beIN SPORTS Türkiye - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
-      "pubDate": "2026-12-30T18:01:11.529640+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "qlxf_LuCQxU",
-      "title": "NOTE. - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
-      "pubDate": "2026-12-30T18:01:11.109529+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "YGFkNXip0uQ",
-      "title": "Laser Engraving 911 - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=YGFkNXip0uQ",
-      "pubDate": "2026-12-30T18:01:10.406046+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/YGFkNXip0uQ/mqdefault.jpg",
-      "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
-      "channelName": "Laser Engraving 911",
-      "category": "Kaynak Teknolojileri",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "MJumjKLRrv8",
       "title": "Maçtayız - Canlı Yayın",
@@ -95,21 +35,21 @@
       "category": "Siyaset/Gündem",
       "isLive": true,
       "isShort": false
-    },
-    {
-      "id": "BdqfKBvfFZI",
-      "title": "Stüdyo Recap - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=BdqfKBvfFZI",
-      "pubDate": "2026-12-30T14:31:01.735453+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BdqfKBvfFZI/mqdefault.jpg",
-      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
-      "channelName": "Stüdyo Recap",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
     }
   ],
   "videos": [
+    {
+      "id": "H2zqCClMYBU",
+      "title": "2027’de dünyayı ne bekliyor? Türkiye küresel güç mücadelesinin neresinde? | Ahu Özyurt anlattı",
+      "link": "https://www.youtube.com/watch?v=H2zqCClMYBU",
+      "pubDate": "2026-12-30T18:00:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/H2zqCClMYBU/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "5r_0ZnMnIdY",
       "title": "Seni Ağa Kaynanası Yapacağım - Erkek Güzeli Sefil Bilo",
@@ -143,6 +83,18 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "YGFkNXip0uQ",
+      "title": "LIVE Q&A with MICHAEL! SneakPeek NEW LASER TECH CES 2027",
+      "link": "https://www.youtube.com/watch?v=YGFkNXip0uQ",
+      "pubDate": "2026-12-30T16:08:58+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YGFkNXip0uQ/mqdefault.jpg",
+      "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
+      "channelName": "Laser Engraving 911",
+      "category": "Kaynak Teknolojileri",
       "isLive": false,
       "isShort": false
     },
@@ -227,6 +179,18 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "BdqfKBvfFZI",
+      "title": "Fon faturasını Kim Ödeyecek?: Ekonomideki fon krizi 2026 yılı hatırası mı olacak?",
+      "link": "https://www.youtube.com/watch?v=BdqfKBvfFZI",
+      "pubDate": "2026-12-30T14:29:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/BdqfKBvfFZI/mqdefault.jpg",
+      "channelId": "UCe_xRUuuz4Ni_-wKlDTMe-A",
+      "channelName": "Stüdyo Recap",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -466,18 +430,6 @@
       "thumbnail": "https://i.ytimg.com/vi/fcZPsSx-oCM/mqdefault.jpg",
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "sr9tVazUORg",
-      "title": "2026'dan kalanlar: Fon vurgunu, süreç, butlan | Ruşen Çakır izleyicilerle yorumluyor #CANLI",
-      "link": "https://www.youtube.com/watch?v=sr9tVazUORg",
-      "pubDate": "2026-12-30T00:40:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/sr9tVazUORg/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1822,6 +1774,18 @@
       "thumbnail": "https://i.ytimg.com/vi/jtf5DWEPobE/mqdefault.jpg",
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-21T13:07:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
       "category": "Müzik",
       "isLive": false,
       "isShort": false
@@ -3509,6 +3473,18 @@
   ],
   "shorts": [
     {
+      "id": "OTIhtGxTvaU",
+      "title": "Yapay Zekâ Gideri %3 Kıstı, Kâr Nasıl %57 Arttı?",
+      "link": "https://www.youtube.com/shorts/OTIhtGxTvaU",
+      "pubDate": "2026-12-30T18:15:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/OTIhtGxTvaU/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "BzkWaepRKhU",
       "title": "🧤 Geronimo Rulli'nin nefis refleksi👏 Yedek kulübesindeki Donnarumma'nın takım arkadaşını tebriği",
       "link": "https://www.youtube.com/shorts/BzkWaepRKhU",
@@ -4285,18 +4261,6 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "lXDjS2VO0BM",
-      "title": "Kredi Kartı Borcunu Başka Kartla Kapatınca Ne Olur?",
-      "link": "https://www.youtube.com/shorts/lXDjS2VO0BM",
-      "pubDate": "2026-12-29T12:00:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lXDjS2VO0BM/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
