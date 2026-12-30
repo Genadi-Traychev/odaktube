@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:30:58.823016+00:00",
+  "generatedAt": "2026-12-30T07:30:59.928589+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "fcZPsSx-oCM",
+      "title": "Danıştay Kavcıoğlu için soruşturma vizesi verdi. Soruşturmada 9 kurumla ilgili 7 iddia| Deniz Zeyrek",
+      "link": "https://www.youtube.com/watch?v=fcZPsSx-oCM",
+      "pubDate": "2026-12-30T04:00:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fcZPsSx-oCM/mqdefault.jpg",
+      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
+      "channelName": "Deniz Zeyrek",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "sr9tVazUORg",
       "title": "2026'dan kalanlar: Fon vurgunu, süreç, butlan | Ruşen Çakır izleyicilerle yorumluyor #CANLI",
@@ -134,18 +146,6 @@
       "isShort": false
     },
     {
-      "id": "j9PLV2j7X-s",
-      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
-      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Wq469ZCEZdY",
       "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
       "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
@@ -154,6 +154,18 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "j9PLV2j7X-s",
+      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
+      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1030,18 +1042,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "VCSo54E_Hb4",
-      "title": "Fon soruşturması: FBS Kaya’dan sonra AK Partili Ertan Aydın ve Mustafa Aksu da tahliye| Deniz Zeyrek",
-      "link": "https://www.youtube.com/watch?v=VCSo54E_Hb4",
-      "pubDate": "2026-12-27T06:00:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VCSo54E_Hb4/mqdefault.jpg",
-      "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
-      "channelName": "Deniz Zeyrek",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
