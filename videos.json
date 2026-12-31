@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:30:58.711777+00:00",
+  "generatedAt": "2026-12-31T09:01:05.364240+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,7 +11,20 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "6tf9qdvrc1o",
+      "title": "Hilmi Hacaloğlu - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=6tf9qdvrc1o",
+      "pubDate": "2026-12-31T09:01:05.118513+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6tf9qdvrc1o/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
     {
       "id": "_q0Q8m6WGPw",
@@ -1418,18 +1431,6 @@
       "isShort": false
     },
     {
-      "id": "Gr9IY_reQbw",
-      "title": "Diploma Davasında İmamoğlu Müdafa Soyadının Neden Değiştiğini Açıkladı: \"Namusuma Dil Uzatmayın\"",
-      "link": "https://www.youtube.com/watch?v=Gr9IY_reQbw",
-      "pubDate": "2026-12-25T09:33:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Gr9IY_reQbw/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "OcjNMTHUxN8",
       "title": "Ne olurdu Fenerbahçe, Erzincan’a, Galatasaray, Muş’a gitseydi?",
       "link": "https://www.youtube.com/watch?v=OcjNMTHUxN8",
@@ -1707,7 +1708,7 @@
     },
     {
       "id": "HtDe992sD78",
-      "title": "We Need to Talk",
+      "title": "This is the most out of touch I've ever felt.",
       "link": "https://www.youtube.com/watch?v=HtDe992sD78",
       "pubDate": "2026-12-22T15:42:48+00:00",
       "thumbnail": "https://i.ytimg.com/vi/HtDe992sD78/mqdefault.jpg",
@@ -3496,6 +3497,30 @@
   ],
   "shorts": [
     {
+      "id": "IbV1jCZNeHI",
+      "title": "Punch'a Gerçekten Cenaze Töreni Yapıldı mı? #MirgünCabas #Teyit #Shorts",
+      "link": "https://www.youtube.com/shorts/IbV1jCZNeHI",
+      "pubDate": "2026-12-31T09:00:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/IbV1jCZNeHI/mqdefault.jpg",
+      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
+      "channelName": "Mirgün Cabas",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "j4JCww8yEcg",
+      "title": "Tur kafilesinin Diyarbakır'dan yola çıkmadan önceki görüntüleri ortaya çıktı #shorts",
+      "link": "https://www.youtube.com/shorts/j4JCww8yEcg",
+      "pubDate": "2026-12-31T08:45:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/j4JCww8yEcg/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "pRjg5wi8I4w",
       "title": "S400 değil de Yaren leylek mübarek",
       "link": "https://www.youtube.com/shorts/pRjg5wi8I4w",
@@ -3900,18 +3925,6 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "n1NudRn8oRg",
-      "title": "Hasan Servet Öktem: \"Küba için Meksika ve Brezilya devreye girmeli\" #shorts",
-      "link": "https://www.youtube.com/shorts/n1NudRn8oRg",
-      "pubDate": "2026-12-30T10:12:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/n1NudRn8oRg/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -5256,18 +5269,6 @@
       "channelId": "UCxgAuX3XZROujMmGphN_scA",
       "channelName": "Mark Tilbury",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "CyJWxeSpOHQ",
-      "title": "Raketli Protestocu Sayıyı Aldı mı? #MirgünCabas #Teyit #Shorts",
-      "link": "https://www.youtube.com/shorts/CyJWxeSpOHQ",
-      "pubDate": "2026-12-15T09:00:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CyJWxeSpOHQ/mqdefault.jpg",
-      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
-      "channelName": "Mirgün Cabas",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
