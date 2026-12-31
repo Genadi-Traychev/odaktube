@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:01:27.480384+00:00",
+  "generatedAt": "2026-12-31T16:30:54.023369+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,69 +11,32 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
-    {
-      "id": "EjHNIYVNKAY",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-31T16:01:27.479570+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "GQ6t0cq2n2c",
-      "title": "ARZU FİLM - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
-      "pubDate": "2026-12-31T16:01:26.007238+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "i7UpPgxfZZ8",
-      "title": "beIN SPORTS Türkiye - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
-      "pubDate": "2026-12-31T16:01:25.808402+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "tFgnycSrTlw",
-      "title": "Medyascope TV - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=tFgnycSrTlw",
-      "pubDate": "2026-12-31T16:01:25.500662+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tFgnycSrTlw/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "qlxf_LuCQxU",
-      "title": "NOTE. - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
-      "pubDate": "2026-12-31T16:01:25.280213+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    }
-  ],
+  "live": [],
   "videos": [
+    {
+      "id": "ETRU-8rFnOM",
+      "title": "Djena - Hitove * Джена - Хитове | Live 2026",
+      "link": "https://www.youtube.com/watch?v=ETRU-8rFnOM",
+      "pubDate": "2026-12-31T16:30:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ETRU-8rFnOM/mqdefault.jpg",
+      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
+      "channelName": "PlanetaOfficial",
+      "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "fTB3vfS7Wk8",
+      "title": "Happy New Year 2027! 🎄 С Новым годом!",
+      "link": "https://www.youtube.com/watch?v=fTB3vfS7Wk8",
+      "pubDate": "2026-12-31T16:12:40+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fTB3vfS7Wk8/mqdefault.jpg",
+      "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
+      "channelName": "Arthur tussik",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "JdsyITj4Syc",
       "title": "2026’nın ekonomik bilançosu: 2027’de bizi nasıl bir yıl bekliyor? | Ağır Ekonomi",
@@ -83,6 +46,18 @@
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "hGf5ZjEzTF4",
+      "title": "🎄 Londra Merkez Best Of: 8 Saatlik Maratona Hazır mısın?",
+      "link": "https://www.youtube.com/watch?v=hGf5ZjEzTF4",
+      "pubDate": "2026-12-31T16:00:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hGf5ZjEzTF4/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -275,6 +250,18 @@
       "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
       "channelName": "RIKODISCO",
       "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "tFgnycSrTlw",
+      "title": "Hong Kong 2027’ye giriyor: Victoria Limanı’nda dev havai fişek gösterisi | #CANLI",
+      "link": "https://www.youtube.com/watch?v=tFgnycSrTlw",
+      "pubDate": "2026-12-31T11:05:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tFgnycSrTlw/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1846,6 +1833,18 @@
       "thumbnail": "https://i.ytimg.com/vi/jtf5DWEPobE/mqdefault.jpg",
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-21T13:07:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
       "category": "Müzik",
       "isLive": false,
       "isShort": false
@@ -4085,18 +4084,6 @@
       "isShort": true
     },
     {
-      "id": "TuDHt_guVK0",
-      "title": "Galin - Parata ako hvana * Галин - Парата ако хвана I LIVE 2026",
-      "link": "https://www.youtube.com/shorts/TuDHt_guVK0",
-      "pubDate": "2026-12-30T13:00:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TuDHt_guVK0/mqdefault.jpg",
-      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
-      "channelName": "PlanetaOfficial",
-      "category": "Diğer",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "mfgCWxwg0Uc",
       "title": "Distopya sevenlere bol koyalım bundan.",
       "link": "https://www.youtube.com/shorts/mfgCWxwg0Uc",
@@ -4477,18 +4464,6 @@
       "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
       "channelName": "Learn German",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "WYqU5Y-MuWI",
-      "title": "Ülker Basketbol Gençler Ligi’nde genç oyunculara sorduk! 🏀 | #shorts",
-      "link": "https://www.youtube.com/shorts/WYqU5Y-MuWI",
-      "pubDate": "2026-12-29T07:07:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WYqU5Y-MuWI/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
@@ -5544,18 +5519,6 @@
       "thumbnail": "https://i.ytimg.com/vi/sPZHMfWFAMI/mqdefault.jpg",
       "channelId": "UCxgAuX3XZROujMmGphN_scA",
       "channelName": "Mark Tilbury",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "DkCg-2UBkVg",
-      "title": "I'm home! Out of hospital, new video soon. Я дома! Выписали из больницы, скоро новое видео.",
-      "link": "https://www.youtube.com/shorts/DkCg-2UBkVg",
-      "pubDate": "2026-11-27T13:00:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DkCg-2UBkVg/mqdefault.jpg",
-      "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
-      "channelName": "Arthur tussik",
       "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
