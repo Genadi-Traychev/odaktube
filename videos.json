@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:31:20.603570+00:00",
+  "generatedAt": "2026-12-31T15:01:04.164247+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,30 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "nRzY7Gna5Hg",
+      "title": "Gloria & Azis - Ne sme bezgreshni * Глория и Азис - Не сме безгрешни | Live 2026",
+      "link": "https://www.youtube.com/watch?v=nRzY7Gna5Hg",
+      "pubDate": "2026-12-31T15:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nRzY7Gna5Hg/mqdefault.jpg",
+      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
+      "channelName": "PlanetaOfficial",
+      "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "WxHWnzucrls",
+      "title": "Erdoğan Emekli Zammı Düzenlemesinde Neyi Değiştirdi? | Asıl Mesele | İnan Demirel",
+      "link": "https://www.youtube.com/watch?v=WxHWnzucrls",
+      "pubDate": "2026-12-31T14:44:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WxHWnzucrls/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "DzyGErJfuIo",
       "title": "2026'dan 2027'ye kalanlar: Fon vurgunu, ağır aksak yürüyen çözüm süreci ve \"organik muhalefet\"",
@@ -94,18 +118,6 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "WxHWnzucrls",
-      "title": "Erdoğan Emekli Zammı Düzenlemesinde Neyi Değiştirdi? | Asıl Mesele | İnan Demirel",
-      "link": "https://www.youtube.com/watch?v=WxHWnzucrls",
-      "pubDate": "2026-12-31T12:46:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WxHWnzucrls/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -514,18 +526,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "anzIRyd-1OA",
-      "title": "Milko Kalaydzhiev - Hitove * Милко Калайджиев - Хитове I Live 2026",
-      "link": "https://www.youtube.com/watch?v=anzIRyd-1OA",
-      "pubDate": "2026-12-30T12:30:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/anzIRyd-1OA/mqdefault.jpg",
-      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
-      "channelName": "PlanetaOfficial",
-      "category": "Diğer",
       "isLive": false,
       "isShort": false
     },
@@ -3460,6 +3460,18 @@
   ],
   "shorts": [
     {
+      "id": "JmZdwrcgZ-k",
+      "title": "Kimse beni ve yöntemlerimi sorgulamazsa sevinirim.",
+      "link": "https://www.youtube.com/shorts/JmZdwrcgZ-k",
+      "pubDate": "2026-12-31T14:30:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/JmZdwrcgZ-k/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "dIQN20S-6MI",
       "title": "Bu Hamur Biraz Cıvık Oldu Galiba #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
       "link": "https://www.youtube.com/shorts/dIQN20S-6MI",
@@ -4680,18 +4692,6 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "kG3DXn3E3XE",
-      "title": "Bazı yaralar ancak tatlı bir şeyle sarılır.",
-      "link": "https://www.youtube.com/shorts/kG3DXn3E3XE",
-      "pubDate": "2026-12-27T15:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/kG3DXn3E3XE/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
       "isLive": false,
       "isShort": true
     },
