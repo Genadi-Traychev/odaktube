@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:31:08.282277+00:00",
+  "generatedAt": "2026-12-31T00:01:16.413189+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "gRpbmCQ-OOM",
+      "title": "NEW RELEASE RADAR #47 | Best Of 2026 - Synthwave, Synthpop, Electronic Music, Indie",
+      "link": "https://www.youtube.com/watch?v=gRpbmCQ-OOM",
+      "pubDate": "2026-12-31T00:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gRpbmCQ-OOM/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "ZuXfr4noRy0",
       "title": "Ipswich Town - Chelsea | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
@@ -251,18 +263,6 @@
       "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
       "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "gRpbmCQ-OOM",
-      "title": "NEW RELEASE RADAR #47 | Best Of 2026 - Synthwave, Synthpop, Electronic Music, Indie",
-      "link": "https://www.youtube.com/watch?v=gRpbmCQ-OOM",
-      "pubDate": "2026-12-30T15:49:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gRpbmCQ-OOM/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
