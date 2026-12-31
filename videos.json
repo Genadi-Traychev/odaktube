@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:30:56.761434+00:00",
+  "generatedAt": "2026-12-31T15:45:04.320645+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -286,18 +286,6 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "0lPRkJodLaI",
-      "title": "Trump, Musk ve Karanlık Aydınlanma: Demokrasi tehlikede mi? | Eksik Olan",
-      "link": "https://www.youtube.com/watch?v=0lPRkJodLaI",
-      "pubDate": "2026-12-31T07:52:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0lPRkJodLaI/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3471,6 +3459,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "cStfH5Czbek",
+      "title": "Reha Tanör: “Adalet, hukuk, hak, hepsi güçlünün elinde” #shorts",
+      "link": "https://www.youtube.com/shorts/cStfH5Czbek",
+      "pubDate": "2026-12-31T15:23:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/cStfH5Czbek/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "JmZdwrcgZ-k",
       "title": "Kimse beni ve yöntemlerimi sorgulamazsa sevinirim.",
