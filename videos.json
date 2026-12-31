@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:01:07.100445+00:00",
+  "generatedAt": "2026-12-31T12:31:13.064484+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -602,18 +602,6 @@
       "isShort": false
     },
     {
-      "id": "Wq469ZCEZdY",
-      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
-      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "j9PLV2j7X-s",
       "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
       "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
@@ -622,6 +610,18 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Wq469ZCEZdY",
+      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
+      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3400,6 +3400,42 @@
   ],
   "shorts": [
     {
+      "id": "uFeSnl9I5xE",
+      "title": "Oğulcan Akçe'nin 2026 tercihleri! Kim zirvede? 🏆",
+      "link": "https://www.youtube.com/shorts/uFeSnl9I5xE",
+      "pubDate": "2026-12-31T12:30:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uFeSnl9I5xE/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "IRY6FL_QSck",
+      "title": "🏀 Haftalık Fantezi’de haftanın sonuçları! | #shorts",
+      "link": "https://www.youtube.com/shorts/IRY6FL_QSck",
+      "pubDate": "2026-12-31T12:17:54+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/IRY6FL_QSck/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "GXaMA-A2-vk",
+      "title": "Sen Külyutmazsan Bu Kim Yav #shorts #arzufilm #hababamsınıfıuyanıyor #kemalsunal",
+      "link": "https://www.youtube.com/shorts/GXaMA-A2-vk",
+      "pubDate": "2026-12-31T12:00:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GXaMA-A2-vk/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "Xh4pG6K-fBs",
       "title": "Murat Aşık'a göre 2026'nın yıldızları ve hayal kırıklıkları! 👀",
       "link": "https://www.youtube.com/shorts/Xh4pG6K-fBs",
@@ -3868,18 +3904,6 @@
       "isShort": true
     },
     {
-      "id": "Jk3gohjrmWA",
-      "title": "Kemerburgaz'da Yaşananlar, Disiplin Sorunu ve Futbolcuların Rahatsızlığı | Bülent Timurlenk",
-      "link": "https://www.youtube.com/shorts/Jk3gohjrmWA",
-      "pubDate": "2026-12-30T13:30:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Jk3gohjrmWA/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "GGeGiU5ZWn0",
       "title": "Veysi Aktaş’ın Demirtaş açıklaması yeni bir gerilim mi yarattı? | Onur Alp Yılmaz yorumluyor #shorts",
       "link": "https://www.youtube.com/shorts/GGeGiU5ZWn0",
@@ -4312,18 +4336,6 @@
       "isShort": true
     },
     {
-      "id": "_FlK5t5miIY",
-      "title": "Diyetin İlk Günü Ben #shorts #arzufilm #hababamsınıfıuyanıyor #kemalsunal",
-      "link": "https://www.youtube.com/shorts/_FlK5t5miIY",
-      "pubDate": "2026-12-29T12:00:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_FlK5t5miIY/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "sXxNlO_nmaI",
       "title": "“Endrick’in Real Madrid’den olası bir ayrılığında ilk adayı Milan olur!”",
       "link": "https://www.youtube.com/shorts/sXxNlO_nmaI",
@@ -4389,18 +4401,6 @@
       "link": "https://www.youtube.com/shorts/WYqU5Y-MuWI",
       "pubDate": "2026-12-29T07:07:28+00:00",
       "thumbnail": "https://i.ytimg.com/vi/WYqU5Y-MuWI/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Qj34k2iR1a0",
-      "title": "Ülker Basketbol Gençler Ligi'nde Aralık penceresi tamamlandı! 🏀 | #shorts",
-      "link": "https://www.youtube.com/shorts/Qj34k2iR1a0",
-      "pubDate": "2026-12-28T19:00:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Qj34k2iR1a0/mqdefault.jpg",
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
