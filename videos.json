@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:01:04.164247+00:00",
+  "generatedAt": "2026-12-31T15:30:56.761434+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -14,6 +14,30 @@
   "live": [],
   "videos": [
     {
+      "id": "FH80NJxfbhc",
+      "title": "Phase Diagrams #8: Brazing Cu with BAg braze alloys",
+      "link": "https://www.youtube.com/watch?v=FH80NJxfbhc",
+      "pubDate": "2026-12-31T15:24:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/FH80NJxfbhc/mqdefault.jpg",
+      "channelId": "UCChJiYKTFcDXsPqk0Bu7zrA",
+      "channelName": "The Weld Nugget",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "6f5qk8Vp1pE",
+      "title": "Yeni yılınız kutlu olsun: Gelen gideni aratmasın razıyız.",
+      "link": "https://www.youtube.com/watch?v=6f5qk8Vp1pE",
+      "pubDate": "2026-12-31T15:19:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6f5qk8Vp1pE/mqdefault.jpg",
+      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
+      "channelName": "Murat Yetkin",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "nRzY7Gna5Hg",
       "title": "Gloria & Azis - Ne sme bezgreshni * Глория и Азис - Не сме безгрешни | Live 2026",
       "link": "https://www.youtube.com/watch?v=nRzY7Gna5Hg",
@@ -22,6 +46,18 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "idSN6vrznpA",
+      "title": "Otoriterleşme dalgası durdurulabilir mi? 2027’de dünyayı ne bekliyor? | Siyasetname",
+      "link": "https://www.youtube.com/watch?v=idSN6vrznpA",
+      "pubDate": "2026-12-31T15:00:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/idSN6vrznpA/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -39,7 +75,7 @@
     },
     {
       "id": "DzyGErJfuIo",
-      "title": "2026'dan 2027'ye kalanlar: Fon vurgunu, ağır aksak yürüyen çözüm süreci ve \"organik muhalefet\"",
+      "title": "Haftaya Bakış (347): 2027'ye kalanlar: Fon vurgunu, ağır aksak çözüm süreci ve \"organik muhalefet\"",
       "link": "https://www.youtube.com/watch?v=DzyGErJfuIo",
       "pubDate": "2026-12-31T14:00:10+00:00",
       "thumbnail": "https://i.ytimg.com/vi/DzyGErJfuIo/mqdefault.jpg",
@@ -722,18 +758,6 @@
       "isShort": false
     },
     {
-      "id": "j9PLV2j7X-s",
-      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
-      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Wq469ZCEZdY",
       "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
       "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
@@ -742,6 +766,18 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "j9PLV2j7X-s",
+      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
+      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1730,18 +1766,6 @@
       "isShort": false
     },
     {
-      "id": "Dluv04OPwtA",
-      "title": "AB’yle Made in EU” krizi: Ankara ne karşılık verecek? Savcı İmamoğlu’na 377 yıl istedi.",
-      "link": "https://www.youtube.com/watch?v=Dluv04OPwtA",
-      "pubDate": "2026-12-22T14:11:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Dluv04OPwtA/mqdefault.jpg",
-      "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
-      "channelName": "Murat Yetkin",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "kfNHKcL-O1o",
       "title": "Snow Day | Elegant Chill House for Quiet Focus & Coding",
       "link": "https://www.youtube.com/watch?v=kfNHKcL-O1o",
@@ -2683,18 +2707,6 @@
       "link": "https://www.youtube.com/watch?v=Ujs0vlQHUTI",
       "pubDate": "2026-08-31T14:41:51+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Ujs0vlQHUTI/mqdefault.jpg",
-      "channelId": "UCChJiYKTFcDXsPqk0Bu7zrA",
-      "channelName": "The Weld Nugget",
-      "category": "Kaynak Teknolojileri",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "YKNYD9MdMec",
-      "title": "Phase Diagrams #3: Isomorphous Phase Diagrams",
-      "link": "https://www.youtube.com/watch?v=YKNYD9MdMec",
-      "pubDate": "2026-08-27T09:03:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/YKNYD9MdMec/mqdefault.jpg",
       "channelId": "UCChJiYKTFcDXsPqk0Bu7zrA",
       "channelName": "The Weld Nugget",
       "category": "Kaynak Teknolojileri",
@@ -3803,18 +3815,6 @@
       "thumbnail": "https://i.ytimg.com/vi/pRjg5wi8I4w/mqdefault.jpg",
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "INpz5xdiH1c",
-      "title": "Erzurum’da tur otobüsü şarampole yuvarlandı #shorts",
-      "link": "https://www.youtube.com/shorts/INpz5xdiH1c",
-      "pubDate": "2026-12-31T07:51:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/INpz5xdiH1c/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
