@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:31:23.117351+00:00",
+  "generatedAt": "2026-12-31T20:01:08.653596+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,75 +11,38 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
+  "live": [],
+  "videos": [
     {
-      "id": "EjHNIYVNKAY",
-      "title": "Chill Music Lab - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-31T19:31:23.116575+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "GQ6t0cq2n2c",
-      "title": "ARZU FİLM - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
-      "pubDate": "2026-12-31T19:31:21.771904+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "i7UpPgxfZZ8",
-      "title": "beIN SPORTS Türkiye - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
-      "pubDate": "2026-12-31T19:31:21.732499+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "5_3FGGdRYJo",
-      "title": "RetroSynth - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=5_3FGGdRYJo",
-      "pubDate": "2026-12-31T19:31:21.121325+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5_3FGGdRYJo/mqdefault.jpg",
+      "id": "wKsg8zLRg_E",
+      "title": "Jessy Mach - REDRIVE ablum | The Vinyl Cut | RetroSynth Radio 12312026",
+      "link": "https://www.youtube.com/watch?v=wKsg8zLRg_E",
+      "pubDate": "2026-12-31T19:56:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wKsg8zLRg_E/mqdefault.jpg",
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": true,
+      "isLive": false,
       "isShort": false
     },
-    {
-      "id": "qlxf_LuCQxU",
-      "title": "NOTE. - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
-      "pubDate": "2026-12-31T19:31:21.070997+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
-      "isLive": true,
-      "isShort": false
-    }
-  ],
-  "videos": [
     {
       "id": "LwW4Kl71LBU",
       "title": "Bestrack - Hajime / The Robin Lights Re-Edit // RetroSynth Music",
       "link": "https://www.youtube.com/watch?v=LwW4Kl71LBU",
       "pubDate": "2026-12-31T19:04:57+00:00",
       "thumbnail": "https://i.ytimg.com/vi/LwW4Kl71LBU/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "5_3FGGdRYJo",
+      "title": "Jessy Mach - REDRIVE ablum | The Vinyl Cut | RetroSynth Radio 12312026",
+      "link": "https://www.youtube.com/watch?v=5_3FGGdRYJo",
+      "pubDate": "2026-12-31T18:52:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5_3FGGdRYJo/mqdefault.jpg",
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
@@ -747,18 +710,6 @@
       "isShort": false
     },
     {
-      "id": "dHvGCnAl0mU",
-      "title": "Gram Altını 8.000 TL’den Alan 2027’de Zararını Çıkarır mı?",
-      "link": "https://www.youtube.com/watch?v=dHvGCnAl0mU",
-      "pubDate": "2026-12-30T07:07:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dHvGCnAl0mU/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "YMagjwoStAU",
       "title": "2026'yı bitirsek mi bitirmesek mi?",
       "link": "https://www.youtube.com/watch?v=YMagjwoStAU",
@@ -855,18 +806,6 @@
       "isShort": false
     },
     {
-      "id": "Wq469ZCEZdY",
-      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
-      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "j9PLV2j7X-s",
       "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
       "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
@@ -875,6 +814,18 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Wq469ZCEZdY",
+      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
+      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1671,18 +1622,6 @@
       "isShort": false
     },
     {
-      "id": "-wmn0drxGgs",
-      "title": "NEW RELEASE RADAR #46 | Best New Synthwave, Synth-Pop & Electronic Music",
-      "link": "https://www.youtube.com/watch?v=-wmn0drxGgs",
-      "pubDate": "2026-12-23T22:00:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-wmn0drxGgs/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "OE2rcEE7_Pk",
       "title": "GALATASARAY - MUŞ SPOR MAÇ SONU CANLI YAYIN I ORHAN ULUCA",
       "link": "https://www.youtube.com/watch?v=OE2rcEE7_Pk",
@@ -1883,6 +1822,18 @@
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-21T13:07:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3520,6 +3471,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "10WbUa4JDL8",
+      "title": "2027 Sonunda Dolar Kaç TL Olur? 4 Tahminim",
+      "link": "https://www.youtube.com/shorts/10WbUa4JDL8",
+      "pubDate": "2026-12-31T19:45:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/10WbUa4JDL8/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "zTVzcZSSQsE",
       "title": "Atmospheric cyberpunk music for deep thinking",
