@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:01:08.658796+00:00",
+  "generatedAt": "2026-12-31T14:31:20.603570+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,20 +11,7 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
-    {
-      "id": "WxHWnzucrls",
-      "title": "İnan Demirel - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=WxHWnzucrls",
-      "pubDate": "2026-12-31T13:01:02.852656+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WxHWnzucrls/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    }
-  ],
+  "live": [],
   "videos": [
     {
       "id": "DzyGErJfuIo",
@@ -107,6 +94,18 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "WxHWnzucrls",
+      "title": "Erdoğan Emekli Zammı Düzenlemesinde Neyi Değiştirdi? | Asıl Mesele | İnan Demirel",
+      "link": "https://www.youtube.com/watch?v=WxHWnzucrls",
+      "pubDate": "2026-12-31T12:46:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WxHWnzucrls/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -243,6 +242,18 @@
       "isShort": false
     },
     {
+      "id": "0lPRkJodLaI",
+      "title": "Trump, Musk ve Karanlık Aydınlanma: Demokrasi tehlikede mi? | Eksik Olan",
+      "link": "https://www.youtube.com/watch?v=0lPRkJodLaI",
+      "pubDate": "2026-12-31T07:52:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0lPRkJodLaI/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "BdqfKBvfFZI",
       "title": "Fon faturasını kim ödeyecek?: Fon krizi 2026 yılı hatırası mı olacak?",
       "link": "https://www.youtube.com/watch?v=BdqfKBvfFZI",
@@ -299,18 +310,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "GbQRJ2Q3Bz0",
-      "title": "Kazım: Yarım Kalan filminden hareketle Türkiye'de Laz olmak ve Lazca konuşmak",
-      "link": "https://www.youtube.com/watch?v=GbQRJ2Q3Bz0",
-      "pubDate": "2026-12-31T04:30:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GbQRJ2Q3Bz0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -723,18 +722,6 @@
       "isShort": false
     },
     {
-      "id": "Wq469ZCEZdY",
-      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
-      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "j9PLV2j7X-s",
       "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
       "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
@@ -743,6 +730,18 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Wq469ZCEZdY",
+      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
+      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
