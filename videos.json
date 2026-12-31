@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:45:04.320645+00:00",
+  "generatedAt": "2026-12-31T16:01:27.480384+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,8 +11,81 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "EjHNIYVNKAY",
+      "title": "Chill Music Lab - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
+      "pubDate": "2026-12-31T16:01:27.479570+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "GQ6t0cq2n2c",
+      "title": "ARZU FİLM - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=GQ6t0cq2n2c",
+      "pubDate": "2026-12-31T16:01:26.007238+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GQ6t0cq2n2c/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "i7UpPgxfZZ8",
+      "title": "beIN SPORTS Türkiye - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=i7UpPgxfZZ8",
+      "pubDate": "2026-12-31T16:01:25.808402+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i7UpPgxfZZ8/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "tFgnycSrTlw",
+      "title": "Medyascope TV - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=tFgnycSrTlw",
+      "pubDate": "2026-12-31T16:01:25.500662+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tFgnycSrTlw/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "qlxf_LuCQxU",
+      "title": "NOTE. - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=qlxf_LuCQxU",
+      "pubDate": "2026-12-31T16:01:25.280213+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qlxf_LuCQxU/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
+    {
+      "id": "JdsyITj4Syc",
+      "title": "2026’nın ekonomik bilançosu: 2027’de bizi nasıl bir yıl bekliyor? | Ağır Ekonomi",
+      "link": "https://www.youtube.com/watch?v=JdsyITj4Syc",
+      "pubDate": "2026-12-31T16:00:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/JdsyITj4Syc/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "FH80NJxfbhc",
       "title": "Phase Diagrams #8: Brazing Cu with BAg braze alloys",
@@ -182,18 +255,6 @@
       "isShort": false
     },
     {
-      "id": "JdsyITj4Syc",
-      "title": "2026’nın ekonomik bilançosu: 2027’de bizi nasıl bir yıl bekliyor? | Ağır Ekonomi",
-      "link": "https://www.youtube.com/watch?v=JdsyITj4Syc",
-      "pubDate": "2026-12-31T12:21:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/JdsyITj4Syc/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "WJFIRUOiI8g",
       "title": "1,5 Maaş Nereye Gitti? 2027 İçin Dolar, Faiz ve Enflasyon Tahminlerim",
       "link": "https://www.youtube.com/watch?v=WJFIRUOiI8g",
@@ -250,18 +311,6 @@
       "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
       "channelName": "Maçtayız",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Nt3Kd4GoCTA",
-      "title": "Diyarbakır sokak röportajı | Kılıçdaroğlu'na tepki | Barışa güven var mı? | Gözde Şeker soruyor",
-      "link": "https://www.youtube.com/watch?v=Nt3Kd4GoCTA",
-      "pubDate": "2026-12-31T09:00:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Nt3Kd4GoCTA/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -746,18 +795,6 @@
       "isShort": false
     },
     {
-      "id": "Wq469ZCEZdY",
-      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
-      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "j9PLV2j7X-s",
       "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
       "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
@@ -766,6 +803,18 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Wq469ZCEZdY",
+      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
+      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1797,18 +1846,6 @@
       "thumbnail": "https://i.ytimg.com/vi/jtf5DWEPobE/mqdefault.jpg",
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "EjHNIYVNKAY",
-      "title": "Room to Breathe — Deep Chill Music for Stress Relief | 24/7 Radio",
-      "link": "https://www.youtube.com/watch?v=EjHNIYVNKAY",
-      "pubDate": "2026-12-21T13:07:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EjHNIYVNKAY/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
       "category": "Müzik",
       "isLive": false,
       "isShort": false
@@ -3460,6 +3497,42 @@
   ],
   "shorts": [
     {
+      "id": "ez_G4zf8LZY",
+      "title": "Brandayı İyice Gerin #shorts #arzufilm #hababamsınıfıuyanıyor #kemalsunal",
+      "link": "https://www.youtube.com/shorts/ez_G4zf8LZY",
+      "pubDate": "2026-12-31T16:00:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ez_G4zf8LZY/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "eS2clMkERcU",
+      "title": "Kedi Yazlıkta, Sütü Kim İçti? Enflasyonun Suçlusu Maaşlar mı?",
+      "link": "https://www.youtube.com/shorts/eS2clMkERcU",
+      "pubDate": "2026-12-31T15:48:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/eS2clMkERcU/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "PH4k_FybHzQ",
+      "title": "Medyascope ekibine sorduk: Büyük ikramiye sana çıksa ilk ne alırdın?",
+      "link": "https://www.youtube.com/shorts/PH4k_FybHzQ",
+      "pubDate": "2026-12-31T15:45:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PH4k_FybHzQ/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "cStfH5Czbek",
       "title": "Reha Tanör: “Adalet, hukuk, hak, hepsi güçlünün elinde” #shorts",
       "link": "https://www.youtube.com/shorts/cStfH5Czbek",
@@ -3791,18 +3864,6 @@
       "thumbnail": "https://i.ytimg.com/vi/vNP7qyVe6BM/mqdefault.jpg",
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "j4JCww8yEcg",
-      "title": "Tur kafilesinin Diyarbakır'dan yola çıkmadan önceki görüntüleri ortaya çıktı #shorts",
-      "link": "https://www.youtube.com/shorts/j4JCww8yEcg",
-      "pubDate": "2026-12-31T08:45:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/j4JCww8yEcg/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
@@ -4252,18 +4313,6 @@
       "isShort": true
     },
     {
-      "id": "1NGu9gF9yNo",
-      "title": "Herkes Türkiye’ye mi Dönüyor? 92 Bin Geldi, 155 Bin Gitti",
-      "link": "https://www.youtube.com/shorts/1NGu9gF9yNo",
-      "pubDate": "2026-12-29T19:45:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1NGu9gF9yNo/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "ITsan58qJHA",
       "title": "Yapısal Çöküş Tahminlerimin Çok Ötesinde! Umudum Azaldı | Atilla Yeşilada",
       "link": "https://www.youtube.com/shorts/ITsan58qJHA",
@@ -4308,18 +4357,6 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "qp2Vpgu9BNk",
-      "title": "Güdük Bugün Ölecek #shorts #arzufilm #hababamsınıfıuyanıyor #kemalsunal",
-      "link": "https://www.youtube.com/shorts/qp2Vpgu9BNk",
-      "pubDate": "2026-12-29T16:00:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qp2Vpgu9BNk/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
