@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:30:54.051609+00:00",
+  "generatedAt": "2026-12-31T18:01:01.766136+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "7GbPe82abWo",
+      "title": "New Year Mix 2027 | House Music Party at Home | Derya*Hurriyet #modundayız",
+      "link": "https://www.youtube.com/watch?v=7GbPe82abWo",
+      "pubDate": "2026-12-31T18:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7GbPe82abWo/mqdefault.jpg",
+      "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
+      "channelName": "RIKODISCO",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "iOWRFs0717w",
       "title": "Gülmekten Karnınız Ağrıyacak! Arzu Film Efsaneleri Tek Videoda | Yılbaşı Özel 2027",
@@ -230,18 +242,6 @@
       "isShort": false
     },
     {
-      "id": "23dKw1ySyKM",
-      "title": "Erzurum’daki otobüs kazasından sağ kurtulanlar anlattı: “Otobüs hızlı gitmeye devam etti”",
-      "link": "https://www.youtube.com/watch?v=23dKw1ySyKM",
-      "pubDate": "2026-12-31T12:28:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/23dKw1ySyKM/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "WJFIRUOiI8g",
       "title": "1,5 Maaş Nereye Gitti? 2027 İçin Dolar, Faiz ve Enflasyon Tahminlerim",
       "link": "https://www.youtube.com/watch?v=WJFIRUOiI8g",
@@ -250,18 +250,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "7GbPe82abWo",
-      "title": "New Year Mix 2027 | House Music Party at Home | Derya*Hurriyet #modundayız",
-      "link": "https://www.youtube.com/watch?v=7GbPe82abWo",
-      "pubDate": "2026-12-31T11:10:49+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/7GbPe82abWo/mqdefault.jpg",
-      "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
-      "channelName": "RIKODISCO",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3495,6 +3483,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "HdHKwkDNgPo",
+      "title": "“Yeterince Laz olabildim mi?” | Kazım: Yarım Kalan'da Ruşen Çakır’ı en çok etkileyen sahne #shorts",
+      "link": "https://www.youtube.com/shorts/HdHKwkDNgPo",
+      "pubDate": "2026-12-31T17:45:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HdHKwkDNgPo/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "ez_G4zf8LZY",
       "title": "Brandayı İyice Gerin #shorts #arzufilm #hababamsınıfıuyanıyor #kemalsunal",
