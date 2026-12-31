@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:01:16.413189+00:00",
+  "generatedAt": "2026-12-31T01:31:06.676465+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "Cl-lQqzvk8E",
+      "title": "Dış Politikada 2026'nın Sonunda Tehditler | Aydın Selcen | İkili Görüş #119",
+      "link": "https://www.youtube.com/watch?v=Cl-lQqzvk8E",
+      "pubDate": "2026-12-31T01:22:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Cl-lQqzvk8E/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "gRpbmCQ-OOM",
       "title": "NEW RELEASE RADAR #47 | Best Of 2026 - Synthwave, Synthpop, Electronic Music, Indie",
@@ -358,18 +370,6 @@
       "thumbnail": "https://i.ytimg.com/vi/n4k-U9_EDtk/mqdefault.jpg",
       "channelId": "UC2dULuYNHz0LVfqO5SFsgmw",
       "channelName": "Murat Yetkin",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Cl-lQqzvk8E",
-      "title": "Dış Politikada 2026'nın Sonunda Tehditler | Aydın Selcen | İkili Görüş #119",
-      "link": "https://www.youtube.com/watch?v=Cl-lQqzvk8E",
-      "pubDate": "2026-12-30T11:46:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Cl-lQqzvk8E/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
