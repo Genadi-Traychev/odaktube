@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T09:01:05.364240+00:00",
+  "generatedAt": "2026-12-31T09:30:54.008635+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "Nt3Kd4GoCTA",
+      "title": "Diyarbakır sokak röportajı | Kılıçdaroğlu'na tepki | Barışa güven var mı? | Gözde Şeker soruyor",
+      "link": "https://www.youtube.com/watch?v=Nt3Kd4GoCTA",
+      "pubDate": "2026-12-31T09:00:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Nt3Kd4GoCTA/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "_q0Q8m6WGPw",
       "title": "2026'DA NE OKUDUK? | Korgün Koral & Burak Bilgehan Özpek | İki Savaş Bir Yazar Yıl Sonu Özel",
@@ -639,18 +651,6 @@
       "isShort": false
     },
     {
-      "id": "j9PLV2j7X-s",
-      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
-      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Wq469ZCEZdY",
       "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
       "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
@@ -659,6 +659,18 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "j9PLV2j7X-s",
+      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
+      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -719,18 +731,6 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "D-2Fq98mJxg",
-      "title": "Gurbetçiler Akın Akın Türkiye'ye mi Dönüyor?",
-      "link": "https://www.youtube.com/watch?v=D-2Fq98mJxg",
-      "pubDate": "2026-12-29T15:38:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/D-2Fq98mJxg/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -1763,18 +1763,6 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ZcP2o0VQURY",
-      "title": "Almanya'da Bıçaklı Saldırı! İki Öğrenci ve Bir Veli Bıçakla Yaralandı... I 21 Aralık 2026",
-      "link": "https://www.youtube.com/watch?v=ZcP2o0VQURY",
-      "pubDate": "2026-12-21T19:50:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ZcP2o0VQURY/mqdefault.jpg",
-      "channelId": "UCMPlontdgRVRzTp47rOef2g",
-      "channelName": "Oktan Erdikmen",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3497,6 +3485,18 @@
   ],
   "shorts": [
     {
+      "id": "QM6YZjQabfU",
+      "title": "18 Saniyede 7 Ekonomi Kitabı! Siz Hangisini Okurdunuz?",
+      "link": "https://www.youtube.com/shorts/QM6YZjQabfU",
+      "pubDate": "2026-12-31T09:14:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QM6YZjQabfU/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "IbV1jCZNeHI",
       "title": "Punch'a Gerçekten Cenaze Töreni Yapıldı mı? #MirgünCabas #Teyit #Shorts",
       "link": "https://www.youtube.com/shorts/IbV1jCZNeHI",
@@ -3504,6 +3504,42 @@
       "thumbnail": "https://i.ytimg.com/vi/IbV1jCZNeHI/mqdefault.jpg",
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "YiS9nDwYWkw",
+      "title": "dasselbe oder das Gleiche | Teil 20 : Häufige Fehler im Deutschen | Learn German",
+      "link": "https://www.youtube.com/shorts/YiS9nDwYWkw",
+      "pubDate": "2026-12-31T09:00:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YiS9nDwYWkw/mqdefault.jpg",
+      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
+      "channelName": "Learn German",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "jEQC7nikv00",
+      "title": "Bülent Timurlenk, 2026'nın EN'lerini seçiyor! 🏆",
+      "link": "https://www.youtube.com/shorts/jEQC7nikv00",
+      "pubDate": "2026-12-31T09:00:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jEQC7nikv00/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "vNP7qyVe6BM",
+      "title": "Bu sene başka şeyler de sona erdi...",
+      "link": "https://www.youtube.com/shorts/vNP7qyVe6BM",
+      "pubDate": "2026-12-31T09:00:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vNP7qyVe6BM/mqdefault.jpg",
+      "channelId": "UCMPlontdgRVRzTp47rOef2g",
+      "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
@@ -3898,30 +3934,6 @@
       "link": "https://www.youtube.com/shorts/ZluBsN8cr4s",
       "pubDate": "2026-12-30T11:45:20+00:00",
       "thumbnail": "https://i.ytimg.com/vi/ZluBsN8cr4s/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "07YCeeUrFGI",
-      "title": "Ruşen Çakır: \"Ve nihayet Öcalan'ın statüsü sorunu aşılmışa benziyor\" #shorts",
-      "link": "https://www.youtube.com/shorts/07YCeeUrFGI",
-      "pubDate": "2026-12-30T11:15:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/07YCeeUrFGI/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "R-_UJTl2KQE",
-      "title": "Mert Balkan: \"Çok rayında gidiyor her şey.\"",
-      "link": "https://www.youtube.com/shorts/R-_UJTl2KQE",
-      "pubDate": "2026-12-30T10:45:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/R-_UJTl2KQE/mqdefault.jpg",
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
@@ -4981,18 +4993,6 @@
       "channelId": "UCAYWOZ5OYNl0t_03_truLaQ",
       "channelName": "Başka Sinema",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "RolqPsSjehU",
-      "title": "Türchen 23: Silvester | Learn German",
-      "link": "https://www.youtube.com/shorts/RolqPsSjehU",
-      "pubDate": "2026-12-23T09:00:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/RolqPsSjehU/mqdefault.jpg",
-      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
-      "channelName": "Learn German",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
