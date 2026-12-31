@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T09:30:54.008635+00:00",
+  "generatedAt": "2026-12-31T10:01:13.828638+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,21 +11,20 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
-    {
-      "id": "6tf9qdvrc1o",
-      "title": "Hilmi Hacaloğlu - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=6tf9qdvrc1o",
-      "pubDate": "2026-12-31T09:01:05.118513+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6tf9qdvrc1o/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    }
-  ],
+  "live": [],
   "videos": [
+    {
+      "id": "XeOfFj2BODM",
+      "title": "GALATASARAY’IN KONTENJAN KARARI | Matvey Kislyak, Sane & Sara, Ugochukwu, Barış Alper, Süper Kupa",
+      "link": "https://www.youtube.com/watch?v=XeOfFj2BODM",
+      "pubDate": "2026-12-31T09:46:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XeOfFj2BODM/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "Nt3Kd4GoCTA",
       "title": "Diyarbakır sokak röportajı | Kılıçdaroğlu'na tepki | Barışa güven var mı? | Gözde Şeker soruyor",
@@ -34,6 +33,18 @@
       "thumbnail": "https://i.ytimg.com/vi/Nt3Kd4GoCTA/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "6tf9qdvrc1o",
+      "title": "Fon, Butlan, Sansür, Kayyum: 2026'nın kelimesini arıyoruz #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=6tf9qdvrc1o",
+      "pubDate": "2026-12-31T08:52:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6tf9qdvrc1o/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -975,18 +986,6 @@
       "isShort": false
     },
     {
-      "id": "-cGUOF3A9XE",
-      "title": "Yenilmez Hull City, Arsenal Kayıp, ManU Kıpırdandı, Haaland'ın Hangi Stili? | Tardini Büfe S8B17",
-      "link": "https://www.youtube.com/watch?v=-cGUOF3A9XE",
-      "pubDate": "2026-12-28T16:00:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-cGUOF3A9XE/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "ksIPwWSz2ag",
       "title": "Fon soygununda siyasi ayak ortaya çıkacak mı? Vurgunun neresindeyiz? I Gökhan Günaydın  #VerManşeti",
       "link": "https://www.youtube.com/watch?v=ksIPwWSz2ag",
@@ -1295,18 +1294,6 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "E7NeGQt1ols",
-      "title": "İzmir'de Cemil Tugay'ın Şansı Kaldı mı? / Dr. Serkan Turgut / Her Şey #07",
-      "link": "https://www.youtube.com/watch?v=E7NeGQt1ols",
-      "pubDate": "2026-12-26T07:48:48+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/E7NeGQt1ols/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3485,6 +3472,30 @@
   ],
   "shorts": [
     {
+      "id": "pwHDmEBDgxA",
+      "title": "Michelin, Türkiye'yi anlayabilir mi?",
+      "link": "https://www.youtube.com/shorts/pwHDmEBDgxA",
+      "pubDate": "2026-12-31T09:41:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pwHDmEBDgxA/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "AE51xmRKYW8",
+      "title": "Emre Belözoğlu'nun konuk olduğu Tardini Büfe Özel, 1 Ocak 12.00'de Socrates'te!",
+      "link": "https://www.youtube.com/shorts/AE51xmRKYW8",
+      "pubDate": "2026-12-31T09:27:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/AE51xmRKYW8/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "QM6YZjQabfU",
       "title": "18 Saniyede 7 Ekonomi Kitabı! Siz Hangisini Okurdunuz?",
       "link": "https://www.youtube.com/shorts/QM6YZjQabfU",
@@ -4433,18 +4444,6 @@
       "isShort": true
     },
     {
-      "id": "UuOsRJFnRds",
-      "title": "🎙️ “Beşiktaş’ın Camia Olarak Kendini Hatırlaması Lazım.”",
-      "link": "https://www.youtube.com/shorts/UuOsRJFnRds",
-      "pubDate": "2026-12-28T18:00:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UuOsRJFnRds/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "Dy_ZcIbh2KI",
       "title": "Kuyucaklı Yusuf'ta Eşraf, Güç ve Adalet",
       "link": "https://www.youtube.com/shorts/Dy_ZcIbh2KI",
@@ -4542,7 +4541,7 @@
     },
     {
       "id": "Z4FsQwKtKlo",
-      "title": "ANKARADAKİ BÜTÜN HOCALAR BİR BEN ETMİYOR",
+      "title": "ANKARADAKİ BÜTÜN HOCALAR BİR BEN ETMİYOR | Deniz Zeyrek",
       "link": "https://www.youtube.com/shorts/Z4FsQwKtKlo",
       "pubDate": "2026-12-28T09:57:00+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Z4FsQwKtKlo/mqdefault.jpg",
