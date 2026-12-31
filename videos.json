@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:01:01.766136+00:00",
+  "generatedAt": "2026-12-31T18:30:55.640008+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -1958,18 +1958,6 @@
       "isShort": false
     },
     {
-      "id": "s5Qz9guwD0k",
-      "title": "coding music that makes hours feel like minutes | synthwave music",
-      "link": "https://www.youtube.com/watch?v=s5Qz9guwD0k",
-      "pubDate": "2026-12-18T15:16:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/s5Qz9guwD0k/mqdefault.jpg",
-      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
-      "channelName": "Chill Music Lab",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "WWNRzpzqP_s",
       "title": "Dünya Ekonomisini Kim Kontrol Ediyor? Türkiye Bu Düzenin Neresinde?",
       "link": "https://www.youtube.com/watch?v=WWNRzpzqP_s",
@@ -3484,6 +3472,30 @@
   ],
   "shorts": [
     {
+      "id": "zTVzcZSSQsE",
+      "title": "Atmospheric cyberpunk music for deep thinking",
+      "link": "https://www.youtube.com/shorts/zTVzcZSSQsE",
+      "pubDate": "2026-12-31T18:13:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/zTVzcZSSQsE/mqdefault.jpg",
+      "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
+      "channelName": "Chill Music Lab",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Qnktid0EPXc",
+      "title": "Asgari Ücretlinin 1,5 Maaşı Nereye Gitti?",
+      "link": "https://www.youtube.com/shorts/Qnktid0EPXc",
+      "pubDate": "2026-12-31T18:00:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Qnktid0EPXc/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "HdHKwkDNgPo",
       "title": "“Yeterince Laz olabildim mi?” | Kazım: Yarım Kalan'da Ruşen Çakır’ı en çok etkileyen sahne #shorts",
       "link": "https://www.youtube.com/shorts/HdHKwkDNgPo",
@@ -4248,18 +4260,6 @@
       "channelId": "UCdz_Uq8-udMPReTaNKbvmXQ",
       "channelName": "Mert Aydın Spor TV",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "5-vMGPH_uDs",
-      "title": "Doktorlar Gitmekten Vaz mı Geçti?",
-      "link": "https://www.youtube.com/shorts/5-vMGPH_uDs",
-      "pubDate": "2026-12-30T04:30:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5-vMGPH_uDs/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
