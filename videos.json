@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T11:01:10.618737+00:00",
+  "generatedAt": "2026-12-31T11:30:57.125319+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "WJFIRUOiI8g",
+      "title": "1,5 Maaş Nereye Gitti? 2027 İçin Dolar, Faiz ve Enflasyon Tahminlerim",
+      "link": "https://www.youtube.com/watch?v=WJFIRUOiI8g",
+      "pubDate": "2026-12-31T11:13:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WJFIRUOiI8g/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "p8Mx2nicHoA",
       "title": "Starry Night | Elegant Chill House for Deep Work & Coding",
@@ -202,54 +214,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ZuXfr4noRy0",
-      "title": "Ipswich Town - Chelsea | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=ZuXfr4noRy0",
-      "pubDate": "2026-12-30T22:58:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ZuXfr4noRy0/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "hMjKNRK3rtk",
-      "title": "Aston Villa - Liverpool | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=hMjKNRK3rtk",
-      "pubDate": "2026-12-30T22:36:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hMjKNRK3rtk/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "uM3S2gZis80",
-      "title": "Coventry City - Brentford | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=uM3S2gZis80",
-      "pubDate": "2026-12-30T22:23:41+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uM3S2gZis80/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "NLwxnHCaTDI",
-      "title": "Newcastle - Nottingham Forest | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=NLwxnHCaTDI",
-      "pubDate": "2026-12-30T22:09:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NLwxnHCaTDI/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3436,6 +3400,78 @@
   ],
   "shorts": [
     {
+      "id": "WDH-bl9Mgek",
+      "title": "“Osimhen gitmek isterse zikzak yapmaz, önden haber verir!”",
+      "link": "https://www.youtube.com/shorts/WDH-bl9Mgek",
+      "pubDate": "2026-12-31T11:20:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WDH-bl9Mgek/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "fgwEoHDrzhg",
+      "title": "🔴⚪ Carlo Holse'den mükemmel plase! #shorts #samsunspor",
+      "link": "https://www.youtube.com/shorts/fgwEoHDrzhg",
+      "pubDate": "2026-12-31T11:06:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fgwEoHDrzhg/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "4pGgeka2S6w",
+      "title": "🔴🟡 Arda Okan Kurtulan, ayak içiyle klas bitiriyor! #shorts #göztepe",
+      "link": "https://www.youtube.com/shorts/4pGgeka2S6w",
+      "pubDate": "2026-12-31T11:04:40+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4pGgeka2S6w/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "bt25wLnZXZk",
+      "title": "🟢🔵 Qazım Laçi, gelişine klas vuruşta topu ağlarla buluşturuyor! #shorts #rizespor",
+      "link": "https://www.youtube.com/shorts/bt25wLnZXZk",
+      "pubDate": "2026-12-31T11:02:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bt25wLnZXZk/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "4UH0H5etlwk",
+      "title": "🟠🔵 Eldor Shomurodov'dan mükemmel gol! #shorts #başakşehir",
+      "link": "https://www.youtube.com/shorts/4UH0H5etlwk",
+      "pubDate": "2026-12-31T11:01:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4UH0H5etlwk/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "NDrO9c3nOzc",
+      "title": "🔴🔵 Ernest Muçi, harika bir şutla golü buluyor! #shorts #trabzonspor",
+      "link": "https://www.youtube.com/shorts/NDrO9c3nOzc",
+      "pubDate": "2026-12-31T10:59:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NDrO9c3nOzc/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "2KK4zEgY58c",
       "title": "⚫⚪ Orkun Kökçü, gelişine enfes bitiriyor! #shorts #beşiktaş",
       "link": "https://www.youtube.com/shorts/2KK4zEgY58c",
@@ -3465,18 +3501,6 @@
       "link": "https://www.youtube.com/shorts/MKGGIDAS46Y",
       "pubDate": "2026-12-31T10:47:08+00:00",
       "thumbnail": "https://i.ytimg.com/vi/MKGGIDAS46Y/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "kuzIqOW-8FA",
-      "title": "🤯 Morgan Rogers, 2026'ya muhteşem bir golle veda ediyor! #shorts",
-      "link": "https://www.youtube.com/shorts/kuzIqOW-8FA",
-      "pubDate": "2026-12-31T10:43:47+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/kuzIqOW-8FA/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
@@ -4132,18 +4156,6 @@
       "isShort": true
     },
     {
-      "id": "t7rnL1TYeoQ",
-      "title": "Berlin’de 3.800 Euro mu, İstanbul’da 165 Bin TL mi?",
-      "link": "https://www.youtube.com/shorts/t7rnL1TYeoQ",
-      "pubDate": "2026-12-29T18:15:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/t7rnL1TYeoQ/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "ITsan58qJHA",
       "title": "Yapısal Çöküş Tahminlerimin Çok Ötesinde! Umudum Azaldı | Atilla Yeşilada",
       "link": "https://www.youtube.com/shorts/ITsan58qJHA",
@@ -4332,18 +4344,6 @@
       "channelId": "UCR8vMahbDD-23OjGXDQPu2Q",
       "channelName": "Deniz Zeyrek",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "O5HHp946yOs",
-      "title": "“Galatasaray’ın almaya en yakın olduğu oyuncu Tammy Abraham!”",
-      "link": "https://www.youtube.com/shorts/O5HHp946yOs",
-      "pubDate": "2026-12-29T11:00:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/O5HHp946yOs/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
