@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:31:13.064484+00:00",
+  "generatedAt": "2026-12-31T13:01:04.085207+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,8 +11,69 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "WxHWnzucrls",
+      "title": "İnan Demirel - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=WxHWnzucrls",
+      "pubDate": "2026-12-31T13:01:02.852656+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WxHWnzucrls/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
+    {
+      "id": "Ltzm7O0Sf4E",
+      "title": "Formula 1'de 2026: Unutulmaz Anlar, Büyük Mücadeleler!",
+      "link": "https://www.youtube.com/watch?v=Ltzm7O0Sf4E",
+      "pubDate": "2026-12-31T12:54:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ltzm7O0Sf4E/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "PBu1WQ-Qvh8",
+      "title": "Wacky Submission Wednesday's with Dan | Electronic Music | RetroSynth Radio - END OF 2026",
+      "link": "https://www.youtube.com/watch?v=PBu1WQ-Qvh8",
+      "pubDate": "2026-12-31T12:31:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PBu1WQ-Qvh8/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "23dKw1ySyKM",
+      "title": "Erzurum’daki otobüs kazasından sağ kurtulanlar anlattı: “Otobüs hızlı gitmeye devam etti”",
+      "link": "https://www.youtube.com/watch?v=23dKw1ySyKM",
+      "pubDate": "2026-12-31T12:28:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/23dKw1ySyKM/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "sNHSxFWHK6M",
+      "title": "Türkiye Sigorta Basketbol Süper Ligi 13. Hafta | Top 5 Hareket | 2026 - 2027 Sezonu",
+      "link": "https://www.youtube.com/watch?v=sNHSxFWHK6M",
+      "pubDate": "2026-12-31T12:27:50+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sNHSxFWHK6M/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "WJFIRUOiI8g",
       "title": "1,5 Maaş Nereye Gitti? 2027 İçin Dolar, Faiz ve Enflasyon Tahminlerim",
@@ -22,6 +83,18 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "7GbPe82abWo",
+      "title": "New Year Mix 2027 | House Music Party at Home | Derya*Hurriyet #modundayız",
+      "link": "https://www.youtube.com/watch?v=7GbPe82abWo",
+      "pubDate": "2026-12-31T11:10:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7GbPe82abWo/mqdefault.jpg",
+      "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
+      "channelName": "RIKODISCO",
+      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -327,7 +400,7 @@
     },
     {
       "id": "QDzG5TTYnP8",
-      "title": "Süper Lig Raporu, PPDA Verileri, Ronaldo'nun Arda Övgüsü, Kenan & PSG, Ediz Gürel | Oyna Devam #18",
+      "title": "PPDA Verileri, Ronaldo'nun Arda Övgüsü, Kenan & PSG, All-Star Oyları, Ediz Gürel | Oyna Devam #18",
       "link": "https://www.youtube.com/watch?v=QDzG5TTYnP8",
       "pubDate": "2026-12-30T15:59:38+00:00",
       "thumbnail": "https://i.ytimg.com/vi/QDzG5TTYnP8/mqdefault.jpg",
@@ -1186,18 +1259,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "PBu1WQ-Qvh8",
-      "title": "Wacky Submission Wednesday's with Dan | Electronic Music | RetroSynth Radio - END OF 2026",
-      "link": "https://www.youtube.com/watch?v=PBu1WQ-Qvh8",
-      "pubDate": "2026-12-26T18:45:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PBu1WQ-Qvh8/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -2110,18 +2171,6 @@
       "channelId": "UCjdUCRPvoqvTVBJZfEZrd1A",
       "channelName": "Kendine Milyoner",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "hjz0FVSlTSw",
-      "title": "NARMÖ x Mabbi x BØXEN - On My Mind (Official Music Video)",
-      "link": "https://www.youtube.com/watch?v=hjz0FVSlTSw",
-      "pubDate": "2026-12-03T21:00:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hjz0FVSlTSw/mqdefault.jpg",
-      "channelId": "UCwIjCoyJ0DwJRvX4256Uigg",
-      "channelName": "RIKODISCO",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3400,6 +3449,78 @@
   ],
   "shorts": [
     {
+      "id": "k0iukqwEhxw",
+      "title": "🔴⚫ Adama Traore'den akılalmaz gol! #shorts #gençlerbirliği",
+      "link": "https://www.youtube.com/shorts/k0iukqwEhxw",
+      "pubDate": "2026-12-31T12:54:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/k0iukqwEhxw/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "HaF68ROU87s",
+      "title": "🟢⚫ Daniel Agyei, zor pozisyonda sert şutla ağları havalandırıyor! #shorts #kocaelispor",
+      "link": "https://www.youtube.com/shorts/HaF68ROU87s",
+      "pubDate": "2026-12-31T12:52:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HaF68ROU87s/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "WumGTQJCTFs",
+      "title": "🟢⚪ Jean-Luc Dompe'den uzak köşeye harika vuruş! #shorts #konyaspor",
+      "link": "https://www.youtube.com/shorts/WumGTQJCTFs",
+      "pubDate": "2026-12-31T12:51:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WumGTQJCTFs/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "T-YOiqtFfuQ",
+      "title": "🔵⚪ Haris Hajradinovic'ten enfes vuruş! #shorts #kasımpaşa",
+      "link": "https://www.youtube.com/shorts/T-YOiqtFfuQ",
+      "pubDate": "2026-12-31T12:49:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/T-YOiqtFfuQ/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "TyVwEmfTrpQ",
+      "title": "🟠🟢 Florent Hadergjonaj, gelişine harika vuruyor! #shorts #alanyaspor",
+      "link": "https://www.youtube.com/shorts/TyVwEmfTrpQ",
+      "pubDate": "2026-12-31T12:48:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TyVwEmfTrpQ/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "hSW38zveY00",
+      "title": "🔴🟢 Gift Orban, uzaklardan nefis bir gol buluyor! #shorts #amedspor",
+      "link": "https://www.youtube.com/shorts/hSW38zveY00",
+      "pubDate": "2026-12-31T12:47:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hSW38zveY00/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "uFeSnl9I5xE",
       "title": "Oğulcan Akçe'nin 2026 tercihleri! Kim zirvede? 🏆",
       "link": "https://www.youtube.com/shorts/uFeSnl9I5xE",
@@ -3455,102 +3576,6 @@
       "thumbnail": "https://i.ytimg.com/vi/WDH-bl9Mgek/mqdefault.jpg",
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "fgwEoHDrzhg",
-      "title": "🔴⚪ Carlo Holse'den mükemmel plase! #shorts #samsunspor",
-      "link": "https://www.youtube.com/shorts/fgwEoHDrzhg",
-      "pubDate": "2026-12-31T11:06:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fgwEoHDrzhg/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "4pGgeka2S6w",
-      "title": "🔴🟡 Arda Okan Kurtulan, ayak içiyle klas bitiriyor! #shorts #göztepe",
-      "link": "https://www.youtube.com/shorts/4pGgeka2S6w",
-      "pubDate": "2026-12-31T11:04:40+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4pGgeka2S6w/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "bt25wLnZXZk",
-      "title": "🟢🔵 Qazım Laçi, gelişine klas vuruşta topu ağlarla buluşturuyor! #shorts #rizespor",
-      "link": "https://www.youtube.com/shorts/bt25wLnZXZk",
-      "pubDate": "2026-12-31T11:02:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bt25wLnZXZk/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "4UH0H5etlwk",
-      "title": "🟠🔵 Eldor Shomurodov'dan mükemmel gol! #shorts #başakşehir",
-      "link": "https://www.youtube.com/shorts/4UH0H5etlwk",
-      "pubDate": "2026-12-31T11:01:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4UH0H5etlwk/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "NDrO9c3nOzc",
-      "title": "🔴🔵 Ernest Muçi, harika bir şutla golü buluyor! #shorts #trabzonspor",
-      "link": "https://www.youtube.com/shorts/NDrO9c3nOzc",
-      "pubDate": "2026-12-31T10:59:51+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NDrO9c3nOzc/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "2KK4zEgY58c",
-      "title": "⚫⚪ Orkun Kökçü, gelişine enfes bitiriyor! #shorts #beşiktaş",
-      "link": "https://www.youtube.com/shorts/2KK4zEgY58c",
-      "pubDate": "2026-12-31T10:50:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2KK4zEgY58c/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "OUTosT77ce4",
-      "title": "🟡🔵 Marco Asensio'dan harikulade vuruş! #shorts #fenerbahçe",
-      "link": "https://www.youtube.com/shorts/OUTosT77ce4",
-      "pubDate": "2026-12-31T10:49:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OUTosT77ce4/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "MKGGIDAS46Y",
-      "title": "🟡🔴 Yunus Akgün, çok sert bir şutla ağları sarsıyor! #shorts #galatasaray",
-      "link": "https://www.youtube.com/shorts/MKGGIDAS46Y",
-      "pubDate": "2026-12-31T10:47:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MKGGIDAS46Y/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": true
@@ -3900,18 +3925,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "GGeGiU5ZWn0",
-      "title": "Veysi Aktaş’ın Demirtaş açıklaması yeni bir gerilim mi yarattı? | Onur Alp Yılmaz yorumluyor #shorts",
-      "link": "https://www.youtube.com/shorts/GGeGiU5ZWn0",
-      "pubDate": "2026-12-30T13:15:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GGeGiU5ZWn0/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -4404,18 +4417,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "klNBcM62398",
-      "title": "Fon vurgununun iktidarı götürmesi muhalefete bağlı",
-      "link": "https://www.youtube.com/shorts/klNBcM62398",
-      "pubDate": "2026-12-28T19:00:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/klNBcM62398/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
