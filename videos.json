@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T10:30:56.807654+00:00",
+  "generatedAt": "2026-12-31T11:01:10.618737+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "p8Mx2nicHoA",
+      "title": "Starry Night | Elegant Chill House for Deep Work & Coding",
+      "link": "https://www.youtube.com/watch?v=p8Mx2nicHoA",
+      "pubDate": "2026-12-31T11:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/p8Mx2nicHoA/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "6tf9qdvrc1o",
       "title": "Fon, Butlan, Sansür, Kayyum: 2026'nın kelimesini arıyoruz #VerManşeti",
@@ -242,30 +254,6 @@
       "isShort": false
     },
     {
-      "id": "DQim14fPyKQ",
-      "title": "Fulham - Arsenal | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=DQim14fPyKQ",
-      "pubDate": "2026-12-30T22:06:51+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DQim14fPyKQ/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ooBMXqNYmR4",
-      "title": "Crystal Palace - Bournemouth | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=ooBMXqNYmR4",
-      "pubDate": "2026-12-30T21:48:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ooBMXqNYmR4/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "aq8pryZ1l8E",
       "title": "Protokoll & Dokumentation im Job: sicher formulieren | (B2–C1) | Folge 14",
       "link": "https://www.youtube.com/watch?v=aq8pryZ1l8E",
@@ -274,18 +262,6 @@
       "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
       "channelName": "Learn German",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "7dC4TWagDw8",
-      "title": "Manchester United - Sunderland | 18. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "link": "https://www.youtube.com/watch?v=7dC4TWagDw8",
-      "pubDate": "2026-12-30T21:36:47+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/7dC4TWagDw8/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -662,18 +638,6 @@
       "isShort": false
     },
     {
-      "id": "j9PLV2j7X-s",
-      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
-      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Wq469ZCEZdY",
       "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
       "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
@@ -682,6 +646,18 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "j9PLV2j7X-s",
+      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
+      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1798,18 +1774,6 @@
       "channelId": "UCSgLXT7gOwLYYzI6BaAKahw",
       "channelName": "Istanbul Policy Center",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Ct17PG4m2UA",
-      "title": "Little Treat | Chill House Mix for Quiet Focus & Deep Work",
-      "link": "https://www.youtube.com/watch?v=Ct17PG4m2UA",
-      "pubDate": "2026-12-21T11:00:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ct17PG4m2UA/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -3472,6 +3436,66 @@
   ],
   "shorts": [
     {
+      "id": "2KK4zEgY58c",
+      "title": "⚫⚪ Orkun Kökçü, gelişine enfes bitiriyor! #shorts #beşiktaş",
+      "link": "https://www.youtube.com/shorts/2KK4zEgY58c",
+      "pubDate": "2026-12-31T10:50:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2KK4zEgY58c/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "OUTosT77ce4",
+      "title": "🟡🔵 Marco Asensio'dan harikulade vuruş! #shorts #fenerbahçe",
+      "link": "https://www.youtube.com/shorts/OUTosT77ce4",
+      "pubDate": "2026-12-31T10:49:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/OUTosT77ce4/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "MKGGIDAS46Y",
+      "title": "🟡🔴 Yunus Akgün, çok sert bir şutla ağları sarsıyor! #shorts #galatasaray",
+      "link": "https://www.youtube.com/shorts/MKGGIDAS46Y",
+      "pubDate": "2026-12-31T10:47:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MKGGIDAS46Y/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "kuzIqOW-8FA",
+      "title": "🤯 Morgan Rogers, 2026'ya muhteşem bir golle veda ediyor! #shorts",
+      "link": "https://www.youtube.com/shorts/kuzIqOW-8FA",
+      "pubDate": "2026-12-31T10:43:47+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kuzIqOW-8FA/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "NDwNCxFjGJg",
+      "title": "''Arda Güler, bir 'Peri Masalı' yazıyor!'' ⭐ 😍",
+      "link": "https://www.youtube.com/shorts/NDwNCxFjGJg",
+      "pubDate": "2026-12-31T10:38:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NDwNCxFjGJg/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "pwHDmEBDgxA",
       "title": "Michelin, Türkiye'yi anlayabilir mi?",
       "link": "https://www.youtube.com/shorts/pwHDmEBDgxA",
@@ -3599,18 +3623,6 @@
       "thumbnail": "https://i.ytimg.com/vi/D8BpBvFAzhY/mqdefault.jpg",
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Mbm6bKioMzk",
-      "title": "😅 David Raya, topu mancınıkla fırlattı #shorts",
-      "link": "https://www.youtube.com/shorts/Mbm6bKioMzk",
-      "pubDate": "2026-12-30T20:41:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Mbm6bKioMzk/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
       "isLive": false,
       "isShort": true
@@ -3935,18 +3947,6 @@
       "thumbnail": "https://i.ytimg.com/vi/G9DgaQIxJY8/mqdefault.jpg",
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "ZluBsN8cr4s",
-      "title": "Oğulcan Akçe: \"Fenerbahçe'nin iyi performansı haber değeri taşıyacak kıvama geldi.''",
-      "link": "https://www.youtube.com/shorts/ZluBsN8cr4s",
-      "pubDate": "2026-12-30T11:45:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ZluBsN8cr4s/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
       "category": "Spor",
       "isLive": false,
       "isShort": true
