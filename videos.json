@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:31:00.615527+00:00",
+  "generatedAt": "2026-12-31T07:01:06.798769+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,26 +11,25 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
-    {
-      "id": "MJumjKLRrv8",
-      "title": "Maçtayız - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=MJumjKLRrv8",
-      "pubDate": "2026-12-30T16:30:59.985519+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MJumjKLRrv8/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
-      "isLive": true,
-      "isShort": false
-    }
-  ],
+  "live": [],
   "videos": [
+    {
+      "id": "YGFkNXip0uQ",
+      "title": "LIVE Q&A with MICHAEL! SneakPeek NEW LASER TECH CES 2027",
+      "link": "https://www.youtube.com/watch?v=YGFkNXip0uQ",
+      "pubDate": "2026-12-31T06:32:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YGFkNXip0uQ/mqdefault.jpg",
+      "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
+      "channelName": "Laser Engraving 911",
+      "category": "Kaynak Teknolojileri",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "RDwIQUtfuHM",
       "title": "2027 Yılında Leşberde Değişim  Beklenmiyor, Fiziki ve Dost İstiflemeye Devam, Çalışıyorsa Tamir Etme",
       "link": "https://www.youtube.com/watch?v=RDwIQUtfuHM",
-      "pubDate": "2026-12-31T05:10:53+00:00",
+      "pubDate": "2026-12-31T05:54:45+00:00",
       "thumbnail": "https://i.ytimg.com/vi/RDwIQUtfuHM/mqdefault.jpg",
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
@@ -263,18 +262,6 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "YGFkNXip0uQ",
-      "title": "LIVE Q&A with MICHAEL! SneakPeek NEW LASER TECH CES 2027",
-      "link": "https://www.youtube.com/watch?v=YGFkNXip0uQ",
-      "pubDate": "2026-12-30T16:08:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/YGFkNXip0uQ/mqdefault.jpg",
-      "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
-      "channelName": "Laser Engraving 911",
-      "category": "Kaynak Teknolojileri",
       "isLive": false,
       "isShort": false
     },
