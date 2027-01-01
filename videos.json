@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:30:58.071943+00:00",
+  "generatedAt": "2027-01-01T18:01:08.283034+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -3461,6 +3461,18 @@
   ],
   "shorts": [
     {
+      "id": "zFwu6EMaBkI",
+      "title": "100 Kişi, 8 Sandalye… Gençler İş mi Beğenmiyor?",
+      "link": "https://www.youtube.com/shorts/zFwu6EMaBkI",
+      "pubDate": "2027-01-01T18:00:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/zFwu6EMaBkI/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "SFCMlHCBzZk",
       "title": "🔙 Mathys Tel'in ortasında, Richarlison'dan şık kafa golü! #shorts #trabzonspor",
       "link": "https://www.youtube.com/shorts/SFCMlHCBzZk",
@@ -3949,18 +3961,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "QM6YZjQabfU",
-      "title": "18 Saniyede 7 Ekonomi Kitabı! Siz Hangisini Okurdunuz?",
-      "link": "https://www.youtube.com/shorts/QM6YZjQabfU",
-      "pubDate": "2026-12-31T09:14:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QM6YZjQabfU/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
