@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T09:01:04.815993+00:00",
+  "generatedAt": "2027-01-01T09:30:54.396979+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,42 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "JkOtycipibs",
+      "title": "Çözüm 2027'de olur mu? | Ruşen Çakır yorumluyor",
+      "link": "https://www.youtube.com/watch?v=JkOtycipibs",
+      "pubDate": "2027-01-01T09:00:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/JkOtycipibs/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "85Rg7JMvREw",
+      "title": "Çözüm 2027'de olur mu?",
+      "link": "https://www.youtube.com/watch?v=85Rg7JMvREw",
+      "pubDate": "2027-01-01T09:00:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/85Rg7JMvREw/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "A-8csJO_wYI",
+      "title": "Özel Konuk: Emre Belözoğlu | Greenwood'un Rolü, Kritik Ocak Ayı, Kilo Disiplini | Tardini Büfe Özel",
+      "link": "https://www.youtube.com/watch?v=A-8csJO_wYI",
+      "pubDate": "2027-01-01T09:00:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/A-8csJO_wYI/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "5_3FGGdRYJo",
       "title": "Jessy Mach - REDRIVE ablum | The Vinyl Cut | RetroSynth Radio 12312026",
@@ -202,18 +238,6 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "idSN6vrznpA",
-      "title": "Otoriterleşme dalgası durdurulabilir mi? 2027’de dünyayı ne bekliyor? | Siyasetname",
-      "link": "https://www.youtube.com/watch?v=idSN6vrznpA",
-      "pubDate": "2026-12-31T15:00:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/idSN6vrznpA/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -986,18 +1010,6 @@
       "isShort": false
     },
     {
-      "id": "gOz3FDp98Y8",
-      "title": "Eczacıbaşı 3-2 Türk Hava Yolları, Arina Çıkmazı, Lige Ara, Zirvede İki Türk 🇹🇷 | Voleybol Nesli #12",
-      "link": "https://www.youtube.com/watch?v=gOz3FDp98Y8",
-      "pubDate": "2026-12-29T08:59:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gOz3FDp98Y8/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "qiu_4fcu5G8",
       "title": "Buyurun Türk futbolunun cenaze namazına!",
       "link": "https://www.youtube.com/watch?v=qiu_4fcu5G8",
@@ -1174,18 +1186,6 @@
       "channelId": "UCwVQIkAtyZzQSA-OY1rsGig",
       "channelName": "Chill Music Lab",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "FMCRWCWfgEo",
-      "title": "Hafta Başı (112): ABD Küba'ya saldırdı | 2026'da iz bırakan olaylar",
-      "link": "https://www.youtube.com/watch?v=FMCRWCWfgEo",
-      "pubDate": "2026-12-28T11:51:48+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/FMCRWCWfgEo/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3448,6 +3448,18 @@
   ],
   "shorts": [
     {
+      "id": "sS2_yjv3pO0",
+      "title": "Mini-Diktat Tag 1 | Test Your German!",
+      "link": "https://www.youtube.com/shorts/sS2_yjv3pO0",
+      "pubDate": "2027-01-01T09:00:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sS2_yjv3pO0/mqdefault.jpg",
+      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
+      "channelName": "Learn German",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "qMchkn28qkA",
       "title": "Eşyalara Tekme Atan Robot Neden Çıldırdı? #MirgünCabas #Teyit #Shorts",
       "link": "https://www.youtube.com/shorts/qMchkn28qkA",
@@ -4896,18 +4908,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "ClrYDKkTwOk",
-      "title": "Türchen 24: Heilige Drei Könige | Learn German",
-      "link": "https://www.youtube.com/shorts/ClrYDKkTwOk",
-      "pubDate": "2026-12-24T09:00:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ClrYDKkTwOk/mqdefault.jpg",
-      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
-      "channelName": "Learn German",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
