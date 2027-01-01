@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:01:01.487927+00:00",
+  "generatedAt": "2027-01-01T13:31:16.322973+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "V_K4c5nmCjs",
+      "title": "Ekonomide \"Yangın\" Sönmüyor: Seçim, Devalüasyon & Fon Krizi | Atilla Yeşilada, Özge Öner, Kerim Rota",
+      "link": "https://www.youtube.com/watch?v=V_K4c5nmCjs",
+      "pubDate": "2027-01-01T13:00:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/V_K4c5nmCjs/mqdefault.jpg",
+      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
+      "channelName": "Mesele Ekonomi",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "yVDRnZLtdwc",
       "title": "2027’de Paranızın Değerini Nasıl Koruyacaksınız? | Dolar, Faiz ve İşsizlik",
@@ -927,18 +939,6 @@
       "isShort": false
     },
     {
-      "id": "j9PLV2j7X-s",
-      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
-      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Wq469ZCEZdY",
       "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
       "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
@@ -947,6 +947,18 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "j9PLV2j7X-s",
+      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
+      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1263,18 +1275,6 @@
       "isShort": false
     },
     {
-      "id": "b8efJPLyItg",
-      "title": "Usta | Tarih Duyurusu | Netflix",
-      "link": "https://www.youtube.com/watch?v=b8efJPLyItg",
-      "pubDate": "2026-12-28T08:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/b8efJPLyItg/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "XHfowrVqh6k",
       "title": "Altın 3620 Dolares Ons, 2026 mı 2027 mi Daha Kötü Geceçek Yarışı, Finansal Belgeler Buhar Olacak mı?",
       "link": "https://www.youtube.com/watch?v=XHfowrVqh6k",
@@ -1414,18 +1414,6 @@
       "thumbnail": "https://i.ytimg.com/vi/3-NFLR5zT3M/mqdefault.jpg",
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
-      "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "0KVlcbPd9fI",
-      "title": "Paranın Kuralları Değişiyor! Yapay Zeka Sizin Yerinize Yatırım Yapacak | Mustafa Kemal Akıllıoğlu",
-      "link": "https://www.youtube.com/watch?v=0KVlcbPd9fI",
-      "pubDate": "2026-12-26T15:37:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0KVlcbPd9fI/mqdefault.jpg",
-      "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
-      "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
@@ -3472,6 +3460,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "DMdwIzfBfDQ",
+      "title": "Ortam sanki biraz gergin gibi.",
+      "link": "https://www.youtube.com/shorts/DMdwIzfBfDQ",
+      "pubDate": "2027-01-01T13:10:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DMdwIzfBfDQ/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "ph3zZMOxbDE",
       "title": "Nazır Kapusuz: \"Fon krizinde kopma noktası Erişah Arıcan\" #shorts",
