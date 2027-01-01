@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:30:53.087523+00:00",
+  "generatedAt": "2027-01-01T11:01:00.330792+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,30 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "VCDZncb4uuA",
+      "title": "New Dawn | Refined Chill House for Morning Focus & Deep Work",
+      "link": "https://www.youtube.com/watch?v=VCDZncb4uuA",
+      "pubDate": "2027-01-01T11:00:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VCDZncb4uuA/mqdefault.jpg",
+      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
+      "channelName": "NOTE.",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "1Ob5bDvhQRE",
+      "title": "GALATASARAY - KONYASPOR MAÇI NE OLUR? | Final İçin! | Maç Önü",
+      "link": "https://www.youtube.com/watch?v=1Ob5bDvhQRE",
+      "pubDate": "2027-01-01T10:50:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1Ob5bDvhQRE/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "0lPRkJodLaI",
       "title": "Trump, Musk ve Karanlık Aydınlanma: Demokrasi tehlikede mi? | Eksik Olan",
@@ -854,18 +878,6 @@
       "isShort": false
     },
     {
-      "id": "Wq469ZCEZdY",
-      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
-      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "j9PLV2j7X-s",
       "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
       "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
@@ -874,6 +886,18 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Wq469ZCEZdY",
+      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
+      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1786,18 +1810,6 @@
       "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
       "channelName": "NBA Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "kfNHKcL-O1o",
-      "title": "Snow Day | Elegant Chill House for Quiet Focus & Coding",
-      "link": "https://www.youtube.com/watch?v=kfNHKcL-O1o",
-      "pubDate": "2026-12-22T11:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/kfNHKcL-O1o/mqdefault.jpg",
-      "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
-      "channelName": "NOTE.",
-      "category": "Müzik",
       "isLive": false,
       "isShort": false
     },
@@ -4416,18 +4428,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "ITuHDsRHehw",
-      "title": "“Galatasaray’ın şu anda herhangi bir futbolcuya 30-40 milyon euro verecek bir bütçesi yok!”",
-      "link": "https://www.youtube.com/shorts/ITuHDsRHehw",
-      "pubDate": "2026-12-29T13:00:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ITuHDsRHehw/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
