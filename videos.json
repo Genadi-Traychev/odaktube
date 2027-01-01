@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:30:54.016817+00:00",
+  "generatedAt": "2027-01-01T09:01:04.815993+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -818,18 +818,6 @@
       "isShort": false
     },
     {
-      "id": "j9PLV2j7X-s",
-      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
-      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Wq469ZCEZdY",
       "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
       "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
@@ -838,6 +826,18 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "j9PLV2j7X-s",
+      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
+      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -2013,18 +2013,6 @@
       "thumbnail": "https://i.ytimg.com/vi/HyhPgXHZ9L4/mqdefault.jpg",
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "ohp2jqxePtw",
-      "title": "Ekonomi Ne Durumda? 2027 Nasıl Olacak? | Şunu Bana Bir Anlat: Uğur Gürses",
-      "link": "https://www.youtube.com/watch?v=ohp2jqxePtw",
-      "pubDate": "2026-12-16T08:44:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ohp2jqxePtw/mqdefault.jpg",
-      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
-      "channelName": "Mirgün Cabas",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -3459,6 +3447,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "qMchkn28qkA",
+      "title": "Eşyalara Tekme Atan Robot Neden Çıldırdı? #MirgünCabas #Teyit #Shorts",
+      "link": "https://www.youtube.com/shorts/qMchkn28qkA",
+      "pubDate": "2027-01-01T09:00:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qMchkn28qkA/mqdefault.jpg",
+      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
+      "channelName": "Mirgün Cabas",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "AvACtlldwpM",
       "title": "Cumhuriyet'in kalkınma hamlesi neden yarım kaldı? Reha Tanör anlatıyor #shorts",
