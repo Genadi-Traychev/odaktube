@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:01:00.330792+00:00",
+  "generatedAt": "2027-01-01T11:30:52.135128+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,7 +11,20 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "yVDRnZLtdwc",
+      "title": "Kayıt Dışı İktisat - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=yVDRnZLtdwc",
+      "pubDate": "2027-01-01T11:30:50.390727+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/yVDRnZLtdwc/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
     {
       "id": "VCDZncb4uuA",
@@ -22,6 +35,42 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "sbBXNfkb12Y",
+      "title": "2027'de muhalefetin önündeki fırsatlar ve riskler | Dr. Edgar Şar anlatıyor",
+      "link": "https://www.youtube.com/watch?v=sbBXNfkb12Y",
+      "pubDate": "2027-01-01T11:00:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sbBXNfkb12Y/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "ursorQbPTS0",
+      "title": "2027'de muhalefetin önündeki fırsatlar ve riskler |  Dr. Edgar Şar ile söyleşi",
+      "link": "https://www.youtube.com/watch?v=ursorQbPTS0",
+      "pubDate": "2027-01-01T11:00:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ursorQbPTS0/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "9LwtObNATvk",
+      "title": "Fenerbahçe Rövanşı Aldı, Beşiktaş Son Topta Güldü, Anadolu Efes'in Barcelona Şovu | EuroStep #16",
+      "link": "https://www.youtube.com/watch?v=9LwtObNATvk",
+      "pubDate": "2027-01-01T11:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9LwtObNATvk/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -214,18 +263,6 @@
       "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
       "channelName": "Arthur tussik",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "JdsyITj4Syc",
-      "title": "2026’nın ekonomik bilançosu: 2027’de bizi nasıl bir yıl bekliyor? | Ağır Ekonomi",
-      "link": "https://www.youtube.com/watch?v=JdsyITj4Syc",
-      "pubDate": "2026-12-31T16:00:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/JdsyITj4Syc/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1010,18 +1047,6 @@
       "isShort": false
     },
     {
-      "id": "1iQd-ENTuBI",
-      "title": "Boxing Day, Devrenin Altın&Bakır 11'leri, 🎄Kulüplere Yeni Yıl Dilekleri, Maresca Stili | Box2Box #16",
-      "link": "https://www.youtube.com/watch?v=1iQd-ENTuBI",
-      "pubDate": "2026-12-29T10:59:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1iQd-ENTuBI/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "QPbPCmbwcTA",
       "title": "Fon Soygunu Unutturulabilir mi? Siyasi ayak var mı yok mu? #VerManşeti",
       "link": "https://www.youtube.com/watch?v=QPbPCmbwcTA",
@@ -1137,18 +1162,6 @@
       "thumbnail": "https://i.ytimg.com/vi/g-IH03DBrJg/mqdefault.jpg",
       "channelId": "UCyG3Iu9Pa5Mbmyyd92MoM8Q",
       "channelName": "Onur Alp Yılmaz",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "SN8cE5Jl2-k",
-      "title": "Prof. Mehmet Özkan ile söyleşi: Türkiye'nin Grand Stratejisi",
-      "link": "https://www.youtube.com/watch?v=SN8cE5Jl2-k",
-      "pubDate": "2026-12-28T17:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/SN8cE5Jl2-k/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -4044,18 +4057,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Ygr5ilgEkTA",
-      "title": "Kart Borcu Varken Altın Tutulur mu?",
-      "link": "https://www.youtube.com/shorts/Ygr5ilgEkTA",
-      "pubDate": "2026-12-30T16:00:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ygr5ilgEkTA/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
