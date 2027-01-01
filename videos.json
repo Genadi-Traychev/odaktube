@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:00:57.844287+00:00",
+  "generatedAt": "2027-01-01T10:18:14.592129+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "0lPRkJodLaI",
+      "title": "Trump, Musk ve Karanlık Aydınlanma: Demokrasi tehlikede mi? | Eksik Olan",
+      "link": "https://www.youtube.com/watch?v=0lPRkJodLaI",
+      "pubDate": "2027-01-01T10:00:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0lPRkJodLaI/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "JkOtycipibs",
       "title": "Çözüm 2027'de olur mu? | Ruşen Çakır yorumluyor",
@@ -842,18 +854,6 @@
       "isShort": false
     },
     {
-      "id": "j9PLV2j7X-s",
-      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
-      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Wq469ZCEZdY",
       "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
       "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
@@ -862,6 +862,18 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "j9PLV2j7X-s",
+      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
+      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3573,18 +3585,6 @@
       "link": "https://www.youtube.com/shorts/PH4k_FybHzQ",
       "pubDate": "2026-12-31T15:45:34+00:00",
       "thumbnail": "https://i.ytimg.com/vi/PH4k_FybHzQ/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "cStfH5Czbek",
-      "title": "Reha Tanör: “Adalet, hukuk, hak, hepsi güçlünün elinde” #shorts",
-      "link": "https://www.youtube.com/shorts/cStfH5Czbek",
-      "pubDate": "2026-12-31T15:23:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/cStfH5Czbek/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
