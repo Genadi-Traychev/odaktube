@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:30:52.135128+00:00",
+  "generatedAt": "2027-01-01T12:01:03.958913+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,21 +11,20 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [
+  "live": [],
+  "videos": [
     {
       "id": "yVDRnZLtdwc",
-      "title": "Kayıt Dışı İktisat - Canlı Yayın",
+      "title": "2027’de Paranızın Değerini Nasıl Koruyacaksınız? | Dolar, Faiz ve İşsizlik",
       "link": "https://www.youtube.com/watch?v=yVDRnZLtdwc",
-      "pubDate": "2027-01-01T11:30:50.390727+00:00",
+      "pubDate": "2027-01-01T11:26:30+00:00",
       "thumbnail": "https://i.ytimg.com/vi/yVDRnZLtdwc/mqdefault.jpg",
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": true,
+      "isLive": false,
       "isShort": false
-    }
-  ],
-  "videos": [
+    },
     {
       "id": "VCDZncb4uuA",
       "title": "New Dawn | Refined Chill House for Morning Focus & Deep Work",
