@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:30:54.983493+00:00",
+  "generatedAt": "2027-01-01T13:01:01.487927+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -11,7 +11,20 @@
     "Ekonomi / Finans",
     "Diğer"
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "tq6ZIjBxn_o",
+      "title": "Laser Engraving 911 - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=tq6ZIjBxn_o",
+      "pubDate": "2027-01-01T13:00:59.310508+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tq6ZIjBxn_o/mqdefault.jpg",
+      "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
+      "channelName": "Laser Engraving 911",
+      "category": "Kaynak Teknolojileri",
+      "isLive": true,
+      "isShort": false
+    }
+  ],
   "videos": [
     {
       "id": "yVDRnZLtdwc",
@@ -2470,18 +2483,6 @@
       "channelId": "UCJtUOos_MwJa_Ewii-R3cJA",
       "channelName": "Leila Gharani",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "6bxGXNfqsYc",
-      "title": "The Secret to DARKER Metal Engravings (It’s Not Just Settings)",
-      "link": "https://www.youtube.com/watch?v=6bxGXNfqsYc",
-      "pubDate": "2026-11-09T15:00:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6bxGXNfqsYc/mqdefault.jpg",
-      "channelId": "UC3D0x-dmWYAZUIHroYc-zTw",
-      "channelName": "Laser Engraving 911",
-      "category": "Kaynak Teknolojileri",
       "isLive": false,
       "isShort": false
     },
