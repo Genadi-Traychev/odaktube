@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:30:52.186923+00:00",
+  "generatedAt": "2027-01-01T16:01:06.517327+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -42,7 +42,7 @@
       "id": "DhgOdhFeZvk",
       "title": "İddianame Yazılana Kadar Fon Soruşturmasında Tutuklu Kalacak mı? #VerManşet",
       "link": "https://www.youtube.com/watch?v=DhgOdhFeZvk",
-      "pubDate": "2027-01-01T14:30:11+00:00",
+      "pubDate": "2027-01-01T15:51:22+00:00",
       "thumbnail": "https://i.ytimg.com/vi/DhgOdhFeZvk/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
@@ -3473,6 +3473,18 @@
   ],
   "shorts": [
     {
+      "id": "gOCp7WwMyRk",
+      "title": "Dolar 62 TL Olursa 100 Bin Liranız Ne Olur?",
+      "link": "https://www.youtube.com/shorts/gOCp7WwMyRk",
+      "pubDate": "2027-01-01T16:00:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gOCp7WwMyRk/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "jCE4gTRZvpQ",
       "title": "💙 Emre Belözoğlu: “Kalbimizdeki en büyük takım!” | Emre Özcan & Emre Belözoğlu | Tardini Büfe Özel",
       "link": "https://www.youtube.com/shorts/jCE4gTRZvpQ",
@@ -4021,18 +4033,6 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "OTIhtGxTvaU",
-      "title": "Yapay Zekâ Gideri %3 Kıstı, Kâr Nasıl %57 Arttı?",
-      "link": "https://www.youtube.com/shorts/OTIhtGxTvaU",
-      "pubDate": "2026-12-30T18:15:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OTIhtGxTvaU/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
