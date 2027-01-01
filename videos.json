@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:18:14.592129+00:00",
+  "generatedAt": "2027-01-01T10:30:53.087523+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -3460,6 +3460,18 @@
   ],
   "shorts": [
     {
+      "id": "ie_nWx1IALc",
+      "title": "Türkiye stratejik özerkliğe sahip mi? | Mehmet Özkan anlatıyor #shorts",
+      "link": "https://www.youtube.com/shorts/ie_nWx1IALc",
+      "pubDate": "2027-01-01T10:15:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ie_nWx1IALc/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "wBYLW0aqU6g",
       "title": "Öğrencilerim Duymasın Ama… Ustalık mı, Diploma mı?",
       "link": "https://www.youtube.com/shorts/wBYLW0aqU6g",
@@ -3576,18 +3588,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "PH4k_FybHzQ",
-      "title": "Medyascope ekibine sorduk: Büyük ikramiye sana çıksa ilk ne alırdın?",
-      "link": "https://www.youtube.com/shorts/PH4k_FybHzQ",
-      "pubDate": "2026-12-31T15:45:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PH4k_FybHzQ/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
