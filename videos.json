@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:01:00.250206+00:00",
+  "generatedAt": "2027-01-01T08:30:54.016817+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,18 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "5_3FGGdRYJo",
+      "title": "Jessy Mach - REDRIVE ablum | The Vinyl Cut | RetroSynth Radio 12312026",
+      "link": "https://www.youtube.com/watch?v=5_3FGGdRYJo",
+      "pubDate": "2027-01-01T08:06:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5_3FGGdRYJo/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "Lq45UjxUwik",
       "title": "Gülistan Sönük Medyascope’a açıkladı: Göreve iade edilecek mi? | Batman’da kayyımın 2 yılı",
@@ -79,18 +91,6 @@
       "link": "https://www.youtube.com/watch?v=LwW4Kl71LBU",
       "pubDate": "2026-12-31T19:04:57+00:00",
       "thumbnail": "https://i.ytimg.com/vi/LwW4Kl71LBU/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "5_3FGGdRYJo",
-      "title": "Jessy Mach - REDRIVE ablum | The Vinyl Cut | RetroSynth Radio 12312026",
-      "link": "https://www.youtube.com/watch?v=5_3FGGdRYJo",
-      "pubDate": "2026-12-31T18:52:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5_3FGGdRYJo/mqdefault.jpg",
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
@@ -237,18 +237,6 @@
       "thumbnail": "https://i.ytimg.com/vi/DzyGErJfuIo/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "93zGGVjs2iM",
-      "title": "2026'dan 2027'ye kalanlar: Fon vurgunu, ağır aksak yürüyen çözüm süreci ve \"organik muhalefet\"",
-      "link": "https://www.youtube.com/watch?v=93zGGVjs2iM",
-      "pubDate": "2026-12-31T14:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/93zGGVjs2iM/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -1767,7 +1755,7 @@
     },
     {
       "id": "HtDe992sD78",
-      "title": "This is the most out of touch I've ever felt.",
+      "title": "We Need to Talk",
       "link": "https://www.youtube.com/watch?v=HtDe992sD78",
       "pubDate": "2026-12-22T15:42:48+00:00",
       "thumbnail": "https://i.ytimg.com/vi/HtDe992sD78/mqdefault.jpg",
@@ -3471,6 +3459,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "AvACtlldwpM",
+      "title": "Cumhuriyet'in kalkınma hamlesi neden yarım kaldı? Reha Tanör anlatıyor #shorts",
+      "link": "https://www.youtube.com/shorts/AvACtlldwpM",
+      "pubDate": "2027-01-01T08:00:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/AvACtlldwpM/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "10WbUa4JDL8",
       "title": "2027 Sonunda Dolar Kaç TL Olur? 4 Tahminim",
