@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:01:00.514759+00:00",
+  "generatedAt": "2027-01-01T14:30:52.560914+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "DhgOdhFeZvk",
+      "title": "Hilmi Hacaloğlu - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=DhgOdhFeZvk",
+      "pubDate": "2027-01-01T14:30:52.247413+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DhgOdhFeZvk/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "tq6ZIjBxn_o",
       "title": "Laser Engraving 911 - Canlı Yayın",
@@ -26,6 +38,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "vmAmu_04QWE",
+      "title": "‘’İLK İLİŞKİMDE ALDATILDIM!’’ | Beşiktaş Sevgisi, Manifest, Motive, Ceza, Orkun, Yakışıklı Rapçiler",
+      "link": "https://www.youtube.com/watch?v=vmAmu_04QWE",
+      "pubDate": "2027-01-01T14:00:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vmAmu_04QWE/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "1JeUCGfO_b0",
+      "title": "Aria & Azis - Dusha balkanska * Ариа и Азис - Душа балканска | Official video 2027",
+      "link": "https://www.youtube.com/watch?v=1JeUCGfO_b0",
+      "pubDate": "2027-01-01T14:00:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1JeUCGfO_b0/mqdefault.jpg",
+      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
+      "channelName": "PlanetaOfficial",
+      "category": "Diğer",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "Z0R0m7BLMQ0",
       "title": "Büyüyünce Ajda Pekkan Olmak İstiyorum / IŞIN KARACA / Tolga Aybakan ile 10 Soru #10",
@@ -747,18 +783,6 @@
       "isShort": false
     },
     {
-      "id": "MsHJc53P4cE",
-      "title": "Galin - Momche bez sartse * Галин - Момче без сърце I Live 2026",
-      "link": "https://www.youtube.com/watch?v=MsHJc53P4cE",
-      "pubDate": "2026-12-30T13:30:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MsHJc53P4cE/mqdefault.jpg",
-      "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
-      "channelName": "PlanetaOfficial",
-      "category": "Diğer",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "5nFQ7hHPy5M",
       "title": "Bisikletsiz Yıl Bitmez: Wout'un Roubaix'si, Mathieu'nün Paris'i, Seixas'ın Geleceği | Kaçış Grubu",
       "link": "https://www.youtube.com/watch?v=5nFQ7hHPy5M",
@@ -951,18 +975,6 @@
       "isShort": false
     },
     {
-      "id": "j9PLV2j7X-s",
-      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
-      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Wq469ZCEZdY",
       "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
       "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
@@ -971,6 +983,18 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "j9PLV2j7X-s",
+      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
+      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3473,6 +3497,18 @@
   ],
   "shorts": [
     {
+      "id": "aETaOyoi4q8",
+      "title": "Altınları Bulamadan Kovulacaz #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
+      "link": "https://www.youtube.com/shorts/aETaOyoi4q8",
+      "pubDate": "2027-01-01T14:00:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/aETaOyoi4q8/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "DMdwIzfBfDQ",
       "title": "Ortam sanki biraz gergin gibi.",
       "link": "https://www.youtube.com/shorts/DMdwIzfBfDQ",
@@ -3989,18 +4025,6 @@
       "isShort": true
     },
     {
-      "id": "BEK7GTr3gak",
-      "title": "Ecem Dinçkal'ın 2027 Kehanetleri | 🥲 Bakalım kaçı tutacak?",
-      "link": "https://www.youtube.com/shorts/BEK7GTr3gak",
-      "pubDate": "2026-12-30T19:30:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BEK7GTr3gak/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "5o75q3qlRAM",
       "title": "Dünyayı sarsan yapay zeka uyarıları",
       "link": "https://www.youtube.com/shorts/5o75q3qlRAM",
@@ -4129,18 +4153,6 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "u5DEQFJ6ApQ",
-      "title": "Buraya Gelecek Çuvallara Ne Olur #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
-      "link": "https://www.youtube.com/shorts/u5DEQFJ6ApQ",
-      "pubDate": "2026-12-30T14:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/u5DEQFJ6ApQ/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
