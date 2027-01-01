@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T09:30:54.396979+00:00",
+  "generatedAt": "2027-01-01T10:00:57.844287+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -842,18 +842,6 @@
       "isShort": false
     },
     {
-      "id": "Wq469ZCEZdY",
-      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
-      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "j9PLV2j7X-s",
       "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
       "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
@@ -862,6 +850,18 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Wq469ZCEZdY",
+      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
+      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3448,6 +3448,18 @@
   ],
   "shorts": [
     {
+      "id": "wBYLW0aqU6g",
+      "title": "Öğrencilerim Duymasın Ama… Ustalık mı, Diploma mı?",
+      "link": "https://www.youtube.com/shorts/wBYLW0aqU6g",
+      "pubDate": "2027-01-01T09:30:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wBYLW0aqU6g/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "sS2_yjv3pO0",
       "title": "Mini-Diktat Tag 1 | Test Your German!",
       "link": "https://www.youtube.com/shorts/sS2_yjv3pO0",
@@ -4188,18 +4200,6 @@
       "channelId": "UCMPlontdgRVRzTp47rOef2g",
       "channelName": "Oktan Erdikmen",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "IGIf5cWjBvo",
-      "title": "Gram Altında %25 Kâr Edip Nasıl Zarar Edersiniz?",
-      "link": "https://www.youtube.com/shorts/IGIf5cWjBvo",
-      "pubDate": "2026-12-30T09:30:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/IGIf5cWjBvo/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
