@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:01:05.644573+00:00",
+  "generatedAt": "2027-01-01T15:30:52.186923+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -791,18 +791,6 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "5nFQ7hHPy5M",
-      "title": "Bisikletsiz Yıl Bitmez: Wout'un Roubaix'si, Mathieu'nün Paris'i, Seixas'ın Geleceği | Kaçış Grubu",
-      "link": "https://www.youtube.com/watch?v=5nFQ7hHPy5M",
-      "pubDate": "2026-12-30T13:00:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5nFQ7hHPy5M/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3484,6 +3472,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "jCE4gTRZvpQ",
+      "title": "💙 Emre Belözoğlu: “Kalbimizdeki en büyük takım!” | Emre Özcan & Emre Belözoğlu | Tardini Büfe Özel",
+      "link": "https://www.youtube.com/shorts/jCE4gTRZvpQ",
+      "pubDate": "2027-01-01T15:00:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jCE4gTRZvpQ/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "aETaOyoi4q8",
       "title": "Altınları Bulamadan Kovulacaz #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
