@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T18:32:44.730858+00:00",
+  "generatedAt": "2027-01-01T19:30:57.288309+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "VTvtAh7imyE",
+      "title": "ÖZET | Körfez Basket - Pizzabulls Bordo Bandırma | Türkiye Sigorta Basketbol Süper Ligi",
+      "link": "https://www.youtube.com/watch?v=VTvtAh7imyE",
+      "pubDate": "2027-01-01T19:00:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VTvtAh7imyE/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "4bqW1mcqX8g",
       "title": "Trump, İran savaşı, CHP ve fon krizi: 2026'yı nasıl bilirdik? | Bi’ de Buradan Bak",
@@ -452,18 +464,6 @@
       "link": "https://www.youtube.com/watch?v=x4XayVc2GiE",
       "pubDate": "2026-12-31T13:21:39+00:00",
       "thumbnail": "https://i.ytimg.com/vi/x4XayVc2GiE/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Ltzm7O0Sf4E",
-      "title": "Formula 1'de 2026: Unutulmaz Anlar, Büyük Mücadeleler!",
-      "link": "https://www.youtube.com/watch?v=Ltzm7O0Sf4E",
-      "pubDate": "2026-12-31T12:54:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ltzm7O0Sf4E/mqdefault.jpg",
       "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
       "channelName": "beIN SPORTS Türkiye",
       "category": "Spor",
