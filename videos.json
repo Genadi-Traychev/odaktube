@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:31:16.322973+00:00",
+  "generatedAt": "2027-01-01T14:01:00.514759+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -26,6 +26,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "Z0R0m7BLMQ0",
+      "title": "Büyüyünce Ajda Pekkan Olmak İstiyorum / IŞIN KARACA / Tolga Aybakan ile 10 Soru #10",
+      "link": "https://www.youtube.com/watch?v=Z0R0m7BLMQ0",
+      "pubDate": "2027-01-01T14:00:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Z0R0m7BLMQ0/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "V_K4c5nmCjs",
       "title": "Ekonomide \"Yangın\" Sönmüyor: Seçim, Devalüasyon & Fon Krizi | Atilla Yeşilada, Özge Öner, Kerim Rota",
@@ -939,18 +951,6 @@
       "isShort": false
     },
     {
-      "id": "Wq469ZCEZdY",
-      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
-      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "j9PLV2j7X-s",
       "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
       "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
@@ -959,6 +959,18 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Wq469ZCEZdY",
+      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
+      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -4801,18 +4813,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "c71CQel1aE0",
-      "title": "İzmir'de %68 hizmetlerin iyileşeceğini düşünüyor",
-      "link": "https://www.youtube.com/shorts/c71CQel1aE0",
-      "pubDate": "2026-12-26T11:31:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/c71CQel1aE0/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
