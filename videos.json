@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T16:01:06.517327+00:00",
+  "generatedAt": "2027-01-01T16:30:52.273331+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "rA1ecGvP3oo",
+      "title": "🎄 30 Takıma 30 Dilek, All-Star’da İlk Sonuçlar, Anthony Davis I Amerikan Mutfak #28",
+      "link": "https://www.youtube.com/watch?v=rA1ecGvP3oo",
+      "pubDate": "2027-01-01T15:59:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/rA1ecGvP3oo/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "DhgOdhFeZvk",
       "title": "İddianame Yazılana Kadar Fon Soruşturmasında Tutuklu Kalacak mı? #VerManşet",
@@ -263,18 +275,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "tFgnycSrTlw",
-      "title": "Hong Kong 2027’ye giriyor: Victoria Limanı’nda dev havai fişek gösterisi | #CANLI",
-      "link": "https://www.youtube.com/watch?v=tFgnycSrTlw",
-      "pubDate": "2027-01-01T04:20:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tFgnycSrTlw/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -747,18 +747,6 @@
       "isShort": false
     },
     {
-      "id": "QDzG5TTYnP8",
-      "title": "PPDA Verileri, Ronaldo'nun Arda Övgüsü, Kenan & PSG, All-Star Oyları, Ediz Gürel | Oyna Devam #18",
-      "link": "https://www.youtube.com/watch?v=QDzG5TTYnP8",
-      "pubDate": "2026-12-30T15:59:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QDzG5TTYnP8/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "jpOPNpOWzN8",
       "title": "2027 Beklentilerimiz | Mınçıka Yılbaşı Özel | Konuk: Erman Yaşar",
       "link": "https://www.youtube.com/watch?v=jpOPNpOWzN8",
@@ -975,18 +963,6 @@
       "isShort": false
     },
     {
-      "id": "j9PLV2j7X-s",
-      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
-      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Wq469ZCEZdY",
       "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
       "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
@@ -995,6 +971,18 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "j9PLV2j7X-s",
+      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
+      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3473,6 +3461,54 @@
   ],
   "shorts": [
     {
+      "id": "SFCMlHCBzZk",
+      "title": "🔙 Mathys Tel'in ortasında, Richarlison'dan şık kafa golü! #shorts #trabzonspor",
+      "link": "https://www.youtube.com/shorts/SFCMlHCBzZk",
+      "pubDate": "2027-01-01T16:19:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SFCMlHCBzZk/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Hinv5Z9lnXg",
+      "title": "🔴🔵 Trabzonspor’un yeni transferi Richarlison, şehre indi! #shorts #richarlison",
+      "link": "https://www.youtube.com/shorts/Hinv5Z9lnXg",
+      "pubDate": "2027-01-01T16:17:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Hinv5Z9lnXg/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Ehm16kMuGoQ",
+      "title": "Seçim takvimi 2027'de çözüm sürecini nasıl etkileyecek? | Roj Girasun yorumluyor #shorts",
+      "link": "https://www.youtube.com/shorts/Ehm16kMuGoQ",
+      "pubDate": "2027-01-01T16:15:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ehm16kMuGoQ/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "tV5UxXZBl_o",
+      "title": "Kalleş Baba #shorts #arzufilm #hababamsınıfıuyanıyor #kemalsunal",
+      "link": "https://www.youtube.com/shorts/tV5UxXZBl_o",
+      "pubDate": "2027-01-01T16:00:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tV5UxXZBl_o/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "gOCp7WwMyRk",
       "title": "Dolar 62 TL Olursa 100 Bin Liranız Ne Olur?",
       "link": "https://www.youtube.com/shorts/gOCp7WwMyRk",
@@ -3821,30 +3857,6 @@
       "isShort": true
     },
     {
-      "id": "k0iukqwEhxw",
-      "title": "🔴⚫ Adama Traore'den akılalmaz gol! #shorts #gençlerbirliği",
-      "link": "https://www.youtube.com/shorts/k0iukqwEhxw",
-      "pubDate": "2026-12-31T12:54:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/k0iukqwEhxw/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "HaF68ROU87s",
-      "title": "🟢⚫ Daniel Agyei, zor pozisyonda sert şutla ağları havalandırıyor! #shorts #kocaelispor",
-      "link": "https://www.youtube.com/shorts/HaF68ROU87s",
-      "pubDate": "2026-12-31T12:52:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HaF68ROU87s/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "uFeSnl9I5xE",
       "title": "Oğulcan Akçe'nin 2026 tercihleri! Kim zirvede? 🏆",
       "link": "https://www.youtube.com/shorts/uFeSnl9I5xE",
@@ -4081,18 +4093,6 @@
       "channelId": "UCY7myDArSRN-5BXEC_GxkbA",
       "channelName": "İYİ GELİR",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "XsJjiwBnCcg",
-      "title": "2 Ölü Olur #shorts #arzufilm #hababamsınıfıuyanıyor #kemalsunal",
-      "link": "https://www.youtube.com/shorts/XsJjiwBnCcg",
-      "pubDate": "2026-12-30T16:00:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XsJjiwBnCcg/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
