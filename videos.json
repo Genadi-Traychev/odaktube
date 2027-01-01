@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:30:52.560914+00:00",
+  "generatedAt": "2027-01-01T15:01:05.644573+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,14 +13,14 @@
   ],
   "live": [
     {
-      "id": "DhgOdhFeZvk",
-      "title": "Hilmi Hacaloğlu - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=DhgOdhFeZvk",
-      "pubDate": "2027-01-01T14:30:52.247413+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DhgOdhFeZvk/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
+      "id": "19o-UrOnpbI",
+      "title": "NBA Digitale - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=19o-UrOnpbI",
+      "pubDate": "2027-01-01T15:01:05.113237+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/19o-UrOnpbI/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
       "isLive": true,
       "isShort": false
     },
@@ -38,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "DhgOdhFeZvk",
+      "title": "İddianame Yazılana Kadar Fon Soruşturmasında Tutuklu Kalacak mı? #VerManşet",
+      "link": "https://www.youtube.com/watch?v=DhgOdhFeZvk",
+      "pubDate": "2027-01-01T14:30:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DhgOdhFeZvk/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "vmAmu_04QWE",
       "title": "‘’İLK İLİŞKİMDE ALDATILDIM!’’ | Beşiktaş Sevgisi, Manifest, Motive, Ceza, Orkun, Yakışıklı Rapçiler",
@@ -975,18 +987,6 @@
       "isShort": false
     },
     {
-      "id": "Wq469ZCEZdY",
-      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
-      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "j9PLV2j7X-s",
       "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
       "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
@@ -995,6 +995,18 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Wq469ZCEZdY",
+      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
+      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1551,18 +1563,6 @@
       "isShort": false
     },
     {
-      "id": "ipWM5r0Mli8",
-      "title": "Ekrem İmamoğlu'ndan \"Bu Düzen Değişecek, O Işığı Görüyorum\" Çıkışı: \"YÖK de Kapatılacak\" #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=ipWM5r0Mli8",
-      "pubDate": "2026-12-25T13:25:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ipWM5r0Mli8/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Ml7tV8mcg_Y",
       "title": "Murat Yetkin: - İmamoğlu: askerliğimi de iptal edin / S-400’ler gerçekten Endonezya yolcusu mu?",
       "link": "https://www.youtube.com/watch?v=Ml7tV8mcg_Y",
@@ -1835,18 +1835,6 @@
       "channelId": "UCxgAuX3XZROujMmGphN_scA",
       "channelName": "Mark Tilbury",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "9rRkF6x9LnA",
-      "title": "BUCKS'IN GELECEĞİ TEHLİKEDE! | Yükselen Yıldız Flagg, Noel'de Devler Sahnede, Wemby Tam Gaz",
-      "link": "https://www.youtube.com/watch?v=9rRkF6x9LnA",
-      "pubDate": "2026-12-22T15:14:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9rRkF6x9LnA/mqdefault.jpg",
-      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
-      "channelName": "NBA Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
