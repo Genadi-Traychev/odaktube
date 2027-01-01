@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:01:01.846944+00:00",
+  "generatedAt": "2027-01-01T17:30:58.071943+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "4bqW1mcqX8g",
+      "title": "Trump, İran savaşı, CHP ve fon krizi: 2026'yı nasıl bilirdik? | Bi’ de Buradan Bak",
+      "link": "https://www.youtube.com/watch?v=4bqW1mcqX8g",
+      "pubDate": "2027-01-01T17:00:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4bqW1mcqX8g/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "LrGo9CQUflY",
+      "title": "Mahmut Bıyığımı Kesme | Hababam Sınıfı Dokuz Doğuruyor",
+      "link": "https://www.youtube.com/watch?v=LrGo9CQUflY",
+      "pubDate": "2027-01-01T17:00:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/LrGo9CQUflY/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "rA1ecGvP3oo",
       "title": "🎄 30 Takıma 30 Dilek, All-Star’da İlk Sonuçlar, Anthony Davis I Amerikan Mutfak #28",
@@ -239,18 +263,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "Lq45UjxUwik",
-      "title": "Gülistan Sönük Medyascope’a açıkladı: Göreve iade edilecek mi? | Batman’da kayyımın 2 yılı",
-      "link": "https://www.youtube.com/watch?v=Lq45UjxUwik",
-      "pubDate": "2027-01-01T07:00:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Lq45UjxUwik/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -707,18 +719,6 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "5r_0ZnMnIdY",
-      "title": "Seni Ağa Kaynanası Yapacağım - Erkek Güzeli Sefil Bilo",
-      "link": "https://www.youtube.com/watch?v=5r_0ZnMnIdY",
-      "pubDate": "2026-12-30T17:00:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5r_0ZnMnIdY/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": false
     },
