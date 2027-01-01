@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:30:52.340298+00:00",
+  "generatedAt": "2027-01-01T08:01:00.250206+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,6 +13,54 @@
   ],
   "live": [],
   "videos": [
+    {
+      "id": "Lq45UjxUwik",
+      "title": "Gülistan Sönük Medyascope’a açıkladı: Göreve iade edilecek mi? | Batman’da kayyımın 2 yılı",
+      "link": "https://www.youtube.com/watch?v=Lq45UjxUwik",
+      "pubDate": "2027-01-01T07:00:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Lq45UjxUwik/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "KXi7iGId_Zc",
+      "title": "Dün Artışları Gümüş %4.41  Platin %5.65 Paladyum% 6.23   2027 Başladı, İnternetten Alım Örnekleri",
+      "link": "https://www.youtube.com/watch?v=KXi7iGId_Zc",
+      "pubDate": "2027-01-01T06:25:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KXi7iGId_Zc/mqdefault.jpg",
+      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
+      "channelName": "Cihat E. Çiçek",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "HDKKR2GukGs",
+      "title": "Mystic Blue - Papillon / RetroSynth Records",
+      "link": "https://www.youtube.com/watch?v=HDKKR2GukGs",
+      "pubDate": "2027-01-01T04:22:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HDKKR2GukGs/mqdefault.jpg",
+      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
+      "channelName": "RetroSynth",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "tFgnycSrTlw",
+      "title": "Hong Kong 2027’ye giriyor: Victoria Limanı’nda dev havai fişek gösterisi | #CANLI",
+      "link": "https://www.youtube.com/watch?v=tFgnycSrTlw",
+      "pubDate": "2027-01-01T04:20:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tFgnycSrTlw/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "wKsg8zLRg_E",
       "title": "Jessy Mach - REDRIVE ablum | The Vinyl Cut | RetroSynth Radio 12312026",
@@ -230,18 +278,6 @@
       "isShort": false
     },
     {
-      "id": "Ny2Rc5dH77o",
-      "title": "Ahmet Türk’ün kızı Mizgin Türk için Mardin’de taziye düzenlendi",
-      "link": "https://www.youtube.com/watch?v=Ny2Rc5dH77o",
-      "pubDate": "2026-12-31T13:15:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ny2Rc5dH77o/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Ltzm7O0Sf4E",
       "title": "Formula 1'de 2026: Unutulmaz Anlar, Büyük Mücadeleler!",
       "link": "https://www.youtube.com/watch?v=Ltzm7O0Sf4E",
@@ -286,18 +322,6 @@
       "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
       "channelName": "Kayıt Dışı İktisat",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "tFgnycSrTlw",
-      "title": "Hong Kong 2027’ye giriyor: Victoria Limanı’nda dev havai fişek gösterisi | #CANLI",
-      "link": "https://www.youtube.com/watch?v=tFgnycSrTlw",
-      "pubDate": "2026-12-31T11:05:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tFgnycSrTlw/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1586,18 +1610,6 @@
       "isShort": false
     },
     {
-      "id": "4uBItVs7AGs",
-      "title": "Wacky Submission Wednesdays with Dan | Electronic Music Submissions | RetroSynth Radio 12/23/2026",
-      "link": "https://www.youtube.com/watch?v=4uBItVs7AGs",
-      "pubDate": "2026-12-24T11:22:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4uBItVs7AGs/mqdefault.jpg",
-      "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
-      "channelName": "RetroSynth",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "e0y2CbkduIQ",
       "title": "Sweet Harmony | Smooth Chill House for a Gentle & Focused Day",
       "link": "https://www.youtube.com/watch?v=e0y2CbkduIQ",
@@ -1606,18 +1618,6 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "NzkL7j9aUg8",
-      "title": "Gram Altın 6166 TL Ons 3640 Dolares,  Ülkelerde Nakit İştipleri Başladı İsmi Lazım Değil  Yayılıyor",
-      "link": "https://www.youtube.com/watch?v=NzkL7j9aUg8",
-      "pubDate": "2026-12-24T05:54:47+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NzkL7j9aUg8/mqdefault.jpg",
-      "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
-      "channelName": "Cihat E. Çiçek",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
