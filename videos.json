@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T11:00:59.308439+00:00",
+  "generatedAt": "2027-01-02T11:30:53.163065+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -38,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "19o-UrOnpbI",
+      "title": "GOLDEN STATE WARRIORS'UN TAVANI NE? | Cengiz Uygur, İlker Sırt, İlkan Gençgüven | Overtime CANLI",
+      "link": "https://www.youtube.com/watch?v=19o-UrOnpbI",
+      "pubDate": "2027-01-02T11:15:47+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/19o-UrOnpbI/mqdefault.jpg",
+      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
+      "channelName": "NBA Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "x5NK9xYKexI",
       "title": "2027 Başladı: İran'a Saldırı | İlkan Dalkuç, Reza Talebi | Özel Yayın",
@@ -203,18 +215,6 @@
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "19o-UrOnpbI",
-      "title": "GOLDEN STATE WARRIORS'UN TAVANI NE? | Cengiz Uygur, İlker Sırt, İlkan Gençgüven | Overtime CANLI",
-      "link": "https://www.youtube.com/watch?v=19o-UrOnpbI",
-      "pubDate": "2027-01-01T14:47:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/19o-UrOnpbI/mqdefault.jpg",
-      "channelId": "UCmmYPA9LPYT5mtdXOklFhyA",
-      "channelName": "NBA Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -424,7 +424,7 @@
     },
     {
       "id": "7GbPe82abWo",
-      "title": "Groovy House Music Party at Home | Derya*Hurriyet #modundayız",
+      "title": "Groovy House Music Party at Home | Derya * Hurriyet #modundayız",
       "link": "https://www.youtube.com/watch?v=7GbPe82abWo",
       "pubDate": "2026-12-31T18:00:10+00:00",
       "thumbnail": "https://i.ytimg.com/vi/7GbPe82abWo/mqdefault.jpg",
@@ -1035,18 +1035,6 @@
       "isShort": false
     },
     {
-      "id": "Wq469ZCEZdY",
-      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
-      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
-      "channelId": "UCfq-jgePoel72f4-DwIURPg",
-      "channelName": "Socrates Club",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "j9PLV2j7X-s",
       "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
       "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
@@ -1055,6 +1043,18 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Wq469ZCEZdY",
+      "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
+      "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Wq469ZCEZdY/mqdefault.jpg",
+      "channelId": "UCfq-jgePoel72f4-DwIURPg",
+      "channelName": "Socrates Club",
+      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
