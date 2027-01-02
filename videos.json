@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T09:00:57.727631+00:00",
+  "generatedAt": "2027-01-02T09:31:07.933214+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "TJr848zg2Nw",
+      "title": "Hilmi Hacaloğlu - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=TJr848zg2Nw",
+      "pubDate": "2027-01-02T09:31:07.574305+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TJr848zg2Nw/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "x5NK9xYKexI",
       "title": "Daktilo1984 - Canlı Yayın",
@@ -58,6 +70,18 @@
       "thumbnail": "https://i.ytimg.com/vi/tFHYl6K0lpc/mqdefault.jpg",
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "7Fiz1noEAtY",
+      "title": "Erdoğan muhalefeti etkisizleştirmek için neler yapabilir? | Ruşen Çakır yorumluyor",
+      "link": "https://www.youtube.com/watch?v=7Fiz1noEAtY",
+      "pubDate": "2027-01-02T09:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7Fiz1noEAtY/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
@@ -299,18 +323,6 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "0lPRkJodLaI",
-      "title": "Trump, Musk ve Karanlık Aydınlanma: Demokrasi tehlikede mi? | Eksik Olan",
-      "link": "https://www.youtube.com/watch?v=0lPRkJodLaI",
-      "pubDate": "2027-01-01T10:00:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0lPRkJodLaI/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -563,18 +575,6 @@
       "channelId": "UCH93im8hMIhPVV1J_xDUBZg",
       "channelName": "RetroSynth",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "WJFIRUOiI8g",
-      "title": "1,5 Maaş Nereye Gitti? 2027 İçin Dolar, Faiz ve Enflasyon Tahminlerim",
-      "link": "https://www.youtube.com/watch?v=WJFIRUOiI8g",
-      "pubDate": "2026-12-31T11:13:49+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WJFIRUOiI8g/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": false
     },
@@ -1427,18 +1427,6 @@
       "channelId": "UCW4Y4bPuafXwVEs0oly5vdw",
       "channelName": "Mesele Ekonomi",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "QMqzthWGkHA",
-      "title": "Fon Tahliyelerinin Şifreleri: Mansur Yavaş Yeniden Sahneye Dönecek mi? #VerManşeti",
-      "link": "https://www.youtube.com/watch?v=QMqzthWGkHA",
-      "pubDate": "2026-12-27T09:52:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QMqzthWGkHA/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3485,6 +3473,18 @@
   ],
   "shorts": [
     {
+      "id": "g38YA1R_Ano",
+      "title": "100 Dilim Baklavayı Türkiye’de Kim Yiyor?",
+      "link": "https://www.youtube.com/shorts/g38YA1R_Ano",
+      "pubDate": "2027-01-02T09:30:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/g38YA1R_Ano/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "Kes_Q2HUw0k",
       "title": "Diktat Tag 2 | How Good Is Your German? | Learn German",
       "link": "https://www.youtube.com/shorts/Kes_Q2HUw0k",
@@ -3497,6 +3497,18 @@
       "isShort": true
     },
     {
+      "id": "bf29H2CJdp4",
+      "title": "⚽ Emre Belözoğlu: “Gerçekçi yaklaşmak zorundayız!” | Emre Özcan & Emre Belözoğlu | Tardini Büfe Özel",
+      "link": "https://www.youtube.com/shorts/bf29H2CJdp4",
+      "pubDate": "2027-01-02T09:00:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bf29H2CJdp4/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "YZGVfbGl8kQ",
       "title": "\"Konyaspor maçının game changer’ı Yunus Akgün!\"",
       "link": "https://www.youtube.com/shorts/YZGVfbGl8kQ",
@@ -3505,6 +3517,18 @@
       "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
       "channelName": "Eski Açık",
       "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "kX8tsS-H5l4",
+      "title": "Mizah Konusu Olan Ölümün Perde Arkası #MirgünCabas #Teyit #Shorts",
+      "link": "https://www.youtube.com/shorts/kX8tsS-H5l4",
+      "pubDate": "2027-01-02T09:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kX8tsS-H5l4/mqdefault.jpg",
+      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
+      "channelName": "Mirgün Cabas",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -3912,18 +3936,6 @@
       "thumbnail": "https://i.ytimg.com/vi/uFeSnl9I5xE/mqdefault.jpg",
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "IRY6FL_QSck",
-      "title": "🏀 Haftalık Fantezi’de haftanın sonuçları! | #shorts",
-      "link": "https://www.youtube.com/shorts/IRY6FL_QSck",
-      "pubDate": "2026-12-31T12:17:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/IRY6FL_QSck/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
       "category": "Spor",
       "isLive": false,
       "isShort": true
@@ -5254,18 +5266,6 @@
       "link": "https://www.youtube.com/shorts/rng7aN81ado",
       "pubDate": "2026-12-17T09:00:32+00:00",
       "thumbnail": "https://i.ytimg.com/vi/rng7aN81ado/mqdefault.jpg",
-      "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
-      "channelName": "Mirgün Cabas",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "tm09SJwyilU",
-      "title": "Erken Seçim Ne Zaman Olur? - Uğur Gürses #shorts #erkenseçim #ekonomi #mirgüncabas #uğurgürses",
-      "link": "https://www.youtube.com/shorts/tm09SJwyilU",
-      "pubDate": "2026-12-17T09:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tm09SJwyilU/mqdefault.jpg",
       "channelId": "UC8m7_g8NqFDhzp5lSHmYKsg",
       "channelName": "Mirgün Cabas",
       "category": "Siyaset/Gündem",
