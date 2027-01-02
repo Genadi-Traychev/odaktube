@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T11:30:53.163065+00:00",
+  "generatedAt": "2027-01-02T12:01:02.906343+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,18 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "_fNFldHeXcY",
+      "title": "Maçtayız - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=_fNFldHeXcY",
+      "pubDate": "2027-01-02T12:01:00.701781+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_fNFldHeXcY/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "AB9IkvxEcX0",
       "title": "Socrates Dergi - Canlı Yayın",
@@ -1163,18 +1175,6 @@
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "rFW2zVC4dKo",
-      "title": "ORTA SAHA KİM OLACAK? Trabzonspor Transfer Gündemi, Van Dijk Gündemi, Ayari, Kovacic | Fırtına",
-      "link": "https://www.youtube.com/watch?v=rFW2zVC4dKo",
-      "pubDate": "2026-12-29T09:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/rFW2zVC4dKo/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
