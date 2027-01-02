@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T14:01:06.277876+00:00",
+  "generatedAt": "2027-01-02T14:03:52.320927+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -3473,6 +3473,18 @@
   ],
   "shorts": [
     {
+      "id": "rJqw6Gu9BQ8",
+      "title": "Hamur Yerine Gayret Geldi #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
+      "link": "https://www.youtube.com/shorts/rJqw6Gu9BQ8",
+      "pubDate": "2027-01-02T14:00:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/rJqw6Gu9BQ8/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "rfRy-WUlj4g",
       "title": "Güney Kore 1 Ayda Bizim 11 Aylık İhracatımızın Yarısını Nasıl Aştı?",
       "link": "https://www.youtube.com/shorts/rfRy-WUlj4g",
@@ -3889,18 +3901,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "dIQN20S-6MI",
-      "title": "Bu Hamur Biraz Cıvık Oldu Galiba #ArzuFilm #KöydenİndimŞehire #KemalSunal #ZekiAlasya #MetinAkpınar",
-      "link": "https://www.youtube.com/shorts/dIQN20S-6MI",
-      "pubDate": "2026-12-31T14:00:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dIQN20S-6MI/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
