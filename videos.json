@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T10:30:53.641078+00:00",
+  "generatedAt": "2027-01-02T11:00:59.308439+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -39,10 +39,22 @@
   ],
   "videos": [
     {
+      "id": "x5NK9xYKexI",
+      "title": "2027 Başladı: İran'a Saldırı | İlkan Dalkuç, Reza Talebi | Özel Yayın",
+      "link": "https://www.youtube.com/watch?v=x5NK9xYKexI",
+      "pubDate": "2027-01-02T10:56:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/x5NK9xYKexI/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "TJr848zg2Nw",
       "title": "İran Savaşı'nda 3. Perde: Müçteba Hamaney vuruldu mu? ABD ve İsrail ne hedefliyor? #VerManşeti",
       "link": "https://www.youtube.com/watch?v=TJr848zg2Nw",
-      "pubDate": "2027-01-02T09:20:47+00:00",
+      "pubDate": "2027-01-02T10:40:41+00:00",
       "thumbnail": "https://i.ytimg.com/vi/TJr848zg2Nw/mqdefault.jpg",
       "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
       "channelName": "Hilmi Hacaloğlu",
@@ -95,18 +107,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "x5NK9xYKexI",
-      "title": "2027 Başladı: İran'a Saldırı | İlkan Dalkuç, Reza Talebi | Özel Yayın",
-      "link": "https://www.youtube.com/watch?v=x5NK9xYKexI",
-      "pubDate": "2027-01-02T07:20:50+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/x5NK9xYKexI/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3473,6 +3473,18 @@
   ],
   "shorts": [
     {
+      "id": "2ik2cyNAvUY",
+      "title": "Sezen Aksu mu Ajda Pekkan mı?",
+      "link": "https://www.youtube.com/shorts/2ik2cyNAvUY",
+      "pubDate": "2027-01-02T10:36:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2ik2cyNAvUY/mqdefault.jpg",
+      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
+      "channelName": "Peki",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "-fNF-KnmrlI",
       "title": "Mehmet Özkan: \"Türkiye ile İsrail arasında savaş ihtimalini gerçekçi görmüyorum” #shorts",
       "link": "https://www.youtube.com/shorts/-fNF-KnmrlI",
@@ -4777,18 +4789,6 @@
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Z879J7ZYeVg",
-      "title": "Güney Kore kalkınırken din değiştirdi",
-      "link": "https://www.youtube.com/shorts/Z879J7ZYeVg",
-      "pubDate": "2026-12-27T09:19:40+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Z879J7ZYeVg/mqdefault.jpg",
-      "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
-      "channelName": "Peki",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
