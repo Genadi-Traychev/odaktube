@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T13:00:59.493173+00:00",
+  "generatedAt": "2027-01-02T13:30:53.578361+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "eA667mXoAvE",
+      "title": "KISLYAK GALATASARAY'A NE KATAR? Artıları ve Eksileri, 6 Mı? 8 Mi? | Transfer",
+      "link": "https://www.youtube.com/watch?v=eA667mXoAvE",
+      "pubDate": "2027-01-02T13:23:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/eA667mXoAvE/mqdefault.jpg",
+      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
+      "channelName": "Maçtayız",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "19o-UrOnpbI",
       "title": "ROCKETS'TA KRİZ VAR MI? | Davis Warriors'ta, Draymond Green, Alperen, Curry, Tarık, Sixers, Udoka",
@@ -347,18 +359,6 @@
       "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
       "channelName": "Rusen Cakir medyascope",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "A-8csJO_wYI",
-      "title": "Özel Konuk: Emre Belözoğlu | Greenwood'un Rolü, Kritik Ocak Ayı, Kilo Disiplini | Tardini Büfe Özel",
-      "link": "https://www.youtube.com/watch?v=A-8csJO_wYI",
-      "pubDate": "2027-01-01T09:00:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/A-8csJO_wYI/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1103,18 +1103,6 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "uCKCOh9ycko",
-      "title": "KRİTİK ASENSIO KARARI | Oosterwolde, Lukaku & Kerem, Santrfor Arayışı, Mert Müldür, Süper Kupa",
-      "link": "https://www.youtube.com/watch?v=uCKCOh9ycko",
-      "pubDate": "2026-12-29T14:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uCKCOh9ycko/mqdefault.jpg",
-      "channelId": "UCADNO-psPyZS2MDYkusm7cQ",
-      "channelName": "Maçtayız",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3460,6 +3448,18 @@
     }
   ],
   "shorts": [
+    {
+      "id": "_Ue5lJCvmpM",
+      "title": "❗ Emre Belözoğlu: “Futbolcunun tatili olmaz!” | Emre Özcan & Emre Belözoğlu | Tardini Büfe Özel",
+      "link": "https://www.youtube.com/shorts/_Ue5lJCvmpM",
+      "pubDate": "2027-01-02T13:00:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_Ue5lJCvmpM/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
     {
       "id": "mTc93pDuW6I",
       "title": "28 yaşında devasa portföy: Muhammed Yarız’ın arkasında kimler var? | Nazır Kapusuz anlatıyor #shorts",
