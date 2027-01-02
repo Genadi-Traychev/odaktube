@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T08:31:04.495478+00:00",
+  "generatedAt": "2027-01-02T09:00:57.727631+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -51,6 +51,30 @@
   ],
   "videos": [
     {
+      "id": "tFHYl6K0lpc",
+      "title": "Erdoğan muhalefeti etkisizleştirmek için neler yapabilir?",
+      "link": "https://www.youtube.com/watch?v=tFHYl6K0lpc",
+      "pubDate": "2027-01-02T09:00:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tFHYl6K0lpc/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "4iBZEMX0FUE",
+      "title": "Mücteba Hamaney'in Öldürüldüğü İddia Ediliyor, İran Mİsilleme Yapıyor | Asıl Mesele | İnan Demirel",
+      "link": "https://www.youtube.com/watch?v=4iBZEMX0FUE",
+      "pubDate": "2027-01-02T08:43:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4iBZEMX0FUE/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
       "id": "m5cvXdI8hjs",
       "title": "Maresca'nın Kombini, Et mi Balık mı Topçular, Malen'ın Yılı, Gizemli Tahminler | Socrates FC #19",
       "link": "https://www.youtube.com/watch?v=m5cvXdI8hjs",
@@ -59,18 +83,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "4iBZEMX0FUE",
-      "title": "Mücteba Hamaney'in Öldürüldüğü İddia Ediliyor, İran Mİsilleme Yapıyor | Asıl Mesele | İnan Demirel",
-      "link": "https://www.youtube.com/watch?v=4iBZEMX0FUE",
-      "pubDate": "2027-01-02T07:12:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4iBZEMX0FUE/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1023,18 +1035,6 @@
       "isShort": false
     },
     {
-      "id": "j9PLV2j7X-s",
-      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
-      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Wq469ZCEZdY",
       "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
       "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
@@ -1043,6 +1043,18 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "j9PLV2j7X-s",
+      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
+      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1199,18 +1211,6 @@
       "channelId": "UCHExW8VqaE0a3W0kwSe_BXg",
       "channelName": "Cihat E. Çiçek",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "G-ZbCzyi56k",
-      "title": "Veysi Aktaş'ın Demirtaş eleştirilerinin açığa çıkardığı Kürt hareketinde temsil sorunu",
-      "link": "https://www.youtube.com/watch?v=G-ZbCzyi56k",
-      "pubDate": "2026-12-29T04:30:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/G-ZbCzyi56k/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3485,6 +3485,30 @@
   ],
   "shorts": [
     {
+      "id": "Kes_Q2HUw0k",
+      "title": "Diktat Tag 2 | How Good Is Your German? | Learn German",
+      "link": "https://www.youtube.com/shorts/Kes_Q2HUw0k",
+      "pubDate": "2027-01-02T09:00:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Kes_Q2HUw0k/mqdefault.jpg",
+      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
+      "channelName": "Learn German",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "YZGVfbGl8kQ",
+      "title": "\"Konyaspor maçının game changer’ı Yunus Akgün!\"",
+      "link": "https://www.youtube.com/shorts/YZGVfbGl8kQ",
+      "pubDate": "2027-01-02T09:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YZGVfbGl8kQ/mqdefault.jpg",
+      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
+      "channelName": "Eski Açık",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "Aa84LDH2OOc",
       "title": "Eğitim sistemi neden yaratıcı bireyler yetiştiremiyor? | Zeytin Dalı #shorts",
       "link": "https://www.youtube.com/shorts/Aa84LDH2OOc",
@@ -4421,18 +4445,6 @@
       "isShort": true
     },
     {
-      "id": "bWzcZriKwh0",
-      "title": "💊 Yılın En’leri",
-      "link": "https://www.youtube.com/shorts/bWzcZriKwh0",
-      "pubDate": "2026-12-29T14:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bWzcZriKwh0/mqdefault.jpg",
-      "channelId": "UCPTceq23Pt1cHpJl-lIZS3Q",
-      "channelName": "Eski Açık",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "NjCYsR9-dq4",
       "title": "Kendinizi Yönettirmeyin! #shorts #kuklakabare #dayı",
       "link": "https://www.youtube.com/shorts/NjCYsR9-dq4",
@@ -4825,18 +4837,6 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "V7aZJpVHrp8",
-      "title": "ihr oder Ihr | Teil 16: Sagst du das richtig? | Häufige Fehler im Deutschen | Learn German",
-      "link": "https://www.youtube.com/shorts/V7aZJpVHrp8",
-      "pubDate": "2026-12-26T09:00:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/V7aZJpVHrp8/mqdefault.jpg",
-      "channelId": "UCaeT58uDMlPpBlwAYaxN0LA",
-      "channelName": "Learn German",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
