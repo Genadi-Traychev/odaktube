@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T07:01:21.523540+00:00",
+  "generatedAt": "2027-01-02T07:30:56.500249+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,6 +12,30 @@
     "Diğer"
   ],
   "live": [
+    {
+      "id": "4iBZEMX0FUE",
+      "title": "İnan Demirel - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=4iBZEMX0FUE",
+      "pubDate": "2027-01-02T07:30:55.334290+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4iBZEMX0FUE/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
+    {
+      "id": "x5NK9xYKexI",
+      "title": "Daktilo1984 - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=x5NK9xYKexI",
+      "pubDate": "2027-01-02T07:30:55.286231+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/x5NK9xYKexI/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
+      "isLive": true,
+      "isShort": false
+    },
     {
       "id": "19o-UrOnpbI",
       "title": "NBA Digitale - Canlı Yayın",
@@ -975,18 +999,6 @@
       "isShort": false
     },
     {
-      "id": "j9PLV2j7X-s",
-      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
-      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Wq469ZCEZdY",
       "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
       "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
@@ -995,6 +1007,18 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "j9PLV2j7X-s",
+      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
+      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
