@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T12:01:02.906343+00:00",
+  "generatedAt": "2027-01-02T12:30:53.681646+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -52,7 +52,7 @@
   "videos": [
     {
       "id": "19o-UrOnpbI",
-      "title": "GOLDEN STATE WARRIORS'UN TAVANI NE? | Cengiz Uygur, İlker Sırt, İlkan Gençgüven | Overtime CANLI",
+      "title": "ROCKETS'TA KRİZ VAR MI? | Davis Warriors'ta, Draymond Green, Alperen, Curry, Tarık, Sixers, Udoka",
       "link": "https://www.youtube.com/watch?v=19o-UrOnpbI",
       "pubDate": "2027-01-02T11:15:47+00:00",
       "thumbnail": "https://i.ytimg.com/vi/19o-UrOnpbI/mqdefault.jpg",
@@ -299,18 +299,6 @@
       "channelId": "UCILkGpcTuwTwhLJMSTOwNFg",
       "channelName": "NOTE.",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "sbBXNfkb12Y",
-      "title": "2027'de muhalefetin önündeki fırsatlar ve riskler | Dr. Edgar Şar anlatıyor",
-      "link": "https://www.youtube.com/watch?v=sbBXNfkb12Y",
-      "pubDate": "2027-01-01T11:00:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/sbBXNfkb12Y/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -1047,18 +1035,6 @@
       "isShort": false
     },
     {
-      "id": "j9PLV2j7X-s",
-      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
-      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Wq469ZCEZdY",
       "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
       "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
@@ -1067,6 +1043,18 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "j9PLV2j7X-s",
+      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
+      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3473,6 +3461,66 @@
   ],
   "shorts": [
     {
+      "id": "mTc93pDuW6I",
+      "title": "28 yaşında devasa portföy: Muhammed Yarız’ın arkasında kimler var? | Nazır Kapusuz anlatıyor #shorts",
+      "link": "https://www.youtube.com/shorts/mTc93pDuW6I",
+      "pubDate": "2027-01-02T12:15:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/mTc93pDuW6I/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "4rU4sU3lfNo",
+      "title": "İki takım oyuncuları, ısınma çalışmaları için parkede! #shorts #fenerbahçe #galatasaray",
+      "link": "https://www.youtube.com/shorts/4rU4sU3lfNo",
+      "pubDate": "2027-01-02T12:14:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4rU4sU3lfNo/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "_HApHP8zgQE",
+      "title": "🐥 Fenerbahçe Tarfin x Galatasaray MCT Technic mücadelesi öncesinde Yellow ısınıyor #shorts",
+      "link": "https://www.youtube.com/shorts/_HApHP8zgQE",
+      "pubDate": "2027-01-02T12:13:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_HApHP8zgQE/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "_GN81No2_jg",
+      "title": "Yüksek Müsaadenizle Ben Gidiyorum #shorts #arzufilm #hababamsınıfıuyanıyor #kemalsunal",
+      "link": "https://www.youtube.com/shorts/_GN81No2_jg",
+      "pubDate": "2027-01-02T12:00:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_GN81No2_jg/mqdefault.jpg",
+      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
+      "channelName": "ARZU FİLM",
+      "category": "Akademik & Mühendislik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "Ib3UK8R0fRs",
+      "title": "Benim duygular arası geçiş hızım da böyle.",
+      "link": "https://www.youtube.com/shorts/Ib3UK8R0fRs",
+      "pubDate": "2027-01-02T12:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ib3UK8R0fRs/mqdefault.jpg",
+      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
+      "channelName": "Netflix Türkiye",
+      "category": "Müzik",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "2ik2cyNAvUY",
       "title": "Sezen Aksu mu Ajda Pekkan mı?",
       "link": "https://www.youtube.com/shorts/2ik2cyNAvUY",
@@ -3917,30 +3965,6 @@
       "isShort": true
     },
     {
-      "id": "2FeCuIwwsx4",
-      "title": "🔵⚪ Eren Tozlu'dan uzak köşeye klas kafa vuruşu! #shorts #erzurumspor",
-      "link": "https://www.youtube.com/shorts/2FeCuIwwsx4",
-      "pubDate": "2026-12-31T13:02:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2FeCuIwwsx4/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "55NGp7JGx-s",
-      "title": "🔴⚫ Cengiz Ünder, serbest vuruştan harika bir şut çıkarıyor! #shorts #çorumfk",
-      "link": "https://www.youtube.com/shorts/55NGp7JGx-s",
-      "pubDate": "2026-12-31T13:01:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/55NGp7JGx-s/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "uFeSnl9I5xE",
       "title": "Oğulcan Akçe'nin 2026 tercihleri! Kim zirvede? 🏆",
       "link": "https://www.youtube.com/shorts/uFeSnl9I5xE",
@@ -3949,18 +3973,6 @@
       "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
       "channelName": "Sports Digitale",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "GXaMA-A2-vk",
-      "title": "Sen Külyutmazsan Bu Kim Yav #shorts #arzufilm #hababamsınıfıuyanıyor #kemalsunal",
-      "link": "https://www.youtube.com/shorts/GXaMA-A2-vk",
-      "pubDate": "2026-12-31T12:00:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GXaMA-A2-vk/mqdefault.jpg",
-      "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
-      "channelName": "ARZU FİLM",
-      "category": "Akademik & Mühendislik",
       "isLive": false,
       "isShort": true
     },
@@ -4620,18 +4632,6 @@
       "thumbnail": "https://i.ytimg.com/vi/3qQPyU_7Rac/mqdefault.jpg",
       "channelId": "UCfgf3L6SCTBGyK1Bw9JYuLQ",
       "channelName": "Kukla Kabare",
-      "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "D038iN_4ZKM",
-      "title": "O kadar şüphenin üstüne pamuk gibi oldum.",
-      "link": "https://www.youtube.com/shorts/D038iN_4ZKM",
-      "pubDate": "2026-12-28T14:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/D038iN_4ZKM/mqdefault.jpg",
-      "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
-      "channelName": "Netflix Türkiye",
       "category": "Müzik",
       "isLive": false,
       "isShort": true
