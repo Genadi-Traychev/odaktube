@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T08:00:59.163249+00:00",
+  "generatedAt": "2027-01-02T08:31:04.495478+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -12,18 +12,6 @@
     "Diğer"
   ],
   "live": [
-    {
-      "id": "4iBZEMX0FUE",
-      "title": "İnan Demirel - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=4iBZEMX0FUE",
-      "pubDate": "2027-01-02T07:30:55.334290+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4iBZEMX0FUE/mqdefault.jpg",
-      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
-      "channelName": "İnan Demirel",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
     {
       "id": "x5NK9xYKexI",
       "title": "Daktilo1984 - Canlı Yayın",
@@ -62,6 +50,30 @@
     }
   ],
   "videos": [
+    {
+      "id": "m5cvXdI8hjs",
+      "title": "Maresca'nın Kombini, Et mi Balık mı Topçular, Malen'ın Yılı, Gizemli Tahminler | Socrates FC #19",
+      "link": "https://www.youtube.com/watch?v=m5cvXdI8hjs",
+      "pubDate": "2027-01-02T08:00:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/m5cvXdI8hjs/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "4iBZEMX0FUE",
+      "title": "Mücteba Hamaney'in Öldürüldüğü İddia Ediliyor, İran Mİsilleme Yapıyor | Asıl Mesele | İnan Demirel",
+      "link": "https://www.youtube.com/watch?v=4iBZEMX0FUE",
+      "pubDate": "2027-01-02T07:12:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4iBZEMX0FUE/mqdefault.jpg",
+      "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
+      "channelName": "İnan Demirel",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "4hSVhO9DPtI",
       "title": "Sofya Alağaş Medyascope’a konuştu: “Erdoğan’ı Erdoğan yapan Siirt’tir”",
@@ -284,18 +296,6 @@
       "link": "https://www.youtube.com/watch?v=0lPRkJodLaI",
       "pubDate": "2027-01-01T10:00:11+00:00",
       "thumbnail": "https://i.ytimg.com/vi/0lPRkJodLaI/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "JkOtycipibs",
-      "title": "Çözüm 2027'de olur mu? | Ruşen Çakır yorumluyor",
-      "link": "https://www.youtube.com/watch?v=JkOtycipibs",
-      "pubDate": "2027-01-01T09:00:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/JkOtycipibs/mqdefault.jpg",
       "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
       "channelName": "Medyascope TV",
       "category": "Siyaset/Gündem",
@@ -3485,6 +3485,18 @@
   ],
   "shorts": [
     {
+      "id": "Aa84LDH2OOc",
+      "title": "Eğitim sistemi neden yaratıcı bireyler yetiştiremiyor? | Zeytin Dalı #shorts",
+      "link": "https://www.youtube.com/shorts/Aa84LDH2OOc",
+      "pubDate": "2027-01-02T08:00:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Aa84LDH2OOc/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "7g-4gLMtWjU",
       "title": "💫 2027 yılında Premier League’in ilk golü, 9. dakikada Noah Okafor’dan geldi! #shorts",
       "link": "https://www.youtube.com/shorts/7g-4gLMtWjU",
@@ -3949,18 +3961,6 @@
       "channelId": "UCoFEsiCiNrbTsvGnsXYjyWQ",
       "channelName": "Peki",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "AE51xmRKYW8",
-      "title": "Emre Belözoğlu'nun konuk olduğu Tardini Büfe Özel, 1 Ocak 12.00'de Socrates'te!",
-      "link": "https://www.youtube.com/shorts/AE51xmRKYW8",
-      "pubDate": "2026-12-31T09:27:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/AE51xmRKYW8/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
