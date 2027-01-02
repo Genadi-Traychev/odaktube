@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T10:01:01.164923+00:00",
+  "generatedAt": "2027-01-02T10:30:53.641078+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -13,26 +13,14 @@
   ],
   "live": [
     {
-      "id": "TJr848zg2Nw",
-      "title": "Hilmi Hacaloğlu - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=TJr848zg2Nw",
-      "pubDate": "2027-01-02T09:31:07.574305+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TJr848zg2Nw/mqdefault.jpg",
-      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
-      "channelName": "Hilmi Hacaloğlu",
-      "category": "Siyaset/Gündem",
-      "isLive": true,
-      "isShort": false
-    },
-    {
-      "id": "x5NK9xYKexI",
-      "title": "Daktilo1984 - Canlı Yayın",
-      "link": "https://www.youtube.com/watch?v=x5NK9xYKexI",
-      "pubDate": "2027-01-02T07:30:55.286231+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/x5NK9xYKexI/mqdefault.jpg",
-      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
-      "channelName": "Daktilo1984",
-      "category": "Siyaset/Gündem",
+      "id": "AB9IkvxEcX0",
+      "title": "Socrates Dergi - Canlı Yayın",
+      "link": "https://www.youtube.com/watch?v=AB9IkvxEcX0",
+      "pubDate": "2027-01-02T10:30:53.462853+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/AB9IkvxEcX0/mqdefault.jpg",
+      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
+      "channelName": "Socrates Dergi",
+      "category": "Spor",
       "isLive": true,
       "isShort": false
     },
@@ -50,6 +38,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "TJr848zg2Nw",
+      "title": "İran Savaşı'nda 3. Perde: Müçteba Hamaney vuruldu mu? ABD ve İsrail ne hedefliyor? #VerManşeti",
+      "link": "https://www.youtube.com/watch?v=TJr848zg2Nw",
+      "pubDate": "2027-01-02T09:20:47+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TJr848zg2Nw/mqdefault.jpg",
+      "channelId": "UCs3cazhme2QXgJM3qJPDPIQ",
+      "channelName": "Hilmi Hacaloğlu",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "tFHYl6K0lpc",
       "title": "Erdoğan muhalefeti etkisizleştirmek için neler yapabilir?",
@@ -95,6 +95,18 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "x5NK9xYKexI",
+      "title": "2027 Başladı: İran'a Saldırı | İlkan Dalkuç, Reza Talebi | Özel Yayın",
+      "link": "https://www.youtube.com/watch?v=x5NK9xYKexI",
+      "pubDate": "2027-01-02T07:20:50+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/x5NK9xYKexI/mqdefault.jpg",
+      "channelId": "UCWyDy24AfZX8ZoHFjm6sJkg",
+      "channelName": "Daktilo1984",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -455,18 +467,6 @@
       "channelId": "UCJDyqaoyVtWKhCiTPZVOoyA",
       "channelName": "Arthur tussik",
       "category": "Kişisel Gelişim",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "hGf5ZjEzTF4",
-      "title": "🎄 Londra Merkez Best Of: 8 Saatlik Maratona Hazır mısın?",
-      "link": "https://www.youtube.com/watch?v=hGf5ZjEzTF4",
-      "pubDate": "2026-12-31T16:00:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hGf5ZjEzTF4/mqdefault.jpg",
-      "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
-      "channelName": "Socrates Dergi",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -1035,18 +1035,6 @@
       "isShort": false
     },
     {
-      "id": "j9PLV2j7X-s",
-      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
-      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
-      "pubDate": "2026-12-29T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
-      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
-      "channelName": "Rusen Cakir medyascope",
-      "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": false
-    },
-    {
       "id": "Wq469ZCEZdY",
       "title": "Fabrikadan Şampiyonluğa: Futbolun Geç Açılan Yıldızları | Cihat Akbel ile Buraya Nasıl Geldik?",
       "link": "https://www.youtube.com/watch?v=Wq469ZCEZdY",
@@ -1055,6 +1043,18 @@
       "channelId": "UCfq-jgePoel72f4-DwIURPg",
       "channelName": "Socrates Club",
       "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "j9PLV2j7X-s",
+      "title": "Roj Girasun ile söyleşi Birinci çözüm süreci ve Selahattin Demirtaş",
+      "link": "https://www.youtube.com/watch?v=j9PLV2j7X-s",
+      "pubDate": "2026-12-29T18:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/j9PLV2j7X-s/mqdefault.jpg",
+      "channelId": "UCfeZdjH_RKcQgJCebxUpBSw",
+      "channelName": "Rusen Cakir medyascope",
+      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": false
     },
@@ -3473,6 +3473,18 @@
   ],
   "shorts": [
     {
+      "id": "-fNF-KnmrlI",
+      "title": "Mehmet Özkan: \"Türkiye ile İsrail arasında savaş ihtimalini gerçekçi görmüyorum” #shorts",
+      "link": "https://www.youtube.com/shorts/-fNF-KnmrlI",
+      "pubDate": "2027-01-02T10:15:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-fNF-KnmrlI/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "g38YA1R_Ano",
       "title": "100 Dilim Baklavayı Türkiye’de Kim Yiyor?",
       "link": "https://www.youtube.com/shorts/g38YA1R_Ano",
@@ -3697,18 +3709,6 @@
       "channelId": "UCvgwLFmnppZoPVBQJwPaNsA",
       "channelName": "Socrates Dergi",
       "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "ie_nWx1IALc",
-      "title": "Türkiye stratejik özerkliğe sahip mi? | Mehmet Özkan anlatıyor #shorts",
-      "link": "https://www.youtube.com/shorts/ie_nWx1IALc",
-      "pubDate": "2027-01-01T10:15:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ie_nWx1IALc/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
