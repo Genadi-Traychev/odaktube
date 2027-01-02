@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T13:30:53.578361+00:00",
+  "generatedAt": "2027-01-02T14:01:06.277876+00:00",
   "categories": [
     "Siyaset/Gündem",
     "Kişisel Gelişim",
@@ -50,6 +50,42 @@
     }
   ],
   "videos": [
+    {
+      "id": "qnaSHITlzQ0",
+      "title": "OSIMHEN 2027’DE GİDER Mİ? | Kenan Yıldız, Barca & La Masia Gerçeği, Bayram Saral Farkı, Richarlison",
+      "link": "https://www.youtube.com/watch?v=qnaSHITlzQ0",
+      "pubDate": "2027-01-02T13:48:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qnaSHITlzQ0/mqdefault.jpg",
+      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
+      "channelName": "Sports Digitale",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "89HYN-t7N4o",
+      "title": "ABD ve İsrail yeniden İran'ı vurdu: Donald Trump açıklama yapıyor #CANLI",
+      "link": "https://www.youtube.com/watch?v=89HYN-t7N4o",
+      "pubDate": "2027-01-02T13:34:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/89HYN-t7N4o/mqdefault.jpg",
+      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
+      "channelName": "Medyascope TV",
+      "category": "Siyaset/Gündem",
+      "isLive": false,
+      "isShort": false
+    },
+    {
+      "id": "Uydj2XWPrMA",
+      "title": "ÖZET | Esenler Erokspor - Yukatel Denizli Basket | Türkiye Sigorta Basketbol Süper Ligi",
+      "link": "https://www.youtube.com/watch?v=Uydj2XWPrMA",
+      "pubDate": "2027-01-02T13:27:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Uydj2XWPrMA/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": false
+    },
     {
       "id": "eA667mXoAvE",
       "title": "KISLYAK GALATASARAY'A NE KATAR? Artıları ve Eksileri, 6 Mı? 8 Mi? | Transfer",
@@ -539,18 +575,6 @@
       "channelId": "UCffdZGxiVRy3i9EaZF4m0wA",
       "channelName": "PlanetaOfficial",
       "category": "Diğer",
-      "isLive": false,
-      "isShort": false
-    },
-    {
-      "id": "x4XayVc2GiE",
-      "title": "Batman Petrolspor Teknik Direktörü Selçuk Şahin Özel Röportajı",
-      "link": "https://www.youtube.com/watch?v=x4XayVc2GiE",
-      "pubDate": "2026-12-31T13:21:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/x4XayVc2GiE/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
       "isLive": false,
       "isShort": false
     },
@@ -3449,6 +3473,42 @@
   ],
   "shorts": [
     {
+      "id": "rfRy-WUlj4g",
+      "title": "Güney Kore 1 Ayda Bizim 11 Aylık İhracatımızın Yarısını Nasıl Aştı?",
+      "link": "https://www.youtube.com/shorts/rfRy-WUlj4g",
+      "pubDate": "2027-01-02T13:45:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/rfRy-WUlj4g/mqdefault.jpg",
+      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
+      "channelName": "Kayıt Dışı İktisat",
+      "category": "Kişisel Gelişim",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "qSGYR6ZhZ0Q",
+      "title": "Richarlison'dan Salah Ve Fabinho Sözleri #shorts #trabzonspor",
+      "link": "https://www.youtube.com/shorts/qSGYR6ZhZ0Q",
+      "pubDate": "2027-01-02T13:29:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qSGYR6ZhZ0Q/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
+      "id": "5r-3aU81efk",
+      "title": "Richarlison, kendisini Trabzonspor'a bağlayan sözleşmeye imzayı attı ve pozunu verdi...  #shorts",
+      "link": "https://www.youtube.com/shorts/5r-3aU81efk",
+      "pubDate": "2027-01-02T13:24:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5r-3aU81efk/mqdefault.jpg",
+      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
+      "channelName": "beIN SPORTS Türkiye",
+      "category": "Spor",
+      "isLive": false,
+      "isShort": true
+    },
+    {
       "id": "_Ue5lJCvmpM",
       "title": "❗ Emre Belözoğlu: “Futbolcunun tatili olmaz!” | Emre Özcan & Emre Belözoğlu | Tardini Büfe Özel",
       "link": "https://www.youtube.com/shorts/_Ue5lJCvmpM",
@@ -3641,30 +3701,6 @@
       "isShort": true
     },
     {
-      "id": "SFCMlHCBzZk",
-      "title": "🔙 Mathys Tel'in ortasında, Richarlison'dan şık kafa golü! #shorts #trabzonspor",
-      "link": "https://www.youtube.com/shorts/SFCMlHCBzZk",
-      "pubDate": "2027-01-01T16:19:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/SFCMlHCBzZk/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "Hinv5Z9lnXg",
-      "title": "🔴🔵 Trabzonspor’un yeni transferi Richarlison, şehre indi! #shorts #richarlison",
-      "link": "https://www.youtube.com/shorts/Hinv5Z9lnXg",
-      "pubDate": "2027-01-01T16:17:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Hinv5Z9lnXg/mqdefault.jpg",
-      "channelId": "UCPe9vNjHF1kEExT5kHwc7aw",
-      "channelName": "beIN SPORTS Türkiye",
-      "category": "Spor",
-      "isLive": false,
-      "isShort": true
-    },
-    {
       "id": "Ehm16kMuGoQ",
       "title": "Seçim takvimi 2027'de çözüm sürecini nasıl etkileyecek? | Roj Girasun yorumluyor #shorts",
       "link": "https://www.youtube.com/shorts/Ehm16kMuGoQ",
@@ -3733,18 +3769,6 @@
       "channelId": "UCeZOywU-zg9j3SxYG0FdLtw",
       "channelName": "Netflix Türkiye",
       "category": "Müzik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "ph3zZMOxbDE",
-      "title": "Nazır Kapusuz: \"Fon krizinde kopma noktası Erişah Arıcan\" #shorts",
-      "link": "https://www.youtube.com/shorts/ph3zZMOxbDE",
-      "pubDate": "2027-01-01T12:15:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ph3zZMOxbDE/mqdefault.jpg",
-      "channelId": "UCNCVuaQDvPrZ4oTKG90iqOA",
-      "channelName": "Medyascope TV",
-      "category": "Siyaset/Gündem",
       "isLive": false,
       "isShort": true
     },
@@ -3853,18 +3877,6 @@
       "channelId": "UCUALYmnkEmx8vlxIbpr2gmw",
       "channelName": "ARZU FİLM",
       "category": "Akademik & Mühendislik",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "eS2clMkERcU",
-      "title": "Kedi Yazlıkta, Sütü Kim İçti? Enflasyonun Suçlusu Maaşlar mı?",
-      "link": "https://www.youtube.com/shorts/eS2clMkERcU",
-      "pubDate": "2026-12-31T15:48:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/eS2clMkERcU/mqdefault.jpg",
-      "channelId": "UCFrDHMXMBvxkPryv1qRxhtw",
-      "channelName": "Kayıt Dışı İktisat",
-      "category": "Kişisel Gelişim",
       "isLive": false,
       "isShort": true
     },
@@ -4081,18 +4093,6 @@
       "channelId": "UC_5M90ICx0JooaMnLbLLRWw",
       "channelName": "İnan Demirel",
       "category": "Siyaset/Gündem",
-      "isLive": false,
-      "isShort": true
-    },
-    {
-      "id": "D8BpBvFAzhY",
-      "title": "Kimseye acımıyor... 😅 | Arda Güler 😍 Duru Nayman",
-      "link": "https://www.youtube.com/shorts/D8BpBvFAzhY",
-      "pubDate": "2026-12-30T20:54:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/D8BpBvFAzhY/mqdefault.jpg",
-      "channelId": "UCmEgRY1A2263UXrQhjDuU0Q",
-      "channelName": "Sports Digitale",
-      "category": "Spor",
       "isLive": false,
       "isShort": true
     },
